@@ -594,7 +594,7 @@ function sayZone(lvId,page,zones,i){
   if(sayHot===hot&&!sayBar.hidden){$("sPlay").click();return}
   /* une seule touche lit toute la page, de haut en bas */
   const order=zones.map((z,j)=>j).sort((x,y)=>zones[x].b[1]-zones[y].b[1]||zones[x].b[0]-zones[y].b[0]);
-  const items=order.flatMap(j=>sentences(zones[j].t).map((text,n,arr)=>({text,kind:"reader",k:0,who:"Lecture de la page",zone:`read-${lvId}-${page}-${j}`,pause:n===arr.length-1?650:280})));
+  const items=order.flatMap(j=>sentences(zones[j].t).map((text,n,arr)=>({text,kind:"reader",k:0,who:"Lecture de la page",zone:`read-${lvId}-${page}-${j}`,pause:n===arr.length-1?1500:850})));
   sayStart(items,{title:"Lecture de la page",href:"",hot,lv:lvId});
 }
 function miniToggle(a){
@@ -948,6 +948,7 @@ function castVoice(kind,k=0){
     case"oldwoman":return{v:F0,pitch:.75,rate:.82};
     case"man":return M0?{v:pick(V.mas,k),pitch:.9+nudge,rate:.93}:{v:F0,pitch:.5+nudge,rate:.9};
     case"oldman":return M0?{v:M0,pitch:.72,rate:.82}:{v:F0,pitch:.42,rate:.82};
+    case"reader":return{v:F0||M0,pitch:1,rate:.72};   /* lecture de page : lente et posée, pour la classe */
     default:return{v:M0||F0,pitch:M0?1:.7,rate:.9};   /* conteur, lecteur */
   }
 }
@@ -956,7 +957,7 @@ function castOf(a,role){
   const c=a.cast||[],kind=c[role]||"boy";
   return[kind,c.slice(0,role).filter(x=>x===kind).length];
 }
-const BASE={girl:[1.9,1.13],boy:[1.32,.97],woman:[.95,.92],oldwoman:[.75,.82],man:[.5,.9],oldman:[.42,.82]};
+const BASE={reader:[1,.72],girl:[1.9,1.13],boy:[1.32,.97],woman:[.95,.92],oldwoman:[.75,.82],man:[.5,.9],oldman:[.42,.82]};
 function utter(text,kind,k,lvId){
   if(!window.SpeechSynthesisUtterance||!window.speechSynthesis)return null;
   /* sans liste de voix (certains téléphones la donnent tard), on demande quand même le français */
@@ -965,6 +966,7 @@ function utter(text,kind,k,lvId){
   if(cv.v){u.voice=cv.v;u.lang=cv.v.lang}else u.lang="fr-FR";
   u.pitch=Math.max(0,Math.min(2,cv.pitch));
   u.rate=cv.rate*(lvId==="cp"?.88:lvId==="ce1"?.94:1);
+  if(kind==="reader")u.rate=Math.max(.62,u.rate);
   return u;
 }
 
