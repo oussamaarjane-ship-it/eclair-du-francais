@@ -1,6 +1,6 @@
 # L’Éclair du français
 
-Site statique (CP, CE1, CE2). Pas de build : le contenu de ce dépôt est servi tel quel (Hostinger, dossier `public_html`).
+Site statique (CP, CE1, CE2, CM1, CM2, CE6). Pas de build : le contenu de ce dépôt est servi tel quel par GitHub Pages.
 
 - `index.html` : application (routes en `#`)
 - `data/` : activités et sommaires (JSON)
