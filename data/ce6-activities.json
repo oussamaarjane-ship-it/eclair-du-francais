@@ -1343,6 +1343,37 @@
    0.2346,
    0.3877,
    0.7098
+  ],
+  "audio": "media/ce6/ce6-u04-p122-chant.mp3",
+  "duration": 61.66,
+  "art": {
+   "src": "pages/ce6/std/p122.webp",
+   "small": "pages/ce6/std/p122.webp",
+   "w": 1001,
+   "h": 1415,
+   "alt": "Travail bien heureux, page 122 du manuel"
+  },
+  "lyrics": [
+   "Je choisis",
+   "la marche en arrière",
+   "pour arriver au sommet",
+   "de mes pensées.",
+   "Pour ce moment de liberté,",
+   "Je grimperais trois fois,",
+   "et chaque fois",
+   "d’un différent côté.",
+   "Je n’ai besoin",
+   "de luxes",
+   "pour me sentir",
+   "satisfaite.",
+   "Seulement",
+   "le travail",
+   "que je dois faire dans ma tête",
+   "me donne des espoirs.",
+   "Et qu’importe la sueur",
+   "pour comprendre",
+   "que j’existe",
+   "dans ce monde éphémère."
   ]
  },
  {
