@@ -1,0 +1,165 @@
+/* L’Éclair du français — « Les défis de l’éclair » */
+.tabs .tab-defis .ico{font-size:17px;line-height:1;width:auto;height:auto;display:inline}
+.tabs a[aria-current]{color:#145be6}
+#defis{--dfn:#07123a;--dfn2:#0f2366;--dfg:#ffc53d;--dfg2:#e99a00;--dfv:#7a3fe0;--dfr:#2457f0;--dfok:#1f9d55;--dfko:#d9480f;
+ font-family:var(--round);color:#fff;min-height:calc(100dvh - 72px);
+ background:radial-gradient(1200px 600px at 85% -10%,#2a3fae 0,transparent 60%),linear-gradient(180deg,var(--dfn2),var(--dfn))}
+.df-wrap{max-width:1240px;margin:0 auto;padding:22px clamp(14px,3vw,40px) 48px}
+#defis .btn{font-family:var(--round)}
+#defis .df-ghost{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+#defis .df-ghost:hover{background:rgba(255,255,255,.24)}
+
+/* accueil des défis */
+.df-hero{display:grid;grid-template-columns:1fr minmax(220px,360px);gap:24px;align-items:center}
+.df-kicker{margin:0 0 6px;font-weight:800;color:var(--dfg);letter-spacing:.02em}
+.df-hero h1{font:900 clamp(32px,4.4vw,54px)/1.02 var(--round);margin:0}
+.df-hero h1 em{font-style:normal;color:var(--dfg)}
+.df-lead{font-size:18px;opacity:.88;max-width:600px;margin:12px 0 4px}
+.df-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.df-chip,.df-unit{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 18px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;font-weight:800;font-size:16px}
+.df-chip:hover,.df-unit:hover{background:rgba(255,255,255,.22)}
+.df-chip.on{background:var(--dfg);color:var(--dfn)}
+.df-unit{min-height:38px;padding:0 14px;font-size:15px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.df-unit small{font-size:12px;color:var(--dfg)}
+.df-unit.on{background:#fff;color:var(--dfn)}
+.df-unit.on small{color:var(--dfv)}
+.df-art{position:relative;text-align:center}
+.df-art img{width:100%;max-width:340px;margin:0 auto;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5));animation:dfFloat 4s ease-in-out infinite}
+.df-total{position:absolute;right:6%;top:4%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-weight:900}
+@keyframes dfFloat{50%{transform:translateY(-10px) rotate(-2deg)}}
+.df-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
+.df-card{position:relative;border-radius:24px;padding:18px;min-height:280px;display:flex;flex-direction:column;color:#fff;text-decoration:none;overflow:hidden;
+ box-shadow:0 24px 40px -22px rgba(0,0,0,.7);transition:transform .18s,box-shadow .18s}
+.df-card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 30px 50px -22px rgba(0,0,0,.8)}
+.df-card .df-ico{font-size:46px;line-height:1}
+.df-card h2{font:900 22px/1.1 var(--round);margin:12px 0 6px}
+.df-card p{margin:0;font-size:15px;line-height:1.35;opacity:.92}
+.df-src{align-self:flex-start;margin-top:12px;font-size:12px;font-weight:800;background:rgba(0,0,0,.18);padding:4px 10px;border-radius:999px}
+.df-meta{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;font-weight:900}
+.df-st{letter-spacing:2px;font-size:18px}.df-st b{font-weight:900}.df-st i{font-style:normal;opacity:.32}
+.df-new{position:absolute;top:14px;right:14px;background:#ff4d6d;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:900}
+.c1{background:linear-gradient(160deg,#ffcf4d,#f59f00);color:var(--dfn)!important}
+.c2{background:linear-gradient(160deg,#9b6bff,#6236d8)}
+.c3{background:linear-gradient(160deg,#2fd3a0,#11936d)}
+.c4{background:linear-gradient(160deg,#4f86ff,#2147c9)}
+
+/* cadre d’un jeu */
+.df-top{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.df-back{flex:none;width:48px;height:48px;border-radius:50%;background:var(--dfg);color:var(--dfn);display:grid;place-items:center;font-weight:900;font-size:28px;line-height:1;text-decoration:none;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--dfg)}
+.df-title{flex:1;min-width:0}
+.df-title h1{font:900 clamp(20px,2.4vw,26px)/1.15 var(--round);margin:0}
+.df-title small{opacity:.75;font-weight:700}
+.df-hud{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.df-hud span,.df-hudbtn{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 13px;font:900 15px var(--round);color:#fff;white-space:nowrap}
+.df-hudbtn{cursor:pointer}.df-hudbtn:hover{background:rgba(255,255,255,.24)}
+.df-panel{background:#fff;color:#16193a;border-radius:24px;box-shadow:0 30px 60px -25px rgba(0,0,0,.6)}
+.df-empty,.df-end{max-width:620px;margin:30px auto;padding:30px;text-align:center}
+.df-end h2{font:900 34px var(--round);margin:6px 0;color:var(--dfn2)}
+.df-end p{font-size:20px;font-weight:800;color:#525878;margin:0 0 18px}
+.df-burst{font-size:58px;letter-spacing:6px;animation:dfPop .6s cubic-bezier(.2,1.6,.4,1)}
+.df-endbtns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+#defis .df-end .df-ghost{background:#eef1fb;color:var(--dfn2);box-shadow:none}
+@keyframes dfPop{from{transform:scale(.3);opacity:0}}
+.df-play{float:right;width:50px;height:50px;border-radius:50%;border:0;background:var(--dfg);font-size:20px;margin-left:14px;cursor:pointer;box-shadow:0 4px 0 var(--dfg2)}
+.shake{animation:dfShake .4s}
+@keyframes dfShake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+
+/* Jeu 1 */
+.df-road{position:relative;height:clamp(170px,26vw,240px);border-radius:24px;overflow:hidden;background:linear-gradient(180deg,#7fc8ff,#d8f0ff 68%,#9be39b 68%)}
+.df-house{position:absolute;left:2%;bottom:28%;font-size:clamp(34px,5vw,58px)}
+.df-path{position:absolute;left:6%;right:22%;bottom:20%;height:12px;background:repeating-linear-gradient(90deg,#fff 0 22px,transparent 22px 40px);border-radius:9px}
+.df-dot{position:absolute;bottom:calc(20% - 9px);left:calc(6% + var(--x) * 72%);transform:translateX(-50%);width:30px;height:30px;border-radius:50%;background:#fff;border:3px solid var(--dfg);display:grid;place-items:center;font:900 12px var(--round);color:var(--dfn)}
+.df-dot.ok{background:var(--dfok);border-color:#fff;color:#fff}
+.df-dot.ko{background:#ffd8c7;border-color:var(--dfko);color:var(--dfko)}
+.df-bag{position:absolute;bottom:30%;left:calc(6% + var(--x,0) * 72%);width:clamp(90px,12vw,150px);transform:translateX(-50%) rotate(-6deg);filter:drop-shadow(0 14px 12px rgba(0,0,0,.3));transition:left .7s cubic-bezier(.3,1.4,.5,1)}
+.df-school{position:absolute;right:1.5%;bottom:12%;width:22%;border-radius:16px;border:4px solid #fff;box-shadow:0 10px 20px -8px rgba(0,0,0,.4)}
+.df-pop{position:absolute;left:50%;top:10%;background:var(--dfg);color:var(--dfn);font-weight:900;font-size:18px;padding:5px 14px;border-radius:14px;transform:translateX(-50%) rotate(-4deg);opacity:0}
+.df-pop.show{animation:dfShow 1.1s}
+@keyframes dfShow{15%,70%{opacity:1;transform:translateX(-50%) rotate(-4deg) scale(1.08)}100%{opacity:0}}
+.df-q{max-width:900px;margin:20px auto 0;padding:24px clamp(16px,3vw,30px);text-align:center}
+.df-src2{margin:0;font-size:13px;font-weight:800;color:#525878}
+.df-q h2{font:900 clamp(24px,3.4vw,38px)/1.25 var(--round);margin:8px 0 20px;color:var(--dfn)}
+.df-q h2 u{text-decoration:none;border-bottom:4px dashed var(--dfv);padding:0 24px;color:var(--dfv)}
+.df-ans{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.df-opt,.df-tile,.df-person,.df-key{font-family:var(--round);cursor:pointer;touch-action:manipulation}
+.df-opt{min-width:min(240px,40vw);padding:16px 20px;border-radius:20px;font-size:clamp(22px,2.6vw,28px);font-weight:900;border:3px solid #e5e2f2;background:#faf9ff;color:#16193a;transition:transform .12s}
+.df-opt:enabled:hover{border-color:var(--dfr);transform:translateY(-2px)}
+.df-opt.good{border-color:var(--dfok);background:#e6f7ee;color:var(--dfok);box-shadow:0 6px 0 #9fdcb9}
+.df-opt.bad{border-color:var(--dfko);background:#fff0e8;color:var(--dfko)}
+.df-opt:disabled{cursor:default}
+.df-timer{height:10px;border-radius:9px;background:#eee;margin-top:20px;overflow:hidden}
+.df-timer i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--dfg),#ff7a3d);transition:width .2s linear}
+
+/* Jeu 2 et 4 */
+.df-who,.df-word{display:grid;grid-template-columns:minmax(240px,400px) 1fr;gap:24px;align-items:start}
+.df-pic{margin:0;padding:12px}
+.df-pic img{width:100%;max-height:min(56vh,480px);object-fit:contain;border-radius:16px;background:#f4f2fb}
+.df-pic figcaption{text-align:center;font-size:13px;font-weight:800;color:#525878;margin-top:8px}
+.df-bubble{position:relative;background:#fff;color:var(--dfn);border-radius:26px;padding:24px 28px;font:900 clamp(22px,2.5vw,30px)/1.3 var(--round)}
+.df-bubble::after{content:"";position:absolute;left:60px;bottom:-24px;border:16px solid transparent;border-top:18px solid #fff}
+.df-who h3{font-size:19px;margin:40px 0 12px;opacity:.88}
+.df-people{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px}
+.df-person{background:rgba(255,255,255,.1);border:3px solid rgba(255,255,255,.2);border-radius:22px;padding:16px 10px;text-align:center;color:#fff;transition:transform .12s}
+.df-person:enabled:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.5)}
+.df-av{width:72px;height:72px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;font:900 32px var(--round)}
+.df-person b{font-size:19px;display:block}
+.df-person em{display:block;font-style:normal;margin-top:6px;color:var(--dfg);font-weight:900;font-size:15px;min-height:1px}
+.df-person.good{border-color:var(--dfg);background:rgba(255,197,61,.18);box-shadow:0 0 0 6px rgba(255,197,61,.18)}
+.df-person.bad{border-color:#ff8a65;background:rgba(255,120,80,.15)}
+.df-person:disabled{cursor:default}
+.df-sentence{background:#fff;color:var(--dfn);border-radius:22px;padding:20px 24px;font:800 clamp(19px,2.1vw,25px)/1.45 var(--round)}
+.df-blank{text-decoration:none;color:var(--dfv);letter-spacing:3px;font-weight:900}
+.df-blank.ok{color:var(--dfok);letter-spacing:0;background:#e6f7ee;border-radius:8px;padding:0 6px}
+.df-slots2{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0}
+.df-l{width:46px;height:56px;border-radius:12px;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.3);display:grid;place-items:center;font:900 28px var(--round)}
+.df-l.f{background:#fff;color:var(--dfn);border-color:#fff}
+.df-l.ok{background:var(--dfok);color:#fff;border-color:var(--dfok)}
+.df-keys{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.df-key{width:56px;height:60px;border:0;border-radius:14px;background:var(--dfg);color:var(--dfn);font-size:28px;font-weight:900;box-shadow:0 5px 0 var(--dfg2)}
+.df-key:disabled{opacity:.28;cursor:default;box-shadow:none}
+.df-poolbtns{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+
+/* Jeu 3 */
+.df-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.df-tabs button{border:0;border-radius:999px;padding:9px 16px;font:800 15px var(--round);background:rgba(255,255,255,.12);color:#fff;cursor:pointer}
+.df-tabs [aria-pressed=true]{background:var(--dfg);color:var(--dfn)}
+.df-poem{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.df-box{padding:20px 22px}
+.df-box h3{font-size:21px;margin:0}
+.df-box small{font-weight:700;color:#525878}
+.df-slots{list-style:none;margin:8px 0 0;padding:0}
+.df-slot{display:flex;align-items:center;gap:12px;margin-top:9px;border-radius:16px;padding:10px 14px;font-weight:800;font-size:clamp(16px,1.6vw,19px);border:2.5px dashed #d6d1ea;color:#b3aecb}
+.df-slot i{font-style:normal;flex:none;width:30px;height:30px;border-radius:10px;background:#f1edff;color:var(--dfv);display:grid;place-items:center;font-size:14px;font-weight:900}
+.df-slot.drop{border-color:var(--dfv);background:#f4efff;color:var(--dfv)}
+.df-slot.done{border:0;background:#e8f7ef;color:#155e38;animation:dfPop .35s}
+.df-slot.done i{background:var(--dfok);color:#fff}
+.df-pool h3{font-size:20px;margin:4px 0 0;opacity:.88}
+.df-help{margin:2px 0 6px;opacity:.75;font-weight:700}
+.df-tile{display:block;width:100%;text-align:left;border:0;background:#fff;color:var(--dfn);border-radius:16px;padding:13px 16px;font-size:clamp(16px,1.6vw,19px);font-weight:800;margin-top:11px;box-shadow:0 6px 0 #c9c3e6;transition:transform .12s}
+.df-tile:hover{transform:translateY(-2px)}
+.df-tile.hint{outline:4px solid var(--dfg);transform:scale(1.03)}
+
+@media(max-width:1000px){.df-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){
+ #defis{min-height:calc(100dvh - 100px)}
+ .df-wrap{padding-top:14px}
+ .df-hero{grid-template-columns:1fr}
+ .df-art{display:none}
+ .df-grid{gap:12px}
+ .df-card{min-height:220px;padding:14px;border-radius:20px}
+ .df-card .df-ico{font-size:36px}
+ .df-card h2{font-size:19px}
+ .df-card p{font-size:14px}
+ .df-who,.df-word,.df-poem{grid-template-columns:1fr}
+ .df-pic img{max-height:24vh}
+ .df-pic figcaption{margin-top:4px}
+ .df-who h3{margin-top:30px}
+ .df-people{grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:10px}
+ .df-av{width:54px;height:54px;font-size:24px}
+ .df-top{gap:10px}
+ .df-hud span,.df-hudbtn{padding:5px 10px;font-size:13px}
+ .df-l{width:38px;height:48px;font-size:24px}
+ .df-key{width:48px;height:54px;font-size:24px}
+ .df-school{width:28%}
+}
+@media(max-width:430px){.df-grid{grid-template-columns:1fr}.df-card{min-height:0}}
