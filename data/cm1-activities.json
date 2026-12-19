@@ -1481,6 +1481,35 @@
    0.1995,
    0.4759,
    0.6198
+  ],
+  "audio": "media/cm1/cm1-u04-p122-chant.mp3",
+  "duration": 90.0,
+  "art": {
+   "src": "pages/cm1/std/p122.webp",
+   "small": "pages/cm1/std/p122.webp",
+   "w": 1001,
+   "h": 1415,
+   "alt": "Nous avons le droit…, page 122 du manuel"
+  },
+  "lyrics": [
+   "Nous avons le droit à la liberté,",
+   "Nous avons le droit à l’égalité,",
+   "Nous avons le droit d’être reconnus,",
+   "Nous avons le droit d’être défendus,",
+   "Nous avons le droit d’avoir une maison,",
+   "Nous avons le droit à l’éducation,",
+   "Nous avons le droit de pouvoir manger,",
+   "Nous avons le droit d’être aimés.",
+   "",
+   "On voit qu’autour de nous",
+   "Des enfants malheureux",
+   "Ne mangent pas à leur faim",
+   "Au fond de leurs banlieues.",
+   "D’autres sont mal logés",
+   "D’autres sont maltraités.",
+   "S’il vous plaît",
+   "Respectez",
+   "Les droits des enfants !"
   ]
  },
  {
