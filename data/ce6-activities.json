@@ -890,6 +890,31 @@
    0.2782,
    0.4511,
    0.5826
+  ],
+  "audio": "media/ce6/ce6-u03-p084-chant.mp3",
+  "duration": 53.64,
+  "art": {
+   "src": "pages/ce6/std/p084.webp",
+   "small": "pages/ce6/std/p084.webp",
+   "w": 1001,
+   "h": 1415,
+   "alt": "Trois microbes, page 84 du manuel"
+  },
+  "lyrics": [
+   "Trois microbes, sur mon lit,",
+   "Se consultent, bien assis.",
+   "Lʹun sʹappelle Scarlatine",
+   "Il parle dʹune voix fine.",
+   "Lʹautre sʹappelle Rougeole",
+   "Et prend souvent la parole.",
+   "Et le troisième, Oreillons,",
+   "Ressemble à un champignon.",
+   "Ils discutent pour savoir",
+   "Lequel dormira ce soir",
+   "Dans mon beau petit lit blanc.",
+   "Mais fuyons tant quʹil est temps !",
+   "Ces trois microbes ma foi,",
+   "Dormiront très bien sans moi."
   ]
  },
  {
