@@ -891,7 +891,7 @@ function renderPoem(a, lv, el){
   const voice = () => (window.speechSynthesis?.getVoices() || []).find(v => /^fr(-|_|$)/i.test(v.lang));
   const refresh = () => {
     if (!read.isConnected) return;
-    const ok = !!voice() && !!window.SpeechSynthesisUtterance;
+    const ok = !!window.speechSynthesis && !!window.SpeechSynthesisUtterance;
     read.hidden = !ok || !stop.hidden;
     read.closest(".player").hidden = !ok;
     lines.forEach(b => b.disabled = !ok);
@@ -901,11 +901,11 @@ function renderPoem(a, lv, el){
   function say(i, token){
     if (token !== voiceSession || !read.isConnected) return;
     if (i >= lines.length){ reset(); return; }
-    const v = voice(); if (!v){ reset(); return; }
+    const v = voice();
     lines.forEach((b, j) => b.classList.toggle("on", i === j));
     lines[i].scrollIntoView({ block: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
     const u = new SpeechSynthesisUtterance(lines[i].textContent);
-    u.voice = v; u.lang = v.lang; u.rate = lv.id === "cp" ? .8 : .86; u.pitch = 1;
+    if (v){ u.voice = v; u.lang = v.lang; } else u.lang = "fr-FR"; u.rate = lv.id === "cp" ? .8 : .86; u.pitch = 1;
     const pause = lines[i].parentElement.nextElementSibling?.classList.contains("gap") ? 700 : 260;
     u.onend = () => { if (token === voiceSession) setTimeout(() => say(i + 1, token), pause); };
     u.onerror = () => { if (token === voiceSession){ reset(); info.textContent = `La voix est indisponible. Lis ${sung?"le chant":"la poésie"} à voix haute.`; } };
@@ -951,10 +951,14 @@ function castOf(a,role){
   const c=a.cast||[],kind=c[role]||"boy";
   return[kind,c.slice(0,role).filter(x=>x===kind).length];
 }
+const BASE={girl:[1.5,1.04],boy:[1.3,1.05],woman:[1,.95],oldwoman:[.82,.84],man:[.65,.93],oldman:[.55,.84]};
 function utter(text,kind,k,lvId){
-  const cv=castVoice(kind,k); if(!cv?.v)return null;
+  if(!window.SpeechSynthesisUtterance||!window.speechSynthesis)return null;
+  /* sans liste de voix (certains téléphones la donnent tard), on demande quand même le français */
+  const cv=castVoice(kind,k)||{v:null,pitch:(BASE[kind]||[.98,.9])[0],rate:(BASE[kind]||[.98,.9])[1]};
   const u=new SpeechSynthesisUtterance(text);
-  u.voice=cv.v;u.lang=cv.v.lang;u.pitch=Math.max(0,Math.min(2,cv.pitch));
+  if(cv.v){u.voice=cv.v;u.lang=cv.v.lang}else u.lang="fr-FR";
+  u.pitch=Math.max(0,Math.min(2,cv.pitch));
   u.rate=cv.rate*(lvId==="cp"?.88:lvId==="ce1"?.94:1);
   return u;
 }
@@ -984,7 +988,7 @@ function renderOral(a,lv,el){
   let speaking=false,waiting=-1;
   const refresh=()=>{
     if(!all.isConnected)return;
-    const ok=!!voices().length&&!!window.SpeechSynthesisUtterance;
+    const ok=!!window.speechSynthesis&&!!window.SpeechSynthesisUtterance;
     all.hidden=!ok;
     lines.forEach(b=>b.disabled=!ok);
     info.textContent=ok?"Touche une réplique pour la réécouter.":"Lis la scène à voix haute. Pour l’écouter, active une voix française sur ton appareil.";
