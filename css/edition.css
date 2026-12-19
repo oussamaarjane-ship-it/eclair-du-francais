@@ -446,3 +446,12 @@ body.over #activity.pf .pf-head{background:#fffffff2}
 #activity.pf .pf-scene .panels.solo{grid-template-columns:minmax(0,1fr)}
 #activity.pf .pf-scene .panel{display:block;box-shadow:0 0 0 1px #e3e8f2}
 #activity.pf .pf-scene .panels:not(.solo){grid-template-columns:repeat(2,minmax(0,1fr))}
+#activity.pf .ex .pic{height:clamp(130px,24vh,210px);padding:14px;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1.5px #e3e8f2;margin:6px 0 4px}
+#activity.pf .ex .pic img{display:block;width:auto;height:100%;max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}
+#activity.pf .ex .q{font:800 clamp(19px,1.8vw,23px)/1.3 var(--round);margin:0 0 12px;text-align:left}
+#activity.pf .ex .phrase{font-size:clamp(24px,2.6vw,34px);margin:14px 0 10px;text-align:center}
+#activity.pf .ex .choices{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+#activity.pf .ex .choices .btn{min-width:110px;min-height:52px;font-size:20px}
+@media(max-width:560px){#activity.pf .ex .pic{height:150px}#activity.pf .ex .phrase{font-size:24px}}
+#activity.pf .ex .pic{display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+#activity.pf .ex .pic img{height:auto;width:auto;max-height:100%;max-width:100%;min-height:0;flex:0 1 auto}
