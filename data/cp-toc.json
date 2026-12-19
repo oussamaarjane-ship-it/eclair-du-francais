@@ -1,0 +1,575 @@
+{
+ "level": "CP",
+ "pageCount": 208,
+ "printedOffset": 0,
+ "front": [
+  {
+   "page": 1,
+   "title": "Page de titre"
+  },
+  {
+   "page": 6,
+   "title": "Sommaire"
+  }
+ ],
+ "units": [
+  {
+   "n": 1,
+   "start": 8,
+   "end": 39,
+   "entries": [
+    {
+     "page": 8,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Le rêve du cartable"
+    },
+    {
+     "page": 9,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Le cartable rêveur"
+    },
+    {
+     "page": 10,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un album sur les règles de la classe"
+    },
+    {
+     "page": 12,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander la permission"
+    },
+    {
+     "page": 14,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 18,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "« C’est un », « C’est une »"
+    },
+    {
+     "page": 20,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Présenter /se présenter"
+    },
+    {
+     "page": 22,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 26,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "L’adjectif possessif « son »"
+    },
+    {
+     "page": 28,
+     "kind": "consolidation",
+     "label": "Consolidation",
+     "title": ""
+    },
+    {
+     "page": 30,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Se renseigner sur un programme"
+    },
+    {
+     "page": 32,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 36,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "Les déterminants « un, une, des »"
+    },
+    {
+     "page": 38,
+     "kind": "evaluation",
+     "label": "Évaluation / soutien",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "start": 40,
+   "end": 71,
+   "entries": [
+    {
+     "page": 40,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Bravo à mes parents"
+    },
+    {
+     "page": 41,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "À maman"
+    },
+    {
+     "page": 42,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser l’arbre généalogique de sa famille"
+    },
+    {
+     "page": 44,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer un sentiment de douleur"
+    },
+    {
+     "page": 46,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 50,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "Les pronoms personnels « il », « elle »"
+    },
+    {
+     "page": 52,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Refuser"
+    },
+    {
+     "page": 54,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 58,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "À qui… ? Il / Elle est à…"
+    },
+    {
+     "page": 60,
+     "kind": "consolidation",
+     "label": "Consolidation",
+     "title": ""
+    },
+    {
+     "page": 62,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Féliciter / remercier"
+    },
+    {
+     "page": 64,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 68,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "La forme négative « ne… plus »"
+    },
+    {
+     "page": 70,
+     "kind": "evaluation",
+     "label": "Évaluation / soutien",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "start": 72,
+   "end": 103,
+   "entries": [
+    {
+     "page": 72,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Passe, passera"
+    },
+    {
+     "page": 73,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Le Corbeau et le Renard"
+    },
+    {
+     "page": 74,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur les animaux"
+    },
+    {
+     "page": 76,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander ce que l'on doit faire"
+    },
+    {
+     "page": 78,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 82,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "La phrase interrogative « est-ce que… ? »"
+    },
+    {
+     "page": 84,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Chercher quelque chose"
+    },
+    {
+     "page": 86,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 90,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "La phrase interrogative : l’inversion du sujet"
+    },
+    {
+     "page": 92,
+     "kind": "consolidation",
+     "label": "Consolidation",
+     "title": ""
+    },
+    {
+     "page": 94,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander de l'aide à quelqu'un"
+    },
+    {
+     "page": 96,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 100,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "L’accord sujet / verbe"
+    },
+    {
+     "page": 102,
+     "kind": "evaluation",
+     "label": "Évaluation / soutien",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "start": 104,
+   "end": 135,
+   "entries": [
+    {
+     "page": 104,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Bonjour les copains !"
+    },
+    {
+     "page": 105,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Ma dent"
+    },
+    {
+     "page": 106,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur l’hygiène et la santé"
+    },
+    {
+     "page": 108,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer l'obligation (1)"
+    },
+    {
+     "page": 110,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 114,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "La forme négative avec « ni… ni… »"
+    },
+    {
+     "page": 116,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander des informations"
+    },
+    {
+     "page": 118,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 122,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "Le pronom démonstratif « celui-ci, celle-ci »"
+    },
+    {
+     "page": 124,
+     "kind": "consolidation",
+     "label": "Consolidation",
+     "title": ""
+    },
+    {
+     "page": 126,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Prendre soin de ses dents"
+    },
+    {
+     "page": 128,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 132,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "Les pronoms personnels « ils », « elles »"
+    },
+    {
+     "page": 134,
+     "kind": "evaluation",
+     "label": "Évaluation / soutien",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "start": 136,
+   "end": 167,
+   "entries": [
+    {
+     "page": 136,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Le lac"
+    },
+    {
+     "page": 137,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Les secrets de la mer"
+    },
+    {
+     "page": 138,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur la protection de l’environnement"
+    },
+    {
+     "page": 140,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Inviter /accepter l'invitation"
+    },
+    {
+     "page": 142,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 146,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "La comparaison « moins de… / plus de… »"
+    },
+    {
+     "page": 148,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer l'obligation (2)"
+    },
+    {
+     "page": 150,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 154,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "Les mots interrogatifs « Où est… ? Où sont… ? Qui… ? »"
+    },
+    {
+     "page": 156,
+     "kind": "consolidation",
+     "label": "Consolidation",
+     "title": ""
+    },
+    {
+     "page": 158,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Apprendre à faire quelque chose"
+    },
+    {
+     "page": 160,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 164,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": "Les adjectifs possessifs « ma, ta, sa, mon, mes »"
+    },
+    {
+     "page": 166,
+     "kind": "evaluation",
+     "label": "Évaluation / soutien",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "start": 168,
+   "end": 199,
+   "entries": [
+    {
+     "page": 168,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Vive les vacances"
+    },
+    {
+     "page": 169,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Je suis en vacances"
+    },
+    {
+     "page": 170,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un carnet de voyages"
+    },
+    {
+     "page": 172,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Parler de ses vacances"
+    },
+    {
+     "page": 174,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 178,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 180,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer un sentiment d'admiration"
+    },
+    {
+     "page": 182,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 186,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 188,
+     "kind": "consolidation",
+     "label": "Consolidation",
+     "title": ""
+    },
+    {
+     "page": 190,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander l'autorisation"
+    },
+    {
+     "page": 192,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 196,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 198,
+     "kind": "evaluation",
+     "label": "Évaluation / soutien",
+     "title": ""
+    },
+    {
+     "page": 200,
+     "kind": "annexes",
+     "label": "Annexes",
+     "title": ""
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "page": 200,
+   "title": "Annexes"
+  }
+ ]
+}

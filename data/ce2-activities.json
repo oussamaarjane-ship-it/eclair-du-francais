@@ -1,0 +1,4095 @@
+[
+ {
+  "id": "ce2-u01-p008-chant",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 8,
+  "pdfPage": 8,
+  "type": "chant",
+  "title": "Les crayons de couleur",
+  "action": "Écouter le chant",
+  "art": {
+   "src": "media/ce2/ce2-u01-p008-photo.webp",
+   "w": 750,
+   "h": 970,
+   "alt": "Illustration du chant Les crayons de couleur"
+  },
+  "lyrics": [
+   "Mais à quoi jouent les crayons",
+   "Pendant les récréations ?",
+   "",
+   "Le Rouge dessine une souris",
+   "Le Vert un soleil",
+   "",
+   "Le Bleu dessine un radis",
+   "Le Gris une groseille",
+   "",
+   "Le Noir qui n'a pas d'idées",
+   "Fait des gros pâtés",
+   "",
+   "Voilà le jeu des crayons",
+   "Pendant les récréations."
+  ],
+  "hotspot": [
+   0.0837,
+   0.1646,
+   0.4128,
+   0.4742
+  ],
+  "credit": "Corinne Albaut",
+  "duration": 45.35,
+  "audio": "media/ce2/ce2-u01-p008-chant.mp3",
+  "cues": "media/ce2/ce2-u01-p008-chant.vtt"
+ },
+ {
+  "id": "ce2-u01-p009-poesie",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 9,
+  "pdfPage": 9,
+  "type": "poesie",
+  "title": "Écolier dans la lune",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Alain Boudet, « L’école des poètes », Hachette, 1998",
+  "lines": [
+   "À l’école des nuages",
+   "on découvre des pays",
+   "où nul n’est jamais parti",
+   "pas même les enfants sages.",
+   "",
+   "Le soleil avec la pluie",
+   "l’orage avec l’accalmie",
+   "La météorologie",
+   "bouscule le temps,",
+   "les visages",
+   "et les couleurs de nos cris",
+   "dans la cour des éclaircies.",
+   "",
+   "Les oiseaux n’ont pas d’histoires",
+   "Les arbres n’ont pas d’ennuis",
+   "À l’école des nuages",
+   "aucun enfant n’est puni",
+   "Les rêves tournent des pages",
+   "aucune leçon ne t’ennuie",
+   "C’est l’école des nuages",
+   "elle t’ouvre sur la vie."
+  ],
+  "hotspot": [
+   0.45,
+   0.19,
+   0.48,
+   0.74
+  ],
+  "audio": "media/ce2/ce2-u01-p009-poesie.mp3",
+  "duration": 80.02
+ },
+ {
+  "id": "ce2-u01-p012-oral",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 12,
+  "pdfPage": 12,
+  "type": "oral",
+  "title": "Informer, s’informer",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Lina",
+   "Alain",
+   "Sami"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est la rentrée devant l’école. Le drapeau du Maroc flotte au-dessus de la porte. Lina rencontre un nouvel élève, Alain."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour ! Tu es nouveau ? Je ne t’ai jamais vu ici."
+   },
+   {
+    "role": 1,
+    "text": "Bonjour ! Oui, je m’appelle Alain. J’arrive de Paris."
+   },
+   {
+    "role": 0,
+    "text": "Paris ? C’est la capitale de la France, n’est-ce pas ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui ! Mais maintenant, j’habite à Rabat, près de cette école."
+   },
+   {
+    "role": -1,
+    "text": "Dans la bulle, on voit la tour Eiffel, et la petite sœur et le frère d’Alain."
+   },
+   {
+    "role": 0,
+    "text": "Tu as des frères et sœurs ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui, un frère, Luc, et une petite sœur, Léa. Nos parents travaillent à la bibliothèque de Rabat."
+   },
+   {
+    "role": -1,
+    "text": "Plus loin, Lina présente Alain à ses amis. Dans la bulle, on voit une mosquée et des maisons du quartier."
+   },
+   {
+    "role": 0,
+    "text": "Sami, je te présente Alain. Il habite à côté de la mosquée."
+   },
+   {
+    "role": 2,
+    "text": "Bienvenue, Alain ! Tu veux que je te montre notre classe ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui, merci ! Vous êtes très gentils."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p012.webp",
+    "alt": "Informer, s’informer, page 12"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où habite Alain maintenant ?",
+    "answer": "À Rabat",
+    "other": "À Paris",
+    "line": 4
+   },
+   {
+    "text": "Comment s’appelle le frère d’Alain ?",
+    "answer": "Luc",
+    "other": "Léo",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u01-p016-quiz",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 16,
+  "pdfPage": 16,
+  "type": "quiz",
+  "title": "Phrase et ponctuation",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel signe complète « Tu aimes partir à l’école… » pour poser une question ?",
+    "answer": "?",
+    "other": "."
+   },
+   {
+    "text": "Choisis une phrase bien ordonnée.",
+    "answer": "Tous les élèves rient.",
+    "other": "Rient les tous élèves."
+   }
+  ]
+ },
+ {
+  "id": "ce2-u01-p018-quiz",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 18,
+  "pdfPage": 18,
+  "type": "quiz",
+  "title": "Le verbe conjugué et le verbe à l’infinitif",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Trouve l’infinitif de « Julien cherche ».",
+    "answer": "chercher",
+    "other": "cherche"
+   },
+   {
+    "text": "Dans « Je veux lire », quel verbe est conjugué ?",
+    "answer": "veux",
+    "other": "lire"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u01-p020-quiz",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 20,
+  "pdfPage": 20,
+  "type": "quiz",
+  "title": "Les sons : [k], [s], [z]",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Dans quel mot entends-tu le premier son de « kaki » ?",
+    "answer": "crayon",
+    "other": "ciseaux"
+   },
+   {
+    "text": "Dans quel mot entends-tu le premier son de « zéro » ?",
+    "answer": "rose",
+    "other": "sac"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u01-p022-quiz",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 22,
+  "pdfPage": 22,
+  "type": "quiz",
+  "title": "Utiliser le dictionnaire (1)",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel mot vient avant « gomme » ?",
+    "answer": "gare",
+    "other": "grain"
+   },
+   {
+    "text": "Quel mot est classé après « livre » ?",
+    "answer": "lune",
+    "other": "ligne"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u01-p026-oral",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 26,
+  "pdfPage": 26,
+  "type": "oral",
+  "title": "Le droit à l’éducation",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Salma",
+   "Adam"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Salma et Adam sont assis dans le salon. Ils parlent de l’école, où ils vont demain."
+   },
+   {
+    "role": -1,
+    "text": "Dans la bulle de Salma, on voit des enfants devant la porte de l’école, puis des filles qui portent des livres."
+   },
+   {
+    "role": 0,
+    "text": "Adam, tu sais que tous les enfants ont le droit d’aller à l’école ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui, c’est un droit pour les filles et pour les garçons !"
+   },
+   {
+    "role": 0,
+    "text": "Mais dans certains pays, des enfants travaillent au lieu d’étudier."
+   },
+   {
+    "role": -1,
+    "text": "Dans la bulle d’Adam, on voit une classe : des élèves écoutent la maîtresse."
+   },
+   {
+    "role": 1,
+    "text": "C’est injuste ! À l’école, on apprend à lire, à écrire et à compter."
+   },
+   {
+    "role": 0,
+    "text": "Et quand nous serons grands, nous irons au collège, au lycée, puis à l’université !"
+   },
+   {
+    "role": 1,
+    "text": "Moi, je veux devenir ingénieur. Il faut bien travailler pour réaliser nos rêves."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p026.webp",
+    "alt": "Le droit à l’éducation, page 26"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qui a le droit d’aller à l’école ?",
+    "answer": "Tous les enfants",
+    "other": "Seulement les garçons",
+    "line": 2
+   },
+   {
+    "text": "Où iront-ils quand ils seront grands ?",
+    "answer": "À l’université",
+    "other": "À la crèche",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u01-p030-oral",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 30,
+  "pdfPage": 30,
+  "type": "oral",
+  "title": "Rassurer",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Sami",
+   "Taha"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Dans le salon, Sami et Taha parlent de la rentrée. Sami sourit, mais Taha a l’air inquiet."
+   },
+   {
+    "role": 1,
+    "text": "Sami, cette année, j’ai changé d’école. Je suis stressé…"
+   },
+   {
+    "role": 0,
+    "text": "Pourquoi es-tu stressé ?"
+   },
+   {
+    "role": -1,
+    "text": "Dans la bulle de Taha, on voit une nouvelle école, avec beaucoup d’élèves qu’il ne connaît pas."
+   },
+   {
+    "role": 1,
+    "text": "J’ai peur de ne pas avoir d’amis. Je ne connais personne là-bas."
+   },
+   {
+    "role": 1,
+    "text": "Et on dit que le nouveau maître est très sévère."
+   },
+   {
+    "role": 0,
+    "text": "Ne t’inquiète pas ! Un maître sévère, c’est souvent un maître juste."
+   },
+   {
+    "role": -1,
+    "text": "Dans la bulle de Sami, on voit une classe joyeuse, où les élèves écoutent la maîtresse."
+   },
+   {
+    "role": 0,
+    "text": "Moi aussi, j’avais peur l’an dernier. Et finalement, j’adore ma classe !"
+   },
+   {
+    "role": 1,
+    "text": "C’est vrai ?"
+   },
+   {
+    "role": 0,
+    "text": "Oui ! Tu vas vite te faire des amis. Souris, et tout ira bien."
+   },
+   {
+    "role": 1,
+    "text": "Merci, Sami. Je me sens mieux maintenant !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p030.webp",
+    "alt": "Rassurer, page 30"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Pourquoi Taha est-il stressé ?",
+    "answer": "Il a changé d’école",
+    "other": "Il est malade",
+    "line": 1
+   },
+   {
+    "text": "D’après Taha, comment est le nouveau maître ?",
+    "answer": "Sévère",
+    "other": "Drôle",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u01-p034-quiz",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 34,
+  "pdfPage": 34,
+  "type": "quiz",
+  "title": "Les types de phrases",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quelle phrase est interrogative ?",
+    "answer": "Quand pars-tu ?",
+    "other": "Tu pars demain."
+   },
+   {
+    "text": "Quelle phrase donne une information ?",
+    "answer": "Le train arrive.",
+    "other": "Arrive vite !"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u01-p036-quiz",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 36,
+  "pdfPage": 36,
+  "type": "quiz",
+  "title": "Les groupes de verbes",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "« Choisir » appartient au …",
+    "answer": "deuxième groupe",
+    "other": "troisième groupe"
+   },
+   {
+    "text": "« Aller » appartient au …",
+    "answer": "troisième groupe",
+    "other": "premier groupe"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u01-p038-quiz",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 38,
+  "pdfPage": 38,
+  "type": "quiz",
+  "title": "Les accents",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel mot porte un accent grave ?",
+    "answer": "père",
+    "other": "école"
+   },
+   {
+    "text": "Quel mot porte un accent circonflexe ?",
+    "answer": "fête",
+    "other": "été"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u01-p040-quiz",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 40,
+  "pdfPage": 40,
+  "type": "quiz",
+  "title": "Utilisation du dictionnaire (2)",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Sous quelle entrée chercher « courons » ?",
+    "answer": "courir",
+    "other": "course"
+   },
+   {
+    "text": "Sous quelle entrée chercher « chats » ?",
+    "answer": "chat",
+    "other": "chien"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u01-p042-oral",
+  "level": "ce2",
+  "unit": 1,
+  "printedPage": 42,
+  "pdfPage": 42,
+  "type": "oral",
+  "title": "Comment vaincre le stress de la rentrée ?",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Léo",
+   "Mehdi"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Léo et Mehdi se promènent dans le parc. Mehdi pense à la rentrée. Dans la bulle, on voit l’école primaire et les élèves qui entrent."
+   },
+   {
+    "role": 1,
+    "text": "Léo, la rentrée, c’est dans deux jours. J’ai un peu de stress."
+   },
+   {
+    "role": 0,
+    "text": "C’est normal ! Moi aussi, au début. Mais j’ai des astuces."
+   },
+   {
+    "role": 1,
+    "text": "Lesquelles ?"
+   },
+   {
+    "role": 0,
+    "text": "D’abord, prépare ton cartable la veille. Comme ça, tu n’oublies rien."
+   },
+   {
+    "role": 1,
+    "text": "Et le matin ?"
+   },
+   {
+    "role": 0,
+    "text": "Couche-toi tôt pour être en forme, et prends un bon petit-déjeuner."
+   },
+   {
+    "role": 1,
+    "text": "Et si je ne connais personne ?"
+   },
+   {
+    "role": 0,
+    "text": "Souris et dis bonjour ! Et tu me connais déjà, moi. On ira ensemble !"
+   },
+   {
+    "role": 1,
+    "text": "Merci, Léo. Je n’ai plus de stress !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p042.webp",
+    "alt": "Comment vaincre le stress de la rentrée ?, page 42"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quand Mehdi doit-il préparer son cartable ?",
+    "answer": "La veille",
+    "other": "Le matin",
+    "line": 4
+   },
+   {
+    "text": "Que faut-il prendre le matin ?",
+    "answer": "Un bon petit-déjeuner",
+    "other": "Un bonbon",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u02-p046-chant",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 46,
+  "pdfPage": 46,
+  "type": "chant",
+  "title": "Le printemps",
+  "action": "Écouter le chant",
+  "art": {
+   "src": "media/ce2/ce2-u02-p046-photo.webp",
+   "w": 750,
+   "h": 970,
+   "alt": "Un chemin bordé d’arbres en fleurs au printemps."
+  },
+  "lyrics": [
+   "Pour l’arrivée du printemps",
+   "Rien de mieux qu’un joli chant !",
+   "Il est gai, léger et entrainant",
+   "Nous l’apprenons en sifflotant",
+   "Toujours heureux, toujours contents.",
+   "",
+   "Et dans le ciel bleu piqueté de blanc",
+   "Mille hirondelles planent au vent",
+   "Pour célébrer ce grand moment",
+   "Sous l’œil amusé des enfants."
+  ],
+  "hotspot": [
+   0.0676,
+   0.1635,
+   0.4441,
+   0.5551
+  ],
+  "credit": "Karine Persillet",
+  "duration": 27.65,
+  "audio": "media/ce2/ce2-u02-p046-chant.mp3",
+  "cues": "media/ce2/ce2-u02-p046-chant.vtt"
+ },
+ {
+  "id": "ce2-u02-p047-poesie",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 47,
+  "pdfPage": 47,
+  "type": "poesie",
+  "title": "Une histoire à suivre",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Claude Roy",
+  "lines": [
+   "Après tout ce blanc vient le vert.",
+   "Le printemps vient après l’hiver.",
+   "Après le grand froid le soleil.",
+   "Après la neige vient le nid,",
+   "Après le noir vient le réveil,",
+   "L’histoire n’est jamais finie.",
+   "Après tout ce blanc vient le vert.",
+   "Le printemps vient après l’hiver.",
+   "Et après la pluie le beau temps."
+  ],
+  "hotspot": [
+   0.46,
+   0.19,
+   0.45,
+   0.53
+  ],
+  "audio": "media/ce2/ce2-u02-p047-poesie.mp3",
+  "duration": 42.46
+ },
+ {
+  "id": "ce2-u02-p050-oral",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 50,
+  "pdfPage": 50,
+  "type": "oral",
+  "title": "Se situer dans le temps",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Ali",
+   "Meriam"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est le dernier jour d’école. Devant le portail, Ali et Meriam parlent des vacances d’été."
+   },
+   {
+    "role": 0,
+    "text": "Meriam, que feras-tu pendant les vacances ?"
+   },
+   {
+    "role": -1,
+    "text": "Dans la bulle de Meriam, on voit des enfants qui font une randonnée dans la forêt avec des sacs à dos et un petit chien."
+   },
+   {
+    "role": 1,
+    "text": "Je partirai en colonie de vacances, dans la forêt d’Ifrane. Nous ferons des randonnées et du camping !"
+   },
+   {
+    "role": 0,
+    "text": "Quand partiras-tu ?"
+   },
+   {
+    "role": 1,
+    "text": "Je partirai le premier juillet, avec les scouts de mon quartier. Tu viendras avec moi ?"
+   },
+   {
+    "role": 0,
+    "text": "Non, je ne partirai pas avec toi. Je resterai au village avec mon père."
+   },
+   {
+    "role": -1,
+    "text": "Dans la bulle d’Ali, on voit un papa qui plante un arbre avec deux enfants."
+   },
+   {
+    "role": 1,
+    "text": "Et que feras-tu au village ?"
+   },
+   {
+    "role": 0,
+    "text": "Nous planterons des arbres et nous arroserons le jardin de mon grand-père."
+   },
+   {
+    "role": 1,
+    "text": "Bonnes vacances, Ali ! Je t’enverrai des photos."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p050.webp",
+    "alt": "Se situer dans le temps, page 50"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où Meriam passera-t-elle ses vacances ?",
+    "answer": "Dans la forêt d’Ifrane",
+    "other": "À la plage",
+    "line": 3
+   },
+   {
+    "text": "Que fera Ali pendant les vacances ?",
+    "answer": "Il plantera des arbres",
+    "other": "Il partira avec les scouts",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u02-p054-quiz",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 54,
+  "pdfPage": 54,
+  "type": "quiz",
+  "title": "De la phrase déclarative à la phrase interrogative",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Transforme « Tu viens. » en question avec inversion.",
+    "answer": "Viens-tu ?",
+    "other": "Tu viens."
+   },
+   {
+    "text": "Complète « Est-ce … est prêt ? »",
+    "answer": "qu’il",
+    "other": "il"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u02-p056-quiz",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 56,
+  "pdfPage": 56,
+  "type": "quiz",
+  "title": "Être et avoir au présent",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Nous … en classe.",
+    "answer": "sommes",
+    "other": "êtes"
+   },
+   {
+    "text": "Vous … raison.",
+    "answer": "avez",
+    "other": "avons"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u02-p058-quiz",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 58,
+  "pdfPage": 58,
+  "type": "quiz",
+  "title": "Le féminin des noms",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel est le féminin de « acteur » ?",
+    "answer": "actrice",
+    "other": "acteuse"
+   },
+   {
+    "text": "Quel est le féminin de « lion » ?",
+    "answer": "lionne",
+    "other": "lione"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u02-p060-quiz",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 60,
+  "pdfPage": 60,
+  "type": "quiz",
+  "title": "Les mots de la même famille",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Trouve un mot de la famille de « mer ».",
+    "answer": "marin",
+    "other": "mère"
+   },
+   {
+    "text": "Trouve un mot de la famille de « terre ».",
+    "answer": "terrain",
+    "other": "terrible"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u02-p064-oral",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 64,
+  "pdfPage": 64,
+  "type": "oral",
+  "title": "Les saisons de l’année",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Lina",
+   "Naël"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Tout est blanc. La neige couvre la maison et les arbres n’ont plus de feuilles. Un renard marche dans la neige."
+   },
+   {
+    "role": 0,
+    "text": "Brrr ! Sur cette image, c’est l’hiver. Il fait très froid."
+   },
+   {
+    "role": 1,
+    "text": "Les arbres sont nus et le renard cherche à manger."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Les vaches mangent l’herbe verte. Il y a des fleurs et des ruches pour les abeilles."
+   },
+   {
+    "role": 0,
+    "text": "Ici, c’est l’été ! Pourquoi fait-il si chaud en été ?"
+   },
+   {
+    "role": 1,
+    "text": "La Terre tourne autour du Soleil en un an. En été, les rayons du Soleil arrivent plus droit sur nous, et les journées sont plus longues."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. La neige fond. Les premières fleurs sortent de la terre et les oiseaux reviennent."
+   },
+   {
+    "role": 1,
+    "text": "Et là, la neige fond et les tulipes poussent. C’est le printemps !"
+   },
+   {
+    "role": 0,
+    "text": "Les oiseaux reviennent des pays chauds."
+   },
+   {
+    "role": -1,
+    "text": "Image 4. Les arbres sont jaunes et orange. Un moulin tourne au milieu des champs."
+   },
+   {
+    "role": 1,
+    "text": "Sur la dernière image, les feuilles sont jaunes et orange. C’est l’automne."
+   },
+   {
+    "role": 0,
+    "text": "Alors, les quatre saisons changent selon la position de la Terre autour du Soleil."
+   },
+   {
+    "role": 1,
+    "text": "Exactement ! Moi, je préfère l’été, pour les vacances !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p064.webp",
+    "alt": "Les saisons de l’année, page 64"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quelle saison montre la neige qui fond ?",
+    "answer": "Le printemps",
+    "other": "L’automne",
+    "line": 7
+   },
+   {
+    "text": "En combien de temps la Terre tourne-t-elle autour du Soleil ?",
+    "answer": "En un an",
+    "other": "En un jour",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u02-p068-oral",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 68,
+  "pdfPage": 68,
+  "type": "oral",
+  "title": "Autoriser et interdire",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La mère",
+   "L’employé",
+   "Inès"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. La famille arrive dans une station de ski, à la montagne. Les télécabines rouges montent vers les sommets."
+   },
+   {
+    "role": 2,
+    "text": "Maman, on peut monter dans la télécabine ?"
+   },
+   {
+    "role": 0,
+    "text": "Oui, vous avez le droit. Mais restez bien assis."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Devant le chalet, la mère parle avec un employé de la station."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, monsieur. Mes enfants peuvent faire du ski sur la grande piste ?"
+   },
+   {
+    "role": 1,
+    "text": "Non, madame, c’est interdit pour les débutants. C’est trop dangereux."
+   },
+   {
+    "role": 0,
+    "text": "Où peuvent-ils skier, alors ?"
+   },
+   {
+    "role": 1,
+    "text": "Ils sont autorisés à skier sur la petite piste, à côté du chalet. Et le casque est obligatoire."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Les enfants font de la luge et un bonhomme de neige."
+   },
+   {
+    "role": 2,
+    "text": "On a le droit de faire de la luge ici ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui, bien sûr ! Amusez-vous bien."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.34
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p068.webp",
+    "alt": "Autoriser et interdire, page 68"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où les débutants n’ont-ils pas le droit de skier ?",
+    "answer": "Sur la grande piste",
+    "other": "Sur la petite piste",
+    "line": 5
+   },
+   {
+    "text": "Qu’est-ce qui est obligatoire ?",
+    "answer": "Le casque",
+    "other": "Les lunettes de soleil",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u02-p072-quiz",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 72,
+  "pdfPage": 72,
+  "type": "quiz",
+  "title": "La phrase affirmative et la phrase négative",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Choisis la phrase négative.",
+    "answer": "Il ne pleut plus.",
+    "other": "Il pleut."
+   },
+   {
+    "text": "Elle … danse jamais.",
+    "answer": "ne",
+    "other": "se"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u02-p074-quiz",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 74,
+  "pdfPage": 74,
+  "type": "quiz",
+  "title": "Les verbes du 1er groupe au présent de l’indicatif",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Elles … au ballon.",
+    "answer": "jouent",
+    "other": "joue"
+   },
+   {
+    "text": "Nous … des fruits.",
+    "answer": "mangeons",
+    "other": "mangons"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u02-p076-quiz",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 76,
+  "pdfPage": 76,
+  "type": "quiz",
+  "title": "Le pluriel des noms en « ou » et en « eu »",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel est le pluriel de « bijou » ?",
+    "answer": "bijoux",
+    "other": "bijous"
+   },
+   {
+    "text": "Quel est le pluriel de « jeu » ?",
+    "answer": "jeux",
+    "other": "jeus"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u02-p078-quiz",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 78,
+  "pdfPage": 78,
+  "type": "quiz",
+  "title": "Les synonymes",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Un synonyme de « débuter » est …",
+    "answer": "commencer",
+    "other": "finir"
+   },
+   {
+    "text": "Un synonyme de « heureux » est …",
+    "answer": "joyeux",
+    "other": "inquiet"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u02-p080-oral",
+  "level": "ce2",
+  "unit": 2,
+  "printedPage": 80,
+  "pdfPage": 80,
+  "type": "oral",
+  "title": "Une sortie en famille",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Inès",
+   "Papa",
+   "Maman",
+   "Rayan"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est samedi matin. Dans la rue, la famille charge la voiture : une chaise longue, un ballon et un panier de pique-nique."
+   },
+   {
+    "role": 1,
+    "text": "Tout le monde est prêt ? Nous partons à la montagne !"
+   },
+   {
+    "role": 0,
+    "text": "Papa, j’ai pris mon ballon !"
+   },
+   {
+    "role": 3,
+    "text": "Et moi, j’ai pris le panier du pique-nique."
+   },
+   {
+    "role": 2,
+    "text": "N’oubliez pas vos casquettes. Il va faire chaud."
+   },
+   {
+    "role": -1,
+    "text": "La voiture traverse la ville. Papa s’arrête au feu rouge."
+   },
+   {
+    "role": 3,
+    "text": "Papa, le feu est rouge !"
+   },
+   {
+    "role": 1,
+    "text": "Oui, Rayan. Au feu rouge, on s’arrête toujours."
+   },
+   {
+    "role": -1,
+    "text": "Sur la dernière image, la famille arrive enfin au pied des montagnes."
+   },
+   {
+    "role": 0,
+    "text": "Que c’est beau ! Regardez les montagnes !"
+   },
+   {
+    "role": 2,
+    "text": "On va pique-niquer ici, près de la rivière."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p080.webp",
+    "alt": "Une sortie en famille, page 80"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où va la famille ?",
+    "answer": "À la montagne",
+    "other": "À la plage",
+    "line": 1
+   },
+   {
+    "text": "Que fait Papa au feu rouge ?",
+    "answer": "Il s’arrête",
+    "other": "Il accélère",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u03-p084-chant",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 84,
+  "pdfPage": 84,
+  "type": "chant",
+  "title": "Les animaux",
+  "action": "Écouter le chant",
+  "art": {
+   "src": "media/ce2/ce2-u03-p084-photo.webp",
+   "w": 750,
+   "h": 970,
+   "alt": "Une girafe dresse la tête derrière un hippopotame."
+  },
+  "lyrics": [
+   "Hippo hippo petit hippopotame",
+   "Sais-tu sais-tu sais-tu chanter la gamme ?",
+   "",
+   "Hippo hippo petit hippopotame",
+   "As-tu à l'école appris la clé de sol ?",
+   "",
+   "As-tu appris à chanter, à dessiner ?",
+   "As-tu appris à danser, à respirer ?",
+   "",
+   "As-tu par cœur bien appris le bonheur ?",
+   "As-tu dans les livres appris la joie de vivre ?"
+  ],
+  "hotspot": [
+   0.0556,
+   0.1635,
+   0.5239,
+   0.5282
+  ],
+  "credit": "© F. Moreau, F. Imbert",
+  "subtitle": "Hippo hippo",
+  "duration": 28.85,
+  "audio": "media/ce2/ce2-u03-p084-chant.mp3",
+  "cues": "media/ce2/ce2-u03-p084-chant.vtt"
+ },
+ {
+  "id": "ce2-u03-p085-poesie",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 85,
+  "pdfPage": 85,
+  "type": "poesie",
+  "title": "Le dromadaire",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Paul Savatier, Éditions du Centurion",
+  "lines": [
+   "Un jour au Caire",
+   "un dromadaire",
+   "entra chez un libraire",
+   "et prit une grammaire.",
+   "C’est pas vrai, ça fait rien,",
+   "ça sera vrai demain.",
+   "",
+   "Ce dromadaire",
+   "savait tout faire,",
+   "multiplier, soustraire,",
+   "et même le contraire.",
+   "C’est pas vrai, ça fait rien,",
+   "ça sera vrai demain.",
+   "",
+   "Il savait braire,",
+   "ou bien se taire,",
+   "et versait un salaire",
+   "à son vétérinaire.",
+   "C’est pas vrai, ça fait rien,",
+   "",
+   "Pour se distraire",
+   "Monsieur le Maire",
+   "en fit son secrétaire",
+   "dans toutes ses affaires.",
+   "C’est pas vrai, ça fait rien,",
+   "ça sera vrai demain.",
+   "",
+   "Ce dromadaire",
+   "est légendaire",
+   "chez tous les antiquaires",
+   "de la ville du Caire",
+   "C’est pas vrai, ça fait rien",
+   "ça sera vrai demain",
+   "ou à la Saint Glin-Glin."
+  ],
+  "hotspot": [
+   0.46,
+   0.19,
+   0.45,
+   0.76
+  ],
+  "audio": "media/ce2/ce2-u03-p085-poesie.mp3",
+  "duration": 78.96
+ },
+ {
+  "id": "ce2-u03-p088-oral",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 88,
+  "pdfPage": 88,
+  "type": "oral",
+  "title": "Décrire une personne, un animal ou un lieu",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La maîtresse",
+   "Yanis",
+   "Sarah"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Le bus scolaire jaune arrive devant l’entrée du zoo de Rabat. Les élèves descendent, tout contents."
+   },
+   {
+    "role": 1,
+    "text": "Regardez ! Le portail du zoo est décoré avec un lion et une girafe !"
+   },
+   {
+    "role": -1,
+    "text": "Image 2. La maîtresse rassemble les élèves devant le guichet des tickets."
+   },
+   {
+    "role": 0,
+    "text": "Les enfants, avant d’entrer, il faut acheter les tickets et rester en rang près de moi."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Dans le zoo, il y a des kangourous, des phoques, des chèvres, un panda et beaucoup de visiteurs."
+   },
+   {
+    "role": 2,
+    "text": "Le zoo est immense et plein de couleurs ! Il y a des bassins et des allées."
+   },
+   {
+    "role": 1,
+    "text": "Madame, qui s’occupe de tous ces animaux ?"
+   },
+   {
+    "role": 0,
+    "text": "Ce sont les soigneurs. Ils les nourrissent, les lavent et les soignent."
+   },
+   {
+    "role": -1,
+    "text": "Image 4. Les girafes boivent au bord de l’eau et mangent les feuilles des arbres."
+   },
+   {
+    "role": 2,
+    "text": "Mon animal préféré, c’est la girafe. Elle a un très long cou et des taches marron."
+   },
+   {
+    "role": 1,
+    "text": "Moi, j’adore le panda : il est gros, noir et blanc, et il mange du bambou."
+   },
+   {
+    "role": 0,
+    "text": "Bravo ! Vous savez bien décrire les animaux."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p088.webp",
+    "alt": "Décrire une personne, un animal ou un lieu, page 88"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Comment les élèves vont-ils au zoo ?",
+    "answer": "En bus scolaire",
+    "other": "À pied",
+    "line": 0
+   },
+   {
+    "text": "Qui s’occupe des animaux ?",
+    "answer": "Les soigneurs",
+    "other": "Les élèves",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u03-p092-quiz",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 92,
+  "pdfPage": 92,
+  "type": "quiz",
+  "title": "La phrase impérative et la phrase exclamative",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Choisis une phrase impérative.",
+    "answer": "Regarde ce lion.",
+    "other": "Ce lion dort."
+   },
+   {
+    "text": "Choisis une phrase exclamative.",
+    "answer": "Quelle belle journée !",
+    "other": "Où est Lina ?"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u03-p094-quiz",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 94,
+  "pdfPage": 94,
+  "type": "quiz",
+  "title": "Les verbes du deuxième groupe au présent",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Nous … notre travail.",
+    "answer": "finissons",
+    "other": "finons"
+   },
+   {
+    "text": "Vous … vite.",
+    "answer": "grandissez",
+    "other": "grandissons"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u03-p096-quiz",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 96,
+  "pdfPage": 96,
+  "type": "quiz",
+  "title": "Les valeurs de la lettre « g »",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel mot commence comme « gilet » ?",
+    "answer": "girafe",
+    "other": "gare"
+   },
+   {
+    "text": "Quel mot commence par le même son que « gant » ?",
+    "answer": "guitare",
+    "other": "genou"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u03-p098-quiz",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 98,
+  "pdfPage": 98,
+  "type": "quiz",
+  "title": "Les antonymes",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Trouve l’antonyme de « court ».",
+    "answer": "long",
+    "other": "petit"
+   },
+   {
+    "text": "Trouve l’antonyme de « rare ».",
+    "answer": "fréquent",
+    "other": "précieux"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u03-p102-oral",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 102,
+  "pdfPage": 102,
+  "type": "oral",
+  "title": "À la ferme",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Naël",
+   "Lina"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Naël et Lina visitent une ferme. Il y a une grange rouge, des arbres fruitiers et beaucoup d’animaux."
+   },
+   {
+    "role": 1,
+    "text": "Naël, regarde tous ces animaux ! Il y a une vache, une chèvre, un mouton et un âne."
+   },
+   {
+    "role": 0,
+    "text": "Et là, devant la grange, un petit cheval marron et un chien."
+   },
+   {
+    "role": -1,
+    "text": "Sur les arbres, il y a des pommes rouges, des poires jaunes et des pêches."
+   },
+   {
+    "role": 1,
+    "text": "Les arbres sont pleins de fruits. On peut cueillir une pomme ?"
+   },
+   {
+    "role": 0,
+    "text": "Demandons d’abord au fermier !"
+   },
+   {
+    "role": -1,
+    "text": "À droite, deux dindons sont dans un enclos. Un hérisson, un lapin et une petite souris se cachent aussi."
+   },
+   {
+    "role": 1,
+    "text": "Oh, des dindons ! Et regarde la petite souris dans la grange !"
+   },
+   {
+    "role": 0,
+    "text": "Et la taupe qui sort de son trou ! La ferme est vraiment pleine de vie."
+   },
+   {
+    "role": 1,
+    "text": "Qu’est-ce que nous donne la vache ?"
+   },
+   {
+    "role": 0,
+    "text": "Elle nous donne du lait. Et la poule nous donne des œufs."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p102.webp",
+    "alt": "À la ferme, page 102"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quels fruits y a-t-il sur les arbres ?",
+    "answer": "Des pommes, des poires et des pêches",
+    "other": "Des oranges et des bananes",
+    "line": 3
+   },
+   {
+    "text": "Que nous donne la vache ?",
+    "answer": "Du lait",
+    "other": "De la laine",
+    "line": 10
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u03-p106-oral",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 106,
+  "pdfPage": 106,
+  "type": "oral",
+  "title": "Exprimer un sentiment de joie",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Grand-père",
+   "Amine",
+   "Farid",
+   "Salma"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Trois enfants arrivent à la ferme de leur grand-père. Grand-père porte un seau. Il y a une vache, des moutons, un âne, une poule et un chien."
+   },
+   {
+    "role": 0,
+    "text": "Bienvenue à la ferme, mes chers petits-enfants ! Quelle joie de vous voir !"
+   },
+   {
+    "role": 1,
+    "text": "Bonjour, Grand-père ! Je suis si content d’être ici !"
+   },
+   {
+    "role": -1,
+    "text": "Farid regarde l’âne, près de la barrière."
+   },
+   {
+    "role": 2,
+    "text": "Grand-père, je peux monter sur l’âne, comme la dernière fois ?"
+   },
+   {
+    "role": 0,
+    "text": "Pas aujourd’hui, Farid. L’âne est fatigué : il a porté le blé toute la matinée."
+   },
+   {
+    "role": 1,
+    "text": "Moi, mon animal préféré, c’est la vache, parce qu’elle nous donne du bon lait."
+   },
+   {
+    "role": 0,
+    "text": "Et elle est gourmande ! Elle mange de l’herbe toute la journée pour faire son lait."
+   },
+   {
+    "role": -1,
+    "text": "Salma joue avec le chien près du tas de foin. La poule a pondu des œufs."
+   },
+   {
+    "role": 3,
+    "text": "Grand-père, où vivent les moutons et les brebis ?"
+   },
+   {
+    "role": 0,
+    "text": "Dans la bergerie, là-bas. Venez, nous allons leur donner à manger !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p106.webp",
+    "alt": "Exprimer un sentiment de joie, page 106"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Pourquoi Farid ne peut-il pas monter sur l’âne ?",
+    "answer": "L’âne est fatigué",
+    "other": "L’âne est malade",
+    "line": 5
+   },
+   {
+    "text": "Où vivent les moutons et les brebis ?",
+    "answer": "Dans la bergerie",
+    "other": "Dans la maison",
+    "line": 10
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u03-p110-quiz",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 110,
+  "pdfPage": 110,
+  "type": "quiz",
+  "title": "Les noms propres et les noms communs",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel est le nom propre ?",
+    "answer": "Casablanca",
+    "other": "ville"
+   },
+   {
+    "text": "Quel est le nom commun ?",
+    "answer": "fleuve",
+    "other": "Maroc"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u03-p112-quiz",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 112,
+  "pdfPage": 112,
+  "type": "quiz",
+  "title": "Conjugaison des verbes du 3ème groupe : « aller » , « voir »",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Vous … au marché.",
+    "answer": "allez",
+    "other": "allons"
+   },
+   {
+    "text": "Ils … la mer.",
+    "answer": "voient",
+    "other": "voit"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u03-p114-quiz",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 114,
+  "pdfPage": 114,
+  "type": "quiz",
+  "title": "Le pluriel des noms en (ail) et en (al)",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Le pluriel de « cheval » est …",
+    "answer": "chevaux",
+    "other": "chevals"
+   },
+   {
+    "text": "Le pluriel de « travail » est …",
+    "answer": "travaux",
+    "other": "travails"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u03-p116-quiz",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 116,
+  "pdfPage": 116,
+  "type": "quiz",
+  "title": "Mots génériques et mots spécifiques",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel mot regroupe ces animaux, la vache et le cheval ?",
+    "answer": "mammifères",
+    "other": "oiseaux"
+   },
+   {
+    "text": "Quel est l’exemple précis d’un fruit ?",
+    "answer": "orange",
+    "other": "légume"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u03-p118-oral",
+  "level": "ce2",
+  "unit": 3,
+  "printedPage": 118,
+  "pdfPage": 118,
+  "type": "oral",
+  "title": "Le lion de l’Atlas",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Mina",
+   "Ali"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Mina et Ali regardent une grande image : des animaux sauvages sont réunis dans la nature, devant les montagnes. Au milieu, sur un rocher, il y a un lion à crinière noire."
+   },
+   {
+    "role": 1,
+    "text": "Mina, regarde ce lion ! C’est un animal sauvage ?"
+   },
+   {
+    "role": 0,
+    "text": "Oui ! C’est le lion de l’Atlas. Il vivait autrefois dans les montagnes de l’Atlas, au Maroc."
+   },
+   {
+    "role": 1,
+    "text": "Qu’est-ce qu’il a autour de la tête et du cou ?"
+   },
+   {
+    "role": 0,
+    "text": "Une grande crinière noire et épaisse. Elle le protège du froid des montagnes."
+   },
+   {
+    "role": 1,
+    "text": "Et son pelage, de quelle couleur est-il ?"
+   },
+   {
+    "role": 0,
+    "text": "Il est fauve, couleur sable. Il est plus grand que les autres lions."
+   },
+   {
+    "role": -1,
+    "text": "Autour du lion, il y a un ours, un éléphant, un gorille, un rhinocéros, un guépard et une girafe."
+   },
+   {
+    "role": 1,
+    "text": "Tous les animaux l’entourent. On dirait que c’est le roi !"
+   },
+   {
+    "role": 0,
+    "text": "Aujourd’hui, il a disparu de la nature. On peut encore le voir au zoo de Rabat."
+   },
+   {
+    "role": 1,
+    "text": "Il faut protéger les animaux pour qu’ils ne disparaissent pas."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p118.webp",
+    "alt": "Le lion de l’Atlas, page 118"
+   }
+  ],
+  "questions": [
+   {
+    "text": "De quelle couleur est la crinière du lion de l’Atlas ?",
+    "answer": "Noire",
+    "other": "Blanche",
+    "line": 4
+   },
+   {
+    "text": "De quelle couleur est son pelage ?",
+    "answer": "Fauve, couleur sable",
+    "other": "Gris",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u04-p122-chant",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 122,
+  "pdfPage": 122,
+  "type": "chant",
+  "title": "Chanter à ta santé",
+  "action": "Écouter le chant",
+  "art": {
+   "src": "media/ce2/ce2-u04-p122-photo.webp",
+   "w": 750,
+   "h": 970,
+   "alt": "Dans un cabinet médical, une personne en blouse blanche prend des notes près de la fenêtre."
+  },
+  "lyrics": [
+   "Si tu ne m'entends pas",
+   "Je te ferai un signe",
+   "Et si tu ne vois pas",
+   "J'te guiderai sur la ligne",
+   "",
+   "Si tu ne parles pas",
+   "Je devinerai tes mots",
+   "Si tu ne comprends pas",
+   "Je prendrai le temps qu'il faut",
+   "",
+   "Si tu es maladroit",
+   "J'assurerai tes mains",
+   "Et si tu n'es pas droit",
+   "Je te soutiendrai bien",
+   "",
+   "Si tu cours moins que moi",
+   "Je t'attendrai un peu",
+   "Si tu ne marches pas",
+   "Je t'emmènerai où tu veux",
+   "",
+   "Et je vais chanter à ta santé",
+   "Chanter à ta santé",
+   "Et je vais chanter à ta santé",
+   "Chanter à ta santé",
+   "",
+   "Si tu ne manges pas",
+   "Je te donnerai envie",
+   "Si tu ne te souviens pas",
+   "Je rappellerai ta vie",
+   "",
+   "Si tu ne souris pas",
+   "Je me ferai farceur",
+   "Si tu ne t'endors pas",
+   "Je deviendrai douceur",
+   "",
+   "Si tu ne respires pas",
+   "Nous irons prendre l'air",
+   "Et si tu n'espères pas",
+   "Je ne te laisserai pas faire",
+   "",
+   "Je te raconterai",
+   "La merveilleuse histoire",
+   "De tous ces gens sauvés",
+   "Par la force d'y croire",
+   "",
+   "Et je vais chanter à ta santé",
+   "Chanter à ta santé",
+   "Et je vais chanter à ta santé",
+   "Chanter à ta santé",
+   "",
+   "Et je vais chanter à ta santé",
+   "Chanter à ta santé",
+   "Et je vais chanter à ta santé",
+   "Chanter à ta santé"
+  ],
+  "hotspot": [
+   0.0681,
+   0.1635,
+   0.6618,
+   0.6015
+  ],
+  "credit": "Paroles de Jean Nô",
+  "duration": 188.58,
+  "audio": "media/ce2/ce2-u04-p122-chant.mp3",
+  "cues": "media/ce2/ce2-u04-p122-chant.vtt"
+ },
+ {
+  "id": "ce2-u04-p123-poesie",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 123,
+  "pdfPage": 123,
+  "type": "poesie",
+  "title": "La poupée malade",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Maurice Carême, La lanterne magique © Fondation Maurice Carême",
+  "lines": [
+   "Je sais enfin pourquoi",
+   "Ma poupée est malade.",
+   "",
+   "Chaque nuit, en cachette,",
+   "Elle fait sa toilette",
+   "",
+   "Et court au bal masqué",
+   "Où les pierrots poudrés",
+   "",
+   "Et les polichinelles",
+   "Ne dansent qu’avec elle.",
+   "",
+   "C’est un chat du quartier",
+   "Qui me l’a raconté !",
+   "",
+   "Et moi qui la soignais",
+   "Au thé de serpolet !",
+   "",
+   "« C’est bien, Mademoiselle",
+   "Avec une ficelle,",
+   "",
+   "Je vous lierai, la nuit,",
+   "Au pied de votre lit. »"
+  ],
+  "hotspot": [
+   0.46,
+   0.19,
+   0.45,
+   0.6
+  ],
+  "audio": "media/ce2/ce2-u04-p123-poesie.mp3",
+  "duration": 52.08
+ },
+ {
+  "id": "ce2-u04-p126-oral",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 126,
+  "pdfPage": 126,
+  "type": "oral",
+  "title": "Exprimer un sentiment de douleur",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le médecin",
+   "Anis"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Anis est assis sur la table d’examen. Le médecin, une femme en blouse blanche avec un stéthoscope, examine sa cheville."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, Anis. Qu’est-ce qui t’arrive ?"
+   },
+   {
+    "role": 1,
+    "text": "Aïe, docteur ! J’ai très mal au pied. Je suis tombé en jouant au football."
+   },
+   {
+    "role": 0,
+    "text": "Montre-moi. Où as-tu mal exactement ?"
+   },
+   {
+    "role": 1,
+    "text": "Ici, à la cheville. Ouille ! Ça me fait souffrir quand je marche."
+   },
+   {
+    "role": -1,
+    "text": "Sur la petite photo, on voit un pied tout gonflé et rouge."
+   },
+   {
+    "role": 0,
+    "text": "Ta cheville est gonflée. C’est une entorse."
+   },
+   {
+    "role": 1,
+    "text": "Est-ce que c’est grave ?"
+   },
+   {
+    "role": 0,
+    "text": "Non, mais tu dois te reposer une semaine, mettre de la glace et porter un bandage."
+   },
+   {
+    "role": 1,
+    "text": "Une semaine sans football ? Quelle tristesse !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p126.webp",
+    "alt": "Exprimer un sentiment de douleur, page 126"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où Anis a-t-il mal ?",
+    "answer": "À la cheville",
+    "other": "À la tête",
+    "line": 4
+   },
+   {
+    "text": "Combien de temps doit-il se reposer ?",
+    "answer": "Une semaine",
+    "other": "Un mois",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u04-p130-quiz",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 130,
+  "pdfPage": 130,
+  "type": "quiz",
+  "title": "Le groupe nominal sujet et le groupe verbal",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Dans « Le jeune lion se repose », trouve le sujet.",
+    "answer": "Le jeune lion",
+    "other": "se repose"
+   },
+   {
+    "text": "Dans « Les enfants jouent dehors », trouve le groupe verbal.",
+    "answer": "jouent dehors",
+    "other": "Les enfants"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u04-p132-quiz",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 132,
+  "pdfPage": 132,
+  "type": "quiz",
+  "title": "Le présent",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Nous … un jardin.",
+    "answer": "avons",
+    "other": "sommes"
+   },
+   {
+    "text": "Ils … à l’école.",
+    "answer": "sont",
+    "other": "ont"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u04-p134-quiz",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 134,
+  "pdfPage": 134,
+  "type": "quiz",
+  "title": "« m » devant « m », « b » et « p »",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Complète « cha…bre ».",
+    "answer": "m",
+    "other": "n"
+   },
+   {
+    "text": "Complète « te…ps ».",
+    "answer": "m",
+    "other": "n"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u04-p136-quiz",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 136,
+  "pdfPage": 136,
+  "type": "quiz",
+  "title": "Le champ lexical",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel mot appartient au champ lexical de la mer ?",
+    "answer": "vague",
+    "other": "désert"
+   },
+   {
+    "text": "Quel mot évoque l’école ?",
+    "answer": "cahier",
+    "other": "valise"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u04-p140-oral",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 140,
+  "pdfPage": 140,
+  "type": "oral",
+  "title": "Les maladies infantiles",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La maîtresse",
+   "Nina"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Une petite fille est couchée avec son ours en peluche. Elle a des boutons rouges sur le visage et sur les bras. On prend sa température. C’est la varicelle."
+   },
+   {
+    "role": 1,
+    "text": "Madame, ma petite sœur a des boutons partout. C’est grave ?"
+   },
+   {
+    "role": 0,
+    "text": "C’est sûrement la varicelle, Nina. C’est une maladie infantile."
+   },
+   {
+    "role": 1,
+    "text": "Qu’est-ce que ça veut dire, une maladie infantile ?"
+   },
+   {
+    "role": 0,
+    "text": "C’est une maladie qu’on attrape surtout quand on est enfant. Elle donne de la fièvre et des boutons qui grattent."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Un médecin examine un petit garçon. Son dos est couvert de petites taches rouges. C’est la rubéole."
+   },
+   {
+    "role": 1,
+    "text": "Et ce petit garçon, il a aussi la varicelle ?"
+   },
+   {
+    "role": 0,
+    "text": "Non, c’est la rubéole. Les taches sont plus petites et plus roses."
+   },
+   {
+    "role": 1,
+    "text": "Comment peut-on se protéger ?"
+   },
+   {
+    "role": 0,
+    "text": "Grâce au vaccin ! Et quand on est malade, on reste à la maison pour ne pas contaminer les autres."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p140.webp",
+    "alt": "Les maladies infantiles, page 140"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quelle maladie a la petite sœur de Nina ?",
+    "answer": "La varicelle",
+    "other": "La rubéole",
+    "line": 2
+   },
+   {
+    "text": "Comment peut-on se protéger ?",
+    "answer": "Grâce au vaccin",
+    "other": "En mangeant des bonbons",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u04-p144-oral",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 144,
+  "pdfPage": 144,
+  "type": "oral",
+  "title": "Expliquer",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Ali",
+   "La pharmacienne"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ali entre dans une pharmacie. Les étagères sont pleines de boîtes et de flacons. La pharmacienne tient une boîte de médicaments."
+   },
+   {
+    "role": 1,
+    "text": "Bonjour, jeune homme. Que puis-je faire pour toi ?"
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, madame. Je voudrais acheter un sirop pour mon petit frère. Il a de la fièvre. Voici l’ordonnance du médecin."
+   },
+   {
+    "role": 1,
+    "text": "Voici le sirop. Je vais t’expliquer comment le prendre."
+   },
+   {
+    "role": -1,
+    "text": "La pharmacienne pense aux médicaments rangés dans les tiroirs : des comprimés, des gélules et des sirops."
+   },
+   {
+    "role": 1,
+    "text": "Ton frère doit prendre une cuillère de sirop trois fois par jour, après les repas, pendant cinq jours."
+   },
+   {
+    "role": 0,
+    "text": "Madame, pourquoi on ne vend pas de médicaments au supermarché ?"
+   },
+   {
+    "role": 1,
+    "text": "Parce que les médicaments peuvent être dangereux. Seul le pharmacien sait expliquer comment les prendre."
+   },
+   {
+    "role": 0,
+    "text": "Je comprends. Merci beaucoup pour vos explications !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.325
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p144.webp",
+    "alt": "Expliquer, page 144"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que veut acheter Ali ?",
+    "answer": "Un sirop pour son frère",
+    "other": "Des bonbons",
+    "line": 2
+   },
+   {
+    "text": "Combien de fois par jour faut-il prendre le sirop ?",
+    "answer": "Trois fois",
+    "other": "Une fois",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u04-p148-quiz",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 148,
+  "pdfPage": 148,
+  "type": "quiz",
+  "title": "L’accord sujet-verbe",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Les enfants … ensemble.",
+    "answer": "chantent",
+    "other": "chante"
+   },
+   {
+    "text": "L’oiseau … sur la branche.",
+    "answer": "chante",
+    "other": "chantent"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u04-p150-quiz",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 150,
+  "pdfPage": 150,
+  "type": "quiz",
+  "title": "Conjuguer les verbes du 2ème groupe",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Elles … leurs devoirs.",
+    "answer": "finissent",
+    "other": "finit"
+   },
+   {
+    "text": "Tu … une couleur.",
+    "answer": "choisis",
+    "other": "choisit"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u04-p152-quiz",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 152,
+  "pdfPage": 152,
+  "type": "quiz",
+  "title": "Le féminin des adjectifs qualificatifs",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Une robe …",
+    "answer": "blanche",
+    "other": "blanc"
+   },
+   {
+    "text": "Une petite fille …",
+    "answer": "heureuse",
+    "other": "heureux"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u04-p154-quiz",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 154,
+  "pdfPage": 154,
+  "type": "quiz",
+  "title": "La polysémie",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "La souris de l’ordinateur sert à …",
+    "answer": "cliquer",
+    "other": "grignoter"
+   },
+   {
+    "text": "La souris du jardin est …",
+    "answer": "un animal",
+    "other": "un outil"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u04-p156-oral",
+  "level": "ce2",
+  "unit": 4,
+  "printedPage": 156,
+  "pdfPage": 156,
+  "type": "oral",
+  "title": "Les gestes barrières",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La maîtresse",
+   "Samia"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "En classe, la maîtresse affiche un grand poster : « Protégeons-nous les uns les autres ». On y voit les gestes barrières."
+   },
+   {
+    "role": 0,
+    "text": "Samia, peux-tu lire les premiers gestes barrières ?"
+   },
+   {
+    "role": 1,
+    "text": "Se laver souvent les mains. Tousser ou éternuer dans son coude. Se moucher dans un mouchoir et le jeter."
+   },
+   {
+    "role": 0,
+    "text": "Très bien ! Et pourquoi tousser dans son coude ?"
+   },
+   {
+    "role": 1,
+    "text": "Pour ne pas envoyer les microbes sur les autres."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième ligne du poster, on voit une poignée de main barrée et une fenêtre ouverte."
+   },
+   {
+    "role": 0,
+    "text": "Et quels sont les autres gestes ?"
+   },
+   {
+    "role": 1,
+    "text": "Garder un mètre de distance, porter un masque, ne pas se toucher le visage et saluer sans serrer la main."
+   },
+   {
+    "role": 0,
+    "text": "Parfait. Il faut aussi aérer la classe dix minutes, trois fois par jour."
+   },
+   {
+    "role": 1,
+    "text": "Je vais expliquer ces gestes à ma famille ce soir !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p156.webp",
+    "alt": "Les gestes barrières, page 156"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où faut-il tousser ?",
+    "answer": "Dans son coude",
+    "other": "Dans sa main",
+    "line": 2
+   },
+   {
+    "text": "Combien de fois par jour faut-il aérer ?",
+    "answer": "Trois fois",
+    "other": "Une fois",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u05-p160-chant",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 160,
+  "pdfPage": 160,
+  "type": "chant",
+  "title": "Sur mon vélo cross",
+  "action": "Écouter le chant",
+  "art": {
+   "src": "media/ce2/ce2-u05-p160-photo.webp",
+   "w": 750,
+   "h": 970,
+   "alt": "Illustration du chant Sur mon vélo cross"
+  },
+  "lyrics": [
+   "Sur mon vélo cross,",
+   "Au petit matin,",
+   "Je vais au hasard,",
+   "Le long des chemins.",
+   "",
+   "J'effraie les lézards,",
+   "J'avale les bosses,",
+   "Sur mon vélo cross !",
+   "",
+   "Salut les ornières !",
+   "Salut les rivières... !",
+   "",
+   "Seul un hérisson",
+   "Me fait la leçon :",
+   "Je m'immobilise,",
+   "",
+   "Et laisse passer",
+   "Cet oursin à pattes,",
+   "Qui murmure please",
+   "À voix délicate.",
+   "",
+   "Sur mon vélo cross",
+   "Je suis à la noce :",
+   "C’est la liberté !"
+  ],
+  "hotspot": [
+   0.0968,
+   0.1635,
+   0.3748,
+   0.6763
+  ],
+  "credit": "Georges Jean",
+  "duration": 51.24,
+  "audio": "media/ce2/ce2-u05-p160-chant.mp3",
+  "cues": "media/ce2/ce2-u05-p160-chant.vtt"
+ },
+ {
+  "id": "ce2-u05-p161-poesie",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 161,
+  "pdfPage": 161,
+  "type": "poesie",
+  "title": "L’embouteillage",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Jacques Charpentreau, La ville enchantée",
+  "lines": [
+   "Feu vert Feu vert Feu vert !",
+   "Le chemin est ouvert !",
+   "Tortues blanches, tortues grises, tortues noires,",
+   "Tortues têtues Tintamarre !",
+   "Les autos crachotent,",
+   "Toussotent, cahotent",
+   "Quatre centimètres",
+   "Puis toutes s’arrêtent.",
+   "",
+   "Feu rouge Feu rouge Feu rouge !",
+   "Pas une ne bouge !",
+   "Tortues jaunes, tortues beiges, tortues noires,",
+   "Tortues têtues Tintamarre !",
+   "Hoquettent, s’entêtent,",
+   "Quatre millimètres.",
+   "Pare-chocs à pare-chocs",
+   "Les voitures stoppent.",
+   "",
+   "Blanches, grises, vertes, bleues,",
+   "Tortues à la queue leu leu,",
+   "Jaunes, rouges, beiges, noires,",
+   "Tortues têtues Tintamarre !",
+   "Bloquées dans vos carapaces",
+   "",
+   "Regardez-moi bien : je passe !"
+  ],
+  "hotspot": [
+   0.38,
+   0.15,
+   0.55,
+   0.74
+  ],
+  "audio": "media/ce2/ce2-u05-p161-poesie.mp3",
+  "duration": 80.04
+ },
+ {
+  "id": "ce2-u05-p164-oral",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 164,
+  "pdfPage": 164,
+  "type": "oral",
+  "title": "Donner des conseils",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Kamal",
+   "Ilyas"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Kamal et Ilyas font du vélo sur un chemin de campagne, plein de cailloux. Kamal porte un casque orange sur la tête. Ilyas porte des genouillères, mais pas de casque."
+   },
+   {
+    "role": 1,
+    "text": "Kamal, pourquoi tu portes ce casque ? Il fait chaud !"
+   },
+   {
+    "role": 0,
+    "text": "Pour protéger ma tête. Si je tombe sur ces rochers, le casque me protège."
+   },
+   {
+    "role": -1,
+    "text": "La roue d’Ilyas glisse sur la terre. Il manque de tomber."
+   },
+   {
+    "role": 1,
+    "text": "Ouf ! J’ai failli tomber !"
+   },
+   {
+    "role": 0,
+    "text": "Tu vois ? C’est pour ça qu’il faut porter un casque. La tête, c’est le plus fragile."
+   },
+   {
+    "role": 1,
+    "text": "Tu as raison. Je croyais que les genouillères suffisaient."
+   },
+   {
+    "role": 0,
+    "text": "Et un cycliste doit aussi ralentir dans les descentes et respecter le code de la route."
+   },
+   {
+    "role": 1,
+    "text": "Tu m’as convaincu ! Demain, je mettrai mon casque."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p164.webp",
+    "alt": "Donner des conseils, page 164"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que porte Kamal sur sa tête ?",
+    "answer": "Un casque",
+    "other": "Une casquette",
+    "line": 0
+   },
+   {
+    "text": "Ilyas est-il convaincu par Kamal ?",
+    "answer": "Oui",
+    "other": "Non",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u05-p168-quiz",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 168,
+  "pdfPage": 168,
+  "type": "quiz",
+  "title": "Les déterminants",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "… fenêtres sont ouvertes.",
+    "answer": "Les",
+    "other": "La"
+   },
+   {
+    "text": "… arbre fleurit.",
+    "answer": "Cet",
+    "other": "Cette"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u05-p170-quiz",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 170,
+  "pdfPage": 170,
+  "type": "quiz",
+  "title": "Les verbes (avoir) et (être) au futur simple",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Au futur simple, tu … huit ans.",
+    "answer": "auras",
+    "other": "as"
+   },
+   {
+    "text": "Au futur simple, nous … en voyage.",
+    "answer": "serons",
+    "other": "sommes"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u05-p172-quiz",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 172,
+  "pdfPage": 172,
+  "type": "quiz",
+  "title": "L’accord en genre et en nombre",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Des fleurs …",
+    "answer": "rouges",
+    "other": "rouge"
+   },
+   {
+    "text": "Un jardin …",
+    "answer": "fleuri",
+    "other": "fleuries"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u05-p174-quiz",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 174,
+  "pdfPage": 174,
+  "type": "quiz",
+  "title": "Les préfixes",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel préfixe indique la répétition dans « refaire » ?",
+    "answer": "re-",
+    "other": "dé-"
+   },
+   {
+    "text": "Quel préfixe trouve-t-on dans « défaire » ?",
+    "answer": "dé-",
+    "other": "re-"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u05-p178-oral",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 178,
+  "pdfPage": 178,
+  "type": "oral",
+  "title": "La sécurité routière",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Lina",
+   "Papa",
+   "Nabil"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Au feu rouge pour les voitures, des familles traversent la rue sur le passage piéton."
+   },
+   {
+    "role": 0,
+    "text": "Papa, pourquoi tout le monde traverse maintenant ?"
+   },
+   {
+    "role": 1,
+    "text": "Parce que le feu est rouge pour les voitures. Les piétons peuvent traverser sur les bandes blanches."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Un garçon, Nabil, attend sur le trottoir, devant le passage piéton."
+   },
+   {
+    "role": 2,
+    "text": "J’attends que le petit bonhomme devienne vert."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Nabil traverse avec une amie, sur le passage piéton."
+   },
+   {
+    "role": 1,
+    "text": "Bravo ! Ils regardent à gauche et à droite avant de traverser."
+   },
+   {
+    "role": -1,
+    "text": "Image 4. Un garçon court après son ballon sur la route. Une voiture rouge arrive !"
+   },
+   {
+    "role": 0,
+    "text": "Oh non ! Ce garçon traverse sans regarder, pour attraper son ballon !"
+   },
+   {
+    "role": 1,
+    "text": "C’est très dangereux. Il ne faut jamais jouer au ballon près de la route."
+   },
+   {
+    "role": 0,
+    "text": "Je ferai toujours attention, Papa !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p178.webp",
+    "alt": "La sécurité routière, page 178"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où faut-il traverser ?",
+    "answer": "Sur le passage piéton",
+    "other": "N’importe où",
+    "line": 2
+   },
+   {
+    "text": "Que fait le garçon de l’image 4 ?",
+    "answer": "Il court après son ballon",
+    "other": "Il attend le feu vert",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u05-p182-oral",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 182,
+  "pdfPage": 182,
+  "type": "oral",
+  "title": "Donner et demander des informations",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Amine",
+   "Adam"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Au carrefour, deux motos se sont heurtées. Le feu était rouge."
+   },
+   {
+    "role": 0,
+    "text": "Adam, tu as vu cet accident hier, au carrefour ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui ! Un motard n’a pas respecté le feu rouge. Est-ce qu’il y a des blessés ?"
+   },
+   {
+    "role": 0,
+    "text": "Heureusement, non. Les deux motards portaient un casque."
+   },
+   {
+    "role": 1,
+    "text": "Le casque leur a sauvé la vie !"
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Sous la pluie, un cycliste roule sur une piste cyclable. Il porte un casque et un gilet."
+   },
+   {
+    "role": 0,
+    "text": "Regarde ce cycliste. Il roule sur la piste réservée aux vélos."
+   },
+   {
+    "role": 1,
+    "text": "Et il porte un casque, même sous la pluie."
+   },
+   {
+    "role": 0,
+    "text": "Tu sais pourquoi il faut rouler sur la piste cyclable ?"
+   },
+   {
+    "role": 1,
+    "text": "Pour être protégé des voitures. C’est plus sûr."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.32
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p182.webp",
+    "alt": "Donner et demander des informations, page 182"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Pourquoi l’accident est-il arrivé ?",
+    "answer": "Un motard n’a pas respecté le feu rouge",
+    "other": "Il pleuvait",
+    "line": 2
+   },
+   {
+    "text": "Qu’est-ce qui a sauvé la vie des motards ?",
+    "answer": "Le casque",
+    "other": "Les gants",
+    "line": 4
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u05-p186-quiz",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 186,
+  "pdfPage": 186,
+  "type": "quiz",
+  "title": "Le complément du nom",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Dans « le sac de Lina », quel est le complément du nom ?",
+    "answer": "de Lina",
+    "other": "le sac"
+   },
+   {
+    "text": "Dans « une tasse à café », trouve le complément du nom.",
+    "answer": "à café",
+    "other": "une tasse"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u05-p188-quiz",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 188,
+  "pdfPage": 188,
+  "type": "quiz",
+  "title": "Les verbes du 1er et 2ème groupe au futur simple",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Au futur simple, vous … au parc.",
+    "answer": "jouerez",
+    "other": "jouez"
+   },
+   {
+    "text": "Au futur simple, ils … ce texte.",
+    "answer": "finiront",
+    "other": "finissent"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u05-p190-quiz",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 190,
+  "pdfPage": 190,
+  "type": "quiz",
+  "title": "Les lettres finales muettes",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quelle lettre finale est muette dans « petit » ?",
+    "answer": "t",
+    "other": "i"
+   },
+   {
+    "text": "Quel féminin fait entendre le « d » de « grand » ?",
+    "answer": "grande",
+    "other": "grandir"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u05-p192-quiz",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 192,
+  "pdfPage": 192,
+  "type": "quiz",
+  "title": "Les suffixes",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel suffixe termine « maisonnette » ?",
+    "answer": "-ette",
+    "other": "-eur"
+   },
+   {
+    "text": "Quel suffixe termine « chanteur » ?",
+    "answer": "-eur",
+    "other": "-ment"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u05-p194-oral",
+  "level": "ce2",
+  "unit": 5,
+  "printedPage": 194,
+  "pdfPage": 194,
+  "type": "oral",
+  "title": "Comment éviter les accidents de la baignade ?",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Salma",
+   "Papa",
+   "Le maître-nageur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. À la piscine, un maître-nageur parle dans un mégaphone. Une fille glisse sur le toboggan."
+   },
+   {
+    "role": 2,
+    "text": "Les enfants, ne courez pas autour de la piscine ! Le sol est glissant."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. À la plage, le drapeau est jaune. Le maître-nageur appelle deux filles."
+   },
+   {
+    "role": 0,
+    "text": "Papa, pourquoi le maître-nageur nous appelle ?"
+   },
+   {
+    "role": 1,
+    "text": "Parce que le drapeau est jaune. La mer est un peu agitée : il faut se baigner près du bord."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Voici un barrage, avec un lac au milieu des montagnes."
+   },
+   {
+    "role": 0,
+    "text": "Et là, on peut se baigner ?"
+   },
+   {
+    "role": 1,
+    "text": "Non, jamais ! Se baigner dans un barrage, un lac ou une rivière est très dangereux. L’eau est profonde et froide."
+   },
+   {
+    "role": -1,
+    "text": "Image 4. À la plage, le drapeau est vert. Les gens nagent, jouent et se reposent sur le sable."
+   },
+   {
+    "role": 1,
+    "text": "Le drapeau vert veut dire que la baignade est autorisée et surveillée."
+   },
+   {
+    "role": 0,
+    "text": "Alors, on va nager seulement quand il y a le drapeau vert et un maître-nageur !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.205,
+   0.88,
+   0.43
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p194.webp",
+    "alt": "Comment éviter les accidents de la baignade ?, page 194"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que veut dire le drapeau vert ?",
+    "answer": "La baignade est autorisée",
+    "other": "La baignade est interdite",
+    "line": 9
+   },
+   {
+    "text": "Peut-on se baigner dans un barrage ?",
+    "answer": "Non, c’est dangereux",
+    "other": "Oui, toujours",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u06-p198-chant",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 198,
+  "pdfPage": 198,
+  "type": "chant",
+  "title": "Liberté",
+  "action": "Écouter le chant",
+  "art": {
+   "src": "media/ce2/ce2-u06-p198-photo.webp",
+   "w": 750,
+   "h": 970,
+   "alt": "Illustration du chant Liberté"
+  },
+  "lyrics": [
+   "Prenez du soleil",
+   "Dans le creux des mains,",
+   "Un peu de soleil",
+   "Et partez plus loin !",
+   "",
+   "Partez dans le vent",
+   "Suivez votre rêve ;",
+   "Partez à l’instant,",
+   "La jeunesse est brève !",
+   "",
+   "Il est des chemins",
+   "Inconnus des hommes",
+   "Il est des chemins",
+   "Si aériens !",
+   "",
+   "Ne regrettez pas",
+   "Ce que vous quittez.",
+   "Regardez là-bas,",
+   "L’horizon briller.",
+   "",
+   "Loin, toujours plus loin,",
+   "Partez en chantant !",
+   "Le monde appartient",
+   "A ceux qui n’ont rien."
+  ],
+  "hotspot": [
+   0.1204,
+   0.1635,
+   0.3613,
+   0.6969
+  ],
+  "credit": "Maurice Carême",
+  "duration": 152.4,
+  "audio": "media/ce2/ce2-u06-p198-chant.mp3",
+  "cues": "media/ce2/ce2-u06-p198-chant.vtt"
+ },
+ {
+  "id": "ce2-u06-p199-poesie",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 199,
+  "pdfPage": 199,
+  "type": "poesie",
+  "title": "Voyages",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Ernest Pérochon, Au point du jour",
+  "lines": [
+   "Je voudrais faire des voyages,",
+   "Aller très vite, aller très loin… ;",
+   "Je voudrais voir tous les rivages",
+   "Des mers que je ne connais point.",
+   "Mais je n’ai qu’une patinette",
+   "Et un petit cheval de bois !",
+   "Le cheval a mauvaise tête,",
+   "La patinette fuit sous moi.",
+   "Si j’avais une bicyclette,",
+   "J’irais dès le soleil levant,",
+   "Par les routes blanches et nettes ;",
+   "J’irais plus vite que le vent.",
+   "Si j’avais une automobile",
+   "Je roulerais au clair matin ;",
+   "Je roulerais de ville en ville ;",
+   "Jusqu’aux murailles de Pékin.",
+   "Je voudrais une paire d’ailes",
+   "Pour m’envoler au ciel profond ;",
+   "Parmi les vives hirondelles…",
+   "Qu’on me donne un petit avion !",
+   "Ou bien des bottes de sept lieues",
+   "Car je suis un petit poucet",
+   "Qui voit passer des choses bleues ;",
+   "Comme si l’enchanteur passait."
+  ],
+  "hotspot": [
+   0.46,
+   0.15,
+   0.45,
+   0.8
+  ],
+  "audio": "media/ce2/ce2-u06-p199-poesie.mp3",
+  "duration": 88.06
+ },
+ {
+  "id": "ce2-u06-p202-oral",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 202,
+  "pdfPage": 202,
+  "type": "oral",
+  "title": "Formuler une invitation",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Sanae",
+   "Ahmed"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est la fin de l’année, devant l’école. Sanae et Ahmed parlent des vacances d’été. Ils sont très heureux."
+   },
+   {
+    "role": -1,
+    "text": "Dans la bulle de Sanae, on voit un camping avec une piscine et un toboggan."
+   },
+   {
+    "role": 0,
+    "text": "Ahmed, cet été, je vais camper dans le nord du Maroc, près de Tétouan. Il y a une piscine avec un grand toboggan !"
+   },
+   {
+    "role": 1,
+    "text": "Super ! Moi, je vais passer mes vacances dans le sud, à Agadir."
+   },
+   {
+    "role": -1,
+    "text": "Dans la bulle d’Ahmed, on voit un hôtel au bord de la mer, avec une piscine et un parasol."
+   },
+   {
+    "role": 1,
+    "text": "Nous irons dans un hôtel au bord de la mer, avec mes parents."
+   },
+   {
+    "role": 0,
+    "text": "Ahmed, je t’invite à venir camper avec nous une semaine, avant d’aller à Agadir !"
+   },
+   {
+    "role": 1,
+    "text": "Merci, Sanae ! J’accepte ton invitation avec plaisir, si mes parents sont d’accord."
+   },
+   {
+    "role": 0,
+    "text": "Nous visiterons aussi Chefchaouen et Tanger. Ce sont de belles villes du nord !"
+   },
+   {
+    "role": 1,
+    "text": "Génial ! Je vais vite demander à mes parents."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p202.webp",
+    "alt": "Formuler une invitation, page 202"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où Sanae va-t-elle passer ses vacances ?",
+    "answer": "Dans le nord, près de Tétouan",
+    "other": "À Agadir",
+    "line": 2
+   },
+   {
+    "text": "Ahmed accepte-t-il l’invitation ?",
+    "answer": "Oui",
+    "other": "Non",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u06-p206-quiz",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 206,
+  "pdfPage": 206,
+  "type": "quiz",
+  "title": "Le complément d’objet direct (COD)",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Dans « Sami lit un conte », que lit-il ?",
+    "answer": "un conte",
+    "other": "Sami"
+   },
+   {
+    "text": "Dans « Lina appelle son ami », qui appelle-t-elle ?",
+    "answer": "son ami",
+    "other": "Lina"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u06-p208-quiz",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 208,
+  "pdfPage": 208,
+  "type": "quiz",
+  "title": "Le passé composé des verbes du 1er groupe",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Hier, nous … chanté.",
+    "answer": "avons",
+    "other": "avez"
+   },
+   {
+    "text": "Elle a … une pomme.",
+    "answer": "mangé",
+    "other": "manger"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u06-p210-quiz",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 210,
+  "pdfPage": 210,
+  "type": "quiz",
+  "title": "Distinguer les homonymes (a / à / as) et (et / est / es)",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Tu … un vélo.",
+    "answer": "as",
+    "other": "à"
+   },
+   {
+    "text": "Il … assis.",
+    "answer": "est",
+    "other": "et"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u06-p212-quiz",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 212,
+  "pdfPage": 212,
+  "type": "quiz",
+  "title": "Distinguer le sens propre et le sens figuré",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "« Il dévore un livre » signifie qu’il …",
+    "answer": "lit avec passion",
+    "other": "mange du papier"
+   },
+   {
+    "text": "Trouve le sens propre.",
+    "answer": "Le chat mange sa pâtée.",
+    "other": "Le feu mange la forêt."
+   }
+  ]
+ },
+ {
+  "id": "ce2-u06-p216-oral",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 216,
+  "pdfPage": 216,
+  "type": "oral",
+  "title": "Tourisme et voyage",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le guide",
+   "Inès",
+   "Grand-père",
+   "Maman"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Une famille visite la ville de Fès. Devant les grandes murailles, un guide touristique leur présente la ville."
+   },
+   {
+    "role": 0,
+    "text": "Bienvenue à Fès, la plus ancienne ville impériale du Maroc !"
+   },
+   {
+    "role": -1,
+    "text": "Dans les bulles, on voit des touristes qui prennent des photos sous une porte ancienne, un souk plein de tissus colorés et une ville toute bleue."
+   },
+   {
+    "role": 1,
+    "text": "Monsieur, qu’est-ce qu’on peut visiter ici ?"
+   },
+   {
+    "role": 0,
+    "text": "Vous pouvez visiter la médina et ses souks. On y vend des tapis et des tissus de toutes les couleurs."
+   },
+   {
+    "role": 2,
+    "text": "Et cette ville bleue, sur la photo ?"
+   },
+   {
+    "role": 0,
+    "text": "C’est Chefchaouen, la perle bleue, dans les montagnes du Rif."
+   },
+   {
+    "role": -1,
+    "text": "Dans la dernière bulle, des randonneurs marchent sur une colline verte."
+   },
+   {
+    "role": 3,
+    "text": "Et pour les amoureux de la nature ?"
+   },
+   {
+    "role": 0,
+    "text": "Vous pouvez faire de la randonnée dans le Moyen Atlas. Le Maroc a mille trésors !"
+   },
+   {
+    "role": 1,
+    "text": "J’adore voyager ! Je vais tout noter dans mon carnet."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p216.webp",
+    "alt": "Tourisme et voyage, page 216"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quelle ville visite la famille ?",
+    "answer": "Fès",
+    "other": "Agadir",
+    "line": 1
+   },
+   {
+    "text": "Comment appelle-t-on Chefchaouen ?",
+    "answer": "La perle bleue",
+    "other": "La ville rouge",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u06-p220-oral",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 220,
+  "pdfPage": 220,
+  "type": "oral",
+  "title": "Demander / Donner un conseil",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le touriste",
+   "Le passant"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Devant la grande porte bleue de Bab Boujloud, à Fès, un touriste avec un grand sac à dos s’approche d’un jeune homme. Il cherche un hôtel."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, monsieur. Je cherche un hôtel pour cette nuit. Pouvez-vous m’aider ?"
+   },
+   {
+    "role": 1,
+    "text": "Bonjour ! Dans la ville nouvelle, il y a des hôtels de toutes catégories."
+   },
+   {
+    "role": 0,
+    "text": "Combien coûte une nuit à l’hôtel ?"
+   },
+   {
+    "role": 1,
+    "text": "Une chambre simple coûte environ trois cents dirhams."
+   },
+   {
+    "role": -1,
+    "text": "À gauche, des petits taxis rouges attendent les clients."
+   },
+   {
+    "role": 0,
+    "text": "Et pour aller à la médina demain, je prends quoi ?"
+   },
+   {
+    "role": 1,
+    "text": "Prenez un petit taxi rouge. Vous en trouverez facilement ici, devant la porte."
+   },
+   {
+    "role": 0,
+    "text": "Merci ! Quels conseils me donnez-vous ?"
+   },
+   {
+    "role": 1,
+    "text": "Gardez bien votre sac, et dépêchez-vous de réserver : en été, les hôtels sont vite complets !"
+   },
+   {
+    "role": 0,
+    "text": "Merci beaucoup pour vos conseils !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.205,
+   0.88,
+   0.43
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p220.webp",
+    "alt": "Demander / Donner un conseil, page 220"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que cherche le touriste ?",
+    "answer": "Un hôtel",
+    "other": "Une gare",
+    "line": 1
+   },
+   {
+    "text": "Où trouve-t-il un taxi ?",
+    "answer": "Devant la porte",
+    "other": "À l’aéroport",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce2-u06-p224-quiz",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 224,
+  "pdfPage": 224,
+  "type": "quiz",
+  "title": "Le complément d’objet indirect (COI)",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Dans « Elle parle à Lina », trouve le complément indirect.",
+    "answer": "à Lina",
+    "other": "Elle"
+   },
+   {
+    "text": "Dans « Je me souviens du voyage », trouve le complément indirect.",
+    "answer": "du voyage",
+    "other": "Je"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u06-p226-quiz",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 226,
+  "pdfPage": 226,
+  "type": "quiz",
+  "title": "Le passé composé",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Il a … son exercice.",
+    "answer": "fini",
+    "other": "finir"
+   },
+   {
+    "text": "Elles ont … le train.",
+    "answer": "pris",
+    "other": "prendre"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u06-p228-quiz",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 228,
+  "pdfPage": 228,
+  "type": "quiz",
+  "title": "Les homonymes (2)",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Je porte une … de chaussures.",
+    "answer": "paire",
+    "other": "père"
+   },
+   {
+    "text": "Le … de Salma vient la chercher.",
+    "answer": "père",
+    "other": "paire"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u06-p230-quiz",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 230,
+  "pdfPage": 230,
+  "type": "quiz",
+  "title": "Les registres de langue",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel mot est familier ?",
+    "answer": "bouquin",
+    "other": "livre"
+   },
+   {
+    "text": "Quelle demande est la plus polie ?",
+    "answer": "Pourriez-vous m’aider ?",
+    "other": "Aide-moi !"
+   }
+  ]
+ },
+ {
+  "id": "ce2-u06-p232-oral",
+  "level": "ce2",
+  "unit": 6,
+  "printedPage": 232,
+  "pdfPage": 232,
+  "type": "oral",
+  "title": "Randonnées au Maroc",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Nora",
+   "Mehdi"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Un groupe de randonneurs marche sur un chemin de montagne, près d’un village aux champs en terrasses."
+   },
+   {
+    "role": 0,
+    "text": "Mehdi, regarde ces photos de ma randonnée dans le Haut Atlas !"
+   },
+   {
+    "role": 1,
+    "text": "Le village est magnifique, avec ses champs en escalier !"
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Des randonneurs grimpent avec des bâtons sur une montagne pleine de pierres."
+   },
+   {
+    "role": 0,
+    "text": "Là, nous montions vers le sommet du Toubkal, la plus haute montagne du Maroc."
+   },
+   {
+    "role": 1,
+    "text": "C’était difficile ?"
+   },
+   {
+    "role": 0,
+    "text": "Oui, mais avec de bonnes chaussures et des bâtons, on y arrive."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Un campement avec une tente blanche, au milieu du désert d’Agafay."
+   },
+   {
+    "role": 0,
+    "text": "Ensuite, nous avons dormi sous une tente dans le désert d’Agafay, près de Marrakech."
+   },
+   {
+    "role": -1,
+    "text": "Image 4. Une caravane de dromadaires marche sur les grandes dunes dorées."
+   },
+   {
+    "role": 1,
+    "text": "Et ici, vous êtes montés sur des dromadaires ?"
+   },
+   {
+    "role": 0,
+    "text": "Oui, dans les dunes de Merzouga ! Le Maroc est parfait pour les randonnées."
+   },
+   {
+    "role": 1,
+    "text": "L’été prochain, je veux y aller aussi !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.48
+  ],
+  "panels": [
+   {
+    "src": "pages/ce2/std/p232.webp",
+    "alt": "Randonnées au Maroc, page 232"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quelle est la plus haute montagne du Maroc ?",
+    "answer": "Le Toubkal",
+    "other": "L’Atlas",
+    "line": 4
+   },
+   {
+    "text": "Où Nora est-elle montée sur un dromadaire ?",
+    "answer": "À Merzouga",
+    "other": "À Agafay",
+    "line": 11
+   }
+  ],
+  "narrated": true
+ }
+]

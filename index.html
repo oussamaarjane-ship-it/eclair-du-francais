@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L’Éclair du français</title>
+<meta name="description" content="Les manuels de L’Éclair du français du CP au CE2. Lecture, chants, dialogues et exercices interactifs.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 32%22%3E%3Cpath fill=%22%23ffc53d%22 d=%22M14 1 2 18h8l-3 13L22 12h-8l4-11z%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/edition.css">
+<link rel="stylesheet" href="css/reader.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<svg class="sr" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="bookI" viewBox="0 0 24 24"><path d="M12 6q-5-3-10-1v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+<symbol id="musicI" viewBox="0 0 24 24"><path d="M9 17V6l12-3v12M9 9l12-3"/><ellipse cx="6" cy="18" rx="3" ry="2.6"/><ellipse cx="18" cy="15.7" rx="3" ry="2.6"/></symbol>
+<symbol id="quizzI" viewBox="0 0 24 24"><path d="m3 17 13-13q2-2 4 0t0 4L7 21l-5 1zM14 6l4 4M13 21h9"/></symbol>
+</defs></svg>
+<header class="top">
+  <a class="brand" href="#" aria-label="L’Éclair du français, accueil">
+    <svg viewBox="0 0 50 46" width="48" height="44" aria-hidden="true"><path fill="#4332c5" d="M1 15Q14 13 25 24Q36 13 49 15L48 39Q33 38 25 45Q14 38 2 39Z"/><path fill="#258aff" d="M5 10Q18 9 25 21L25 40Q18 32 5 32Z"/><path fill="#1167e6" d="M45 10Q32 9 25 21L25 40Q32 32 45 32Z"/><path fill="#ffbf13" stroke="white" stroke-width="1.7" stroke-linejoin="round" d="M25 1 14 23l10-2-4 14 17-22-11 2L34 1Z"/></svg>
+    <span>L’Éclair <em>du français</em></span>
+  </a>
+  <nav class="tabs" aria-label="Navigation principale">
+   <a href="#niveaux"><svg class="ico"><use href="#bookI"/></svg>Manuels</a>
+   <a href="#chants"><svg class="ico"><use href="#musicI"/></svg>Chants</a>
+   <a href="#activites"><svg class="ico"><use href="#quizzI"/></svg>Activités</a>
+  </nav>
+  <nav class="top-nav" id="topNav" aria-label="Niveaux"></nav>
+</header>
+<div id="audioStatus" hidden role="alert"></div>
+<main id="main" tabindex="-1">
+  <section id="home" class="view" hidden>
+    <div class="landscape">
+      <div class="intro">
+       <div class="intro-text">
+        <h1><span>L’Éclair</span> du français</h1>
+        <p>Lis, chante et joue avec ton manuel !</p>
+        <div class="start">
+          <button class="btn btn-gold" id="openBook" type="button"><svg class="ico"><use href="#bookI"/></svg>Choisir mon manuel</button>
+          <a class="btn btn-gold" id="resume" href="#" hidden>Reprendre ma lecture</a>
+          <div class="hero-song"><button class="btn" id="heroPlay" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path class="i-play" d="M6 4v16l14-8z"/><path class="i-pause" d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg><span id="heroPlayLabel">Écouter le chant</span></button></div>
+        </div>
+        <a class="hero-lyrics" href="#cp-u01-p008-chant">Le rêve du cartable · Voir les paroles</a>
+        <span class="sr" id="resumeNote" hidden></span>
+       </div>
+       <div class="fly" aria-hidden="true">
+        <picture><source media="(max-width: 700px)" srcset="media/ui/cartable-aile-640.webp"><img src="media/ui/cartable-aile.webp" width="1020" height="723" alt=""></picture>
+        <div class="notes"><i>♪</i><i>♫</i><i>♪</i><i>♬</i><b></b><b></b><b></b><b></b></div>
+       </div>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 58" preserveAspectRatio="none" aria-hidden="true"><path d="M0 25Q240 60 510 32T1050 27T1440 18V58H0Z"/></svg>
+    </div>
+    <section class="band" id="levels" aria-labelledby="levelsTitle">
+     <div class="band-head"><h2 id="levelsTitle">Choisis ton manuel</h2></div>
+     <div class="carousel" id="levelGrid"></div>
+    </section>
+    <section class="band" id="songs" aria-labelledby="songsTitle" hidden>
+      <div class="band-head"><h2 id="songsTitle">Mes chants</h2></div>
+      <div class="song-grid" id="songGrid"></div>
+    </section>
+    <section class="band" id="workshop" aria-labelledby="workTitle">
+      <div class="band-head"><h2 id="workTitle">Mes activités</h2></div>
+      <div class="filters">
+        <label>Niveau<select id="pickLevel"></select></label>
+        <label>Unité<select id="pickUnit"></select></label>
+        <label>Activité<select id="pickKind"><option value="all">Toutes</option><option value="oral">Dialogues</option><option value="ex">Exercices</option></select></label>
+      </div>
+      <div id="workList" aria-live="polite"></div>
+    </section>
+    <footer class="foot">L’Éclair du français · CP, CE1 et CE2</footer>
+  </section>
+  <!-- Lecteur -->
+  <section id="reader" class="view" hidden aria-label="Lecteur du manuel">
+    <div class="rbar">
+      <a class="rhome" href="#niveaux" aria-label="Revenir aux manuels" title="Manuels">
+        <svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+      </a>
+      <button class="rtool" id="tocBtn" type="button" aria-label="Sommaire" aria-expanded="false" aria-controls="toc" title="Sommaire">
+        <svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><use href="#bookI"/></svg><span>Sommaire</span>
+      </button>
+      <div class="rwhere" aria-live="polite" aria-atomic="true">
+        <span id="readerLevel"></span><span id="readerTitle"></span>
+      </div>
+      <div id="pageTools" hidden></div>
+      <button class="rtool r-square" id="fsBtn" type="button" aria-label="Plein écran" title="Plein écran" hidden>
+        <svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg>
+      </button>
+    </div>
+    <div class="rbody">
+      <div class="stage-wrap" id="stageWrap">
+        <div class="page-port" id="pagePort" tabindex="0" role="region" aria-label="Page du manuel. Flèches gauche et droite pour changer de page.">
+          <div class="stage" id="stage">
+            <img id="pageImg" alt="" draggable="false" decoding="async" fetchpriority="high">
+            <div class="loading" id="pageLoading" hidden role="status">Chargement…</div>
+          </div>
+        </div>
+        <button class="turn prev" id="prevPage" type="button" aria-label="Page précédente" title="Page précédente"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button class="turn next" id="nextPage" type="button" aria-label="Page suivante" title="Page suivante"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="r-controls">
+      <form class="goto" id="gotoForm">
+        <label for="pageInput">Page</label>
+        <input id="pageInput" type="text" aria-label="Numéro de page" inputmode="numeric" autocomplete="off" maxlength="3" size="3" enterkeyhint="go">
+        <span id="pageTotal"></span>
+        <button class="rtool" type="submit">Aller</button>
+      </form>
+      <div class="r-progress">
+        <input type="range" id="bookSeek" min="1" max="240" step="1" value="1" aria-label="Feuilleter le manuel">
+        <output id="peekPage" for="bookSeek" hidden></output>
+      </div>
+      <div class="r-modes" role="group" aria-label="Affichage du manuel">
+        <button class="rtool" id="readMode" type="button" aria-label="Lecture" title="Lecture en grand" aria-pressed="true">
+          <svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="M3 4v16M21 4v16M7 7h10M7 12h10M7 17h6"/></svg><span>Lecture</span>
+        </button>
+        <button class="rtool" id="fitMode" type="button" aria-label="Page entière" title="Page entière" aria-pressed="false">
+          <svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><span>Page entière</span>
+        </button>
+      </div>
+      <div class="r-zoom" role="group" aria-label="Zoom">
+        <button class="rtool r-square" id="zoomOut" type="button" aria-label="Dézoomer" title="Dézoomer">−</button>
+        <button class="rtool" id="zoomReset" type="button" aria-label="Taille normale" title="Taille normale"><span id="zoomLabel">100 %</span></button>
+        <button class="rtool r-square" id="zoomIn" type="button" aria-label="Zoomer" title="Zoomer">+</button>
+      </div>
+    </div>
+    <div class="toc" id="toc" hidden>
+      <div class="toc-panel" role="dialog" aria-modal="true" aria-labelledby="tocTitle">
+        <div class="toc-head"><h2 id="tocTitle">Sommaire</h2><button class="btn btn-icon" id="tocClose" type="button" aria-label="Fermer le sommaire">✕</button></div>
+        <nav id="bookLevels" aria-label="Manuels"></nav>
+        <div class="toc-list" id="tocList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activité -->
+  <section id="activity" class="view" hidden></section>
+</main>
+
+<div class="lightbox" id="lightbox" hidden>
+  <div class="lb-inner" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lb-head">
+      <h2 id="lbTitle"></h2>
+      <button class="btn btn-icon" id="lbClose" type="button" aria-label="Fermer">✕</button>
+    </div>
+    <div class="lb-stage" id="lbStage"><img id="lbImg" alt="" draggable="false"></div>
+    <div class="lb-foot">
+      <button class="btn" id="lbPrev" type="button">Image précédente</button>
+      <span id="lbCount"></span>
+      <button class="btn" id="lbNext" type="button">Image suivante</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,791 @@
+{
+ "level": "CE2",
+ "pageCount": 240,
+ "printedOffset": 0,
+ "front": [
+  {
+   "page": 1,
+   "title": "Page de titre"
+  },
+  {
+   "page": 6,
+   "title": "Sommaire"
+  }
+ ],
+ "units": [
+  {
+   "n": 1,
+   "start": 8,
+   "end": 45,
+   "entries": [
+    {
+     "page": 8,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Les crayons de couleur"
+    },
+    {
+     "page": 9,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Écolier dans la lune"
+    },
+    {
+     "page": 10,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur l’école de demain"
+    },
+    {
+     "page": 12,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Informer, s’informer"
+    },
+    {
+     "page": 14,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 16,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Phrase et ponctuation"
+    },
+    {
+     "page": 18,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Le verbe conjugué et le verbe à l’infinitif"
+    },
+    {
+     "page": 20,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les sons : [k], [s], [z]"
+    },
+    {
+     "page": 22,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Utiliser le dictionnaire (1)"
+    },
+    {
+     "page": 24,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": ""
+    },
+    {
+     "page": 26,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Le droit à l’éducation"
+    },
+    {
+     "page": 28,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 30,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Rassurer"
+    },
+    {
+     "page": 32,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 34,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Les types de phrases : déclaratives,"
+    },
+    {
+     "page": 36,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les groupes de verbes"
+    },
+    {
+     "page": 38,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les accents"
+    },
+    {
+     "page": 40,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Utilisation du dictionnaire (2)"
+    },
+    {
+     "page": 42,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Comment vaincre le stress de la rentrée ?"
+    },
+    {
+     "page": 44,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "start": 46,
+   "end": 83,
+   "entries": [
+    {
+     "page": 46,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Le printemps"
+    },
+    {
+     "page": 47,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Une histoire à suivre"
+    },
+    {
+     "page": 48,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur une saison"
+    },
+    {
+     "page": 50,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Se situer dans le temps"
+    },
+    {
+     "page": 52,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 54,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "De la phrase déclarative à la phrase interrogative"
+    },
+    {
+     "page": 56,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les verbes « être » et « avoir » au présent de indicatif"
+    },
+    {
+     "page": 58,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Le féminin des noms"
+    },
+    {
+     "page": 60,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Les mots de la même famille"
+    },
+    {
+     "page": 62,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": ""
+    },
+    {
+     "page": 64,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Les saisons de l’année"
+    },
+    {
+     "page": 66,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 68,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Autoriser et interdire"
+    },
+    {
+     "page": 70,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 72,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "La phrase affirmative et la phrase négative"
+    },
+    {
+     "page": 74,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les verbes du 1er groupe au présent de l’indicatif"
+    },
+    {
+     "page": 76,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Le pluriel des noms en « ou » et en « eu »"
+    },
+    {
+     "page": 78,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Les synonymes"
+    },
+    {
+     "page": 80,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Une sortie en famille"
+    },
+    {
+     "page": 82,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "start": 84,
+   "end": 121,
+   "entries": [
+    {
+     "page": 84,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Les animaux"
+    },
+    {
+     "page": 85,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Le dromadaire"
+    },
+    {
+     "page": 86,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur les animaux sauvages"
+    },
+    {
+     "page": 88,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Décrire une personne, un animal ou un lieu"
+    },
+    {
+     "page": 90,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 92,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "La phrase impérative et la phrase exclamative"
+    },
+    {
+     "page": 94,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les verbes du  2èmegroupe au présent"
+    },
+    {
+     "page": 96,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les valeurs de la lettre « g »"
+    },
+    {
+     "page": 98,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Les antonymes"
+    },
+    {
+     "page": 100,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": ""
+    },
+    {
+     "page": 102,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "À la ferme"
+    },
+    {
+     "page": 104,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 106,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer un sentiment de joie"
+    },
+    {
+     "page": 108,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 110,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Les noms propres et les noms communs"
+    },
+    {
+     "page": 112,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjugaison des verbes du 3ème groupe : « aller » , « voir »"
+    },
+    {
+     "page": 114,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Le pluriel des noms en (ail) et en (al)"
+    },
+    {
+     "page": 116,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Les mots génériques et les mots spécifiques"
+    },
+    {
+     "page": 118,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Le lion de l’Atlas"
+    },
+    {
+     "page": 120,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "start": 122,
+   "end": 159,
+   "entries": [
+    {
+     "page": 122,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Chanter à ta santé"
+    },
+    {
+     "page": 123,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "La poupée malade"
+    },
+    {
+     "page": 124,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dépliant sur les virus"
+    },
+    {
+     "page": 126,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer un sentiment de douleur"
+    },
+    {
+     "page": 128,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 130,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Le groupe nominal sujet et le groupe verbal"
+    },
+    {
+     "page": 132,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "« être », « avoir » et les verbes du 1er groupe"
+    },
+    {
+     "page": 134,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "« m » devant « m », « b » et « p »"
+    },
+    {
+     "page": 136,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Le champ lexical"
+    },
+    {
+     "page": 138,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": ""
+    },
+    {
+     "page": 140,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Les maladies infantiles"
+    },
+    {
+     "page": 142,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 144,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Expliquer"
+    },
+    {
+     "page": 146,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 148,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "L’accord sujet-verbe"
+    },
+    {
+     "page": 150,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer les verbes du 2ème  groupe"
+    },
+    {
+     "page": 152,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Le féminin des adjectifs qualificatifs"
+    },
+    {
+     "page": 154,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "La polysémie"
+    },
+    {
+     "page": 156,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Les gestes barrièrres"
+    },
+    {
+     "page": 158,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "start": 160,
+   "end": 197,
+   "entries": [
+    {
+     "page": 160,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Sur mon vélo cross"
+    },
+    {
+     "page": 161,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "L’embouteillage"
+    },
+    {
+     "page": 162,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur les dangers domestiques"
+    },
+    {
+     "page": 164,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Donner des conseils"
+    },
+    {
+     "page": 166,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 168,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Les déterminants"
+    },
+    {
+     "page": 170,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les verbes (avoir) et (être) au futur simple"
+    },
+    {
+     "page": 172,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "L’accord en genre et en nombre"
+    },
+    {
+     "page": 174,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Les préfixes"
+    },
+    {
+     "page": 176,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": ""
+    },
+    {
+     "page": 178,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Comment parler de la sécurité routière"
+    },
+    {
+     "page": 180,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 182,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Donner des informations, demander"
+    },
+    {
+     "page": 184,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 186,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Le complément du nom"
+    },
+    {
+     "page": 188,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les verbes du 1er et 2ème groupe au futur simple"
+    },
+    {
+     "page": 190,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les lettres finales muettes"
+    },
+    {
+     "page": 192,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Les suffixes"
+    },
+    {
+     "page": 194,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Comment éviter les accidents de la baignade ?"
+    },
+    {
+     "page": 196,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "start": 198,
+   "end": 235,
+   "entries": [
+    {
+     "page": 198,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Liberté"
+    },
+    {
+     "page": 199,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Voyages"
+    },
+    {
+     "page": 200,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un récit de voyage"
+    },
+    {
+     "page": 202,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Formuler une invitation"
+    },
+    {
+     "page": 204,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 206,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Le complément d’objet direct (COD)"
+    },
+    {
+     "page": 208,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Le passé composé des verbes du 1er groupe"
+    },
+    {
+     "page": 210,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Distinguer les homonymes (a / à / as) et (et / est / es)"
+    },
+    {
+     "page": 212,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Distinguer le sens propre et le sens figuré"
+    },
+    {
+     "page": 214,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": ""
+    },
+    {
+     "page": 216,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Tourisme et voyage"
+    },
+    {
+     "page": 218,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 220,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander / Donner un conseil"
+    },
+    {
+     "page": 222,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 224,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Le complément d’objet indirect (COI)"
+    },
+    {
+     "page": 226,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Le passé composé des verbes du 2ème et 3èmegroupe"
+    },
+    {
+     "page": 228,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les homonymes (2)"
+    },
+    {
+     "page": 230,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Les registres de langue"
+    },
+    {
+     "page": 232,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Randonnées au Maroc"
+    },
+    {
+     "page": 234,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 236,
+     "kind": "annexes",
+     "label": "Annexes",
+     "title": ""
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "page": 236,
+   "title": "Annexes"
+  }
+ ]
+}

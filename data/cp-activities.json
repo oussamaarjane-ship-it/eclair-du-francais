@@ -1,0 +1,2647 @@
+[
+ {
+  "id": "cp-u01-p008-chant",
+  "level": "cp",
+  "unit": 1,
+  "printedPage": 8,
+  "pdfPage": 8,
+  "type": "chant",
+  "title": "Le rêve du cartable",
+  "action": "Écouter le chant",
+  "audio": "media/cp/cp-u01-p008-chant.mp3",
+  "cues": "media/cp/cp-u01-p008-chant.vtt",
+  "duration": 28.06,
+  "art": {
+   "src": "media/cp/cp-u01-p008-illustration.webp",
+   "small": "media/cp/cp-u01-p008-illustration-640.webp",
+   "alt": "Un cartable violet avec des ailes et un éclair doré vole au-dessus d’une école marocaine ensoleillée."
+  },
+  "lyrics": [
+   "Ton cartable est fermé",
+   "Tu as tout préparé.",
+   "Tu n’as rien oublié.",
+   "C’est bientôt la rentrée.",
+   "Ton beau cartable s’envole,",
+   "Il arrive à l’école.",
+   "Bientôt sur le bureau,",
+   "Ta trousse et tes stylos,",
+   "Rien ne manque, tout est beau !"
+  ],
+  "hotspot": [
+   0.065,
+   0.1646,
+   0.4751,
+   0.4137
+  ]
+ },
+ {
+  "id": "cp-u01-p009-poesie",
+  "level": "cp",
+  "unit": 1,
+  "printedPage": 9,
+  "pdfPage": 9,
+  "type": "poesie",
+  "title": "Le cartable rêveur",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Carl Norac, Petits poèmes pour passer le temps, Didier Jeunesse",
+  "lines": [
+   "Pendant que tu étais",
+   "Sur la plage, cet été,",
+   "Ou bien dans la forêt,",
+   "As-tu imaginé",
+   "Que ton cartable rêvait ?",
+   "Il rêvait d’avaler",
+   "Des crayons, des cahiers",
+   "Puis d’aller comme on vole,",
+   "Sur le chemin de l’école."
+  ],
+  "hotspot": [
+   0.45,
+   0.19,
+   0.48,
+   0.56
+  ],
+  "audio": "media/cp/cp-u01-p009-poesie.mp3",
+  "duration": 151.04
+ },
+ {
+  "id": "cp-u01-p012-oral",
+  "level": "cp",
+  "unit": 1,
+  "printedPage": 12,
+  "pdfPage": 12,
+  "type": "oral",
+  "title": "Demander la permission",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Mila",
+   "Imam",
+   "Maman"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Mila et Imam sont dans le salon avec Maman. Ils pensent à leur école.",
+    "panel": 0
+   },
+   {
+    "role": 0,
+    "text": "Maman, est-ce que nous pouvons aller à l’école demain ?"
+   },
+   {
+    "role": 2,
+    "text": "Oui, mes chéris. Demain, c’est la rentrée !"
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Mila imagine la maîtresse et les élèves devant la classe.",
+    "panel": 1
+   },
+   {
+    "role": 0,
+    "text": "Est-ce que je peux dire bonjour à la maîtresse ?"
+   },
+   {
+    "role": 2,
+    "text": "Bien sûr, Mila. Il faut toujours dire bonjour."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Imam pense à son cartable rouge, à ses jouets et à son ballon.",
+    "panel": 2
+   },
+   {
+    "role": 1,
+    "text": "Maman, est-ce que je peux emporter mon ballon ?"
+   },
+   {
+    "role": 2,
+    "text": "Non, Imam. Le ballon reste à la maison. Prends seulement ton cartable."
+   },
+   {
+    "role": -1,
+    "text": "Image 4. Les enfants imaginent la classe : les élèves sont assis à leur table.",
+    "panel": 3
+   },
+   {
+    "role": 1,
+    "text": "Et en classe, est-ce que je peux m’asseoir près de Mila ?"
+   },
+   {
+    "role": 2,
+    "text": "Demande la permission à la maîtresse, Imam."
+   },
+   {
+    "role": 0,
+    "text": "Merci, Maman !"
+   }
+  ],
+  "adaptation": true,
+  "panels": [
+   {
+    "src": "media/cp/cp-u01-p012-panel1.webp",
+    "alt": "Image 1 : les enfants et leur maman dans le salon. Dans la bulle, l’école primaire."
+   },
+   {
+    "src": "media/cp/cp-u01-p012-panel2.webp",
+    "alt": "Image 2 : les enfants et leur maman dans le salon. Dans la bulle, des élèves et une maîtresse devant une classe."
+   },
+   {
+    "src": "media/cp/cp-u01-p012-panel3.webp",
+    "alt": "Image 3 : les enfants et leur maman dans le salon. Dans la bulle, un cartable rouge, des jouets et un ballon."
+   },
+   {
+    "src": "media/cp/cp-u01-p012-panel4.webp",
+    "alt": "Image 4 : les enfants et leur maman dans le salon. Dans la bulle, des élèves assis à leur table en classe."
+   }
+  ],
+  "hotspot": [
+   0.0521,
+   0.2138,
+   0.9004,
+   0.7376
+  ],
+  "questions": [
+   {
+    "text": "Que demande Mila à Maman au début ?",
+    "answer": "D’aller à l’école",
+    "other": "D’aller au parc",
+    "line": 1
+   },
+   {
+    "text": "Où reste le ballon d’Imam ?",
+    "answer": "À la maison",
+    "other": "En classe",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u01-p018-exercice",
+  "level": "cp",
+  "unit": 1,
+  "printedPage": 18,
+  "pdfPage": 18,
+  "type": "exercice",
+  "skill": "un-une",
+  "title": "C’est un… C’est une…",
+  "action": "Je m’entraîne : un ou une ?",
+  "question": "Choisis le bon mot : un ou une ?",
+  "choices": [
+   "un",
+   "une"
+  ],
+  "items": [
+   {
+    "noun": "gomme",
+    "answer": "une",
+    "img": "media/cp/cp-u01-p018-gomme.webp",
+    "alt": "une gomme rose et verte"
+   },
+   {
+    "noun": "cartable",
+    "answer": "un",
+    "img": "media/cp/cp-u01-p018-cartable.webp",
+    "alt": "un cartable bleu"
+   },
+   {
+    "noun": "trousse",
+    "answer": "une",
+    "img": "media/cp/cp-u01-p018-trousse.webp",
+    "alt": "une trousse orange pleine de crayons"
+   }
+  ],
+  "hotspot": [
+   0.2301,
+   0.7649,
+   0.5124,
+   0.1782
+  ]
+ },
+ {
+  "id": "cp-u01-p020-oral",
+  "level": "cp",
+  "unit": 1,
+  "printedPage": 20,
+  "pdfPage": 20,
+  "type": "oral",
+  "title": "Présenter et se présenter",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Mila",
+   "Imam",
+   "Lina",
+   "Sara"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. C’est le premier jour d’école. Quatre enfants sont devant le tableau."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour ! Je m’appelle Mila. J’ai six ans."
+   },
+   {
+    "role": 1,
+    "text": "Moi, c’est Imam. Je suis nouveau dans cette école."
+   },
+   {
+    "role": 2,
+    "text": "Je m’appelle Lina. Et toi, comment tu t’appelles ?"
+   },
+   {
+    "role": 3,
+    "text": "Je m’appelle Sara. Je suis contente d’être ici !"
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Les élèves sont assis à leur table. Sara lève la main."
+   },
+   {
+    "role": 3,
+    "text": "Imam, tu veux travailler avec nous ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui, avec plaisir !"
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Imam est assis avec ses nouveaux amis. Mila le présente."
+   },
+   {
+    "role": 0,
+    "text": "Voici Imam, notre nouvel ami. Il est gentil."
+   },
+   {
+    "role": 2,
+    "text": "Bienvenue, Imam !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p020.webp",
+    "alt": "Présenter et se présenter, page 20"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qui est nouveau dans l’école ?",
+    "answer": "Imam",
+    "other": "Mila",
+    "line": 2
+   },
+   {
+    "text": "Quel âge a Mila ?",
+    "answer": "Six ans",
+    "other": "Huit ans",
+    "line": 1
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u01-p026-quiz",
+  "level": "cp",
+  "unit": 1,
+  "printedPage": 26,
+  "pdfPage": 26,
+  "type": "quiz",
+  "title": "L’adjectif possessif « son »",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Le cartable de Mila, c’est … cartable.",
+    "answer": "son",
+    "other": "sa"
+   },
+   {
+    "text": "Le livre de Sami, c’est … livre.",
+    "answer": "son",
+    "other": "ses"
+   }
+  ]
+ },
+ {
+  "id": "cp-u01-p030-oral",
+  "level": "cp",
+  "unit": 1,
+  "printedPage": 30,
+  "pdfPage": 30,
+  "type": "oral",
+  "title": "Se renseigner sur un programme",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Sara",
+   "Mila",
+   "Imam",
+   "Lina",
+   "Naël"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Sara et Mila portent une blouse blanche. Elles se disent bonjour."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, Mila ! Tu sais ce qu’on fait aujourd’hui ?"
+   },
+   {
+    "role": 1,
+    "text": "Bonjour, Sara ! Je ne sais pas. On va demander à Imam."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Imam sort de la classe. Les filles l’attendent devant la porte."
+   },
+   {
+    "role": 1,
+    "text": "Imam, quel est le programme de la journée ?"
+   },
+   {
+    "role": 2,
+    "text": "D’abord, on lit une histoire. Ensuite, on fait du dessin."
+   },
+   {
+    "role": 0,
+    "text": "Et après le dessin ?"
+   },
+   {
+    "role": 2,
+    "text": "Après, c’est la récréation dans la cour !"
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Lina et ses amis voient un garçon tout seul dans le couloir."
+   },
+   {
+    "role": 3,
+    "text": "Regardez ! Il y a un nouveau. Il s’appelle Naël."
+   },
+   {
+    "role": 4,
+    "text": "Bonjour ! Qu’est-ce que vous faites aujourd’hui ?"
+   },
+   {
+    "role": 2,
+    "text": "On lit, on dessine et on joue. Viens avec nous !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p030.webp",
+    "alt": "Se renseigner sur un programme, page 30"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que fait-on en premier ?",
+    "answer": "On lit une histoire",
+    "other": "On fait du dessin",
+    "line": 5
+   },
+   {
+    "text": "Comment s’appelle le nouveau ?",
+    "answer": "Naël",
+    "other": "Imam",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u01-p036-quiz",
+  "level": "cp",
+  "unit": 1,
+  "printedPage": 36,
+  "pdfPage": 36,
+  "type": "quiz",
+  "title": "Les déterminants « un, une, des »",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "C’est … pomme.",
+    "answer": "une",
+    "other": "un"
+   },
+   {
+    "text": "Ce sont … livres.",
+    "answer": "des",
+    "other": "un"
+   }
+  ]
+ },
+ {
+  "id": "cp-u02-p040-chant",
+  "level": "cp",
+  "unit": 2,
+  "printedPage": 40,
+  "pdfPage": 40,
+  "type": "chant",
+  "title": "Bravo à mes parents",
+  "action": "Écouter le chant",
+  "audio": "media/cp/cp-u02-p040-chant.mp3",
+  "cues": "media/cp/cp-u02-p040-chant.vtt",
+  "duration": 32.86,
+  "art": {
+   "src": "media/cp/cp-u02-p040-photo.webp",
+   "w": 901,
+   "h": 1320,
+   "alt": "Un papa et ses enfants courent en riant dans un parc en automne, avec leur chien."
+  },
+  "lyrics": [
+   "Et moi, je dis bravo à mes parents.",
+   "Vivre avec eux est une chance.",
+   "Qu’elle est belle maman !",
+   "Je l’aime d’amour à tout moment.",
+   "Je lui offre un cadeau fleuri.",
+   "Et elle va être toute ravie.",
+   "Et moi, je dis bravo à mes parents.",
+   "Comme il fait très beau dehors,",
+   "Papa va faire plein de sports."
+  ],
+  "hotspot": [
+   0.0826,
+   0.1646,
+   0.4505,
+   0.4534
+  ]
+ },
+ {
+  "id": "cp-u02-p041-poesie",
+  "level": "cp",
+  "unit": 2,
+  "printedPage": 41,
+  "pdfPage": 41,
+  "type": "poesie",
+  "title": "À maman",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Victor Hugo",
+  "lines": [
+   "Mon cœur me dit que c’est ta fête.",
+   "Je crois toujours mon cœur quand il parle de toi.",
+   "Maman, que faut-il donc que ce cœur te souhaite ?",
+   "Des trésors ? Des honneurs ? Des trônes ? Non, ma foi !",
+   "Mais un bonheur égal au mien quand je te vois."
+  ],
+  "hotspot": [
+   0.45,
+   0.19,
+   0.48,
+   0.51
+  ],
+  "audio": "media/cp/cp-u02-p041-poesie.mp3",
+  "duration": 29.98
+ },
+ {
+  "id": "cp-u02-p044-oral",
+  "level": "cp",
+  "unit": 2,
+  "printedPage": 44,
+  "pdfPage": 44,
+  "type": "oral",
+  "title": "Exprimer un sentiment de douleur",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Imam",
+   "L’infirmière"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. À l’école, Imam saigne du nez. Il pleure et va à l’infirmerie."
+   },
+   {
+    "role": 0,
+    "text": "Aïe ! J’ai mal ! Mon nez saigne !"
+   },
+   {
+    "role": -1,
+    "text": "Image 2. L’infirmière prend un mouchoir pour aider Imam."
+   },
+   {
+    "role": 1,
+    "text": "N’aie pas peur. Où as-tu mal ?"
+   },
+   {
+    "role": 0,
+    "text": "J’ai mal au nez. Je suis tombé dans la cour."
+   },
+   {
+    "role": 1,
+    "text": "Penche un peu la tête en avant. Je mets ce mouchoir."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Imam est assis sur le lit. L’infirmière lui donne un verre d’eau."
+   },
+   {
+    "role": 1,
+    "text": "Voilà, le sang s’arrête. Bois un peu d’eau."
+   },
+   {
+    "role": 0,
+    "text": "Merci, madame. J’ai moins mal maintenant."
+   },
+   {
+    "role": 1,
+    "text": "Repose-toi un peu, puis tu retournes en classe."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p044.webp",
+    "alt": "Exprimer un sentiment de douleur, page 44"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où Imam a-t-il mal ?",
+    "answer": "Au nez",
+    "other": "Au pied",
+    "line": 4
+   },
+   {
+    "text": "Que lui donne l’infirmière à la fin ?",
+    "answer": "Un verre d’eau",
+    "other": "Un gâteau",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u02-p050-quiz",
+  "level": "cp",
+  "unit": 2,
+  "printedPage": 50,
+  "pdfPage": 50,
+  "type": "quiz",
+  "title": "Les pronoms personnels « il », « elle »",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Mila chante. … chante.",
+    "answer": "Elle",
+    "other": "Il"
+   },
+   {
+    "text": "Imam joue. … joue.",
+    "answer": "Il",
+    "other": "Elle"
+   }
+  ]
+ },
+ {
+  "id": "cp-u02-p052-oral",
+  "level": "cp",
+  "unit": 2,
+  "printedPage": 52,
+  "pdfPage": 52,
+  "type": "oral",
+  "title": "Refuser",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Imam",
+   "Maman",
+   "Papa"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Imam est malade. Il est dans son lit avec un pansement sur le nez. Maman et Papa viennent le voir."
+   },
+   {
+    "role": 1,
+    "text": "Comment vas-tu, mon chéri ?"
+   },
+   {
+    "role": 0,
+    "text": "J’ai encore un peu mal, Maman."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Papa est assis près d’Imam."
+   },
+   {
+    "role": 0,
+    "text": "Papa, je peux jouer avec la tablette ?"
+   },
+   {
+    "role": 2,
+    "text": "Non, Imam. Tu dois te reposer."
+   },
+   {
+    "role": 0,
+    "text": "Et demain, je peux aller à l’école ?"
+   },
+   {
+    "role": 2,
+    "text": "Non, pas demain. Tu restes à la maison jusqu’à ce que tu sois guéri."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Maman apporte un plateau avec un fruit et un bol de soupe."
+   },
+   {
+    "role": 1,
+    "text": "Tiens, voici ta soupe et une pomme."
+   },
+   {
+    "role": 0,
+    "text": "Merci, Maman !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p052.webp",
+    "alt": "Refuser, page 52"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que refuse Papa ?",
+    "answer": "La tablette",
+    "other": "La soupe",
+    "line": 5
+   },
+   {
+    "text": "Qu’apporte Maman ?",
+    "answer": "De la soupe et une pomme",
+    "other": "Un ballon",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u02-p058-quiz",
+  "level": "cp",
+  "unit": 2,
+  "printedPage": 58,
+  "pdfPage": 58,
+  "type": "quiz",
+  "title": "À qui… ? Il / Elle est à…",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "À qui est ce sac ? … est à Mila.",
+    "answer": "Il",
+    "other": "Elle"
+   },
+   {
+    "text": "À qui est la gomme ? … est à Imam.",
+    "answer": "Elle",
+    "other": "Il"
+   }
+  ]
+ },
+ {
+  "id": "cp-u02-p062-oral",
+  "level": "cp",
+  "unit": 2,
+  "printedPage": 62,
+  "pdfPage": 62,
+  "type": "oral",
+  "title": "Féliciter / remercier",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Imam",
+   "Papa",
+   "Maman",
+   "Grand-mère",
+   "Mila"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Dans la cuisine, Maman et Grand-mère préparent un bon repas. Imam et Mila goûtent le pain."
+   },
+   {
+    "role": 2,
+    "text": "Imam, tu peux mettre la table, s’il te plaît ?"
+   },
+   {
+    "role": 0,
+    "text": "Oui, Maman ! Je mets les assiettes et les verres."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Toute la famille est autour de la table. Il y a un gâteau et du jus."
+   },
+   {
+    "role": 3,
+    "text": "Bravo, Imam ! La table est très belle."
+   },
+   {
+    "role": 1,
+    "text": "C’est toi qui as tout préparé ? Félicitations, mon fils !"
+   },
+   {
+    "role": 0,
+    "text": "Merci, Papa ! Merci, Grand-mère !"
+   },
+   {
+    "role": 4,
+    "text": "Et moi, j’ai aidé à faire le gâteau !"
+   },
+   {
+    "role": 2,
+    "text": "Bravo à vous deux, mes enfants."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Dans le salon, Imam remercie Papa."
+   },
+   {
+    "role": 0,
+    "text": "Merci, Papa, pour ce bon repas en famille."
+   },
+   {
+    "role": 1,
+    "text": "C’est moi qui te remercie, Imam. Tu es un garçon serviable."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p062.webp",
+    "alt": "Féliciter / remercier, page 62"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qui a mis la table ?",
+    "answer": "Imam",
+    "other": "Grand-mère",
+    "line": 2
+   },
+   {
+    "text": "Qu’a fait Mila ?",
+    "answer": "Elle a aidé à faire le gâteau",
+    "other": "Elle a lavé la vaisselle",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u02-p068-quiz",
+  "level": "cp",
+  "unit": 2,
+  "printedPage": 68,
+  "pdfPage": 68,
+  "type": "quiz",
+  "title": "La forme négative « ne… plus »",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Le ballon a disparu. Je ne le vois …",
+    "answer": "plus",
+    "other": "très"
+   },
+   {
+    "text": "Le jeu est fini. On … joue plus.",
+    "answer": "ne",
+    "other": "le"
+   }
+  ]
+ },
+ {
+  "id": "cp-u03-p072-chant",
+  "level": "cp",
+  "unit": 3,
+  "printedPage": 72,
+  "pdfPage": 72,
+  "type": "chant",
+  "title": "Passe, passera",
+  "action": "Écouter le chant",
+  "audio": "media/cp/cp-u03-p072-chant.mp3",
+  "cues": "media/cp/cp-u03-p072-chant.vtt",
+  "duration": 35.88,
+  "art": {
+   "src": "media/cp/cp-u03-p072-photos.webp",
+   "w": 701,
+   "h": 951,
+   "alt": "Des photos d’animaux de la ferme : un mouton et deux poules."
+  },
+  "lyrics": [
+   "Passe, passe, passera",
+   "La dernière, la dernière,",
+   "Passe, passe, passera,",
+   "La dernière restera.",
+   "",
+   "Qu’est-ce qu’elle a donc fait,",
+   "La p’tite hirondelle ?",
+   "Elle nous a volé",
+   "Trois p’tits grains de blé.",
+   "",
+   "Nous l’attraperons,",
+   "La p’tite hirondelle,",
+   "Nous lui donnerons",
+   "Trois p’tits coups de bâton, 1 2 3."
+  ],
+  "hotspot": [
+   0.0854,
+   0.1646,
+   0.4448,
+   0.4959
+  ]
+ },
+ {
+  "id": "cp-u03-p073-poesie",
+  "level": "cp",
+  "unit": 3,
+  "printedPage": 73,
+  "pdfPage": 73,
+  "type": "poesie",
+  "title": "Le Corbeau et le Renard",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Jean de La Fontaine, Les Fables",
+  "lines": [
+   "Maître Corbeau, sur un arbre perché,",
+   "Tenait en son bec un fromage.",
+   "Maître Renard, par l’odeur alléché,",
+   "Lui tint à peu près ce langage :",
+   "« Hé ! bonjour, Monsieur du Corbeau.",
+   "Que vous êtes joli ! Que vous me semblez beau !",
+   "Sans mentir, si votre ramage",
+   "Se rapporte à votre plumage,",
+   "Vous êtes le Phénix des hôtes de ces bois. »",
+   "À ces mots, le Corbeau ne se sent pas de joie ;",
+   "Et pour montrer sa belle voix,",
+   "Il ouvre un large bec, laisse tomber sa proie."
+  ],
+  "hotspot": [
+   0.45,
+   0.19,
+   0.5,
+   0.62
+  ],
+  "audio": "media/cp/cp-u03-p073-poesie.mp3",
+  "duration": 151.46
+ },
+ {
+  "id": "cp-u03-p076-oral",
+  "level": "cp",
+  "unit": 3,
+  "printedPage": 76,
+  "pdfPage": 76,
+  "type": "oral",
+  "title": "Demander ce que l'on doit faire",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Mila",
+   "Imam",
+   "La fermière"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Mila et Imam sont à la ferme. La fermière leur montre une fleur. Un lapin et une poule sont dans l’herbe."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, madame ! Qu’est-ce que nous devons faire aujourd’hui ?"
+   },
+   {
+    "role": 2,
+    "text": "Bonjour, les enfants ! Mila, tu vas donner à manger au lapin et à la poule."
+   },
+   {
+    "role": 1,
+    "text": "Et moi, qu’est-ce que je dois faire ?"
+   },
+   {
+    "role": 2,
+    "text": "Toi, Imam, tu vas t’occuper du cheval."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Mila porte le petit chat dans ses bras. Elle marche avec la fermière vers la maison."
+   },
+   {
+    "role": 0,
+    "text": "Le chat a faim. Où est-ce que je dois le mettre ?"
+   },
+   {
+    "role": 2,
+    "text": "Mets-le dans la maison, près de son bol de lait."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Imam tient le cheval. Le chat est sur la branche et l’âne mange dans son panier."
+   },
+   {
+    "role": 1,
+    "text": "J’ai bien tenu le cheval. Que dois-je faire maintenant ?"
+   },
+   {
+    "role": 2,
+    "text": "Bravo ! Maintenant, emmène-le boire à la rivière."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p076.webp",
+    "alt": "Demander ce que l'on doit faire, page 76"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qui doit s’occuper du cheval ?",
+    "answer": "Imam",
+    "other": "Mila",
+    "line": 4
+   },
+   {
+    "text": "Où Mila doit-elle mettre le chat ?",
+    "answer": "Dans la maison",
+    "other": "Dans le jardin",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u03-p082-quiz",
+  "level": "cp",
+  "unit": 3,
+  "printedPage": 82,
+  "pdfPage": 82,
+  "type": "quiz",
+  "title": "La phrase interrogative « est-ce que… ? »",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "… tu aimes lire ?",
+    "answer": "Est-ce que",
+    "other": "Est-ce qui"
+   },
+   {
+    "text": "Est-ce … joue ?",
+    "answer": "qu’il",
+    "other": "il"
+   }
+  ]
+ },
+ {
+  "id": "cp-u03-p084-oral",
+  "level": "cp",
+  "unit": 3,
+  "printedPage": 84,
+  "pdfPage": 84,
+  "type": "oral",
+  "title": "Chercher quelque chose",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Imam",
+   "Mila"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Imam est dehors. Il a l’air inquiet. Il pense à son âne."
+   },
+   {
+    "role": 0,
+    "text": "Où est mon âne ? Il n’est plus devant la maison !"
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Imam entre dans la chambre. Il regarde partout."
+   },
+   {
+    "role": 0,
+    "text": "Il n’est pas ici… Mais je cherche aussi sa corde !"
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Imam soulève la couverture et les coussins. Mila arrive."
+   },
+   {
+    "role": 1,
+    "text": "Imam, qu’est-ce que tu cherches ?"
+   },
+   {
+    "role": 0,
+    "text": "Je cherche la corde de mon âne. Tu l’as vue ?"
+   },
+   {
+    "role": 1,
+    "text": "As-tu regardé sous les coussins ?"
+   },
+   {
+    "role": 0,
+    "text": "Oui, elle n’y est pas."
+   },
+   {
+    "role": -1,
+    "text": "Image 4. Les deux enfants sont dehors. Mila monte sur un rocher pour mieux voir."
+   },
+   {
+    "role": 1,
+    "text": "Regarde là-bas ! Ton âne mange l’herbe derrière la maison !"
+   },
+   {
+    "role": 0,
+    "text": "Super ! Merci, Mila !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p084.webp",
+    "alt": "Chercher quelque chose, page 84"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que cherche Imam ?",
+    "answer": "Son âne",
+    "other": "Son chat",
+    "line": 1
+   },
+   {
+    "text": "Où est l’âne à la fin ?",
+    "answer": "Derrière la maison",
+    "other": "Dans la chambre",
+    "line": 10
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u03-p090-quiz",
+  "level": "cp",
+  "unit": 3,
+  "printedPage": 90,
+  "pdfPage": 90,
+  "type": "quiz",
+  "title": "La phrase interrogative : l’inversion du sujet",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Aimes-… les fraises ?",
+    "answer": "tu",
+    "other": "tes"
+   },
+   {
+    "text": "Où va-… ?",
+    "answer": "t-elle",
+    "other": "elle"
+   }
+  ]
+ },
+ {
+  "id": "cp-u03-p094-oral",
+  "level": "cp",
+  "unit": 3,
+  "printedPage": 94,
+  "pdfPage": 94,
+  "type": "oral",
+  "title": "Demander de l'aide à quelqu'un",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Mila",
+   "Imam",
+   "La fermière",
+   "Le vétérinaire"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Mila et Imam entrent dans la chambre. Le chat est couché. Son bol est renversé."
+   },
+   {
+    "role": 0,
+    "text": "Imam, regarde le chat ! Il ne bouge pas."
+   },
+   {
+    "role": 1,
+    "text": "Il n’a pas mangé. Son bol est par terre."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. La fermière arrive. Elle regarde le chat. Il est malade."
+   },
+   {
+    "role": 0,
+    "text": "Aide-nous, s’il te plaît ! Notre chat est malade."
+   },
+   {
+    "role": 2,
+    "text": "Oh, le pauvre ! Il est très fatigué."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Mila pleure. La fermière téléphone au vétérinaire."
+   },
+   {
+    "role": 2,
+    "text": "Allô, docteur ? Pouvez-vous nous aider ? Notre chat est malade."
+   },
+   {
+    "role": 3,
+    "text": "Oui, bien sûr. Apportez-le à mon cabinet tout de suite."
+   },
+   {
+    "role": 1,
+    "text": "Merci, docteur !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p094.webp",
+    "alt": "Demander de l'aide à quelqu'un, page 94"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qui est malade ?",
+    "answer": "Le chat",
+    "other": "Le chien",
+    "line": 4
+   },
+   {
+    "text": "Qui la fermière appelle-t-elle ?",
+    "answer": "Le vétérinaire",
+    "other": "Le boulanger",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u03-p100-quiz",
+  "level": "cp",
+  "unit": 3,
+  "printedPage": 100,
+  "pdfPage": 100,
+  "type": "quiz",
+  "title": "L’accord sujet / verbe",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Les amis … dans la cour.",
+    "answer": "jouent",
+    "other": "joue"
+   },
+   {
+    "text": "Le chat … sur le lit.",
+    "answer": "dort",
+    "other": "dorment"
+   }
+  ]
+ },
+ {
+  "id": "cp-u04-p104-chant",
+  "level": "cp",
+  "unit": 4,
+  "printedPage": 104,
+  "pdfPage": 104,
+  "type": "chant",
+  "title": "Bonjour les copains !",
+  "action": "Écouter le chant",
+  "audio": "media/cp/cp-u04-p104-chant.mp3",
+  "cues": "media/cp/cp-u04-p104-chant.vtt",
+  "duration": 89.26,
+  "art": {
+   "src": "media/cp/cp-u04-p104-photo.webp",
+   "w": 801,
+   "h": 775,
+   "alt": "Une famille se brosse les dents devant le lavabo."
+  },
+  "lyrics": [
+   "(Refrain)",
+   "Bonjour les copains,",
+   "Je vous salue de loin.",
+   "Bonjour les copains",
+   "D'un geste de la main.",
+   "",
+   "Je ne vais pas m'approcher",
+   "Pour rester en bonne santé.",
+   "Je ne vais pas t'approcher",
+   "Pour te protéger",
+   "",
+   "(Refrain)",
+   "Bonjour les copains,",
+   "Je vous salue de loin.",
+   "Bonjour les copains",
+   "D'un geste de la main.",
+   "",
+   "À l'école, à la maison,",
+   "Je me lave bien les mains.",
+   "Au-dessus, au-dessous,",
+   "Vraiment bien partout.",
+   "",
+   "(Refrain)",
+   "Bonjour les copains,",
+   "Je vous salue de loin.",
+   "Bonjour les copains",
+   "D'un geste de la main.",
+   "",
+   "Quand j’ai besoin de tousser,",
+   "Je le fais dans mon coude.",
+   "Si je vais éternuer,",
+   "C’est dans mon gilet.",
+   "",
+   "(Refrain)",
+   "Bonjour les copains,",
+   "Je vous salue de loin.",
+   "Bonjour les copains",
+   "D'un geste de la main.",
+   "",
+   "Si on fait tous attention",
+   "En chantant cette chanson,",
+   "Aujourd'hui et demain",
+   "Tout l'monde ira bien !"
+  ],
+  "hotspot": [
+   0.0937,
+   0.1646,
+   0.4094,
+   0.7052
+  ]
+ },
+ {
+  "id": "cp-u04-p105-poesie",
+  "level": "cp",
+  "unit": 4,
+  "printedPage": 105,
+  "pdfPage": 105,
+  "type": "poesie",
+  "title": "Ma dent",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Simone Charpentreau",
+  "lines": [
+   "Elle est tombée ce matin.",
+   "Elle ne tenait plus très bien.",
+   "À la place, il y a maintenant",
+   "un petit trou sur le devant.",
+   "",
+   "Elle était sur l’étagère,",
+   "On l’a mise sous un verre",
+   "Et la petite souris",
+   "Est venue pendant la nuit.",
+   "",
+   "Ce matin, elle n’est plus là,",
+   "Mais à sa place il y a",
+   "Une bien jolie surprise :",
+   "C’est la souris qui l’a mise !"
+  ],
+  "hotspot": [
+   0.45,
+   0.19,
+   0.48,
+   0.51
+  ],
+  "audio": "media/cp/cp-u04-p105-poesie.mp3",
+  "duration": 40.06
+ },
+ {
+  "id": "cp-u04-p108-oral",
+  "level": "cp",
+  "unit": 4,
+  "printedPage": 108,
+  "pdfPage": 108,
+  "type": "oral",
+  "title": "Exprimer l'obligation (1)",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La maîtresse",
+   "Imam",
+   "Mila"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. En classe, la maîtresse parle des microbes. Dans la bulle, on voit des mains qu’on lave avec du savon."
+   },
+   {
+    "role": 0,
+    "text": "Les enfants, avant le goûter, il faut se laver les mains."
+   },
+   {
+    "role": 1,
+    "text": "Pourquoi, madame ?"
+   },
+   {
+    "role": 0,
+    "text": "Parce que sur nos mains, il y a des microbes. On ne les voit pas, mais ils peuvent nous rendre malades."
+   },
+   {
+    "role": 2,
+    "text": "Il faut utiliser du savon, madame ?"
+   },
+   {
+    "role": 0,
+    "text": "Oui, Mila. Il faut frotter les mains avec du savon, puis les rincer à l’eau."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Imam et Mila se lavent les mains au lavabo."
+   },
+   {
+    "role": 1,
+    "text": "Regarde, Mila : je frotte bien entre les doigts."
+   },
+   {
+    "role": 2,
+    "text": "Moi aussi ! Maintenant, il faut bien sécher nos mains."
+   },
+   {
+    "role": 0,
+    "text": "Bravo, les enfants ! Maintenant, vous pouvez goûter."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p108.webp",
+    "alt": "Exprimer l'obligation (1), page 108"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quand faut-il se laver les mains ?",
+    "answer": "Avant le goûter",
+    "other": "Après la récréation",
+    "line": 1
+   },
+   {
+    "text": "Avec quoi faut-il frotter les mains ?",
+    "answer": "Avec du savon",
+    "other": "Avec du sable",
+    "line": 0
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u04-p114-quiz",
+  "level": "cp",
+  "unit": 4,
+  "printedPage": 114,
+  "pdfPage": 114,
+  "type": "quiz",
+  "title": "La forme négative avec « ni… ni… »",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Je ne veux ni lait … jus.",
+    "answer": "ni",
+    "other": "ou"
+   },
+   {
+    "text": "Il … prend ni sac ni livre.",
+    "answer": "ne",
+    "other": "le"
+   }
+  ]
+ },
+ {
+  "id": "cp-u04-p116-oral",
+  "level": "cp",
+  "unit": 4,
+  "printedPage": 116,
+  "pdfPage": 116,
+  "type": "oral",
+  "title": "Demander des informations",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Imam",
+   "Mila",
+   "Le médecin"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Le médecin est venu dans la classe. Il montre une affiche avec les bons aliments et le sport."
+   },
+   {
+    "role": 2,
+    "text": "Bonjour, les enfants ! Aujourd’hui, nous parlons de la santé."
+   },
+   {
+    "role": 1,
+    "text": "Docteur, quels aliments sont bons pour la santé ?"
+   },
+   {
+    "role": 2,
+    "text": "Les fruits, les légumes, le lait, le pain et l’eau."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Imam lève la main et pose une question."
+   },
+   {
+    "role": 0,
+    "text": "Docteur, est-ce bien de manger les confiseries ?"
+   },
+   {
+    "role": 2,
+    "text": "Non, pas trop ! Les bonbons et les chips sont mauvais pour les dents et pour le corps."
+   },
+   {
+    "role": 1,
+    "text": "Et le sport, c’est important ?"
+   },
+   {
+    "role": 2,
+    "text": "Oui, Mila. Il faut bouger tous les jours : courir, sauter, jouer au ballon."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p116.webp",
+    "alt": "Demander des informations, page 116"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quels aliments sont bons pour la santé ?",
+    "answer": "Les fruits et les légumes",
+    "other": "Les bonbons et les chips",
+    "line": 3
+   },
+   {
+    "text": "Qui pose la question sur les confiseries ?",
+    "answer": "Imam",
+    "other": "Le médecin",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u04-p122-quiz",
+  "level": "cp",
+  "unit": 4,
+  "printedPage": 122,
+  "pdfPage": 122,
+  "type": "quiz",
+  "title": "Le pronom démonstratif « celui-ci, celle-ci »",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Quel livre veux-tu ?",
+    "answer": "Celui-ci.",
+    "other": "Celle-ci."
+   },
+   {
+    "text": "Quelle trousse veux-tu ?",
+    "answer": "Celle-ci.",
+    "other": "Celui-ci."
+   }
+  ]
+ },
+ {
+  "id": "cp-u04-p126-oral",
+  "level": "cp",
+  "unit": 4,
+  "printedPage": 126,
+  "pdfPage": 126,
+  "type": "oral",
+  "title": "Prendre soin de ses dents",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Imam",
+   "Mila",
+   "Le dentiste",
+   "Le médecin"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Les enfants attendent chez le dentiste. Une fille a mal aux dents. Sur l’affiche, une dent sourit avec sa brosse."
+   },
+   {
+    "role": 0,
+    "text": "Mila, pourquoi notre amie porte un masque ?"
+   },
+   {
+    "role": 1,
+    "text": "Elle a mal aux dents. Elle a mangé trop de bonbons."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Le dentiste soigne une dent. L’affiche dit : « Protégez vos dents et gardez un beau sourire. »"
+   },
+   {
+    "role": 2,
+    "text": "Pour protéger vos dents, il faut les brosser trois fois par jour."
+   },
+   {
+    "role": 0,
+    "text": "Avec une brosse et du dentifrice ?"
+   },
+   {
+    "role": 2,
+    "text": "Oui, et il faut aller chez le dentiste deux fois par an."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Plus tard, le médecin parle encore aux enfants devant l’affiche."
+   },
+   {
+    "role": 0,
+    "text": "Par quoi on protège notre santé ?"
+   },
+   {
+    "role": 3,
+    "text": "On mange bien, on fait du sport et on se brosse les dents."
+   },
+   {
+    "role": 1,
+    "text": "Alors je ne mange plus trop de bonbons !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p126.webp",
+    "alt": "Prendre soin de ses dents, page 126"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Combien de fois par jour faut-il se brosser les dents ?",
+    "answer": "Trois fois",
+    "other": "Une fois",
+    "line": 4
+   },
+   {
+    "text": "Pourquoi la fille a-t-elle mal aux dents ?",
+    "answer": "Elle a mangé trop de bonbons",
+    "other": "Elle est tombée",
+    "line": 2
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u04-p132-quiz",
+  "level": "cp",
+  "unit": 4,
+  "printedPage": 132,
+  "pdfPage": 132,
+  "type": "quiz",
+  "title": "Les pronoms personnels « ils », « elles »",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Mila et Lina arrivent. … arrivent.",
+    "answer": "Elles",
+    "other": "Ils"
+   },
+   {
+    "text": "Imam et Ali lisent. … lisent.",
+    "answer": "Ils",
+    "other": "Elles"
+   }
+  ]
+ },
+ {
+  "id": "cp-u05-p136-chant",
+  "level": "cp",
+  "unit": 5,
+  "printedPage": 136,
+  "pdfPage": 136,
+  "type": "chant",
+  "title": "Le lac",
+  "action": "Écouter le chant",
+  "audio": "media/cp/cp-u05-p136-chant.mp3",
+  "cues": "media/cp/cp-u05-p136-chant.vtt",
+  "duration": 80.02,
+  "art": {
+   "src": "media/cp/cp-u05-p136-photo.webp",
+   "w": 1001,
+   "h": 648,
+   "alt": "Un canard se repose dans l’herbe, au bord d’un lac, sous les arbres."
+  },
+  "lyrics": [
+   "Si tu vas près du lac, ne jette rien dans l’eau.",
+   "Si tu vas près du lac, regarde comme c’est beau.",
+   "Si tu vas pique-niquer, emporte tes déchets.",
+   "Si tu vas pique-niquer, ramasse tes papiers.",
+   "À la maison aussi, ferme le robinet.",
+   "À la maison aussi, ne laisse pas l’eau couler.",
+   "La nature est fragile, tu dois la respecter.",
+   "La nature est fragile, il faut la protéger."
+  ],
+  "hotspot": [
+   0.0935,
+   0.1646,
+   0.6152,
+   0.4175
+  ]
+ },
+ {
+  "id": "cp-u05-p137-poesie",
+  "level": "cp",
+  "unit": 5,
+  "printedPage": 137,
+  "pdfPage": 137,
+  "type": "poesie",
+  "title": "Les secrets de la mer",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Corinne Albaut, Comptines de la mer et du vent, Actes Sud Junior",
+  "lines": [
+   "J’ai trouvé des coquillages",
+   "Échoués sur une plage.",
+   "Ils m’ont parlé à l’oreille,",
+   "Mais ils disent tous pareil,",
+   "Bruit des vagues, bruit du vent,",
+   "C’est lassant !",
+   "",
+   "J’aurais voulu qu’ils me chantent",
+   "Les histoires effrayantes",
+   "Des épaves englouties,",
+   "Et dans leurs coques endormies,",
+   "Des coffrets de pièces d’or,",
+   "Des trésors !"
+  ],
+  "hotspot": [
+   0.45,
+   0.19,
+   0.48,
+   0.6
+  ],
+  "audio": "media/cp/cp-u05-p137-poesie.mp3",
+  "duration": 54.29
+ },
+ {
+  "id": "cp-u05-p140-oral",
+  "level": "cp",
+  "unit": 5,
+  "printedPage": 140,
+  "pdfPage": 140,
+  "type": "oral",
+  "title": "Inviter /accepter l'invitation",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Lina",
+   "Naël",
+   "Le moniteur",
+   "Monsieur Brahim"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Lina et Naël rencontrent deux grands garçons avec des sacs à dos. Ils partent en randonnée."
+   },
+   {
+    "role": 2,
+    "text": "Bonjour ! Nous allons faire une randonnée dans la forêt. Voulez-vous venir avec nous ?"
+   },
+   {
+    "role": 0,
+    "text": "Oh oui ! Avec plaisir !"
+   },
+   {
+    "role": 1,
+    "text": "Merci pour l’invitation ! J’accepte."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Le groupe arrive devant l’épicerie de Monsieur Brahim."
+   },
+   {
+    "role": 2,
+    "text": "Arrêtons-nous ici pour acheter notre pique-nique."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Monsieur Brahim donne du pain et des fruits à Lina. Il pense aux papiers jetés dans l’herbe."
+   },
+   {
+    "role": 3,
+    "text": "Voilà votre pique-nique. Mais ne jetez pas les papiers dans la forêt !"
+   },
+   {
+    "role": 0,
+    "text": "Promis, monsieur ! Nous mettrons les papiers dans un sac."
+   },
+   {
+    "role": 1,
+    "text": "Monsieur Brahim, voulez-vous pique-niquer avec nous dimanche ?"
+   },
+   {
+    "role": 3,
+    "text": "Merci, c’est gentil ! J’accepte avec joie."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p140.webp",
+    "alt": "Inviter /accepter l'invitation, page 140"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où va le groupe ?",
+    "answer": "En randonnée dans la forêt",
+    "other": "À la plage",
+    "line": 1
+   },
+   {
+    "text": "Que ne faut-il pas jeter dans la forêt ?",
+    "answer": "Les papiers",
+    "other": "Les fruits",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u05-p146-quiz",
+  "level": "cp",
+  "unit": 5,
+  "printedPage": 146,
+  "pdfPage": 146,
+  "type": "quiz",
+  "title": "La comparaison « moins de… / plus de… »",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Qui a le plus de billes ?",
+    "answer": "Mila en a cinq.",
+    "other": "Ali en a deux."
+   },
+   {
+    "text": "Qui a le moins de livres ?",
+    "answer": "Ali en a un.",
+    "other": "Mila en a trois."
+   }
+  ]
+ },
+ {
+  "id": "cp-u05-p148-oral",
+  "level": "cp",
+  "unit": 5,
+  "printedPage": 148,
+  "pdfPage": 148,
+  "type": "oral",
+  "title": "Exprimer l'obligation (2)",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Lina",
+   "Naël",
+   "La monitrice",
+   "Le moniteur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Le groupe marche sur un chemin, entre les champs. Un petit canal d’eau coule à côté."
+   },
+   {
+    "role": 1,
+    "text": "Regardez ! L’eau coule dans le canal pour arroser les champs."
+   },
+   {
+    "role": 3,
+    "text": "Oui. Les agriculteurs ont besoin de cette eau pour leurs légumes."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. La monitrice parle de l’eau. Dans la bulle, on voit un robinet qui coule."
+   },
+   {
+    "role": 2,
+    "text": "À la maison aussi, il faut faire attention à l’eau. Il faut fermer le robinet !"
+   },
+   {
+    "role": 0,
+    "text": "Pourquoi faut-il le fermer ?"
+   },
+   {
+    "role": 2,
+    "text": "Parce que l’eau est précieuse. On ne doit pas la gaspiller."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Tout le monde s’arrête. Le moniteur montre les montagnes et les champs verts."
+   },
+   {
+    "role": 3,
+    "text": "Il faut aussi protéger la nature : on ne doit pas jeter de papiers par terre."
+   },
+   {
+    "role": 1,
+    "text": "D’accord ! Il faut garder la nature propre."
+   },
+   {
+    "role": 0,
+    "text": "C’est magnifique ici !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p148.webp",
+    "alt": "Exprimer l'obligation (2), page 148"
+   }
+  ],
+  "questions": [
+   {
+    "text": "À quoi sert l’eau du canal ?",
+    "answer": "À arroser les champs",
+    "other": "À laver les voitures",
+    "line": 1
+   },
+   {
+    "text": "Que faut-il faire avec le robinet ?",
+    "answer": "Le fermer",
+    "other": "Le laisser ouvert",
+    "line": 4
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u05-p154-quiz",
+  "level": "cp",
+  "unit": 5,
+  "printedPage": 154,
+  "pdfPage": 154,
+  "type": "quiz",
+  "title": "Les mots interrogatifs « Où est… ? Où sont… ? Qui… ? »",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "… sont les clés ?",
+    "answer": "Où",
+    "other": "Qui"
+   },
+   {
+    "text": "… est la trousse ?",
+    "answer": "Où",
+    "other": "Que"
+   }
+  ]
+ },
+ {
+  "id": "cp-u05-p158-oral",
+  "level": "cp",
+  "unit": 5,
+  "printedPage": 158,
+  "pdfPage": 158,
+  "type": "oral",
+  "title": "Apprendre à faire quelque chose",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Lina",
+   "Naël",
+   "Le moniteur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Au bord de la rivière, le moniteur pêche avec une canne. Lina et Naël le regardent."
+   },
+   {
+    "role": 1,
+    "text": "Qu’est-ce que tu fais ?"
+   },
+   {
+    "role": 2,
+    "text": "Je pêche. Tu veux apprendre ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui ! Comment est-ce qu’on fait ?"
+   },
+   {
+    "role": 2,
+    "text": "D’abord, on lance le fil dans l’eau. Ensuite, on attend sans faire de bruit."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Un poisson saute hors de l’eau. Le fil de la canne bouge."
+   },
+   {
+    "role": 0,
+    "text": "Regarde, un poisson a mordu !"
+   },
+   {
+    "role": 2,
+    "text": "Maintenant, on tire doucement la canne."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Oh ! Un grand oiseau, un héron, attrape le poisson et s’envole !"
+   },
+   {
+    "role": 1,
+    "text": "Oh non ! L’oiseau a pris notre poisson !"
+   },
+   {
+    "role": 0,
+    "text": "Il pêche mieux que nous !"
+   },
+   {
+    "role": 2,
+    "text": "Ce n’est pas grave. On recommence. Il faut être patient pour pêcher."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p158.webp",
+    "alt": "Apprendre à faire quelque chose, page 158"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que fait le moniteur au bord de la rivière ?",
+    "answer": "Il pêche",
+    "other": "Il nage",
+    "line": 2
+   },
+   {
+    "text": "Qui prend le poisson ?",
+    "answer": "Un oiseau",
+    "other": "Naël",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u05-p164-quiz",
+  "level": "cp",
+  "unit": 5,
+  "printedPage": 164,
+  "pdfPage": 164,
+  "type": "quiz",
+  "title": "Les adjectifs possessifs « ma, ta, sa, mon, mes »",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "C’est … trousse.",
+    "answer": "ma",
+    "other": "mon"
+   },
+   {
+    "text": "Ce sont … crayons.",
+    "answer": "mes",
+    "other": "ma"
+   }
+  ]
+ },
+ {
+  "id": "cp-u06-p168-chant",
+  "level": "cp",
+  "unit": 6,
+  "printedPage": 168,
+  "pdfPage": 168,
+  "type": "chant",
+  "title": "Vive les vacances",
+  "action": "Écouter le chant",
+  "audio": "media/cp/cp-u06-p168-chant.mp3",
+  "cues": "media/cp/cp-u06-p168-chant.vtt",
+  "duration": 142.42,
+  "art": {
+   "src": "media/cp/cp-u06-p168-photo.webp",
+   "w": 600,
+   "h": 1090,
+   "alt": "Un garçon marche dans la mer avec un grand matelas gonflable jaune."
+  },
+  "lyrics": [
+   "Voici les vacances d'été",
+   "Nous allons nous amuser.",
+   "Du soleil, des châteaux d'sable",
+   "Ce sera très agréable.",
+   "J'ai pris mon maillot, mes lunettes et mes sandalettes,",
+   "Mon épuisette et ma serviette, je suis enfin prête.",
+   "Papa, maman, allons tous à la plage",
+   "Cherchons, cherchons, cherchons les crabes, les coquillages",
+   "Voici les vacances d’été",
+   "Nous allons nous amuser.",
+   "Du soleil, des châteaux d'sable",
+   "Ce sera très agréable.",
+   "J'ai mis de la crème, mon masque et ma casquette,",
+   "Mes bouées, mes jolies balles, je suis enfin prête.",
+   "Je vais nager avec les petits poissons",
+   "Jouons, jouons, jouons dans l’eau avec mon ballon.",
+   "Voici les vacances d’été",
+   "Nous allons nous amuser.",
+   "Du soleil, des châteaux d'sable",
+   "Ce sera très agréable.",
+   "J'ai pris mon râteau, mon seau et ma jolie pelle,",
+   "Mon tamis, mes moules, mon arrosoir, je suis enfin prête.",
+   "Je vais faire d’énormes châteaux de sable",
+   "Jouons, jouons, jouons dans l'eau, c’est formidable.",
+   "Mon maillot, mes lunettes,",
+   "Mon arrosoir, mes sandalettes,",
+   "Ma serviette, une casquette,",
+   "Crème, bouées, baskets, lunettes.",
+   "Ma pelle et mon râteau",
+   "Mon tamis, mes moules, mon seau",
+   "Voici les vacances d'été",
+   "Nous allons nous amuser",
+   "Du soleil, des châteaux d'sable",
+   "Ce sera très agréable."
+  ],
+  "credit": "Source : Musixmatch",
+  "hotspot": [
+   0.0828,
+   0.1646,
+   0.6183,
+   0.789
+  ]
+ },
+ {
+  "id": "cp-u06-p169-poesie",
+  "level": "cp",
+  "unit": 6,
+  "printedPage": 169,
+  "pdfPage": 169,
+  "type": "poesie",
+  "title": "Je suis en vacances",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Christian Merveille",
+  "lines": [
+   "Assis tout au bord d’un nuage",
+   "Ça fait des jours que je voyage.",
+   "Et dans mes vagabondages,",
+   "J’ai le vent pour équipage…",
+   "",
+   "Funambule au fil de l’eau,",
+   "Je fais la papote aux oiseaux",
+   "Et – il faut ce qu’il faut –",
+   "J’ai mis une plume à mon chapeau.",
+   "",
+   "J’ai mon chapeau-soleil,",
+   "Mon écharpe arc-en-ciel.",
+   "J’ai tout oublié. Je pense :",
+   "Je suis en vacances."
+  ],
+  "hotspot": [
+   0.45,
+   0.19,
+   0.48,
+   0.54
+  ],
+  "audio": "media/cp/cp-u06-p169-poesie.mp3",
+  "duration": 39.48
+ },
+ {
+  "id": "cp-u06-p172-oral",
+  "level": "cp",
+  "unit": 6,
+  "printedPage": 172,
+  "pdfPage": 172,
+  "type": "oral",
+  "title": "Parler de ses vacances",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Mila",
+   "Imam"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. C’est la fin de l’année. Mila pense à ses vacances à Agadir. On voit une belle plage pleine de monde."
+   },
+   {
+    "role": 1,
+    "text": "Mila, où vas-tu passer tes vacances ?"
+   },
+   {
+    "role": 0,
+    "text": "Je vais à Agadir, avec ma famille. Il y a une grande plage."
+   },
+   {
+    "role": 1,
+    "text": "Qu’est-ce que tu vas faire là-bas ?"
+   },
+   {
+    "role": 0,
+    "text": "Je vais nager, faire des châteaux de sable et jouer au ballon."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. À la plage, Imam se repose sur sa serviette. Mila fait voler un cerf-volant. Un homme fait de la planche à voile."
+   },
+   {
+    "role": 1,
+    "text": "Ton cerf-volant vole très haut !"
+   },
+   {
+    "role": 0,
+    "text": "Oui ! Et regarde, le monsieur fait de la planche à voile."
+   },
+   {
+    "role": 1,
+    "text": "Ce sont de belles vacances !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p172.webp",
+    "alt": "Parler de ses vacances, page 172"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où Mila passe-t-elle ses vacances ?",
+    "answer": "À Agadir",
+    "other": "À Fès",
+    "line": 2
+   },
+   {
+    "text": "Que fait Mila à la plage ?",
+    "answer": "Elle fait voler un cerf-volant",
+    "other": "Elle dort",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u06-p178-quiz",
+  "level": "cp",
+  "unit": 6,
+  "printedPage": 178,
+  "pdfPage": 178,
+  "type": "quiz",
+  "title": "Exprimer un souhait",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Je voudrais … à la montagne.",
+    "answer": "aller",
+    "other": "va"
+   },
+   {
+    "text": "J’aimerais … de la guitare.",
+    "answer": "jouer",
+    "other": "joue"
+   }
+  ]
+ },
+ {
+  "id": "cp-u06-p180-oral",
+  "level": "cp",
+  "unit": 6,
+  "printedPage": 180,
+  "pdfPage": 180,
+  "type": "oral",
+  "title": "Exprimer un sentiment d'admiration",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Lina",
+   "Naël",
+   "Papa",
+   "Maman"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. Voici une oasis dans le désert. Il y a des dunes de sable, des palmiers et un lac."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. La famille arrive au bord du lac. Les enfants regardent le paysage."
+   },
+   {
+    "role": 0,
+    "text": "Oh, que c’est beau ! Je n’ai jamais vu un paysage comme ça !"
+   },
+   {
+    "role": 1,
+    "text": "Regarde les dunes ! Elles sont immenses !"
+   },
+   {
+    "role": 2,
+    "text": "C’est une oasis. Il y a de l’eau et des palmiers au milieu du désert."
+   },
+   {
+    "role": 0,
+    "text": "Que l’eau est bleue ! Quelle merveille !"
+   },
+   {
+    "role": 3,
+    "text": "Et le soleil se couche sur les dunes. C’est magnifique."
+   },
+   {
+    "role": 1,
+    "text": "J’adore le désert !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p180.webp",
+    "alt": "Exprimer un sentiment d'admiration, page 180"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qu’est-ce qu’il y a dans l’oasis ?",
+    "answer": "De l’eau et des palmiers",
+    "other": "Des immeubles",
+    "line": 4
+   },
+   {
+    "text": "Que dit Naël des dunes ?",
+    "answer": "Elles sont immenses",
+    "other": "Elles sont petites",
+    "line": 3
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u06-p186-quiz",
+  "level": "cp",
+  "unit": 6,
+  "printedPage": 186,
+  "pdfPage": 186,
+  "type": "quiz",
+  "title": "Dire pourquoi",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Papa va à la rivière pour …",
+    "answer": "pêcher",
+    "other": "pêche"
+   },
+   {
+    "text": "On se déguise … le carnaval.",
+    "answer": "pour",
+    "other": "qui"
+   }
+  ]
+ },
+ {
+  "id": "cp-u06-p190-oral",
+  "level": "cp",
+  "unit": 6,
+  "printedPage": 190,
+  "pdfPage": 190,
+  "type": "oral",
+  "title": "Demander l'autorisation",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Mila",
+   "Imam",
+   "Papa",
+   "Maman"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Image 1. La famille prend le petit-déjeuner dans la cuisine. Papa lit le journal."
+   },
+   {
+    "role": 0,
+    "text": "Papa, est-ce que nous pouvons partir à la plage pendant les vacances ?"
+   },
+   {
+    "role": 2,
+    "text": "Oui, ma chérie. Nous partons samedi."
+   },
+   {
+    "role": -1,
+    "text": "Image 2. Imam pense à son ballon de football."
+   },
+   {
+    "role": 1,
+    "text": "Papa, est-ce que je peux emporter mon ballon ?"
+   },
+   {
+    "role": 2,
+    "text": "Oui, tu peux."
+   },
+   {
+    "role": -1,
+    "text": "Image 3. Mila pense à son seau et à sa pelle."
+   },
+   {
+    "role": 0,
+    "text": "Et moi, est-ce que je peux prendre mon seau et ma pelle ?"
+   },
+   {
+    "role": 3,
+    "text": "Bien sûr, Mila. Tu vas faire de beaux châteaux de sable !"
+   },
+   {
+    "role": -1,
+    "text": "Image 4. C’est le jour du départ. Les valises, le parasol et les chaises sont prêts devant la voiture."
+   },
+   {
+    "role": 3,
+    "text": "Tout est prêt ! On peut partir."
+   },
+   {
+    "role": 1,
+    "text": "Vive les vacances !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.215,
+   0.88,
+   0.71
+  ],
+  "panels": [
+   {
+    "src": "pages/cp/std/p190.webp",
+    "alt": "Demander l'autorisation, page 190"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que veut emporter Imam ?",
+    "answer": "Son ballon",
+    "other": "Son vélo",
+    "line": 4
+   },
+   {
+    "text": "Quand la famille part-elle ?",
+    "answer": "Samedi",
+    "other": "Lundi",
+    "line": 2
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cp-u06-p196-quiz",
+  "level": "cp",
+  "unit": 6,
+  "printedPage": 196,
+  "pdfPage": 196,
+  "type": "quiz",
+  "title": "Dire ce qui est possible",
+  "action": "Je m’entraîne",
+  "skill": "Étude de la langue",
+  "hotspot": [
+   0.09,
+   0.79,
+   0.82,
+   0.13
+  ],
+  "questions": [
+   {
+    "text": "Il est possible de … un château.",
+    "answer": "construire",
+    "other": "construit"
+   },
+   {
+    "text": "Il est possible de … à la plage.",
+    "answer": "jouer",
+    "other": "jouons"
+   }
+  ]
+ }
+]

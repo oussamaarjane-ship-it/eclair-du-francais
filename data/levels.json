@@ -1,0 +1,32 @@
+[
+ {
+  "id": "cp",
+  "name": "CP",
+  "grade": "1re année du primaire",
+  "pages": 208,
+  "toc": "data/cp-toc.json",
+  "activities": "data/cp-activities.json",
+  "cover": "media/covers/cp.webp",
+  "color": "#2fb36b"
+ },
+ {
+  "id": "ce1",
+  "name": "CE1",
+  "grade": "2e année du primaire",
+  "pages": 240,
+  "toc": "data/ce1-toc.json",
+  "activities": "data/ce1-activities.json",
+  "cover": "media/covers/ce1.webp",
+  "color": "#f08a24"
+ },
+ {
+  "id": "ce2",
+  "name": "CE2",
+  "grade": "3e année du primaire",
+  "pages": 240,
+  "toc": "data/ce2-toc.json",
+  "activities": "data/ce2-activities.json",
+  "cover": "media/covers/ce2.webp",
+  "color": "#e0457b"
+ }
+]

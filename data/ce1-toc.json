@@ -1,0 +1,719 @@
+{
+ "level": "CE1",
+ "pageCount": 240,
+ "printedOffset": 0,
+ "front": [
+  {
+   "page": 1,
+   "title": "Page de titre"
+  },
+  {
+   "page": 6,
+   "title": "Sommaire"
+  }
+ ],
+ "units": [
+  {
+   "n": 1,
+   "start": 8,
+   "end": 51,
+   "entries": [
+    {
+     "page": 8,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Au pays de l’alphabet"
+    },
+    {
+     "page": 9,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Le cancre"
+    },
+    {
+     "page": 10,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur l’école d’hier et celle d’aujourd’hui"
+    },
+    {
+     "page": 12,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Les achats de la rentrée"
+    },
+    {
+     "page": 14,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 22,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Présenter / Se présenter"
+    },
+    {
+     "page": 24,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 32,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Des affaires hétéroclites"
+    },
+    {
+     "page": 34,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 42,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Aimer - préférer"
+    },
+    {
+     "page": 44,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "start": 52,
+   "end": 89,
+   "entries": [
+    {
+     "page": 52,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Toute la famille se réveille"
+    },
+    {
+     "page": 53,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Familiale"
+    },
+    {
+     "page": 54,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur des événements familiaux"
+    },
+    {
+     "page": 56,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Dire ce que l’on veut / ce que l’on ne veut pas"
+    },
+    {
+     "page": 58,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 60,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "La phrase"
+    },
+    {
+     "page": 62,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Le verbe"
+    },
+    {
+     "page": 64,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les sons : [g] et  [Ʒ]"
+    },
+    {
+     "page": 66,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Utiliser le dictionnaire (1)"
+    },
+    {
+     "page": 68,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": ""
+    },
+    {
+     "page": 70,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Parler de sa famille"
+    },
+    {
+     "page": 72,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 74,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Deux filles qui aiment tant leur frère (1)"
+    },
+    {
+     "page": 76,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 78,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "La phrase déclarative et la phrase interrogative"
+    },
+    {
+     "page": 80,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Le passé, le présent, le futur"
+    },
+    {
+     "page": 82,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les sons : [s] et  [z]"
+    },
+    {
+     "page": 84,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Utiliser le dictionnaire (2)"
+    },
+    {
+     "page": 86,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Deux filles qui aiment tant leur frère (2)"
+    },
+    {
+     "page": 88,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "start": 90,
+   "end": 127,
+   "entries": [
+    {
+     "page": 90,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "La leçon"
+    },
+    {
+     "page": 91,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Le fier chameau"
+    },
+    {
+     "page": 92,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur"
+    },
+    {
+     "page": 94,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Décrire un animal"
+    },
+    {
+     "page": 96,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 98,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "La phrase exclamative et la phrase impérative"
+    },
+    {
+     "page": 100,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Le verbe conjugué"
+    },
+    {
+     "page": 102,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Le son : [k]"
+    },
+    {
+     "page": 104,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Le mot étiquette"
+    },
+    {
+     "page": 106,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": ""
+    },
+    {
+     "page": 108,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander de l’aide à quelqu’un"
+    },
+    {
+     "page": 110,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 112,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Drôle de rentrée ( 1 )"
+    },
+    {
+     "page": 114,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 116,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "La forme affirmative et la forme négative"
+    },
+    {
+     "page": 118,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Le verbe à l’infinitif"
+    },
+    {
+     "page": 120,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "(n)  s’écrit (m) devant (p, b et m)"
+    },
+    {
+     "page": 122,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Les mots de la même famille"
+    },
+    {
+     "page": 124,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Drôle de rentrée ( 2 )"
+    },
+    {
+     "page": 126,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "start": 128,
+   "end": 165,
+   "entries": [
+    {
+     "page": 128,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Le voyage d’une goutte d’eau"
+    },
+    {
+     "page": 129,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "L’eau"
+    },
+    {
+     "page": 130,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser une maquette du cycle de l’eau"
+    },
+    {
+     "page": 132,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer son accord / son désaccord"
+    },
+    {
+     "page": 134,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 136,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Le groupe nominal sujet"
+    },
+    {
+     "page": 138,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les pronoms de conjugaison"
+    },
+    {
+     "page": 140,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Distinguer   et  / est"
+    },
+    {
+     "page": 142,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Reconnaître les mots de même sens"
+    },
+    {
+     "page": 144,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": ""
+    },
+    {
+     "page": 146,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Donner des conseils"
+    },
+    {
+     "page": 148,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 150,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Les amis et ennemis d’Imane"
+    },
+    {
+     "page": 152,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 154,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Le groupe verbal"
+    },
+    {
+     "page": 156,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Le verbe « avoir » au présent de l’indicatif"
+    },
+    {
+     "page": 158,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Distinguer    a / à"
+    },
+    {
+     "page": 160,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Reconnaître les mots contraires"
+    },
+    {
+     "page": 162,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "L’eau, une ressource à préserver"
+    },
+    {
+     "page": 164,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "start": 166,
+   "end": 203,
+   "entries": [
+    {
+     "page": 166,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Trois microbes ..."
+    },
+    {
+     "page": 167,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Sport et santé"
+    },
+    {
+     "page": 168,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dépliant sur la protection de la santé"
+    },
+    {
+     "page": 170,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander des informations"
+    },
+    {
+     "page": 172,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 174,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Les déterminants"
+    },
+    {
+     "page": 176,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "« Être » au présent de l’indicatif"
+    },
+    {
+     "page": 178,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Distinguer on / ont"
+    },
+    {
+     "page": 180,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Un mot peut avoir plusieurs sens"
+    },
+    {
+     "page": 182,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": ""
+    },
+    {
+     "page": 184,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer l’obligation"
+    },
+    {
+     "page": 186,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 188,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "L’alimentation, l’hygiène et la santé"
+    },
+    {
+     "page": 190,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 192,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Noms propres/ noms communs"
+    },
+    {
+     "page": 194,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les groupes des verbes"
+    },
+    {
+     "page": 196,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Distinguer son / sont"
+    },
+    {
+     "page": 198,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "L’homonymie"
+    },
+    {
+     "page": 200,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Les bons aliments pour la santé"
+    },
+    {
+     "page": 202,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "start": 204,
+   "end": 240,
+   "entries": [
+    {
+     "page": 204,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Il meurt lentement"
+    },
+    {
+     "page": 205,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Le relais"
+    },
+    {
+     "page": 206,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un récit de voyage"
+    },
+    {
+     "page": 208,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Parler de ses vacances"
+    },
+    {
+     "page": 210,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 212,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Le masculin et le féminin"
+    },
+    {
+     "page": 214,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les verbes du 1er groupe au présent de l’indicatif"
+    },
+    {
+     "page": 216,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Distinguer leur/ leurs"
+    },
+    {
+     "page": 218,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Les mots invariables"
+    },
+    {
+     "page": 220,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": ""
+    },
+    {
+     "page": 222,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer un souhait"
+    },
+    {
+     "page": 224,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 226,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "La Chine"
+    },
+    {
+     "page": 228,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 230,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Le singulier et le pluriel"
+    },
+    {
+     "page": 232,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les verbes du 2ème groupe au présent de l’indicatif"
+    },
+    {
+     "page": 234,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les lettres finales muettes"
+    },
+    {
+     "page": 236,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Lexique thématique"
+    },
+    {
+     "page": 238,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "La Turquie"
+    }
+   ]
+  }
+ ]
+}
