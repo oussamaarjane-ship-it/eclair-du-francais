@@ -32,6 +32,31 @@
    0.238,
    0.4859,
    0.5548
+  ],
+  "audio": "media/ce6/ce6-u01-p008-chant.mp3",
+  "duration": 55.01,
+  "art": {
+   "src": "pages/ce6/std/p008.webp",
+   "small": "pages/ce6/std/p008.webp",
+   "w": 1001,
+   "h": 1415,
+   "alt": "Mon doux pays, le Maroc !, page 8 du manuel"
+  },
+  "lyrics": [
+   "Je suis fier d’être marocain,",
+   "De me couvrir dans mon drapeau,",
+   "C′est sur ses rochers et ses grains,",
+   "Que je creuserai mon tombeau !",
+   "",
+   "Je suis fier d’être marocain,",
+   "Dans un Pays libéral et démocratique,",
+   "Trait d’union de tous les chemins,",
+   "Océaniques et atlantiques !",
+   "",
+   "Je suis fier d’être marocain,",
+   "Terre de mes parents et mes ancêtres",
+   "Je lève mon drapeau avec mes deux mains",
+   "En gratifiant le savoir de nos maîtres !"
   ]
  },
  {
