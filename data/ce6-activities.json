@@ -1779,6 +1779,37 @@
    0.2392,
    0.6888,
    0.6608
+  ],
+  "audio": "media/ce6/ce6-u05-p160-chant.mp3",
+  "duration": 128.45,
+  "art": {
+   "src": "pages/ce6/std/p160.webp",
+   "small": "pages/ce6/std/p160.webp",
+   "w": 1001,
+   "h": 1415,
+   "alt": "Vous parler ? Non. Je ne peux pas., page 160 du manuel"
+  },
+  "lyrics": [
+   "Vous parler ? Non. Je ne peux pas.",
+   "Je préfère souffrir comme une plante,",
+   "Comme l’oiseau qui ne dit rien sur le tilleul.",
+   "Ils attendent. C’est bien. Puisqu’ils ne sont pas las",
+   "D’attendre, j’attendrai, de cette même attente.",
+   "",
+   "Ils souffrent seuls. On doit apprendre à souffrir seul.",
+   "Je ne veux pas d’indifférents prêts à sourire",
+   "Ni d’amis gémissants. Que nul ne vienne.",
+   "",
+   "La plante ne dit rien. L’oiseau se tait. Que dire ?",
+   "Cette douleur est seule au monde, quoi qu’on veuille.",
+   "Elle n’est pas celle des autres, c’est la mienne.",
+   "",
+   "Une feuille a son mal qu’ignore l’autre feuille.",
+   "Et le mal de l’oiseau, l’autre oiseau n’en sait rien.",
+   "",
+   "On ne sait pas. On ne sait pas. Qui se ressemble ?",
+   "Et se ressemblât-on, qu’importe. Il me convient",
+   "De n’entendre ce soir nulle parole vaine."
   ]
  },
  {
