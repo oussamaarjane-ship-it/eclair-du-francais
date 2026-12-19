@@ -464,6 +464,29 @@
    0.238,
    0.5048,
    0.5636
+  ],
+  "audio": "media/ce6/ce6-u02-p046-chant.mp3",
+  "duration": 57.12,
+  "art": {
+   "src": "pages/ce6/std/p046.webp",
+   "small": "pages/ce6/std/p046.webp",
+   "w": 1001,
+   "h": 1415,
+   "alt": "Bien placés, bien choisis…, page 46 du manuel"
+  },
+  "lyrics": [
+   "Bien placés bien choisis",
+   "Quelques mots font une poésie",
+   "Les mots il suffit qu’on les aime",
+   "Pour écrire un poème",
+   "On sait pas toujours ce qu’on dit",
+   "Lorsque naît la poésie",
+   "Faut ensuite rechercher le thème",
+   "Pour intituler le poème",
+   "Mais d’autres fois on pleure on rit",
+   "En écrivant la poésie",
+   "Ça a toujours kékchose d’extrême",
+   "Un poème"
   ]
  },
  {
