@@ -936,16 +936,19 @@ function frVoices(){
 /* k : rang du personnage parmi ceux du même type (deux petits garçons n’ont pas la même voix). */
 function castVoice(kind,k=0){
   const V=frVoices(); if(!V.list.length)return null;
-  const pick=(arr,i)=>arr.length?arr[i%arr.length]:null, nudge=(k%2?1:-1)*Math.ceil(k/2)*.08;
-  const F=pick(V.fem,k), M=pick(V.mas,k);
+  const pick=(arr,i)=>arr.length?arr[i%arr.length]:null, nudge=(k%2?1:-1)*Math.ceil(k/2)*.07;
+  /* Trois voix bien séparées : la mère (voix de femme posée), la petite fille (très aiguë, vive),
+     le petit garçon (voix d’homme rendue aiguë, ou voix de femme à mi-hauteur s’il n’y a pas d’homme).
+     Quand l’appareil a plusieurs voix, chacune prend une voix différente. */
+  const F0=pick(V.fem,0), F1=V.fem.length>1?V.fem[1]:F0, M0=pick(V.mas,0), M1=V.mas.length>1?V.mas[1]:M0;
   switch(kind){
-    case"girl":return V.kid.length?{v:pick(V.kid,k),pitch:1.12+nudge,rate:1}:{v:pick(V.fem,k+1)||F,pitch:1.5+nudge,rate:1.04};
-    case"boy":return M?{v:M,pitch:1.62+nudge,rate:1.05}:{v:pick(V.fem,k+1)||F,pitch:1.32+nudge,rate:1.06};
-    case"woman":return{v:F,pitch:1+nudge,rate:.95};
-    case"oldwoman":return{v:F,pitch:.82,rate:.84};
-    case"man":return M?{v:M,pitch:.95+nudge,rate:.94}:{v:F,pitch:.62+nudge,rate:.92};
-    case"oldman":return M?{v:M,pitch:.78,rate:.84}:{v:F,pitch:.55,rate:.84};
-    default:return{v:M||F,pitch:.98,rate:.9};   /* conteur, lecteur */
+    case"girl":return V.kid.length?{v:pick(V.kid,k),pitch:1.2+nudge,rate:1.06}:{v:F1,pitch:1.9+nudge,rate:1.13};
+    case"boy":return M1?{v:M1,pitch:1.55+nudge,rate:1.08}:{v:F1,pitch:1.32+nudge,rate:.97};
+    case"woman":return{v:F0,pitch:.95+nudge,rate:.92};
+    case"oldwoman":return{v:F0,pitch:.75,rate:.82};
+    case"man":return M0?{v:pick(V.mas,k),pitch:.9+nudge,rate:.93}:{v:F0,pitch:.5+nudge,rate:.9};
+    case"oldman":return M0?{v:M0,pitch:.72,rate:.82}:{v:F0,pitch:.42,rate:.82};
+    default:return{v:M0||F0,pitch:M0?1:.7,rate:.9};   /* conteur, lecteur */
   }
 }
 function castOf(a,role){
@@ -953,7 +956,7 @@ function castOf(a,role){
   const c=a.cast||[],kind=c[role]||"boy";
   return[kind,c.slice(0,role).filter(x=>x===kind).length];
 }
-const BASE={girl:[1.5,1.04],boy:[1.3,1.05],woman:[1,.95],oldwoman:[.82,.84],man:[.65,.93],oldman:[.55,.84]};
+const BASE={girl:[1.9,1.13],boy:[1.32,.97],woman:[.95,.92],oldwoman:[.75,.82],man:[.5,.9],oldman:[.42,.82]};
 function utter(text,kind,k,lvId){
   if(!window.SpeechSynthesisUtterance||!window.speechSynthesis)return null;
   /* sans liste de voix (certains téléphones la donnent tard), on demande quand même le français */
