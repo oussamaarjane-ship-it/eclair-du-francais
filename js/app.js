@@ -564,14 +564,15 @@ function captionFor(n){
     const label=chant?"Chant":oral?"Dialogue":poem?"Poésie":"Je m’entraîne";
     return `<a class="fp-act ${a.type}" href="#${a.id}">${chant||poem?"♪":oral?"💬":"✎"} ${label}</a>`;
   }).join("");
-  return `<figcaption><span class="fp-n">${n}</span>${read?`<button type="button" class="fp-act read" data-read="${n}">🔊 Écouter la page</button>`:""}${btn}</figcaption>`;
+  const oral=acts.some(a=>a.type==="oral");
+  return `<figcaption><span class="fp-n">${n}</span>${read&&!oral?`<button type="button" class="fp-act read" data-read="${n}">🔊 Écouter la page</button>`:""}${btn}</figcaption>`;
 }
 function buildFlow(lv,force){
   const key=lv.id+":"+R.acts.length;
   if(!force&&flow.dataset.key===key){sizeFlow();return}
   flow.dataset.key=key;flowPage=0;flowVis.clear();
   let h="";
-  for(let n=1;n<=lv.pages;n++)h+=`<figure class="fp" data-p="${n}" id="fp-${n}"><div class="fp-paper"${(R.read?.[n]||[]).length?' data-canread="1"':''}><img alt="Page ${n}" loading="lazy" decoding="async" src="${pageSrc(lv.id,n)}" width="1001" height="1415" draggable="false"></div>${captionFor(n)}</figure>`;
+  for(let n=1;n<=lv.pages;n++)h+=`<figure class="fp" data-p="${n}" id="fp-${n}"><div class="fp-paper"${(R.read?.[n]||[]).length||R.acts.some(a=>a.pdfPage===n&&a.type==="oral")?' data-canread="1"':''}><img alt="Page ${n}" loading="lazy" decoding="async" src="${pageSrc(lv.id,n)}" width="1001" height="1415" draggable="false"></div>${captionFor(n)}</figure>`;
   flow.innerHTML=h;
   flowIO?.disconnect();
   flowIO=new IntersectionObserver(es=>{
@@ -648,15 +649,24 @@ $("thumbs").addEventListener("click",e=>{
   e.preventDefault();goPage(+a.dataset.p);
   if(innerWidth<760)setThumbs(false);
 });
+/* Toucher une page : la zone touchée décide (chant, poésie, exercice) ; sinon une page de dialogue raconte
+   le dialogue et toute autre page est lue en entier, de haut en bas. */
+function pageTap(n,x,y){
+  const here=R.acts.filter(a=>a.pdfPage===n);
+  const a=here.find(a=>a.hotspot&&a.type!=="oral"&&x>=a.hotspot[0]&&x<=a.hotspot[0]+a.hotspot[2]&&y>=a.hotspot[1]&&y<=a.hotspot[1]+a.hotspot[3]&&(a.type!=="chant"||a.audio||a.lines));
+  if(a){a.type==="chant"&&a.audio?miniToggle(a):(location.hash=a.id);return true}
+  const oral=here.find(a=>a.type==="oral"&&a.dialogue?.length);
+  if(oral){sayDialogue(oral);return true}
+  const zones=R.read?.[n];if(zones?.length){sayZone(R.lv,n,zones,0);return true}
+  return false;
+}
 flow.addEventListener("click",e=>{
   const r=e.target.closest("[data-read]");
   if(r){const n=+r.dataset.read;sayZone(R.lv,n,R.read[n],0);return}
   const paper=e.target.closest(".fp-paper");if(!paper)return;
-  const n=+paper.parentNode.dataset.p,rect=paper.getBoundingClientRect(),x=(e.clientX-rect.left)/rect.width,y=(e.clientY-rect.top)/rect.height;
+  const n=+paper.parentNode.dataset.p,rect=paper.getBoundingClientRect();
   if(n!==R.page)setFlowPage(n);
-  const a=R.acts.find(a=>a.pdfPage===n&&a.hotspot&&x>=a.hotspot[0]&&x<=a.hotspot[0]+a.hotspot[2]&&y>=a.hotspot[1]&&y<=a.hotspot[1]+a.hotspot[3]&&(a.type!=="chant"||a.audio||a.lines));
-  if(a){a.type==="chant"&&a.audio?miniToggle(a):a.type==="oral"&&a.dialogue?.length?sayDialogue(a):(location.hash=a.id);return}
-  const zones=R.read?.[n];if(zones?.length)sayZone(R.lv,n,zones,0);
+  pageTap(n,(e.clientX-rect.left)/rect.width,(e.clientY-rect.top)/rect.height);
 });
 flow.addEventListener("wheel",e=>{if(!e.ctrlKey||!e.deltaY)return;e.preventDefault();flowZoom=Math.min(3,Math.max(.5,flowZoom*(e.deltaY<0?1.1:1/1.1)));sizeFlow()},{passive:false});
 new ResizeObserver(()=>{if(flowOn()&&R.lv&&!$("reader").hidden){const was=flow.classList.contains("double");applyLayout();if(was!==flow.classList.contains("double"))flowTo(R.page,false);sizeFlow()}}).observe(flow.parentNode);
@@ -682,7 +692,7 @@ function renderHot(){
     const icon=chant||poem?"musicI":oral?"bookI":"quizzI";
     return `<a class="btn btn-small ${chant?"btn-gold":""}" href="#${a.id}"><svg class="r-icon" aria-hidden="true"><use href="#${icon}"/></svg>${label}</a>`;
   }).join("");
-  if(hasRead){$("pageTools").insertAdjacentHTML("beforeend",'<button type="button" class="read-hint" id="readPage">🔊 Écouter la page</button>');$("readPage").onclick=()=>sayZone(R.lv,R.page,R.read[R.page],0);}
+  if(hasRead&&!here.some(a=>a.type==="oral")){$("pageTools").insertAdjacentHTML("beforeend",'<button type="button" class="read-hint" id="readPage">🔊 Écouter la page</button>');$("readPage").onclick=()=>sayZone(R.lv,R.page,R.read[R.page],0);}
   R.acts.filter(a => a.pdfPage === R.page && a.hotspot && (a.type !== "chant" || a.audio || a.lines)).forEach(a => {
     const [x, y, w, h] = a.hotspot, b = document.createElement("button");
 
@@ -696,7 +706,7 @@ function renderHot(){
     $("stage").append(b);
   });
   /* zones de lecture : toucher le texte le lit à voix haute */
-  const zones=R.read?.[R.page]||[];
+  const zones=here.some(a=>a.type==="oral")?[]:R.read?.[R.page]||[];
   zones.forEach((z,i)=>{
     const [x,y,w,h]=z.b,b=document.createElement("button");
     b.type="button";b.className="hot k-read";b.dataset.id=`read-${R.lv}-${R.page}-${i}`;
@@ -887,8 +897,12 @@ function releasePage(e){
   }else if(!p.hot){
     if(lastPress&&Date.now()-lastPress.t<340&&Math.hypot(lastPress.x-e.clientX,lastPress.y-e.clientY)<32){
       if(ratio>1.02)chooseMode("read");else magnify(viewSize==="fit"?1:1.75,e.clientX,e.clientY);
-      lastPress=null;
-    }else lastPress={t:Date.now(),x:e.clientX,y:e.clientY};
+      clearTimeout(lastPress.timer);lastPress=null;
+    }else{
+      const at=positionOnPaper(e.clientX,e.clientY),press={t:Date.now(),x:e.clientX,y:e.clientY};
+      if(at.u>=0&&at.u<=1&&at.v>=0&&at.v<=1)press.timer=setTimeout(()=>{if(lastPress===press){lastPress=null;pageTap(R.page,at.u,at.v)}},360);
+      lastPress=press;
+    }
   }
 }
 port.addEventListener("pointerup",releasePage);
@@ -1135,8 +1149,8 @@ function renderPoem(a, lv, el){
     lines.forEach((b, j) => b.classList.toggle("on", i === j));
     lines[i].scrollIntoView({ block: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
     const u = new SpeechSynthesisUtterance(lines[i].textContent);
-    if (v){ u.voice = v; u.lang = v.lang; } else u.lang = "fr-FR"; u.rate = lv.id === "cp" ? .8 : .86; u.pitch = 1;
-    const pause = lines[i].parentElement.nextElementSibling?.classList.contains("gap") ? 700 : 260;
+    if (v){ u.voice = v; u.lang = v.lang; } else u.lang = "fr-FR"; u.rate = lv.id === "cp" ? .76 : .82; u.pitch = 1;
+    const pause = lines[i].parentElement.nextElementSibling?.classList.contains("gap") ? 1100 : 520;
     u.onend = () => { if (token === voiceSession) setTimeout(() => say(i + 1, token), pause); };
     u.onerror = () => { if (token === voiceSession){ reset(); info.textContent = `La voix est indisponible. Lis ${sung?"le chant":"la poésie"} à voix haute.`; } };
     speechSynthesis.speak(u);
