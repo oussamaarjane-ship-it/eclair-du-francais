@@ -491,7 +491,7 @@ function renderHot(){
     const icon=chant||poem?"musicI":oral?"bookI":"quizzI";
     return `<a class="btn btn-small ${chant?"btn-gold":""}" href="#${a.id}"><svg class="r-icon" aria-hidden="true"><use href="#${icon}"/></svg>${label}</a>`;
   }).join("");
-  if(hasRead)$("pageTools").insertAdjacentHTML("beforeend",'<span class="read-hint">🔊 Touche le texte pour l’écouter</span>');
+  if(hasRead){$("pageTools").insertAdjacentHTML("beforeend",'<button type="button" class="read-hint" id="readPage">🔊 Écouter la page</button>');$("readPage").onclick=()=>sayZone(R.lv,R.page,R.read[R.page],0);}
   R.acts.filter(a => a.pdfPage === R.page && a.hotspot && (a.type !== "chant" || a.audio || a.lines)).forEach(a => {
     const [x, y, w, h] = a.hotspot, b = document.createElement("button");
 
@@ -510,7 +510,7 @@ function renderHot(){
     const [x,y,w,h]=z.b,b=document.createElement("button");
     b.type="button";b.className="hot k-read";b.dataset.id=`read-${R.lv}-${R.page}-${i}`;
     b.style.cssText=`left:${x*100}%;top:${y*100}%;width:${w*100}%;height:${h*100}%`;
-    b.setAttribute("aria-label","Écouter : "+z.t.slice(0,80));b.title="Touche pour écouter";
+    b.setAttribute("aria-label","Écouter toute la page");b.title="Touche pour écouter la page";
     b.addEventListener("click",()=>{if(Date.now()-(R.swiped||0)<180)return;sayZone(R.lv,R.page,zones,i)});
     $("stage").append(b);
   });
@@ -590,10 +590,12 @@ function sayDialogue(a){
 /* Texte d’une zone de lecture, découpé en phrases. */
 function sentences(t){return(t.match(/[^.!?…]+(?:[.!?…]+[»"”)]*|$)/g)||[t]).map(x=>x.trim()).filter(Boolean)}
 function sayZone(lvId,page,zones,i){
-  const id=`read-${lvId}-${page}-${i}`;
-  if(sayHot===id&&!sayBar.hidden){$("sPlay").click();return}
-  const items=sentences(zones[i].t).map(text=>({text,kind:"reader",k:0,who:"Lecture",zone:id}));
-  sayStart(items,{title:"Lecture",href:"",hot:id,lv:lvId});
+  const hot=`read-${lvId}-${page}`;
+  if(sayHot===hot&&!sayBar.hidden){$("sPlay").click();return}
+  /* une seule touche lit toute la page, de haut en bas */
+  const order=zones.map((z,j)=>j).sort((x,y)=>zones[x].b[1]-zones[y].b[1]||zones[x].b[0]-zones[y].b[0]);
+  const items=order.flatMap(j=>sentences(zones[j].t).map((text,n,arr)=>({text,kind:"reader",k:0,who:"Lecture de la page",zone:`read-${lvId}-${page}-${j}`,pause:n===arr.length-1?650:280})));
+  sayStart(items,{title:"Lecture de la page",href:"",hot,lv:lvId});
 }
 function miniToggle(a){
   sayClose();

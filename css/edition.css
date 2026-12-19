@@ -264,4 +264,4 @@ body.over .a-head .btn-ghost{display:none}
 .hot.k-read:hover{background:#ffd84a22;box-shadow:0 0 0 2px #ffbf1f99}
 .hot.k-read.on{box-shadow:0 0 0 2px #ffbf1f66}
 .hot.k-read.reading{box-shadow:0 0 0 3px #ffbf1f;background:#ffd84a33}
-.read-hint{display:inline-flex;align-items:center;gap:6px;font:700 14px/1.2 var(--round);color:#1b3b8f;background:#fff3c4;border:1px solid #ffd45c;border-radius:999px;padding:7px 12px;white-space:nowrap}
+.read-hint{cursor:pointer;display:inline-flex;align-items:center;gap:6px;font:700 14px/1.2 var(--round);color:#1b3b8f;background:#fff3c4;border:1px solid #ffd45c;border-radius:999px;padding:7px 12px;white-space:nowrap}
