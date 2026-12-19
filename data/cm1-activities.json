@@ -2387,6 +2387,31 @@
    0.0472,
    0.5263,
    0.6632
+  ],
+  "audio": "media/cm1/cm1-u06-p198-chant.mp3",
+  "duration": 51.24,
+  "art": {
+   "src": "pages/cm1/std/p198.webp",
+   "small": "pages/cm1/std/p198.webp",
+   "w": 1001,
+   "h": 1415,
+   "alt": "Viens vite !, page 198 du manuel"
+  },
+  "lyrics": [
+   "Prends ton sac et ta carte",
+   "L’heure est venue, il faut qu’on parte.",
+   "Nous ferons le tour de la terre,",
+   "Le Nord sera notre repère.",
+   "",
+   "À pied, à vélo ou en voiture,",
+   "Nous voyagerons à toute allure !",
+   "En scooter ou en hélicoptère,",
+   "Nous serons des globe-trotters.",
+   "",
+   "Le monde entier nous attend :",
+   "Six continents, mers et océans.",
+   "Tiens-toi prêt à embarquer,",
+   "Viens vite, il faut y aller !"
   ]
  },
  {
