@@ -149,3 +149,47 @@
  #reader .turn{box-shadow:none}
  #reader #mTitle{display:none}
 }
+/* ---------- Défilement continu, double page, miniatures ---------- */
+.r-layout{display:flex;flex:none;align-items:center;padding:3px;background:#edf3ff;border-radius:15px}
+#reader .r-layout .rtool{background:transparent;min-height:38px;padding:0 11px;gap:6px;font-size:.9375rem}
+#reader .r-layout .rtool[aria-pressed=true]{background:var(--blue);color:#fff;box-shadow:0 2px 4px #0b34762e}
+#reader .r-layout .r-icon{width:19px;height:19px}
+#reader .rtool[aria-expanded=true]{background:var(--blue);color:#fff}
+#reader .flow{flex:1 1 0;min-width:0;overflow:auto;padding:18px 22px 40px;scrollbar-width:thin;scrollbar-color:#dceaff94 transparent;overscroll-behavior:contain;outline:none;
+ display:flex;flex-direction:column;align-items:center;gap:22px}
+#reader .flow[hidden],#reader .thumbs[hidden],#reader .stage-wrap[hidden]{display:none}
+#reader .flow.double{display:grid;grid-template-columns:repeat(2,var(--fw));justify-content:center;column-gap:0;row-gap:26px;align-items:start}
+#reader .flow.double .fp:first-child{grid-column:2}
+#reader .fp{margin:0;width:var(--fw,min(100%,980px));flex:none;display:flex;flex-direction:column;gap:8px}
+#reader .fp-paper{position:relative;aspect-ratio:2001/2830;background:#fff;border-radius:6px;overflow:hidden;
+ box-shadow:0 3px 0 #dae2f3,0 12px 30px -12px #081c5c88,0 1px 3px #101f5722;content-visibility:auto;contain-intrinsic-size:auto var(--fw) auto calc(var(--fw) * 1.414)}
+#reader .fp-paper img{display:block;width:100%;height:100%;object-fit:fill;user-select:none;-webkit-user-drag:none}
+#reader .fp-paper[data-canread]{cursor:pointer}
+#reader .fp-paper[data-canread]:hover{box-shadow:0 0 0 3px #ffd45c,0 12px 30px -12px #081c5c88}
+#reader .flow.double .fp:nth-child(even) .fp-paper{border-radius:6px 0 0 6px;box-shadow:inset -14px 0 18px -14px #0003,0 12px 30px -12px #081c5c88}
+#reader .flow.double .fp:nth-child(odd):not(:first-child) .fp-paper{border-radius:0 6px 6px 0;box-shadow:inset 14px 0 18px -14px #0003,0 12px 30px -12px #081c5c88}
+#reader .fp figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-height:30px;padding:0 4px}
+#reader .flow.double .fp:nth-child(even) figcaption{justify-content:flex-start}
+#reader .fp-n{font:800 .875rem/1 var(--round);color:#fff;background:#0f3a8ccc;padding:6px 10px;border-radius:999px}
+#reader .fp-act{display:inline-flex;align-items:center;gap:5px;min-height:32px;padding:0 13px;border-radius:999px;border:0;cursor:pointer;
+ font:800 .875rem/1 var(--round);text-decoration:none;color:#1b3b8f;background:#fff;box-shadow:0 2px 6px #0b2f7a33}
+#reader .fp-act:hover{background:#ffe586}
+#reader .fp-act.read{background:#fff3c4;border:1px solid #ffd45c}
+#reader .fp-act.chant,#reader .fp-act.poesie{background:#ffda54;color:#14316c}
+#reader .thumbs{flex:0 0 132px;overflow-y:auto;background:#ffffffee;border-right:1px solid #d9e4f7;padding:12px 14px;display:flex;flex-direction:column;gap:12px;scrollbar-width:thin;z-index:2}
+#reader .thumbs a{position:relative;display:block;border-radius:5px;text-decoration:none;flex:none}
+#reader .thumbs img{display:block;width:100%;height:auto;aspect-ratio:160/226;border-radius:4px;background:#eef2fa;box-shadow:0 1px 4px #0b2f7a33;transition:transform .15s}
+#reader .thumbs a:hover img{transform:translateY(-2px)}
+#reader .thumbs span{position:absolute;right:4px;bottom:4px;background:#fffffff0;border-radius:6px;padding:1px 6px;font:800 .75rem/1.4 var(--round);color:var(--ink)}
+#reader .thumbs a[aria-current] img{outline:3px solid var(--blue);outline-offset:2px}
+#reader .thumbs a[aria-current] span{background:var(--blue);color:#fff}
+#reader:not([data-layout=single]) #pageTools,#reader:not([data-layout=single]) .r-progress{display:none}
+#reader:not([data-layout=single]) .r-controls{justify-content:center}
+@media(max-width:1180px){#reader .r-layout span{display:none}#reader .r-layout .rtool{width:40px;padding:0}}
+@media(max-width:960px){#reader .r-extra{display:none}}
+@media(max-width:760px){
+ #reader .thumbs{position:absolute;left:0;top:0;bottom:0;width:118px;box-shadow:6px 0 18px #0b2f7a44}
+ #reader .flow{padding:10px 6px 30px;gap:16px}
+ #reader .fp-act{min-height:30px;padding:0 10px;font-size:.8125rem}
+ #reader .r-layout [data-layout=double]{display:none}
+}

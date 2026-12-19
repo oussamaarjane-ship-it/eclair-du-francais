@@ -70,7 +70,15 @@
     </div>
     <section class="band" id="levels" aria-labelledby="levelsTitle">
      <div class="band-head"><h2 id="levelsTitle">Choisis ton manuel</h2></div>
-     <div class="carousel" id="levelGrid"></div>
+     <div class="lib-resume" id="libResume" hidden></div>
+     <div class="lib-tools">
+      <label class="lib-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr">Chercher</span><input id="libSearch" type="search" placeholder="Chercher un manuel, une unité, un thème…" autocomplete="off" enterkeyhint="search"></label>
+      <div class="lib-filter" id="libFilter" role="group" aria-label="Filtrer les manuels">
+       <button type="button" data-f="all" aria-pressed="true">Tous</button><button type="button" data-f="low" aria-pressed="false">CP · CE1 · CE2</button><button type="button" data-f="high" aria-pressed="false">CM1 · CM2 · CE6</button><button type="button" data-f="started" aria-pressed="false">En cours</button>
+      </div>
+     </div>
+     <div class="library" id="levelGrid"></div>
+     <p class="lib-empty" id="libEmpty" hidden>Aucun manuel ne correspond. Essaie un autre mot.</p>
     </section>
     <section class="band" id="songs" aria-labelledby="songsTitle" hidden>
       <div class="band-head"><h2 id="songsTitle">Mes chants</h2></div>
@@ -100,11 +108,23 @@
         <span id="readerLevel"></span><span id="readerTitle"></span>
       </div>
       <div id="pageTools" hidden></div>
+      <div class="r-layout" role="group" aria-label="Disposition des pages">
+        <button class="rtool" type="button" data-layout="scroll" aria-pressed="true" title="Défilement continu"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><rect x="6" y="2" width="12" height="9" rx="1.5"/><rect x="6" y="13" width="12" height="9" rx="1.5"/></svg><span>Défilement</span></button>
+        <button class="rtool" type="button" data-layout="double" aria-pressed="false" title="Deux pages côte à côte"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><rect x="2" y="4" width="9" height="16" rx="1.5"/><rect x="13" y="4" width="9" height="16" rx="1.5"/></svg><span>2 pages</span></button>
+        <button class="rtool" type="button" data-layout="single" aria-pressed="false" title="Une page à la fois, avec les zones à toucher"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="1.5"/></svg><span>1 page</span></button>
+      </div>
+      <button class="rtool r-square" id="thumbBtn" type="button" aria-label="Miniatures" title="Miniatures" aria-expanded="false" aria-controls="thumbs">
+        <svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><rect x="3" y="3" width="7" height="8" rx="1"/><rect x="14" y="3" width="7" height="8" rx="1"/><rect x="3" y="13" width="7" height="8" rx="1"/><rect x="14" y="13" width="7" height="8" rx="1"/></svg>
+      </button>
+      <a class="rtool r-square r-extra" id="dlBtn" href="#" download aria-label="Télécharger la page" title="Télécharger la page"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg></a>
+      <button class="rtool r-square r-extra" id="printBtn" type="button" aria-label="Imprimer la page" title="Imprimer la page"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button>
       <button class="rtool r-square" id="fsBtn" type="button" aria-label="Plein écran" title="Plein écran" hidden>
         <svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg>
       </button>
     </div>
     <div class="rbody">
+      <aside class="thumbs" id="thumbs" hidden aria-label="Miniatures des pages"></aside>
+      <div class="flow" id="flow" hidden tabindex="0" role="region" aria-label="Pages du manuel, défilement continu"></div>
       <div class="stage-wrap" id="stageWrap">
         <div class="page-port" id="pagePort" tabindex="0" role="region" aria-label="Page du manuel. Flèches gauche et droite pour changer de page.">
           <div class="stage" id="stage">
@@ -154,6 +174,12 @@
   <section id="activity" class="view" hidden></section>
 </main>
 
+<dialog class="peek" id="peek" aria-labelledby="peekTitle">
+  <div class="peek-head"><div><p class="peek-grade" id="peekGrade"></p><h2 id="peekTitle"></h2></div><button class="peek-x" id="peekClose" type="button" aria-label="Fermer">✕</button></div>
+  <div class="peek-body"><img class="peek-cover" id="peekCover" alt=""><div class="peek-units" id="peekUnits"></div></div>
+  <div class="peek-strip" id="peekStrip"></div>
+  <div class="peek-foot"><a class="peek-go" id="peekGo" href="#">Ouvrir le manuel</a></div>
+</dialog>
 <div class="lightbox" id="lightbox" hidden>
   <div class="lb-inner" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
     <div class="lb-head">

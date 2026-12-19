@@ -16,6 +16,7 @@ let LEVELS = [];
 const level = id => LEVELS.find(l => l.id === id && !l.url);   // niveaux de cet aperçu
 const levelHref = l => l.url || `#${l.id}`;                        // un niveau peut vivre dans un autre aperçu
 const pageSrc = (lv, n, hd) => `pages/${lv}/${hd ? "hd" : "std"}/p${pad3(n)}.webp`;
+const thumbSrc = (lv, n) => `pages/${lv}/thumb/p${pad3(n)}.webp`;
 
 /* ---------- Audio : un seul lecteur pour tout le site ---------- */
 const audio = new Audio();
@@ -222,40 +223,7 @@ function renderNav(){
 async function renderHome(){
   show("home");
   document.title = "L’Éclair du français – Manuels de français du CP au CE6";
-  $("levelGrid").innerHTML = LEVELS.map(l => {
-    const pos = +store.get("pos." + l.id) || 0, pct = pos ? Math.max(3, Math.round(pos / l.pages * 100)) : 0;
-    const href = levelHref(l);
-    return `
-    <article class="shelf ${l.id}" aria-labelledby="sh-${l.id}">
-      <a class="shelf-book" href="${esc(href)}" tabindex="-1" aria-hidden="true">
-        <span class="b3d"><img src="${esc(l.cover)}" alt="" width="480" height="679"><i class="spine"></i><i class="leaves"></i></span>
-      </a>
-      <div class="shelf-info">
-        <p class="shelf-grade">${esc(l.grade)}</p>
-        <h3 id="sh-${l.id}">Manuel <b>${esc(l.name)}</b></h3>
-        <ul class="shelf-stats" data-lv="${l.id}"><li><strong>${l.pages}</strong> pages</li><li><strong>6</strong> unités</li><li><strong>6</strong> chants</li></ul>
-        ${pos ? `<div class="shelf-progress" role="img" aria-label="Lu jusqu’à la page ${pos} sur ${l.pages}"><span style="width:${pct}%"></span></div>
-        <p class="shelf-where">Tu es à la page <strong>${pos}</strong></p>` : `<p class="shelf-where">Commence ta lecture à la première page.</p>`}
-        <div class="shelf-units" data-lv="${l.id}"></div>
-        <div class="shelf-actions">
-          <a class="shelf-go" href="${esc(pos ? `#${l.id}-p${pad3(pos)}` : href)}"><svg class="ico" aria-hidden="true"><use href="#bookI"/></svg>${pos ? "Continuer la lecture" : "Lire le manuel"}</a>
-          ${pos ? `<a class="shelf-alt" href="#${l.id}-p001">Depuis le début</a>` : ""}
-        </div>
-      </div>
-    </article>`;
-  }).join("");
-  $("levelGrid").dataset.mv = "c"; // présentation « Panneaux » choisie
-  // accès direct aux unités
-  LEVELS.forEach(l => getJSON(l.toc).then(t => {
-    const box = document.querySelector(`.shelf-units[data-lv="${l.id}"]`); if (!box || !t) return;
-    box.innerHTML = t.units.map(u => `<a href="#${l.id}-p${pad3(u.start)}" aria-label="Unité ${u.n}, page ${u.start}">U${u.n}</a>`).join("");
-  }).catch(() => {}));
-  // nombre réel d’activités de chaque manuel
-  LEVELS.forEach(l => getJSON(l.activities).then(acts => {
-    const ul = document.querySelector(`.shelf-stats[data-lv="${l.id}"]`); if (!ul || !acts) return;
-    const n = acts.filter(a => a.type !== "chant").length;
-    if (n) ul.insertAdjacentHTML("beforeend", `<li><strong>${n}</strong> activités</li>`);
-  }).catch(() => {}));
+  renderLibrary();
   document.querySelector(".hero-song").hidden = !level("cp");
   await renderSongs();
   const last = store.get("last");
@@ -268,6 +236,84 @@ async function renderHome(){
     $("resumeNote").textContent = `${lv.name}, page ${last.page}`;
   }
 }
+
+/* ---------- Bibliothèque : manuels en cartes ---------- */
+const libInfo={};
+function renderLibrary(){
+  $("levelGrid").innerHTML = LEVELS.map(l => {
+    const pos = +store.get("pos." + l.id) || 0, pct = pos ? Math.max(3, Math.round(pos / l.pages * 100)) : 0;
+    const href = levelHref(l), go = pos ? `#${l.id}-p${pad3(pos)}` : href;
+    return `
+    <article class="book-card" data-lv="${l.id}" data-started="${pos?1:0}" style="--c:${esc(l.color||"#2457f0")}" aria-labelledby="bk-${l.id}">
+      <a class="bc-cover" href="${esc(go)}" tabindex="-1" aria-hidden="true">
+        <span class="bc-book"><img src="${esc(l.cover)}" alt="" width="480" height="679" loading="lazy" decoding="async"><i class="bc-spine"></i><i class="bc-leaves"></i></span>
+        <span class="bc-badge"><b>${esc(l.name)}</b>${l.pages} p.</span>
+      </a>
+      <div class="bc-body">
+        <p class="bc-grade">${esc(l.grade)}</p>
+        <h3 id="bk-${l.id}">Manuel <b>${esc(l.name)}</b></h3>
+        <p class="bc-meta" data-meta="${l.id}">6 unités · ${l.pages} pages</p>
+        ${pos ? `<div class="bc-progress" role="img" aria-label="Lu jusqu’à la page ${pos} sur ${l.pages}"><span style="width:${pct}%"></span></div>` : ""}
+        <div class="bc-actions">
+          <a class="bc-go" href="${esc(go)}">${pos ? `Continuer · p. ${pos}` : "Lire"}</a>
+          <button class="bc-peek" type="button" data-peek="${l.id}" aria-label="Aperçu du manuel ${esc(l.name)}" title="Aperçu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+        </div>
+      </div>
+    </article>`;
+  }).join("");
+  const started=LEVELS.filter(l=>+store.get("pos."+l.id)>1).sort((a,b)=>(store.get("last")?.level===b.id)-(store.get("last")?.level===a.id));
+  $("libResume").hidden=!started.length;
+  $("libResume").innerHTML=started.length?`<h3 class="lib-sub">Ma lecture en cours</h3><div class="lr-row">${started.map(l=>{const pos=+store.get("pos."+l.id),pct=Math.max(3,Math.round(pos/l.pages*100));
+    return `<a class="lr-card" href="#${l.id}-p${pad3(pos)}" style="--c:${esc(l.color)}"><img src="${thumbSrc(l.id,pos)}" alt="" width="160" height="226" loading="lazy"><span class="lr-txt"><small>${esc(l.grade)}</small><strong>Manuel ${esc(l.name)}</strong><em data-where="${l.id}">Page ${pos} sur ${l.pages}</em><span class="bc-progress"><span style="width:${pct}%"></span></span><b>Continuer →</b></span></a>`}).join("")}</div><h3 class="lib-sub">Tous les manuels</h3>`:"";
+  LEVELS.forEach(l => Promise.all([getJSON(l.toc).catch(()=>null),getJSON(l.activities).catch(()=>[])]).then(([t,acts]) => {
+    libInfo[l.id]={toc:t,acts:acts||[]};
+    const n=(acts||[]).filter(a=>a.type!=="chant").length, c=(acts||[]).filter(a=>a.type==="chant").length;
+    const meta=document.querySelector(`[data-meta="${l.id}"]`);
+    if(meta)meta.textContent=[n&&`${n} activités`,c&&`${c} chants`].filter(Boolean).join(" · ")||`${l.pages} pages`;
+    const where=document.querySelector(`[data-where="${l.id}"]`),pos=+store.get("pos."+l.id)||0,u=t?.units?.find(u=>pos>=u.start&&pos<=u.end);
+    if(where&&u)where.textContent=`Unité ${u.n} · page ${pos} sur ${l.pages}`;
+    filterLibrary();
+  }));
+  filterLibrary();
+}
+const fold=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function libText(l){
+  const t=libInfo[l.id]?.toc;
+  return fold([l.name,l.grade,"manuel",...(t?t.units.flatMap(u=>[u.title||"",...u.entries.map(e=>(e.title||"")+" "+(e.label||""))]):[])].join(" "));
+}
+function filterLibrary(){
+  const q=fold($("libSearch").value.trim()),f=document.querySelector("#libFilter [aria-pressed=true]")?.dataset.f||"all";
+  let shown=0;
+  document.querySelectorAll(".book-card").forEach(card=>{
+    const l=level(card.dataset.lv);
+    const okF=f==="all"||(f==="low"&&/^(cp|ce1|ce2)$/.test(l.id))||(f==="high"&&/^(cm1|cm2|ce6)$/.test(l.id))||(f==="started"&&card.dataset.started==="1");
+    const ok=okF&&(!q||q.split(/\s+/).every(w=>libText(l).includes(w)));
+    card.hidden=!ok;if(ok)shown++;
+  });
+  $("libEmpty").hidden=!!shown;
+}
+$("libSearch").addEventListener("input",filterLibrary);
+$("libFilter").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  $("libFilter").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  filterLibrary();
+});
+$("levelGrid").addEventListener("click",e=>{const b=e.target.closest("[data-peek]");if(b)openPeek(b.dataset.peek)});
+function openPeek(id){
+  const l=level(id),info=libInfo[id]||{},t=info.toc,pos=+store.get("pos."+id)||0;
+  $("peek").style.setProperty("--c",l.color||"#2457f0");
+  $("peekGrade").textContent=l.grade;$("peekTitle").textContent="Manuel "+l.name;
+  $("peekCover").src=l.cover;
+  $("peekUnits").innerHTML=(t?.units||[]).map(u=>`<a href="#${id}-p${pad3(u.start)}"><b>Unité ${u.n}</b><span>${esc(u.title||"")}</span><em>p. ${u.start}</em></a>`).join("")||`<p>${l.pages} pages</p>`;
+  const pages=[1,...(t?.units||[]).map(u=>u.start)];
+  for(let n=2;pages.length<12&&n<l.pages;n+=Math.ceil(l.pages/14))if(!pages.includes(n))pages.push(n);
+  $("peekStrip").innerHTML=[...new Set(pages)].sort((a,b)=>a-b).slice(0,12).map(n=>`<a href="#${id}-p${pad3(n)}" title="Page ${n}"><img src="${thumbSrc(id,n)}" alt="Page ${n}" loading="lazy" width="160" height="226"><span>${n}</span></a>`).join("");
+  $("peekGo").href=pos?`#${id}-p${pad3(pos)}`:levelHref(l);
+  $("peekGo").textContent=pos?`Continuer à la page ${pos}`:"Ouvrir le manuel";
+  $("peek").showModal();
+}
+$("peekClose").onclick=()=>$("peek").close();
+$("peek").addEventListener("click",e=>{if(e.target===$("peek")||e.target.closest("a"))$("peek").close()});
 let work=[];
 function updateWork(){
  const lv=$("pickLevel").value,u=+$("pickUnit").value,k=$("pickKind").value;
@@ -396,11 +442,12 @@ function resizeReading(){
   });
 }
 new ResizeObserver(resizeReading).observe(port);
-$("readMode").onclick=()=>chooseMode("read");
-$("fitMode").onclick=()=>chooseMode("fit");
-$("zoomReset").onclick=()=>chooseMode("read");
-$("zoomOut").onclick=()=>zoomBy(1/1.25);
-$("zoomIn").onclick=()=>zoomBy(1.25);
+const inFlow=(f)=>(...x)=>{if(flowOn()){f();sizeFlow();return true}};
+$("readMode").onclick=()=>inFlow(()=>{flowFit="width";flowZoom=1})()||chooseMode("read");
+$("fitMode").onclick=()=>inFlow(()=>{flowFit="page";flowZoom=1})()||chooseMode("fit");
+$("zoomReset").onclick=()=>inFlow(()=>{flowZoom=1})()||chooseMode("read");
+$("zoomOut").onclick=()=>inFlow(()=>{flowZoom=Math.max(.5,flowZoom/1.25)})()||zoomBy(1/1.25);
+$("zoomIn").onclick=()=>inFlow(()=>{flowZoom=Math.min(3,flowZoom*1.25)})()||zoomBy(1.25);
 port.addEventListener("wheel",e=>{
   if(!e.ctrlKey||!e.deltaY)return;
   e.preventDefault();zoomBy(e.deltaY<0?1.1:1/1.1,e.clientX,e.clientY);
@@ -471,9 +518,15 @@ async function openReader(lvId, page){
   $("peekPage").hidden=true;
   $("prevPage").disabled=page<=1;
   $("nextPage").disabled=page>=lv.pages;
-  if(!samePage){
+  applyLayout();
+  if(flowOn()){
+    buildFlow(lv);renderHot();
+    if(flowPage!==page)flowTo(page,false);
+    markThumb();
+  }else if(!samePage||$("stageWrap").dataset.lv!==lvId+"-"+page){
+    $("stageWrap").dataset.lv=lvId+"-"+page;
     if(!continuing)ratio=1;
-    presentPage(lv,page,continuing?Math.sign(page-oldPage):0);
+    presentPage(lv,page,continuing&&!samePage?Math.sign(page-oldPage):0);
     renderHot();
   }else if(!$("pageLoading").hidden){
     presentPage(lv,page,0);
@@ -481,6 +534,144 @@ async function openReader(lvId, page){
   scrollTo({top:0,behavior:"instant"});
   markToc();
 }
+
+/* ---------- Défilement continu, double page et miniatures ---------- */
+const flow=$("flow");
+let layout=store.get("layout")||"scroll",flowZoom=1,flowFit="width",flowPage=0,flowIO=null,flowVis=new Map(),flowLock=0;
+const flowOn=()=>layout!=="single";
+function realLayout(){return layout==="double"&&innerWidth<1000?"scroll":layout}
+function applyLayout(){
+  const lay=flowOn()?realLayout():"single";
+  $("reader").dataset.layout=lay;
+  flow.hidden=!flowOn();$("stageWrap").hidden=flowOn();
+  flow.classList.toggle("double",lay==="double");
+  document.querySelectorAll(".r-layout [data-layout]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.layout===layout));
+  document.querySelector('.r-layout [data-layout="double"]').disabled=innerWidth<1000;
+  if(thumbsOpen===null)setThumbs(innerWidth>=1180&&flowOn(),false);
+}
+document.querySelectorAll(".r-layout [data-layout]").forEach(b=>b.onclick=()=>{
+  if(layout===b.dataset.layout)return;
+  const page=R.page;layout=b.dataset.layout;store.set("layout",layout);flowZoom=1;
+  applyLayout();
+  if(flowOn()){buildFlow(level(R.lv),true);flowTo(page,false)}
+  else{$("stageWrap").dataset.lv="";openReader(R.lv,page)}
+  updateDownload();
+});
+function captionFor(n){
+  const acts=R.acts.filter(a=>a.pdfPage===n),read=(R.read?.[n]||[]).length;
+  const btn=acts.map(a=>{
+    const chant=a.type==="chant",oral=a.type==="oral",poem=a.type==="poesie";
+    const label=chant?"Chant":oral?"Dialogue":poem?"Poésie":"Je m’entraîne";
+    return `<a class="fp-act ${a.type}" href="#${a.id}">${chant||poem?"♪":oral?"💬":"✎"} ${label}</a>`;
+  }).join("");
+  return `<figcaption><span class="fp-n">${n}</span>${read?`<button type="button" class="fp-act read" data-read="${n}">🔊 Écouter la page</button>`:""}${btn}</figcaption>`;
+}
+function buildFlow(lv,force){
+  const key=lv.id+":"+R.acts.length;
+  if(!force&&flow.dataset.key===key){sizeFlow();return}
+  flow.dataset.key=key;flowPage=0;flowVis.clear();
+  let h="";
+  for(let n=1;n<=lv.pages;n++)h+=`<figure class="fp" data-p="${n}" id="fp-${n}"><div class="fp-paper"${(R.read?.[n]||[]).length?' data-canread="1"':''}><img alt="Page ${n}" loading="lazy" decoding="async" src="${pageSrc(lv.id,n)}" width="1001" height="1415" draggable="false"></div>${captionFor(n)}</figure>`;
+  flow.innerHTML=h;
+  flowIO?.disconnect();
+  flowIO=new IntersectionObserver(es=>{
+    es.forEach(e=>flowVis.set(+e.target.dataset.p,e.intersectionRatio*e.boundingClientRect.height));
+    if(Date.now()<flowLock)return;
+    let best=0,bv=-1;flowVis.forEach((v,n)=>{if(v>bv+1||(Math.abs(v-bv)<=1&&n<best)){bv=v;best=n}});
+    if(best&&bv>0)setFlowPage(best);
+  },{root:flow,threshold:[0,.1,.25,.4,.55,.7,.85,1]});
+  flow.querySelectorAll(".fp").forEach(f=>flowIO.observe(f));
+  buildThumbs(lv);
+  sizeFlow();
+}
+function sizeFlow(){
+  if(!flowOn()||!flow.clientWidth||!R.lv)return;
+  const cs=getComputedStyle(flow),W=flow.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),H=flow.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-34;
+  const dbl=flow.classList.contains("double"),cap=dbl?Math.min((W-18)/2,920):Math.min(W,980);
+  const base=flowFit==="page"?Math.min(cap,H*2001/2830):cap;
+  const w=Math.max(120,Math.floor(base*flowZoom));
+  const keep=R.page;
+  flow.style.setProperty("--fw",w+"px");
+  const hd=w*devicePixelRatio>1150;
+  if(flow.dataset.hd!==String(hd)){flow.dataset.hd=hd;flow.querySelectorAll(".fp img").forEach((im,i)=>{im.src=pageSrc(R.lv,i+1,hd)})}
+  $("zoomLabel").textContent=Math.round(w/cap*100)+" %";
+  $("readMode").setAttribute("aria-pressed",flowFit==="width"&&flowZoom===1);
+  $("fitMode").setAttribute("aria-pressed",flowFit==="page"&&flowZoom===1);
+  $("zoomOut").disabled=flowZoom<=.5;$("zoomIn").disabled=flowZoom>=3;
+  if(keep)flowTo(keep,false);
+}
+function flowTo(n,smooth){
+  const f=$("fp-"+n);if(!f)return;
+  flowLock=Date.now()+(smooth?700:120);
+  flow.scrollTo({top:f.offsetTop-parseFloat(getComputedStyle(flow).paddingTop),left:Math.max(0,f.offsetLeft-(flow.clientWidth-f.offsetWidth)/2),behavior:smooth&&!reduceMotion?"smooth":"instant"});
+  setFlowPage(n);
+}
+function setFlowPage(n){
+  if(flowPage===n&&R.page===n)return;
+  flowPage=n;const lv=level(R.lv);
+  R.page=n;store.set("pos."+R.lv,n);store.set("last",{level:R.lv,page:n});
+  const want=R.lv+"-p"+pad3(n);
+  if(location.hash.slice(1)!==want){try{history.replaceState(null,"","#"+want)}catch{}}
+  document.title=lv.name+", page "+n+" · L’Éclair du français";
+  const sec=sectionOf(n);
+  $("readerLevel").textContent=lv.name+(sec?.unit?" · U"+sec.unit.n:"");
+  $("readerTitle").textContent=sec?.entry?.title||sec?.entry?.label||"Manuel de français";
+  $("pageInput").value=n;$("bookSeek").value=n;
+  $("prevPage").disabled=n<=1;$("nextPage").disabled=n>=lv.pages;
+  renderHot();markToc();markThumb();updateDownload();
+}
+let thumbsOpen=null;
+function setThumbs(on,save=true){
+  thumbsOpen=on;$("thumbs").hidden=!on;$("thumbBtn").setAttribute("aria-expanded",on);
+  $("reader").classList.toggle("with-thumbs",on);
+  if(on)markThumb(true);
+  requestAnimationFrame(()=>flowOn()?sizeFlow():resizeReading());
+}
+$("thumbBtn").onclick=()=>setThumbs(!thumbsOpen);
+function buildThumbs(lv){
+  if($("thumbs").dataset.lv===lv.id)return;
+  $("thumbs").dataset.lv=lv.id;
+  let h="";for(let n=1;n<=lv.pages;n++)h+=`<a href="#${lv.id}-p${pad3(n)}" data-p="${n}"><img src="${thumbSrc(lv.id,n)}" alt="" loading="lazy" width="160" height="226"><span>${n}</span></a>`;
+  $("thumbs").innerHTML=h;
+}
+function markThumb(center){
+  const box=$("thumbs");if(box.hidden)return;
+  if(box.dataset.lv!==R.lv)buildThumbs(level(R.lv));
+  box.querySelector("[aria-current]")?.removeAttribute("aria-current");
+  const a=box.querySelector(`[data-p="${R.page}"]`);if(!a)return;
+  a.setAttribute("aria-current","page");
+  const r=a.getBoundingClientRect(),b=box.getBoundingClientRect();
+  if(center||r.top<b.top||r.bottom>b.bottom)box.scrollTo({top:a.offsetTop-box.clientHeight/2+a.offsetHeight/2,behavior:"instant"});
+}
+$("thumbs").addEventListener("click",e=>{
+  const a=e.target.closest("a");if(!a)return;
+  e.preventDefault();goPage(+a.dataset.p);
+  if(innerWidth<760)setThumbs(false);
+});
+flow.addEventListener("click",e=>{
+  const r=e.target.closest("[data-read]");
+  if(r){const n=+r.dataset.read;sayZone(R.lv,n,R.read[n],0);return}
+  const paper=e.target.closest(".fp-paper");if(!paper)return;
+  const n=+paper.parentNode.dataset.p,rect=paper.getBoundingClientRect(),x=(e.clientX-rect.left)/rect.width,y=(e.clientY-rect.top)/rect.height;
+  if(n!==R.page)setFlowPage(n);
+  const a=R.acts.find(a=>a.pdfPage===n&&a.hotspot&&x>=a.hotspot[0]&&x<=a.hotspot[0]+a.hotspot[2]&&y>=a.hotspot[1]&&y<=a.hotspot[1]+a.hotspot[3]&&(a.type!=="chant"||a.audio||a.lines));
+  if(a){a.type==="chant"&&a.audio?miniToggle(a):a.type==="oral"&&a.dialogue?.length?sayDialogue(a):(location.hash=a.id);return}
+  const zones=R.read?.[n];if(zones?.length)sayZone(R.lv,n,zones,0);
+});
+flow.addEventListener("wheel",e=>{if(!e.ctrlKey||!e.deltaY)return;e.preventDefault();flowZoom=Math.min(3,Math.max(.5,flowZoom*(e.deltaY<0?1.1:1/1.1)));sizeFlow()},{passive:false});
+new ResizeObserver(()=>{if(flowOn()&&R.lv&&!$("reader").hidden){const was=flow.classList.contains("double");applyLayout();if(was!==flow.classList.contains("double"))flowTo(R.page,false);sizeFlow()}}).observe(flow.parentNode);
+function updateDownload(){
+  if(!R.lv)return;
+  $("dlBtn").href=pageSrc(R.lv,R.page,true);
+  $("dlBtn").setAttribute("download",`eclair-${R.lv}-page-${pad3(R.page)}.webp`);
+}
+$("printBtn").onclick=()=>{
+  const lv=R.lv,n=R.page,two=flow.classList.contains("double")&&flowOn();
+  const pages=two?(n===1?[1]:n%2?[n-1,n]:[n,n+1].filter(x=>x<=level(lv).pages)):[n];
+  const w=open("","_blank");if(!w)return;
+  w.document.write(`<!doctype html><title>${esc(level(lv).name)} – page ${pages.join("-")}</title><style>@page{margin:8mm}body{margin:0;display:flex;gap:6mm;justify-content:center}img{max-width:${two?"49%":"100%"};max-height:96vh;object-fit:contain}</style>${pages.map(p=>`<img src="${new URL(pageSrc(lv,p,true),location.href)}">`).join("")}<script>Promise.all([...document.images].map(i=>i.decode().catch(()=>0))).then(()=>{print()})<\/script>`);
+  w.document.close();
+};
 function renderHot(){
   $("stage").querySelectorAll(".hot").forEach(b => b.remove());
   const here=R.acts.filter(a=>a.pdfPage===R.page),hasRead=!!(R.read?.[R.page]||[]).length;
@@ -632,6 +823,7 @@ function goPage(n){
   if(!R.lv)return;
   n=Math.min(level(R.lv).pages,Math.max(1,Math.round(n)||R.page));
   $("pageInput").value=n;
+  if(flowOn()){flowTo(n,Math.abs(n-R.page)<=4);return}
   if(n!==R.page)location.hash=R.lv+"-p"+pad3(n);
 }
 $("prevPage").onclick=()=>goPage(R.page-1);
@@ -654,12 +846,14 @@ document.addEventListener("keydown",e=>{
     e.defaultPrevented||e.target.closest('input,textarea,select,[contenteditable]')||
     e.altKey||e.ctrlKey||e.metaKey)return;
   if(e.key==="ArrowRight"||e.key==="ArrowLeft"){
-    e.preventDefault();goPage(R.page+(e.key==="ArrowRight"?1:-1));
+    e.preventDefault();goPage(R.page+(e.key==="ArrowRight"?1:-1)*(flowOn()&&flow.classList.contains("double")?2:1));
+  }else if(["+","-","="].includes(e.key)&&flowOn()){
+    e.preventDefault();flowZoom=Math.min(3,Math.max(.5,flowZoom*(e.key==="-"?1/1.25:1.25)));sizeFlow();
   }else if(["+","-","="].includes(e.key)){
     e.preventDefault();zoomBy(e.key==="-"?1/1.25:1.25);
   }else if(["ArrowDown","ArrowUp","PageDown","PageUp"].includes(e.key)){
     e.preventDefault();
-    port.scrollBy({top:(e.key.endsWith("Up")?-1:1)*(e.key.startsWith("Page")?port.clientHeight*.84:70),behavior:reduceMotion?"instant":"smooth"});
+    (flowOn()?flow:port).scrollBy({top:(e.key.endsWith("Up")?-1:1)*(e.key.startsWith("Page")?(flowOn()?flow:port).clientHeight*.84:70),behavior:reduceMotion?"instant":"smooth"});
   }
 });
 // Défilement natif en hauteur. Lorsqu’on zoome, un glissement sert à déplacer la page.
