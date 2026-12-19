@@ -202,7 +202,12 @@
     "line": 8
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "man",
+   "woman"
+  ]
  },
  {
   "id": "cm2-u01-p026-oral",
@@ -296,7 +301,12 @@
     "line": 9
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "narrator",
+   "oldwoman",
+   "boy"
+  ]
  },
  {
   "id": "cm2-u01-p030-oral",
@@ -387,7 +397,13 @@
     "line": 9
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "woman",
+   "man",
+   "boy",
+   "girl"
+  ]
  },
  {
   "id": "cm2-u01-p042-oral",
@@ -472,7 +488,11 @@
     "line": 8
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man",
+   "girl"
+  ]
  },
  {
   "id": "cm2-u02-p046-chant",
@@ -715,7 +735,11 @@
     "line": 8
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "woman",
+   "woman"
+  ]
  },
  {
   "id": "cm2-u02-p064-oral",
@@ -804,7 +828,11 @@
     "line": 10
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man",
+   "man"
+  ]
  },
  {
   "id": "cm2-u02-p068-oral",
@@ -893,7 +921,11 @@
     "line": 10
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man",
+   "man"
+  ]
  },
  {
   "id": "cm2-u02-p080-oral",
@@ -965,7 +997,10 @@
     "line": 4
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man"
+  ]
  },
  {
   "id": "cm2-u03-p084-chant",
@@ -1229,7 +1264,11 @@
     "line": 3
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man",
+   "man"
+  ]
  },
  {
   "id": "cm2-u03-p102-oral",
@@ -1301,7 +1340,10 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "woman"
+  ]
  },
  {
   "id": "cm2-u03-p106-oral",
@@ -1387,7 +1429,12 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man",
+   "girl",
+   "woman"
+  ]
  },
  {
   "id": "cm2-u03-p118-oral",
@@ -1463,7 +1510,10 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "narrator"
+  ]
  },
  {
   "id": "cm2-u04-p122-chant",
@@ -1686,7 +1736,11 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man",
+   "man"
+  ]
  },
  {
   "id": "cm2-u04-p140-oral",
@@ -1762,7 +1816,10 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man"
+  ]
  },
  {
   "id": "cm2-u04-p144-oral",
@@ -1847,7 +1904,11 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "boy"
+  ]
  },
  {
   "id": "cm2-u04-p156-oral",
@@ -1919,7 +1980,10 @@
     "line": 5
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man"
+  ]
  },
  {
   "id": "cm2-u05-p160-chant",
@@ -2137,7 +2201,11 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "woman",
+   "woman"
+  ]
  },
  {
   "id": "cm2-u05-p178-oral",
@@ -2209,7 +2277,10 @@
     "line": 5
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man"
+  ]
  },
  {
   "id": "cm2-u05-p182-oral",
@@ -2302,7 +2373,11 @@
     "line": 9
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "woman",
+   "man"
+  ]
  },
  {
   "id": "cm2-u05-p194-oral",
@@ -2374,7 +2449,10 @@
     "line": 3
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "woman"
+  ]
  },
  {
   "id": "cm2-u06-p198-chant",
@@ -2612,7 +2690,13 @@
     "line": 9
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "girl",
+   "girl",
+   "girl"
+  ]
  },
  {
   "id": "cm2-u06-p216-oral",
@@ -2684,7 +2768,10 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "narrator"
+  ]
  },
  {
   "id": "cm2-u06-p220-oral",
@@ -2765,7 +2852,11 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "boy"
+  ]
  },
  {
   "id": "cm2-u06-p232-oral",
@@ -2837,6 +2928,9 @@
     "line": 5
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "narrator"
+  ]
  }
 ]

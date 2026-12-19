@@ -206,7 +206,12 @@
     "line": 10
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "boy",
+   "man"
+  ]
  },
  {
   "id": "cm1-u01-p026-oral",
@@ -296,7 +301,12 @@
     "line": 10
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man",
+   "woman",
+   "woman"
+  ]
  },
  {
   "id": "cm1-u01-p030-oral",
@@ -382,7 +392,12 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "woman",
+   "boy"
+  ]
  },
  {
   "id": "cm1-u01-p042-oral",
@@ -468,7 +483,12 @@
     "line": 3
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "narrator",
+   "boy",
+   "woman"
+  ]
  },
  {
   "id": "cm1-u02-p046-chant",
@@ -694,7 +714,11 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "oldwoman"
+  ]
  },
  {
   "id": "cm1-u02-p064-oral",
@@ -785,7 +809,13 @@
     "line": 5
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "woman",
+   "girl",
+   "man"
+  ]
  },
  {
   "id": "cm1-u02-p068-oral",
@@ -874,7 +904,11 @@
     "line": 8
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "boy"
+  ]
  },
  {
   "id": "cm1-u02-p080-oral",
@@ -964,7 +998,12 @@
     "line": 5
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "woman",
+   "man"
+  ]
  },
  {
   "id": "cm1-u03-p084-chant",
@@ -1199,7 +1238,11 @@
     "line": 9
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "woman"
+  ]
  },
  {
   "id": "cm1-u03-p102-oral",
@@ -1276,7 +1319,11 @@
     "line": 4
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "woman",
+   "woman"
+  ]
  },
  {
   "id": "cm1-u03-p106-oral",
@@ -1353,7 +1400,11 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy"
+  ]
  },
  {
   "id": "cm1-u03-p118-oral",
@@ -1442,7 +1493,11 @@
     "line": 4
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "girl"
+  ]
  },
  {
   "id": "cm1-u04-p122-chant",
@@ -1634,7 +1689,11 @@
     "line": 5
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "woman"
+  ]
  },
  {
   "id": "cm1-u04-p140-oral",
@@ -1712,7 +1771,12 @@
     "line": 4
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "woman",
+   "girl",
+   "boy"
+  ]
  },
  {
   "id": "cm1-u04-p144-oral",
@@ -1801,7 +1865,11 @@
     "line": 9
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "woman"
+  ]
  },
  {
   "id": "cm1-u04-p156-oral",
@@ -1886,7 +1954,11 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man",
+   "girl"
+  ]
  },
  {
   "id": "cm1-u05-p160-chant",
@@ -2088,7 +2160,11 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "man"
+  ]
  },
  {
   "id": "cm1-u05-p178-oral",
@@ -2173,7 +2249,11 @@
     "line": 8
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "woman",
+   "boy"
+  ]
  },
  {
   "id": "cm1-u05-p182-oral",
@@ -2259,7 +2339,12 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "girl",
+   "man"
+  ]
  },
  {
   "id": "cm1-u05-p194-oral",
@@ -2352,7 +2437,11 @@
     "line": 5
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "woman",
+   "man"
+  ]
  },
  {
   "id": "cm1-u06-p198-chant",
@@ -2549,7 +2638,11 @@
     "line": 8
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man",
+   "boy"
+  ]
  },
  {
   "id": "cm1-u06-p216-oral",
@@ -2625,7 +2718,10 @@
     "line": 5
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man"
+  ]
  },
  {
   "id": "cm1-u06-p220-oral",
@@ -2714,7 +2810,11 @@
     "line": 10
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "man"
+  ]
  },
  {
   "id": "cm1-u06-p232-oral",
@@ -2786,6 +2886,9 @@
     "line": 5
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man"
+  ]
  }
 ]

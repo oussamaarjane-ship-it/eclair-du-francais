@@ -176,7 +176,13 @@
     "line": 10
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "girl",
+   "woman",
+   "man"
+  ]
  },
  {
   "id": "ce1-u01-p016-quiz",
@@ -292,7 +298,13 @@
     "line": 5
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "girl",
+   "woman",
+   "boy"
+  ]
  },
  {
   "id": "ce1-u01-p028-quiz",
@@ -403,7 +415,12 @@
     "line": 3
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "woman",
+   "boy"
+  ]
  },
  {
   "id": "ce1-u01-p038-quiz",
@@ -518,7 +535,12 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "girl",
+   "woman"
+  ]
  },
  {
   "id": "ce1-u01-p048-quiz",
@@ -728,7 +750,11 @@
     "line": 2
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "woman"
+  ]
  },
  {
   "id": "ce1-u02-p060-quiz",
@@ -933,7 +959,11 @@
     "line": 8
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "boy"
+  ]
  },
  {
   "id": "ce1-u02-p074-oral",
@@ -1017,7 +1047,14 @@
     "line": 0
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "girl",
+   "boy",
+   "man",
+   "woman"
+  ]
  },
  {
   "id": "ce1-u02-p078-quiz",
@@ -1221,7 +1258,14 @@
     "line": 4
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man",
+   "woman",
+   "woman",
+   "man",
+   "woman"
+  ]
  },
  {
   "id": "ce1-u03-p090-chant",
@@ -1394,7 +1438,11 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "boy"
+  ]
  },
  {
   "id": "ce1-u03-p098-quiz",
@@ -1596,7 +1644,12 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "man",
+   "man",
+   "man"
+  ]
  },
  {
   "id": "ce1-u03-p112-oral",
@@ -1681,7 +1734,11 @@
     "line": 4
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "woman"
+  ]
  },
  {
   "id": "ce1-u03-p116-quiz",
@@ -1878,7 +1935,11 @@
     "line": 2
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "boy"
+  ]
  },
  {
   "id": "ce1-u04-p128-chant",
@@ -2049,7 +2110,12 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "man",
+   "boy"
+  ]
  },
  {
   "id": "ce1-u04-p136-quiz",
@@ -2260,7 +2326,13 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy",
+   "boy",
+   "girl"
+  ]
  },
  {
   "id": "ce1-u04-p150-oral",
@@ -2337,7 +2409,11 @@
     "line": 4
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "woman"
+  ]
  },
  {
   "id": "ce1-u04-p154-quiz",
@@ -2534,7 +2610,11 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy"
+  ]
  },
  {
   "id": "ce1-u05-p166-chant",
@@ -2720,7 +2800,11 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy"
+  ]
  },
  {
   "id": "ce1-u05-p174-quiz",
@@ -2923,7 +3007,13 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "woman",
+   "girl",
+   "boy",
+   "boy"
+  ]
  },
  {
   "id": "ce1-u05-p188-oral",
@@ -3008,7 +3098,11 @@
     "line": 8
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "girl"
+  ]
  },
  {
   "id": "ce1-u05-p192-quiz",
@@ -3209,7 +3303,11 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy"
+  ]
  },
  {
   "id": "ce1-u06-p204-chant",
@@ -3385,7 +3483,12 @@
     "line": 5
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "girl",
+   "girl"
+  ]
  },
  {
   "id": "ce1-u06-p212-quiz",
@@ -3587,7 +3690,12 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy",
+   "boy"
+  ]
  },
  {
   "id": "ce1-u06-p226-oral",
@@ -3676,7 +3784,11 @@
     "line": 10
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy"
+  ]
  },
  {
   "id": "ce1-u06-p230-quiz",
@@ -3877,6 +3989,10 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy"
+  ]
  }
 ]

@@ -7,7 +7,8 @@
   "toc": "data/cp-toc.json",
   "activities": "data/cp-activities.json",
   "cover": "media/covers/cp.webp",
-  "color": "#2fb36b"
+  "color": "#2fb36b",
+  "read": "data/cp-read.json"
  },
  {
   "id": "ce1",
@@ -17,7 +18,8 @@
   "toc": "data/ce1-toc.json",
   "activities": "data/ce1-activities.json",
   "cover": "media/covers/ce1.webp",
-  "color": "#f08a24"
+  "color": "#f08a24",
+  "read": "data/ce1-read.json"
  },
  {
   "id": "ce2",
@@ -27,7 +29,8 @@
   "toc": "data/ce2-toc.json",
   "activities": "data/ce2-activities.json",
   "cover": "media/covers/ce2.webp",
-  "color": "#e0457b"
+  "color": "#e0457b",
+  "read": "data/ce2-read.json"
  },
  {
   "id": "cm1",
@@ -37,7 +40,8 @@
   "toc": "data/cm1-toc.json",
   "activities": "data/cm1-activities.json",
   "cover": "media/covers/cm1.webp",
-  "color": "#14a3c7"
+  "color": "#14a3c7",
+  "read": "data/cm1-read.json"
  },
  {
   "id": "cm2",
@@ -47,7 +51,8 @@
   "toc": "data/cm2-toc.json",
   "activities": "data/cm2-activities.json",
   "cover": "media/covers/cm2.webp",
-  "color": "#8a5cd6"
+  "color": "#8a5cd6",
+  "read": "data/cm2-read.json"
  },
  {
   "id": "ce6",
@@ -57,6 +62,7 @@
   "toc": "data/ce6-toc.json",
   "activities": "data/ce6-activities.json",
   "cover": "media/covers/ce6.webp",
-  "color": "#d9483b"
+  "color": "#d9483b",
+  "read": "data/ce6-read.json"
  }
 ]

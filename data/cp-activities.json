@@ -63,7 +63,7 @@
    0.56
   ],
   "audio": "media/cp/cp-u01-p009-poesie.mp3",
-  "duration": 151.04
+  "duration": 172.38
  },
  {
   "id": "cp-u01-p012-oral",
@@ -177,7 +177,12 @@
     "line": 8
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy",
+   "woman"
+  ]
  },
  {
   "id": "cp-u01-p018-exercice",
@@ -310,7 +315,13 @@
     "line": 1
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy",
+   "girl",
+   "girl"
+  ]
  },
  {
   "id": "cp-u01-p026-quiz",
@@ -435,7 +446,14 @@
     "line": 9
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "girl",
+   "boy",
+   "girl",
+   "boy"
+  ]
  },
  {
   "id": "cp-u01-p036-quiz",
@@ -612,7 +630,11 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "woman"
+  ]
  },
  {
   "id": "cp-u02-p050-quiz",
@@ -731,7 +753,12 @@
     "line": 9
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "woman",
+   "man"
+  ]
  },
  {
   "id": "cp-u02-p058-quiz",
@@ -856,7 +883,14 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "man",
+   "woman",
+   "oldwoman",
+   "girl"
+  ]
  },
  {
   "id": "cp-u02-p068-quiz",
@@ -1050,7 +1084,12 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy",
+   "woman"
+  ]
  },
  {
   "id": "cp-u03-p082-quiz",
@@ -1172,7 +1211,11 @@
     "line": 10
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "girl"
+  ]
  },
  {
   "id": "cp-u03-p090-quiz",
@@ -1288,7 +1331,13 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy",
+   "woman",
+   "man"
+  ]
  },
  {
   "id": "cp-u03-p100-quiz",
@@ -1509,7 +1558,12 @@
     "line": 0
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "woman",
+   "boy",
+   "girl"
+  ]
  },
  {
   "id": "cp-u04-p114-quiz",
@@ -1620,7 +1674,12 @@
     "line": 5
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "girl",
+   "man"
+  ]
  },
  {
   "id": "cp-u04-p122-quiz",
@@ -1740,7 +1799,13 @@
     "line": 2
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "boy",
+   "girl",
+   "man",
+   "man"
+  ]
  },
  {
   "id": "cp-u04-p132-quiz",
@@ -1930,7 +1995,13 @@
     "line": 7
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy",
+   "man",
+   "man"
+  ]
  },
  {
   "id": "cp-u05-p146-quiz",
@@ -2050,7 +2121,13 @@
     "line": 4
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy",
+   "woman",
+   "man"
+  ]
  },
  {
   "id": "cp-u05-p154-quiz",
@@ -2173,7 +2250,12 @@
     "line": 9
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy",
+   "man"
+  ]
  },
  {
   "id": "cp-u05-p164-quiz",
@@ -2381,7 +2463,11 @@
     "line": 6
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy"
+  ]
  },
  {
   "id": "cp-u06-p178-quiz",
@@ -2489,7 +2575,13 @@
     "line": 3
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy",
+   "man",
+   "woman"
+  ]
  },
  {
   "id": "cp-u06-p186-quiz",
@@ -2613,7 +2705,13 @@
     "line": 2
    }
   ],
-  "narrated": true
+  "narrated": true,
+  "cast": [
+   "girl",
+   "boy",
+   "man",
+   "woman"
+  ]
  },
  {
   "id": "cp-u06-p196-quiz",

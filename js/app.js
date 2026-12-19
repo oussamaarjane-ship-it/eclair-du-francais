@@ -311,7 +311,7 @@ audioListeners.add(() => {
 });
 
 /* ---------- Lecteur ---------- */
-const R = { lv: null, page: 1, toc: null, acts: [], hdLoaded: false, imgCache: new Map() };
+const R = { lv: null, page: 1, toc: null, acts: [], read: {}, hdLoaded: false, imgCache: new Map() };
 function preload(src){
   if (R.imgCache.has(src)) return R.imgCache.get(src);
   const im = new Image(); im.decoding = "async"; im.src = src;
@@ -445,10 +445,10 @@ async function openReader(lvId, page){
   show("reader");
   document.querySelector('#topNav a[data-lv="'+lvId+'"]')?.setAttribute("aria-current","page");
   if(R.lv!==lvId||!R.toc){
-    R.lv=lvId;R.toc=null;R.acts=[];R.imgCache.clear();
-    const result=await Promise.all([getJSON(lv.toc).catch(()=>null),getJSON(lv.activities).catch(()=>[])]);
+    R.lv=lvId;R.toc=null;R.acts=[];R.read={};R.imgCache.clear();
+    const result=await Promise.all([getJSON(lv.toc).catch(()=>null),getJSON(lv.activities).catch(()=>[]),lv.read?getJSON(lv.read).catch(()=>({})):{}]);
     if(lvId!==R.lv||$("reader").hidden||location.hash!==original)return;
-    [R.toc,R.acts]=result;
+    [R.toc,R.acts,R.read]=result;
     renderToc();
     $("bookLevels").innerHTML=LEVELS.map(l=>'<a href="'+esc(levelHref(l))+'" '+(l.id===lvId?'aria-current="page"':'')+'>'+esc(l.name)+'</a>').join("");
   }
@@ -483,14 +483,15 @@ async function openReader(lvId, page){
 }
 function renderHot(){
   $("stage").querySelectorAll(".hot").forEach(b => b.remove());
-  const here=R.acts.filter(a=>a.pdfPage===R.page);
-  $("pageTools").hidden=!here.length;
+  const here=R.acts.filter(a=>a.pdfPage===R.page),hasRead=!!(R.read?.[R.page]||[]).length;
+  $("pageTools").hidden=!here.length&&!hasRead;
   $("pageTools").innerHTML=here.map(a=>{
     const chant=a.type==="chant",oral=a.type==="oral",poem=a.type==="poesie";
     const label=chant?(a.audio?"Chant et paroles":"Lire le chant"):oral?"Dialogue":poem?"Écouter la poésie":"Je m’entraîne";
     const icon=chant||poem?"musicI":oral?"bookI":"quizzI";
     return `<a class="btn btn-small ${chant?"btn-gold":""}" href="#${a.id}"><svg class="r-icon" aria-hidden="true"><use href="#${icon}"/></svg>${label}</a>`;
   }).join("");
+  if(hasRead)$("pageTools").insertAdjacentHTML("beforeend",'<span class="read-hint">🔊 Touche le texte pour l’écouter</span>');
   R.acts.filter(a => a.pdfPage === R.page && a.hotspot && (a.type !== "chant" || a.audio || a.lines)).forEach(a => {
     const [x, y, w, h] = a.hotspot, b = document.createElement("button");
 
@@ -498,9 +499,19 @@ function renderHot(){
     b.style.cssText = `left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${h * 100}%`;
     const chant = a.type === "chant";
     b.classList.add("k-" + a.type);
-    b.setAttribute("aria-label", chant ? `Écouter le chant « ${a.title} »` : `${a.action} : ${a.title}`);
+    b.setAttribute("aria-label", chant ? `Écouter le chant « ${a.title} »` : a.type === "oral" ? `Écouter le dialogue : ${a.title}` : `${a.action} : ${a.title}`);
     b.title=b.getAttribute("aria-label");
-    b.addEventListener("click", () => { if (Date.now() - (R.swiped || 0) < 180) return; chant && a.audio ? miniToggle(a) : (location.hash = a.id); });
+    b.addEventListener("click", () => { if (Date.now() - (R.swiped || 0) < 180) return; chant && a.audio ? miniToggle(a) : a.type === "oral" && a.dialogue?.length ? sayDialogue(a) : (location.hash = a.id); });
+    $("stage").append(b);
+  });
+  /* zones de lecture : toucher le texte le lit à voix haute */
+  const zones=R.read?.[R.page]||[];
+  zones.forEach((z,i)=>{
+    const [x,y,w,h]=z.b,b=document.createElement("button");
+    b.type="button";b.className="hot k-read";b.dataset.id=`read-${R.lv}-${R.page}-${i}`;
+    b.style.cssText=`left:${x*100}%;top:${y*100}%;width:${w*100}%;height:${h*100}%`;
+    b.setAttribute("aria-label","Écouter : "+z.t.slice(0,80));b.title="Touche pour écouter";
+    b.addEventListener("click",()=>{if(Date.now()-(R.swiped||0)<180)return;sayZone(R.lv,R.page,zones,i)});
     $("stage").append(b);
   });
 }
@@ -522,7 +533,70 @@ $("mClose").onclick=()=>{
   stopAudio();hideMini();paper.querySelector(".hot")?.focus({preventScroll:true});
 };
 let miniAct = null, miniSeeking = false;
+
+/* Lecture à voix haute depuis la page : dialogue (voix des personnages) ou texte de lecture. */
+const sayBar=document.createElement("div");
+sayBar.className="mini glass say";sayBar.id="say";sayBar.hidden=true;
+sayBar.setAttribute("role","group");sayBar.setAttribute("aria-label","Lecture à voix haute");
+sayBar.innerHTML=`<button class="btn btn-round" id="sPlay" type="button" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    <span class="sr" id="sPlayLabel">Écouter</span></button>
+  <div class="say-txt" aria-live="polite"><strong id="sWho"></strong><span id="sLine"></span></div>
+  <div class="acts"><a class="btn btn-gold" id="sOpen" href="#">Ouvrir</a>
+    <button class="rtool r-square" id="sClose" type="button" aria-label="Arrêter la lecture" title="Arrêter la lecture"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>`;
+mini.after(sayBar);
+let sayItems=[],sayI=0,sayOn=false,sayHot=null,sayLv="";
+function sayState(on){
+  sayOn=on;$("sPlay").setAttribute("aria-pressed",on);$("sPlayLabel").textContent=on?"Pause":"Écouter";
+  $("stage").querySelector(`.hot[data-id="${sayHot}"]`)?.classList.toggle("on",on);
+  if(!on)$("stage").querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
+}
+function sayRun(i,token){
+  if(token!==voiceSession)return;
+  if(i>=sayItems.length){sayI=0;sayState(false);return}
+  sayI=i;const it=sayItems[i];
+  $("sWho").textContent=it.who;$("sLine").textContent=it.text;
+  $("stage").querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
+  if(it.zone)$("stage").querySelector(`.hot[data-id="${it.zone}"]`)?.classList.add("reading");
+  const u=utter(it.text,it.kind,it.k,sayLv);
+  if(!u){$("sLine").textContent="Active une voix française sur ton appareil pour écouter.";sayState(false);return}
+  u.onend=()=>{if(token===voiceSession)setTimeout(()=>sayRun(i+1,token),it.pause??280)};
+  u.onerror=()=>{if(token===voiceSession)sayState(false)};
+  speechSynthesis.speak(u);
+}
+function sayStart(items,{title,href,hot,lv}){
+  stopAudio();hideMini();stopSpeech();
+  if(sayHot)$("stage").querySelector(`.hot[data-id="${sayHot}"]`)?.classList.remove("on");
+  sayItems=items;sayHot=hot;sayLv=lv;
+  $("sOpen").hidden=!href;if(href)$("sOpen").href=href;
+  $("sWho").textContent=title;$("sLine").textContent="";
+  sayBar.hidden=false;sayState(true);sayRun(0,voiceSession);
+}
+function sayClose(){
+  if(sayBar.hidden)return;
+  stopSpeech();sayState(false);sayBar.hidden=true;sayItems=[];sayHot=null;
+}
+$("sPlay").onclick=()=>{
+  if(sayOn){stopSpeech();sayState(false);return}
+  stopSpeech();sayState(true);sayRun(sayI,voiceSession);
+};
+$("sClose").onclick=()=>{const h=sayHot;sayClose();$("stage").querySelector(`.hot[data-id="${h}"]`)?.focus({preventScroll:true})};
+addEventListener("hashchange",sayClose);
+function sayDialogue(a){
+  if(sayHot===a.id&&!sayBar.hidden){$("sPlay").click();return}
+  const items=a.dialogue.map(({role,text})=>{const [kind,k]=castOf(a,role);return{text,kind,k,who:role<0?"Le conteur":a.roles[role]}});
+  sayStart(items,{title:a.title,href:"#"+a.id,hot:a.id,lv:a.level});
+}
+/* Texte d’une zone de lecture, découpé en phrases. */
+function sentences(t){return(t.match(/[^.!?…]+(?:[.!?…]+[»"”)]*|$)/g)||[t]).map(x=>x.trim()).filter(Boolean)}
+function sayZone(lvId,page,zones,i){
+  const id=`read-${lvId}-${page}-${i}`;
+  if(sayHot===id&&!sayBar.hidden){$("sPlay").click();return}
+  const items=sentences(zones[i].t).map(text=>({text,kind:"reader",k:0,who:"Lecture",zone:id}));
+  sayStart(items,{title:"Lecture",href:"",hot:id,lv:lvId});
+}
 function miniToggle(a){
+  sayClose();
   if (miniAct?.id !== a.id){
     miniAct = a; loadTrack(a.id, a.audio);
     $("mTitle").textContent = a.title; $("mCur").textContent="0:00";$("mSeek").value=0;
@@ -846,6 +920,45 @@ function renderPoem(a, lv, el){
   addEventListener("hashchange", () => { stopSpeech(); window.speechSynthesis?.removeEventListener?.("voiceschanged", refresh); }, { once: true });
 }
 
+/* Voix des personnages : petit garçon, petite fille, maman, papa, grands-parents, conteur. */
+const FEM=/amélie|amelie|audrey|aurélie|aurelie|marie|denise|eloise|julie|hortense|virginie|céline|celine|\bl[ée]a\b|chantal|sylvie|caroline|brigitte|coralie|jacqueline|joséphine|josephine|vivienne|yvette|océane|oceane|sandy|shelley|flo\b|grandma|female|femme|google/i;
+const MAS=/thomas|henri|paul|claude|daniel|nicolas|jacques|r[ée]my|antoine|guillaume|jean|alain|mathieu|fabrice|j[ée]r[ôo]me|g[ée]rard|eddy|reed|rocko|grandpa|yves|maxime|louis|thierry|beno[iî]t|\bmale\b|homme/i;
+const KID=/eloise|enfant|child|kid/i;
+function frVoices(){
+  const all=(window.speechSynthesis?.getVoices()||[]).filter(v=>/^fr(-|_|$)/i.test(v.lang));
+  const fr=all.filter(v=>/^fr.fr/i.test(v.lang)), list=fr.length?[...fr,...all.filter(v=>!fr.includes(v))]:all;
+  const kid=list.filter(v=>KID.test(v.name)), fem=list.filter(v=>FEM.test(v.name)&&!KID.test(v.name)), mas=list.filter(v=>MAS.test(v.name)&&!FEM.test(v.name));
+  const other=list.filter(v=>!kid.includes(v)&&!fem.includes(v)&&!mas.includes(v));
+  return {list,kid,fem:fem.length?fem:other.length?other:list,mas,other};
+}
+/* k : rang du personnage parmi ceux du même type (deux petits garçons n’ont pas la même voix). */
+function castVoice(kind,k=0){
+  const V=frVoices(); if(!V.list.length)return null;
+  const pick=(arr,i)=>arr.length?arr[i%arr.length]:null, nudge=(k%2?1:-1)*Math.ceil(k/2)*.08;
+  const F=pick(V.fem,k), M=pick(V.mas,k);
+  switch(kind){
+    case"girl":return V.kid.length?{v:pick(V.kid,k),pitch:1.12+nudge,rate:1}:{v:pick(V.fem,k+1)||F,pitch:1.5+nudge,rate:1.04};
+    case"boy":return M?{v:M,pitch:1.62+nudge,rate:1.05}:{v:pick(V.fem,k+1)||F,pitch:1.32+nudge,rate:1.06};
+    case"woman":return{v:F,pitch:1+nudge,rate:.95};
+    case"oldwoman":return{v:F,pitch:.82,rate:.84};
+    case"man":return M?{v:M,pitch:.95+nudge,rate:.94}:{v:F,pitch:.62+nudge,rate:.92};
+    case"oldman":return M?{v:M,pitch:.78,rate:.84}:{v:F,pitch:.55,rate:.84};
+    default:return{v:M||F,pitch:.98,rate:.9};   /* conteur, lecteur */
+  }
+}
+function castOf(a,role){
+  if(role<0)return["narrator",0];
+  const c=a.cast||[],kind=c[role]||"boy";
+  return[kind,c.slice(0,role).filter(x=>x===kind).length];
+}
+function utter(text,kind,k,lvId){
+  const cv=castVoice(kind,k); if(!cv?.v)return null;
+  const u=new SpeechSynthesisUtterance(text);
+  u.voice=cv.v;u.lang=cv.v.lang;u.pitch=Math.max(0,Math.min(2,cv.pitch));
+  u.rate=cv.rate*(lvId==="cp"?.88:lvId==="ce1"?.94:1);
+  return u;
+}
+
 /* Dialogues et questions complémentaires. */
 let voiceSession = 0;
 function stopSpeech(){
@@ -899,13 +1012,10 @@ function renderOral(a,lv,el){
       info.textContent="À toi, "+a.roles[role]+" ! Lis la phrase puis appuie sur Continuer.";
       return;
     }
-    const list=voices(),v=role<0?list[0]:list[(role+(list.length>1?1:0))%list.length];
-    if(!v){reset();return}
+    const [kind,k]=castOf(a,role),u=utter(text,kind,k,lv.id);
+    if(!u){reset();return}
     speaking=true;all.textContent="Arrêter";
     info.textContent=role<0?"Le conteur raconte.":a.roles[role]+" parle.";
-    const u=new SpeechSynthesisUtterance(text);
-    u.voice=v;u.lang=v.lang;u.rate=lv.id==="cp"?.82:.91;
-    u.pitch=role<0?.96:[1,1.14,.91,1.06,1.2][role%5];if(role<0)u.rate*=.95;
     u.onend=()=>{if(token!==voiceSession)return;if(chain)setTimeout(()=>speak(i+1,true,token),290);else reset()};
     u.onerror=()=>{if(token===voiceSession){reset();info.textContent="La voix est indisponible. Lis le dialogue à voix haute."}};
     window.speechSynthesis.speak(u);
