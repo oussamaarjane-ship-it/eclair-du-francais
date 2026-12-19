@@ -247,3 +247,10 @@ body.over .a-head .btn-ghost{display:none}
 .bubble.narrator strong{color:#a5620a;font-style:normal;text-transform:uppercase;letter-spacing:.06em;font-size:12px}
 .bubble.narrator.current{background:#fff0a5;border-style:solid;border-color:#ffc12a}
 .panel.speaking{outline:4px solid #ffc12a;outline-offset:2px}
+/* niveaux CM1, CM2, 6e */
+.cover.cm1{--co:#0b6f8c;--bg:#dcf4fb;--edge:#a8e2f2}
+.cover.cm2{--co:#9b1f5c;--bg:#fde4f0;--edge:#f7b6d4}
+.cover.ce6{--co:#a32020;--bg:#ffe3e0;--edge:#ffb9b1}
+.shelf.cm1{--co:#0b6f8c;--bg1:#e9f8fc;--bg2:#c8ecf6;--edge:#9fdcee;--btn:#1490b4;--btn2:#0b6a87}
+.shelf.cm2{--co:#9b1f5c;--bg1:#fdedf5;--bg2:#f9cfe3;--edge:#f2a9cb;--btn:#c2307a;--btn2:#8e1d55}
+.shelf.ce6{--co:#a32020;--bg1:#fff0ee;--bg2:#ffd3cd;--edge:#ffb0a6;--btn:#d23b30;--btn2:#9c2019}

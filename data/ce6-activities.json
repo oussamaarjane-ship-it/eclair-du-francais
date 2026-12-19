@@ -1,0 +1,2455 @@
+[
+ {
+  "id": "ce6-u01-p008-chant",
+  "level": "ce6",
+  "unit": 1,
+  "printedPage": 8,
+  "pdfPage": 8,
+  "type": "chant",
+  "title": "Mon doux pays, le Maroc !",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Jean-Marc Henry",
+  "credit": "Jean-Marc Henry",
+  "lines": [
+   "Je suis fier d’être marocain,",
+   "De me couvrir dans mon drapeau,",
+   "C′est sur ses rochers et ses grains,",
+   "Que je creuserai mon tombeau !",
+   "",
+   "Je suis fier d’être marocain,",
+   "Dans un Pays libéral et démocratique,",
+   "Trait d’union de tous les chemins,",
+   "Océaniques et atlantiques !",
+   "",
+   "Je suis fier d’être marocain,",
+   "Terre de mes parents et mes ancêtres",
+   "Je lève mon drapeau avec mes deux mains",
+   "En gratifiant le savoir de nos maîtres !"
+  ],
+  "hotspot": [
+   0.2177,
+   0.238,
+   0.4859,
+   0.5548
+  ]
+ },
+ {
+  "id": "ce6-u01-p009-poesie",
+  "level": "ce6",
+  "unit": 1,
+  "printedPage": 9,
+  "pdfPage": 9,
+  "type": "poesie",
+  "title": "Dialogue entre les civilisations",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Alain Boudet",
+  "credit": "Alain Boudet",
+  "lines": [
+   "Des cinq continents variés",
+   "Irrigués par les mers et les océans",
+   "Abrités par des monts et des sommets enneigés",
+   "La parole aisée entre les nations n’est pas toujours réalité.",
+   "",
+   "Oblitérer avec patience et tact les différences mal",
+   "appréhendées",
+   "Gagner la confiance par l ‛écoute et le respect mutuels",
+   "Unir les volontés pour de nobles desseins",
+   "Etre riches de complémentarités révélant notre",
+   "universalité.",
+   "",
+   "En l ‛an 2008 de ce nouveau millénaire",
+   "Nous sommes plus de 6 milliards d′humains.",
+   "Trois fois plus qu’en 1927.",
+   "Nous serons 9 milliards en 2050.",
+   "Raison de plus pour décider",
+   "D′en finir avec :",
+   "",
+   "• Les conflits armés",
+   "• La faim, les épidémies,",
+   "• Les atteintes aux droits de l’homme.",
+   "•  Les agressions contre l′environnement ( ...)"
+  ],
+  "hotspot": [
+   0.3824,
+   0.221,
+   0.551,
+   0.7172
+  ]
+ },
+ {
+  "id": "ce6-u01-p012-oral",
+  "level": "ce6",
+  "unit": 1,
+  "printedPage": 12,
+  "pdfPage": 12,
+  "type": "oral",
+  "title": "Offrir un cadeau, offrir à boire ou à manger",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Nawfal",
+   "Jalil",
+   "Ilias"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est l’anniversaire de Nawfal. Ses amis sont réunis autour d’une table décorée de ballons. Tout le monde porte un chapeau pointu, et un beau gâteau aux fraises attend au milieu de la table."
+   },
+   {
+    "role": 1,
+    "text": "Joyeux anniversaire, Nawfal ! Tiens, c’est pour toi. Ilias et moi, nous t’avons acheté un cadeau."
+   },
+   {
+    "role": 2,
+    "text": "Nous espérons qu’il va te plaire. Ouvre-le vite !"
+   },
+   {
+    "role": -1,
+    "text": "Nawfal défait le ruban du paquet bleu et découvre un jeu de construction."
+   },
+   {
+    "role": 0,
+    "text": "Oh, un jeu de construction ! Merci beaucoup, c’est exactement ce que je voulais ! Vous êtes vraiment gentils."
+   },
+   {
+    "role": 1,
+    "text": "De rien, tu le mérites. Tu as onze ans aujourd’hui, c’est un grand jour !"
+   },
+   {
+    "role": 0,
+    "text": "Asseyez-vous, je vous en prie. Voulez-vous boire quelque chose ? Je vous offre un jus d’orange ou un verre de limonade ?"
+   },
+   {
+    "role": 1,
+    "text": "Un jus d’orange, s’il te plaît."
+   },
+   {
+    "role": 0,
+    "text": "Et toi, Ilias ? Tu veux aussi un morceau de gâteau ?"
+   },
+   {
+    "role": 2,
+    "text": "Merci, c’est très gentil, mais je préfère prendre de la limonade avec un petit gâteau au chocolat."
+   },
+   {
+    "role": 0,
+    "text": "Servez-vous, mes amis ! Bon appétit, et merci d’être venus."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.067,
+   0.27,
+   0.8655,
+   0.4059
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p012.webp",
+    "alt": "Offrir un cadeau, offrir à boire, page 12"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qu’offrent Jalil et Ilias à Nawfal ?",
+    "answer": "Un jeu de construction",
+    "other": "Un ballon",
+    "line": 3
+   },
+   {
+    "text": "Que préfère prendre Ilias ?",
+    "answer": "De la limonade avec un gâteau au chocolat",
+    "other": "Un jus d’orange",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u01-p026-oral",
+  "level": "ce6",
+  "unit": 1,
+  "printedPage": 26,
+  "pdfPage": 26,
+  "type": "oral",
+  "title": "La Koutoubia",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document présente un monument célèbre de Marrakech. Sur l’illustration, un haut minaret se dresse au milieu des palmiers et d’un jardin plein de fleurs rouges."
+   },
+   {
+    "role": 0,
+    "text": "La Koutoubia est la grande mosquée de Marrakech. Son minaret, haut de soixante-dix-sept mètres, est le symbole de la ville. On le voit de très loin."
+   },
+   {
+    "role": 0,
+    "text": "C’est un monument ancien. Il a été construit au douzième siècle, sous la dynastie des Almohades, par le sultan Abd al-Mumin puis par son petit-fils Yacoub al-Mansour."
+   },
+   {
+    "role": -1,
+    "text": "Les murs du minaret sont couleur de terre rose, comme les remparts de Marrakech."
+   },
+   {
+    "role": 0,
+    "text": "Le minaret est bâti en pierre et en brique. Ses quatre façades sont décorées de motifs différents, et son sommet porte des boules de cuivre doré."
+   },
+   {
+    "role": 0,
+    "text": "Son nom vient du mot « koutoubiyine », les libraires. Autrefois, de nombreux marchands de livres avaient leurs boutiques tout autour de la mosquée."
+   },
+   {
+    "role": -1,
+    "text": "Au pied du minaret s’étendent de grands jardins où les familles aiment se promener."
+   },
+   {
+    "role": 0,
+    "text": "Aujourd’hui, les touristes du monde entier viennent admirer la Koutoubia. Le minaret a servi de modèle à la Giralda de Séville et à la tour Hassan de Rabat."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0687,
+   0.1639,
+   0.8638,
+   0.5089
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p026.webp",
+    "alt": "La Koutoubia, page 26"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où se trouve ce monument ?",
+    "answer": "À Marrakech",
+    "other": "À Fès",
+    "line": 1
+   },
+   {
+    "text": "S’agit-il d’un monument ancien ou contemporain ?",
+    "answer": "Un monument ancien, du douzième siècle",
+    "other": "Un monument moderne",
+    "line": 2
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u01-p030-oral",
+  "level": "ce6",
+  "unit": 1,
+  "printedPage": 30,
+  "pdfPage": 30,
+  "type": "oral",
+  "title": "Faire un compliment, accepter un compliment",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Mme Devaux",
+   "Mme Saussure",
+   "M. Devaux"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce samedi midi, M. et Mme Devaux invitent leurs amis à déjeuner dans leur jardin. On sonne à la porte : c’est Mme Saussure, avec un beau bouquet de roses rouges."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, chère amie ! Entrez, je vous en prie. Quel plaisir de vous voir !"
+   },
+   {
+    "role": 1,
+    "text": "Bonjour, madame Devaux. Tenez, ces fleurs sont pour vous."
+   },
+   {
+    "role": 0,
+    "text": "Oh, quel magnifique bouquet de roses ! Il ne fallait pas ! Merci infiniment, elles sont superbes."
+   },
+   {
+    "role": -1,
+    "text": "Mme Saussure accroche son manteau et son sac à la patère de l’entrée."
+   },
+   {
+    "role": 0,
+    "text": "Mais dites-moi, vous êtes très élégante aujourd’hui ! Votre robe est ravissante, cette couleur vous va à merveille."
+   },
+   {
+    "role": 1,
+    "text": "Merci, vous êtes gentille. Je l’ai achetée la semaine dernière, je suis contente qu’elle vous plaise."
+   },
+   {
+    "role": -1,
+    "text": "Dans le jardin, M. Devaux apporte un grand plateau de petits plats appétissants."
+   },
+   {
+    "role": 2,
+    "text": "À table, mes amis ! Voici quelques entrées préparées par ma femme."
+   },
+   {
+    "role": 1,
+    "text": "Hum ! Tout a l’air délicieux. Vous êtes une excellente cuisinière, madame Devaux !"
+   },
+   {
+    "role": 0,
+    "text": "Oh, vous êtes trop aimable. C’est une recette toute simple, mais je suis ravie que cela vous fasse envie."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.1373,
+   0.3294,
+   0.7036,
+   0.332
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p030.webp",
+    "alt": "Faire un compliment, accepter un compliment, page 30"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qu’offre Mme Saussure à Mme Devaux ?",
+    "answer": "Un bouquet de roses",
+    "other": "Une boîte de chocolats",
+    "line": 2
+   },
+   {
+    "text": "Que dit Mme Devaux de la robe de Mme Saussure ?",
+    "answer": "Qu’elle est ravissante",
+    "other": "Qu’elle est trop longue",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u01-p042-oral",
+  "level": "ce6",
+  "unit": 1,
+  "printedPage": 42,
+  "pdfPage": 42,
+  "type": "oral",
+  "title": "Le palais El Badii",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document présente un palais historique. Les photos montrent une grande cour avec des bassins, des colonnes de marbre, des toits de tuiles vertes et de hauts murs en ruine."
+   },
+   {
+    "role": 0,
+    "text": "Le palais El Badii se trouve à Marrakech, près de la place des Ferblantiers. Son nom signifie « l’Incomparable »."
+   },
+   {
+    "role": 0,
+    "text": "Il a été construit à la fin du seizième siècle par le sultan saadien Ahmed al-Mansour, après la victoire de la bataille des Trois Rois."
+   },
+   {
+    "role": -1,
+    "text": "Sur les premières photos, on voit des pavillons reconstitués, avec des zelliges et des colonnes, qui se reflètent dans l’eau des bassins."
+   },
+   {
+    "role": 0,
+    "text": "Pour bâtir ce chef-d’œuvre, on a utilisé les plus belles matières : du marbre d’Italie, de l’or, de l’onyx, des zelliges colorés et du bois de cèdre sculpté."
+   },
+   {
+    "role": -1,
+    "text": "Sur les dernières photos, il ne reste que de hauts murs de terre et un grand bassin vide, entourés d’orangers."
+   },
+   {
+    "role": 0,
+    "text": "Un siècle plus tard, le sultan Moulay Ismaïl a fait démonter le palais pour décorer sa nouvelle capitale, Meknès. Aujourd’hui, on visite ses ruines impressionnantes, et les cigognes font leurs nids sur les remparts."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0662,
+   0.179,
+   0.868,
+   0.5647
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p042.webp",
+    "alt": "Le palais El Badii, page 42"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Dans quelle ville se trouve ce chef-d’œuvre ?",
+    "answer": "À Marrakech",
+    "other": "À Tanger",
+    "line": 1
+   },
+   {
+    "text": "Quelles matières ont été utilisées pour le bâtir ?",
+    "answer": "Du marbre, de l’or, de l’onyx et des zelliges",
+    "other": "Du plastique et du verre",
+    "line": 4
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u02-p046-chant",
+  "level": "ce6",
+  "unit": 2,
+  "printedPage": 46,
+  "pdfPage": 46,
+  "type": "chant",
+  "title": "Bien placés, bien choisis…",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Raymond Queneau",
+  "credit": "Raymond Queneau",
+  "lines": [
+   "Bien placés bien choisis",
+   "Quelques mots font une poésie",
+   "Les mots il suffit qu’on les aime",
+   "Pour écrire un poème",
+   "On sait pas toujours ce qu’on dit",
+   "Lorsque naît la poésie",
+   "Faut ensuite rechercher le thème",
+   "Pour intituler le poème",
+   "Mais d’autres fois on pleure on rit",
+   "En écrivant la poésie",
+   "Ça a toujours kékchose d’extrême",
+   "Un poème"
+  ],
+  "hotspot": [
+   0.0894,
+   0.238,
+   0.5048,
+   0.5636
+  ]
+ },
+ {
+  "id": "ce6-u02-p047-poesie",
+  "level": "ce6",
+  "unit": 2,
+  "printedPage": 47,
+  "pdfPage": 47,
+  "type": "poesie",
+  "title": "L’école des beaux-arts",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Jacques Prévert",
+  "credit": "Jacques Prévert",
+  "lines": [
+   "Dans une boîte de paille tressée",
+   "Le père choisit une petite boule de papier",
+   "Et il la jette",
+   "Dans une cuvette",
+   "Devant ses enfants intrigués",
+   "Surgit alors",
+   "Multicolore",
+   "La grande fleur japonaise",
+   "Le nénuphar instantané",
+   "Et les enfants se taisent",
+   "Emerveillés",
+   "Jamais plus tard dans leur souvenir",
+   "Cette fleur ne pourra se faner",
+   "Cette fleur subite",
+   "Faite pour eux",
+   "A la minute",
+   "Devant eux."
+  ],
+  "hotspot": [
+   0.2715,
+   0.2277,
+   0.4816,
+   0.5952
+  ]
+ },
+ {
+  "id": "ce6-u02-p050-oral",
+  "level": "ce6",
+  "unit": 2,
+  "printedPage": 50,
+  "pdfPage": 50,
+  "type": "oral",
+  "title": "Exprimer la certitude",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le professeur",
+   "Karim"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Dans la salle de classe, les élèves préparent l’exposé de fin d’année. Le professeur s’approche de Karim, un garçon en chemise bleue qui a l’air inquiet."
+   },
+   {
+    "role": 0,
+    "text": "Karim, tu sembles soucieux. Qu’est-ce qui ne va pas ?"
+   },
+   {
+    "role": 1,
+    "text": "Monsieur, demain je dois présenter mon exposé devant toute la classe. J’ai peur d’oublier mon texte et que tout le monde se moque de moi."
+   },
+   {
+    "role": 0,
+    "text": "Je suis sûr que tu vas réussir. Tu as très bien travaillé ces dernières semaines, ton exposé est excellent."
+   },
+   {
+    "role": 1,
+    "text": "Vous croyez vraiment, monsieur ?"
+   },
+   {
+    "role": 0,
+    "text": "J’en suis certain ! Tu connais parfaitement ton sujet. Prépare une petite fiche avec les idées principales, et regarde-la si tu hésites."
+   },
+   {
+    "role": -1,
+    "text": "Le professeur pose la main sur l’épaule de Karim et lui sourit."
+   },
+   {
+    "role": 0,
+    "text": "Et souviens-toi : tout le monde a peur la première fois. Respire profondément avant de commencer. Il est évident que tes camarades vont t’écouter avec intérêt."
+   },
+   {
+    "role": 1,
+    "text": "Merci, monsieur. Maintenant, je suis sûr de moi. Je vais m’entraîner ce soir devant ma famille."
+   },
+   {
+    "role": 0,
+    "text": "Bravo, Karim ! Sans aucun doute, ce sera un très bel exposé."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0667,
+   0.2123,
+   0.8667,
+   0.3765
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p050.webp",
+    "alt": "Exprimer la certitude, page 50"
+   }
+  ],
+  "questions": [
+   {
+    "text": "De quoi l’élève a-t-il peur ?",
+    "answer": "D’oublier son texte et qu’on se moque de lui",
+    "other": "De rater le bus",
+    "line": 2
+   },
+   {
+    "text": "Comment le professeur l’encourage-t-il ?",
+    "answer": "Il lui dit qu’il est sûr qu’il va réussir",
+    "other": "Il le punit",
+    "line": 3
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u02-p064-oral",
+  "level": "ce6",
+  "unit": 2,
+  "printedPage": 64,
+  "pdfPage": 64,
+  "type": "oral",
+  "title": "Parler d’un spectacle ou d’une exposition",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Amine",
+   "Hicham"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Deux amis, Amine et Hicham, discutent devant le cinéma. Autour d’eux, des affiches de films : Aladdin, Cosmoball, L’Appel de la forêt, Hors de contrôle et Police."
+   },
+   {
+    "role": 0,
+    "text": "Hicham, hier soir je suis allé au cinéma. J’ai vu un film formidable !"
+   },
+   {
+    "role": 1,
+    "text": "Ah oui ? Lequel ? Raconte-moi !"
+   },
+   {
+    "role": 0,
+    "text": "L’Appel de la forêt. C’est l’histoire de Buck, un gros chien qui part dans le Grand Nord. Les paysages sont magnifiques et l’acteur Harrison Ford joue très bien."
+   },
+   {
+    "role": 1,
+    "text": "Moi, je préfère les films d’aventure dans l’espace. Regarde la grande affiche : Cosmoball ! C’est écrit « Bien plus qu’un jeu, un défi intergalactique »."
+   },
+   {
+    "role": -1,
+    "text": "Amine se souvient de la grande salle sombre et de l’écran géant."
+   },
+   {
+    "role": 0,
+    "text": "L’écran était immense et le son puissant. On avait l’impression d’être dans la neige avec Buck !"
+   },
+   {
+    "role": 1,
+    "text": "Et samedi, il y a aussi une exposition de photos au centre culturel. Tu veux venir avec moi ?"
+   },
+   {
+    "role": 0,
+    "text": "Bonne idée ! Le matin, l’exposition, et l’après-midi, on va voir Cosmoball ensemble."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p064.webp",
+    "alt": "Parler d’un spectacle ou d’une exposition, page 64"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quel film Amine a-t-il vu ?",
+    "answer": "L’Appel de la forêt",
+    "other": "Police",
+    "line": 0
+   },
+   {
+    "text": "Que lit-on sur la grande affiche ?",
+    "answer": "Bien plus qu’un jeu, un défi intergalactique",
+    "other": "Le 2 septembre au cinéma",
+    "line": 4
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u02-p068-oral",
+  "level": "ce6",
+  "unit": 2,
+  "printedPage": 68,
+  "pdfPage": 68,
+  "type": "oral",
+  "title": "Exprimer ses sentiments, ses émotions",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La maîtresse",
+   "Lina",
+   "Adam"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Scène 1 : dans les coulisses de la salle des fêtes, les élèves répètent une dernière fois leur pièce de théâtre. Ils sont nerveux."
+   },
+   {
+    "role": 1,
+    "text": "J’ai le trac ! Mes mains tremblent et mon cœur bat très fort."
+   },
+   {
+    "role": 2,
+    "text": "Moi aussi, j’ai peur d’oublier mes répliques devant tous les parents."
+   },
+   {
+    "role": 0,
+    "text": "Calmez-vous, mes enfants. Respirez lentement. Vous avez beaucoup répété, je suis fière de vous. Tout va bien se passer."
+   },
+   {
+    "role": -1,
+    "text": "Scène 2 : sur la scène décorée de ballons, les enfants jouent devant le public. Lina joue une petite fille pauvre qui a perdu son chien, Adam joue un vieux marchand qui n’arrive plus à vendre ses légumes."
+   },
+   {
+    "role": 1,
+    "text": "Oh, mon pauvre chien, où es-tu ? Je suis si triste sans toi !"
+   },
+   {
+    "role": 2,
+    "text": "Et moi, plus personne n’achète mes légumes. Comment vais-je nourrir ma famille ?"
+   },
+   {
+    "role": -1,
+    "text": "Scène 3 : à la fin du spectacle, les spectateurs se lèvent et applaudissent avec de grands sourires."
+   },
+   {
+    "role": 1,
+    "text": "Ils applaudissent ! Je suis tellement heureuse, je n’ai plus peur du tout !"
+   },
+   {
+    "role": 2,
+    "text": "Quelle joie ! J’ai réussi à dire toutes mes répliques."
+   },
+   {
+    "role": 0,
+    "text": "Bravo, mes chéris ! Je suis très émue. Vous avez été formidables, et vous avez montré beaucoup de courage."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0649,
+   0.1524,
+   0.8701,
+   0.4311
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p068.webp",
+    "alt": "Exprimer ses sentiments, ses émotions, page 68"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que ressentent les enfants avant de jouer ?",
+    "answer": "Ils ont le trac",
+    "other": "Ils sont en colère",
+    "line": 1
+   },
+   {
+    "text": "Comment se sent la maîtresse à la fin ?",
+    "answer": "Émue et fière",
+    "other": "Fâchée",
+    "line": 10
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u02-p080-oral",
+  "level": "ce6",
+  "unit": 2,
+  "printedPage": 80,
+  "pdfPage": 80,
+  "type": "oral",
+  "title": "Le musée Mohammed VI d’art moderne et contemporain",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document présente un musée. On y voit un paysage peint, un portrait célèbre, un grand bâtiment blanc entouré de palmiers et un tableau aux couleurs vives."
+   },
+   {
+    "role": 0,
+    "text": "Le musée Mohammed VI d’art moderne et contemporain se trouve à Rabat, sur l’avenue Moulay Hassan. Il a été inauguré en 2014 par le roi Mohammed VI."
+   },
+   {
+    "role": -1,
+    "text": "Sur la photo, le bâtiment blanc est décoré d’arcades, comme un palais marocain."
+   },
+   {
+    "role": 0,
+    "text": "C’est le premier grand musée du Maroc construit selon les normes internationales. Il sert à conserver et à présenter des œuvres d’art au public."
+   },
+   {
+    "role": -1,
+    "text": "Le paysage et le tableau aux couleurs vives représentent deux façons de peindre."
+   },
+   {
+    "role": 0,
+    "text": "On y admire des peintures et des sculptures d’artistes marocains, comme Jilali Gharbaoui ou Chaïbia Talal, et de grands artistes étrangers. Certains tableaux montrent la nature, d’autres sont abstraits, faits seulement de couleurs et de formes."
+   },
+   {
+    "role": 0,
+    "text": "Le musée accueille aussi des expositions temporaires venues du monde entier, des ateliers pour les enfants et des visites guidées pour les écoles."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0649,
+   0.1789,
+   0.8684,
+   0.5922
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p080.webp",
+    "alt": "Le musée Mohamed VI d’art  moderne, page 80"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où se trouve ce monument ?",
+    "answer": "À Rabat",
+    "other": "À Agadir",
+    "line": 1
+   },
+   {
+    "text": "À quoi sert ce musée ?",
+    "answer": "À conserver et présenter des œuvres d’art",
+    "other": "À vendre des voitures",
+    "line": 3
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u03-p084-chant",
+  "level": "ce6",
+  "unit": 3,
+  "printedPage": 84,
+  "pdfPage": 84,
+  "type": "chant",
+  "title": "Trois microbes",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Jean-Louis Vanham",
+  "credit": "Jean-Louis Vanham",
+  "lines": [
+   "Trois microbes, sur mon lit,",
+   "Se consultent, bien assis.",
+   "Lʹun sʹappelle Scarlatine",
+   "Il parle dʹune voix fine.",
+   "Lʹautre sʹappelle Rougeole",
+   "Et prend souvent la parole.",
+   "Et le troisième, Oreillons,",
+   "Ressemble à un champignon.",
+   "Ils discutent pour savoir",
+   "Lequel dormira ce soir",
+   "Dans mon beau petit lit blanc.",
+   "Mais fuyons tant quʹil est temps !",
+   "Ces trois microbes ma foi,",
+   "Dormiront très bien sans moi."
+  ],
+  "hotspot": [
+   0.1104,
+   0.2782,
+   0.4511,
+   0.5826
+  ]
+ },
+ {
+  "id": "ce6-u03-p085-poesie",
+  "level": "ce6",
+  "unit": 3,
+  "printedPage": 85,
+  "pdfPage": 85,
+  "type": "poesie",
+  "title": "La santé",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Lazare Carnot",
+  "credit": "Lazare Carnot",
+  "lines": [
+   "Que sont tous les trésors auprès de la santé ?",
+   "Que sont de vains honneurs, la naissance,",
+   "Des décorations, la faveur, la puissance,",
+   "Les dignités, la gloire, et même la beauté ?",
+   "",
+   "Près dʹun morceau de pain quʹon mange en liberté,",
+   "Des biens d'opinion placés dans la balance,",
+   "Que pèsent-ils ? Rien. À qui vit de souffrance,",
+   "L'or ne peut procurer un instant de gaieté.",
+   "",
+   "Privé des vrais plaisirs dont sʹembellit la vie,",
+   "Son sort semble souvent être digne dʹenvie,",
+   "Quand lʹennui le dévore au fond de son palais.",
+   "",
+   "Cesse donc, être ingrat, dʹaccuser la nature ;",
+   "Toi, qui dʹelle a reçu le plus grand des bienfaits ;",
+   "De tout bonheur réel, la source la plus pure."
+  ],
+  "hotspot": [
+   0.37,
+   0.2944,
+   0.5624,
+   0.5971
+  ]
+ },
+ {
+  "id": "ce6-u03-p088-oral",
+  "level": "ce6",
+  "unit": 3,
+  "printedPage": 88,
+  "pdfPage": 88,
+  "type": "oral",
+  "title": "Prescrire/proscrire",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le médecin",
+   "Youssef"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Youssef, un jeune homme, entre dans le cabinet du médecin. Il se tient le dos et le ventre avec une grimace de douleur."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, jeune homme. Asseyez-vous. De quoi souffrez-vous ?"
+   },
+   {
+    "role": 1,
+    "text": "Bonjour, docteur. J’ai mal au dos depuis une semaine, et souvent mal au ventre après les repas."
+   },
+   {
+    "role": 0,
+    "text": "Que mangez-vous d’habitude ?"
+   },
+   {
+    "role": 1,
+    "text": "Des frites, des sandwichs, des boissons gazeuses… Je mange vite, au travail, et je ne mange presque jamais de fruits."
+   },
+   {
+    "role": -1,
+    "text": "Le médecin examine Youssef, puis il revient s’asseoir à son bureau."
+   },
+   {
+    "role": 0,
+    "text": "Rassurez-vous, ce n’est pas grave. Vous avez une petite inflammation des muscles du dos et l’estomac fatigué. Je vous conseille de manger équilibré : des fruits, des légumes et du poisson."
+   },
+   {
+    "role": 0,
+    "text": "Je vous interdis de fumer et de boire des boissons gazeuses. Il ne faut plus manger de fritures."
+   },
+   {
+    "role": 1,
+    "text": "Et pour mon dos, docteur ?"
+   },
+   {
+    "role": 0,
+    "text": "Je vous propose la natation. C’est le sport idéal pour le dos, car l’eau porte le corps et muscle le dos en douceur."
+   },
+   {
+    "role": -1,
+    "text": "Le médecin écrit une ordonnance."
+   },
+   {
+    "role": 0,
+    "text": "Je vous prescris des comprimés contre la douleur, trois fois par jour, pendant cinq jours. En plus des médicaments, faites des exercices d’étirement chaque matin."
+   },
+   {
+    "role": 1,
+    "text": "Merci, docteur. Je vais suivre vos conseils."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0989,
+   0.2108,
+   0.7155,
+   0.471
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p088.webp",
+    "alt": "Prescrire/proscrire, page 88"
+   }
+  ],
+  "questions": [
+   {
+    "text": "De quoi souffre le jeune homme ?",
+    "answer": "Du dos et du ventre",
+    "other": "Des dents",
+    "line": 2
+   },
+   {
+    "text": "Quel sport le médecin lui propose-t-il ?",
+    "answer": "La natation",
+    "other": "Le football",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u03-p102-oral",
+  "level": "ce6",
+  "unit": 3,
+  "printedPage": 102,
+  "pdfPage": 102,
+  "type": "oral",
+  "title": "Gardons notre beau sourire",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document est une affiche de prévention. Sur la première illustration, un dentiste soigne un garçon. Sur la deuxième, on voit des dents abîmées à côté d’un beau sourire blanc."
+   },
+   {
+    "role": 0,
+    "text": "Les dents nous servent à mordre, à mâcher les aliments et à bien prononcer les mots. Un enfant a vingt dents de lait, puis un adulte a trente-deux dents définitives."
+   },
+   {
+    "role": -1,
+    "text": "Sur la petite photo, les dents de l’enfant sont noires et cassées."
+   },
+   {
+    "role": 0,
+    "text": "La carie est un trou dans la dent. Elle est causée par les microbes qui se nourrissent du sucre resté dans la bouche. Si on ne la soigne pas, elle fait très mal."
+   },
+   {
+    "role": 0,
+    "text": "Pour éviter les caries, il faut se brosser les dents trois minutes, matin et soir, avec un dentifrice au fluor. Il faut manger moins de bonbons et boire de l’eau plutôt que des sodas."
+   },
+   {
+    "role": -1,
+    "text": "Sur l’affiche, on lit en grandes lettres : « Gardons notre beau sourire »."
+   },
+   {
+    "role": 0,
+    "text": "Enfin, il faut rendre visite au dentiste deux fois par an, même si on n’a pas mal. Ainsi, nous garderons notre beau sourire !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0694,
+   0.211,
+   0.8679,
+   0.3812
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p102.webp",
+    "alt": "Gardons notre beau sourire, page 102"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qu’est-ce qu’une carie ?",
+    "answer": "Un trou dans la dent",
+    "other": "Une dent de lait",
+    "line": 3
+   },
+   {
+    "text": "Que faut-il faire pour éviter les caries ?",
+    "answer": "Se brosser les dents matin et soir",
+    "other": "Manger beaucoup de bonbons",
+    "line": 4
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u03-p106-oral",
+  "level": "ce6",
+  "unit": 3,
+  "printedPage": 106,
+  "pdfPage": 106,
+  "type": "oral",
+  "title": "Lexique relatif à l’hygiène buccodentaire",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le dentiste",
+   "Sami"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sami est assis dans le fauteuil du cabinet dentaire. Il se tient la joue, il a mal. Le dentiste s’approche avec son petit miroir."
+   },
+   {
+    "role": 1,
+    "text": "Docteur, j’ai très mal à cette dent depuis hier soir. Et mes gencives saignent quand je me brosse les dents."
+   },
+   {
+    "role": 0,
+    "text": "N’aie pas peur, Sami. Je vais d’abord regarder. Ouvre bien la bouche."
+   },
+   {
+    "role": -1,
+    "text": "Le dentiste examine les dents une à une avec son miroir et une petite sonde."
+   },
+   {
+    "role": 0,
+    "text": "Je vois une tache brune sur ta molaire. Pour m’assurer que c’est une carie, je dois faire une radio de ta dent."
+   },
+   {
+    "role": 1,
+    "text": "Qu’est-ce que c’est exactement, une carie ?"
+   },
+   {
+    "role": 0,
+    "text": "C’est un trou dans l’émail de la dent, fait par les microbes et le sucre. S’il devient profond, il touche le nerf et fait mal."
+   },
+   {
+    "role": -1,
+    "text": "Sur la dernière photo, la dentiste prépare un grand appareil photo pour photographier les dents d’un garçon."
+   },
+   {
+    "role": 0,
+    "text": "Mets ce tablier de plomb sur ta poitrine. Il te protège des rayons de la radio."
+   },
+   {
+    "role": 1,
+    "text": "Voilà, c’est fait. Et après, vous allez soigner ma dent ?"
+   },
+   {
+    "role": 0,
+    "text": "Oui. Mais avant de nettoyer les dents, je vais t’endormir la gencive avec un petit produit, pour que tu ne sentes rien. Ensuite, j’enlèverai le tartre et je boucherai le trou."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0652,
+   0.1498,
+   0.8681,
+   0.4684
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p106.webp",
+    "alt": "Lexique relatif à l’hygiène buccodentaire, page 106"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que ressent Sami ?",
+    "answer": "Il a mal à une dent",
+    "other": "Il a faim",
+    "line": 1
+   },
+   {
+    "text": "Pourquoi Sami met-il un tablier ?",
+    "answer": "Pour se protéger des rayons de la radio",
+    "other": "Pour ne pas se salir",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u03-p118-oral",
+  "level": "ce6",
+  "unit": 3,
+  "printedPage": 118,
+  "pdfPage": 118,
+  "type": "oral",
+  "title": "Interview d’un médecin nutritionniste",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le journaliste",
+   "Le docteur Alami"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Pour le journal de l’école, Rayan, un jeune journaliste, interroge le docteur Alami, médecin nutritionniste. Sur les photos, un cycliste boit de l’eau, une maman prépare des légumes, une fillette reçoit des fruits et une autre mange des frites et des burgers."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, docteur. Qu’est-ce qu’un médecin nutritionniste ?"
+   },
+   {
+    "role": 1,
+    "text": "Bonjour, Rayan. C’est un médecin spécialiste de l’alimentation. J’aide les gens à bien manger pour rester en bonne santé."
+   },
+   {
+    "role": 0,
+    "text": "Que doit manger un enfant de notre âge ?"
+   },
+   {
+    "role": 1,
+    "text": "Il faut manger équilibré : des fruits et des légumes à chaque repas, des céréales, du lait, et un peu de viande, de poisson ou d’œufs. Comme cette maman qui prépare un repas plein de légumes frais."
+   },
+   {
+    "role": 0,
+    "text": "Et la fillette qui mange des frites et des hamburgers devant son téléphone ?"
+   },
+   {
+    "role": 1,
+    "text": "Si on mange trop gras, trop sucré et qu’on ne bouge pas, on risque l’obésité. Les sodas et la nourriture rapide sont à éviter."
+   },
+   {
+    "role": -1,
+    "text": "Sur la première photo, le cycliste boit à sa gourde pendant l’effort."
+   },
+   {
+    "role": 0,
+    "text": "Et le sport, docteur ?"
+   },
+   {
+    "role": 1,
+    "text": "Il est indispensable ! Une heure d’activité physique par jour, et beaucoup d’eau, comme ce cycliste. Le corps a besoin d’un litre et demi d’eau chaque jour."
+   },
+   {
+    "role": 0,
+    "text": "Merci, docteur, pour tous ces conseils !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0667,
+   0.1756,
+   0.8645,
+   0.4375
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p118.webp",
+    "alt": "Interview d’un médecin nutritionniste, page 118"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que fait l’enfant journaliste ?",
+    "answer": "Il interroge un médecin nutritionniste",
+    "other": "Il fait du vélo",
+    "line": 0
+   },
+   {
+    "text": "Que risque-t-on si on mange trop gras et qu’on ne bouge pas ?",
+    "answer": "L’obésité",
+    "other": "Rien du tout",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u04-p122-chant",
+  "level": "ce6",
+  "unit": 4,
+  "printedPage": 122,
+  "pdfPage": 122,
+  "type": "chant",
+  "title": "Travail bien heureux",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Chloe Douglas",
+  "credit": "Chloe Douglas",
+  "lines": [
+   "Je choisis",
+   "la marche en arrière",
+   "pour arriver au sommet",
+   "de mes pensées.",
+   "Pour ce moment de liberté,",
+   "Je grimperais trois fois,",
+   "et chaque fois",
+   "d’un différent côté.",
+   "Je n’ai besoin",
+   "de luxes",
+   "pour me sentir",
+   "satisfaite.",
+   "Seulement",
+   "le travail",
+   "que je dois faire dans ma tête",
+   "me donne des espoirs.",
+   "Et qu’importe la sueur",
+   "pour comprendre",
+   "que j’existe",
+   "dans ce monde éphémère."
+  ],
+  "hotspot": [
+   0.2065,
+   0.2346,
+   0.3877,
+   0.7098
+  ]
+ },
+ {
+  "id": "ce6-u04-p123-poesie",
+  "level": "ce6",
+  "unit": 4,
+  "printedPage": 123,
+  "pdfPage": 123,
+  "type": "poesie",
+  "title": "Au travail !",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Auguste Brizeux",
+  "credit": "Auguste Brizeux",
+  "lines": [
+   "Au travail ! Au travail ! qu’on entende partout",
+   "Le bruit sain du travail et d’un peuple debout !",
+   "Que partout on entende et la scie, et la lime,",
+   "La voix du travailleur qui chante et qui s’anime !",
+   "Que la fournaise flambe et que les lourds marteaux,",
+   "Nuit et jour, et sans fin, tourmentent les métaux.",
+   "Rien n’est harmonieux comme l’acier qui vibre,",
+   "Et le cri de l’outil aux mains d’un homme libre !",
+   "Au fond d’un atelier, rien n’est plus noble à voir",
+   "Qu’un front tout en sueur, un visage tout noir,",
+   "Un sein large et bronzé que la poussière souille,",
+   "Et deux robustes bras tout recouverts de houille !",
+   "Au travail ! Au travail !"
+  ],
+  "hotspot": [
+   0.2252,
+   0.2087,
+   0.6011,
+   0.5712
+  ]
+ },
+ {
+  "id": "ce6-u04-p126-oral",
+  "level": "ce6",
+  "unit": 4,
+  "printedPage": 126,
+  "pdfPage": 126,
+  "type": "oral",
+  "title": "Exprimer l’obligation",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le père",
+   "Malik"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Malik et son père se promènent dans le parc. Malik pense à quitter l’école pour travailler. Dans une bulle, on voit des jeunes en blouse blanche dans un centre de formation professionnelle. À côté, des photos de métiers : boulanger, informaticien, plombier, mécanicien."
+   },
+   {
+    "role": 1,
+    "text": "Papa, pourquoi dois-je aller à l’école ? Ce qui compte, c’est de bien gagner sa vie."
+   },
+   {
+    "role": 0,
+    "text": "Gagner sa vie est important, mon fils, mais d’abord il faut apprendre. L’école t’apprend à lire, à compter et à réfléchir."
+   },
+   {
+    "role": 1,
+    "text": "Mais pourquoi ne pas apprendre un métier dès l’enfance ? Mon cousin travaille déjà dans un garage."
+   },
+   {
+    "role": 0,
+    "text": "Un enfant doit étudier, pas travailler. Après l’école, tu pourras aller dans un centre de formation professionnelle, comme celui-ci, pour apprendre un vrai métier."
+   },
+   {
+    "role": -1,
+    "text": "Le père montre à Malik les jeunes stagiaires dans la bulle."
+   },
+   {
+    "role": 0,
+    "text": "Tous les métiers et professions sont importants : le boulanger, le plombier, le mécanicien, l’informaticien. Mais il faut avoir un diplôme."
+   },
+   {
+    "role": 0,
+    "text": "Chacun doit choisir le métier qu’il aime et vivre à la sueur de son front."
+   },
+   {
+    "role": 1,
+    "text": "Tu as raison, papa. Il faut que je termine mes études d’abord. Plus tard, je serai peut-être informaticien !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p126.webp",
+    "alt": "Exprimer l’obligation, page 126"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qui dit : « Pourquoi dois-je aller à l’école ? »",
+    "answer": "Malik",
+    "other": "Le père",
+    "line": 1
+   },
+   {
+    "text": "Relève une expression de l’obligation.",
+    "answer": "Il faut apprendre / Un enfant doit étudier",
+    "other": "Peut-être",
+    "line": 2
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u04-p140-oral",
+  "level": "ce6",
+  "unit": 4,
+  "printedPage": 140,
+  "pdfPage": 140,
+  "type": "oral",
+  "title": "La vie du businessman",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document raconte la journée d’un homme d’affaires. Sur les photos, un homme en costume regarde son téléphone, participe à une réunion, puis travaille sur son ordinateur."
+   },
+   {
+    "role": 0,
+    "text": "Monsieur Tazi est un businessman. Il dirige une entreprise qui vend du matériel informatique. Chaque matin, il se lève à six heures."
+   },
+   {
+    "role": -1,
+    "text": "Sur la première photo, il marche avec son sac en lisant ses messages."
+   },
+   {
+    "role": 0,
+    "text": "Dès qu’il sort de chez lui, il consulte son téléphone : ses courriels, son agenda et les nouvelles de la bourse."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième photo, il est assis autour d’une table de verre avec ses collaborateurs."
+   },
+   {
+    "role": 0,
+    "text": "À neuf heures, il réunit son équipe. Ils parlent des ventes, des nouveaux clients et des projets. Il écoute chacun et prend les décisions."
+   },
+   {
+    "role": -1,
+    "text": "Sur la grande photo, il sourit devant son ordinateur portable."
+   },
+   {
+    "role": 0,
+    "text": "L’après-midi, il répond à ses clients par visioconférence, signe des contrats et prépare ses voyages d’affaires. On sait qu’il est businessman grâce à son costume, à ses réunions et à son bureau moderne."
+   },
+   {
+    "role": 0,
+    "text": "Sa vie est passionnante mais fatigante. Le soir, il essaie de rentrer tôt pour passer du temps avec sa famille."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0667,
+   0.2274,
+   0.8667,
+   0.5195
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p140.webp",
+    "alt": "La vie du businessman, page 140"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quelle est la profession du personnage principal ?",
+    "answer": "Il est businessman, homme d’affaires",
+    "other": "Il est boulanger",
+    "line": 1
+   },
+   {
+    "text": "Que fait-il à neuf heures ?",
+    "answer": "Il réunit son équipe",
+    "other": "Il dort",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u04-p144-oral",
+  "level": "ce6",
+  "unit": 4,
+  "printedPage": 144,
+  "pdfPage": 144,
+  "type": "oral",
+  "title": "Demander à quelqu’un de faire quelque chose",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Sarah",
+   "Le contrôleur",
+   "Le serveur",
+   "La voisine"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "À la gare, une jeune femme, Sarah, tire sa valise rouge le long du quai. Elle cherche son train."
+   },
+   {
+    "role": 0,
+    "text": "Excusez-moi, monsieur, pourriez-vous m’indiquer la voiture numéro sept, s’il vous plaît ?"
+   },
+   {
+    "role": 1,
+    "text": "Bien sûr, madame. C’est la troisième voiture, juste devant vous. Montrez-moi votre billet, s’il vous plaît."
+   },
+   {
+    "role": 0,
+    "text": "Le voici. Merci beaucoup, monsieur."
+   },
+   {
+    "role": -1,
+    "text": "Dans le train, Sarah s’assoit près de la fenêtre. Un serveur passe avec son chariot."
+   },
+   {
+    "role": 2,
+    "text": "Boissons, sandwichs, journaux !"
+   },
+   {
+    "role": 0,
+    "text": "Un café et un croissant."
+   },
+   {
+    "role": 2,
+    "text": "Voilà, madame. Ça fait trois euros."
+   },
+   {
+    "role": -1,
+    "text": "Sarah veut ouvrir la fenêtre, mais elle n’y arrive pas. Elle se tourne vers sa voisine."
+   },
+   {
+    "role": 0,
+    "text": "Madame, auriez-vous la gentillesse de m’aider à ouvrir cette fenêtre ? Il fait très chaud."
+   },
+   {
+    "role": 3,
+    "text": "Avec plaisir, mademoiselle. Voilà, c’est fait. Vous êtes bien polie, c’est agréable !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0649,
+   0.1562,
+   0.8702,
+   0.4539
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p144.webp",
+    "alt": "Demander à quelqu’un de faire quelque chose, page 144"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Comment s’appelle le personnage principal ?",
+    "answer": "Sarah",
+    "other": "Lina",
+    "line": 0
+   },
+   {
+    "text": "Avec qui n’utilise-t-elle pas de formule de politesse ?",
+    "answer": "Avec le serveur",
+    "other": "Avec le contrôleur",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u04-p156-oral",
+  "level": "ce6",
+  "unit": 4,
+  "printedPage": 156,
+  "pdfPage": 156,
+  "type": "oral",
+  "title": "Technicisation des métiers",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document montre comment la technologie change les métiers. Les photos présentent un informaticien, un chantier, un mécanicien, un médecin, un sculpteur sur bois et un ouvrier qui coupe du bois à la main."
+   },
+   {
+    "role": 0,
+    "text": "Aujourd’hui, presque tous les métiers utilisent des machines et des ordinateurs. On appelle cela la technicisation des métiers."
+   },
+   {
+    "role": -1,
+    "text": "La deuxième photo montre une grosse pelleteuse sur un chantier. La sixième montre un homme qui empile du bois à la main."
+   },
+   {
+    "role": 0,
+    "text": "Autrefois, les ouvriers creusaient la terre avec des pioches et portaient les pierres sur leur dos. Aujourd’hui, une pelleteuse fait en une heure le travail de vingt hommes. La machine rend le travail plus rapide et moins pénible."
+   },
+   {
+    "role": -1,
+    "text": "La troisième photo montre un mécanicien devant un ordinateur portable. La cinquième montre un artisan qui sculpte le bois avec ses outils."
+   },
+   {
+    "role": 0,
+    "text": "Le mécanicien branche l’ordinateur sur la voiture pour trouver la panne en quelques minutes. L’artisan, lui, travaille encore avec ses mains et ses ciseaux à bois."
+   },
+   {
+    "role": 0,
+    "text": "La technologie sert à gagner du temps, à travailler avec plus de précision et à moins se fatiguer. Le médecin lit une radio, l’informaticien crée des programmes."
+   },
+   {
+    "role": 0,
+    "text": "Dans certains métiers, comme la banque ou la médecine, la technologie est arrivée très vite. Dans d’autres, comme la poterie ou la sculpture artisanale, on travaille encore à la main."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p156.webp",
+    "alt": "Technicisation des métiers, page 156"
+   }
+  ],
+  "questions": [
+   {
+    "text": "À quoi sert la technologie ?",
+    "answer": "À gagner du temps et moins se fatiguer",
+    "other": "À rendre le travail plus long",
+    "line": 6
+   },
+   {
+    "text": "Quel métier se fait encore à la main ?",
+    "answer": "La sculpture artisanale",
+    "other": "L’informatique",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u05-p160-chant",
+  "level": "ce6",
+  "unit": 5,
+  "printedPage": 160,
+  "pdfPage": 160,
+  "type": "chant",
+  "title": "Vous parler ? Non. Je ne peux pas.",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Sabine Sicaud",
+  "credit": "Sabine Sicaud",
+  "lines": [
+   "Vous parler ? Non. Je ne peux pas.",
+   "Je préfère souffrir comme une plante,",
+   "Comme l’oiseau qui ne dit rien sur le tilleul.",
+   "Ils attendent. C’est bien. Puisqu’ils ne sont pas las",
+   "D’attendre, j’attendrai, de cette même attente.",
+   "",
+   "Ils souffrent seuls. On doit apprendre à souffrir seul.",
+   "Je ne veux pas d’indifférents prêts à sourire",
+   "Ni d’amis gémissants. Que nul ne vienne.",
+   "",
+   "La plante ne dit rien. L’oiseau se tait. Que dire ?",
+   "Cette douleur est seule au monde, quoi qu’on veuille.",
+   "Elle n’est pas celle des autres, c’est la mienne.",
+   "",
+   "Une feuille a son mal qu’ignore l’autre feuille.",
+   "Et le mal de l’oiseau, l’autre oiseau n’en sait rien.",
+   "",
+   "On ne sait pas. On ne sait pas. Qui se ressemble ?",
+   "Et se ressemblât-on, qu’importe. Il me convient",
+   "De n’entendre ce soir nulle parole vaine."
+  ],
+  "hotspot": [
+   0.1711,
+   0.2392,
+   0.6888,
+   0.6608
+  ]
+ },
+ {
+  "id": "ce6-u05-p161-poesie",
+  "level": "ce6",
+  "unit": 5,
+  "printedPage": 161,
+  "pdfPage": 161,
+  "type": "poesie",
+  "title": "Ah ! Laissez-moi crier",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Sabine Sicaud",
+  "credit": "Sabine Sicaud",
+  "lines": [
+   "Ah! Laissez-moi crier, crier, crier …",
+   "Crier à m’arracher la gorge !",
+   "Crier comme une bête qu’on égorge,",
+   "Comme le fer martyrisé dans une forge,",
+   "Comme l’arbre mordu par les dents de la scie,",
+   "Comme un carreau sous le ciseau du vitrier…",
+   "Grincer, hurler, râler ! Peu me soucie",
+   "Que les gens s’en effarent. J’ai besoin",
+   "De crier jusqu’au bout de ce qu’on peut crier.",
+   "",
+   "Les gens ? Vous ne savez donc pas comme ils sont loin,",
+   "Comme ils existent peu, lorsque vous supplicie",
+   "Cette douleur qui vous fait seul au monde ?",
+   "Avec elle on est seul, seul dans sa geôle.",
+   "Répondre ? Non. Je n’attends pas qu’on me réponde.",
+   "Je ne sais même pas si j’appelle au secours,",
+   "Si même j’ai crié, crié comme une folle,",
+   "Comme un damné, toute la nuit et tout le jour.",
+   "Cette chose inouïe, atroce, qui vous tue,",
+   "Croyez-vous qu’elle soit",
+   "Une chose possible à quoi l’on s’habitue ? (……..)"
+  ],
+  "hotspot": [
+   0.2023,
+   0.1865,
+   0.6347,
+   0.7471
+  ]
+ },
+ {
+  "id": "ce6-u05-p164-oral",
+  "level": "ce6",
+  "unit": 5,
+  "printedPage": 164,
+  "pdfPage": 164,
+  "type": "oral",
+  "title": "Demander l’autorisation",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Fahd",
+   "Maman",
+   "Salma",
+   "Le maître-nageur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "À la maison, Fahd fait ses devoirs avec sa sœur Salma. Il pense à la piscine et se tourne vers sa maman."
+   },
+   {
+    "role": 0,
+    "text": "Maman, est-ce que je peux aller à la piscine cet après-midi, s’il te plaît ?"
+   },
+   {
+    "role": 1,
+    "text": "Avec qui veux-tu y aller ?"
+   },
+   {
+    "role": 0,
+    "text": "Avec Réda et Nizar, mes camarades de classe."
+   },
+   {
+    "role": 2,
+    "text": "Maman, ne le laisse pas y aller ! Réda et Nizar sont imprudents. La semaine dernière, ils ont sauté du plongeoir là où c’est interdit."
+   },
+   {
+    "role": 1,
+    "text": "D’accord, tu peux y aller, Fahd. Mais tu restes dans le petit bassin et tu obéis au maître-nageur."
+   },
+   {
+    "role": -1,
+    "text": "À la piscine, Réda et Nizar plongent dans tous les sens en riant."
+   },
+   {
+    "role": 0,
+    "text": "Je déteste Réda et Nizar quand ils font les fous ! Ils m’ont proposé de plonger dans le grand bassin, mais je ne sais pas encore bien nager. J’ai refusé."
+   },
+   {
+    "role": -1,
+    "text": "Soudain, un garçon se débat dans l’eau profonde. Le maître-nageur saute aussitôt pour le sauver."
+   },
+   {
+    "role": 3,
+    "text": "Tiens-toi à la bouée ! Je te tiens, n’aie pas peur. Voilà, tu es sauvé."
+   },
+   {
+    "role": -1,
+    "text": "Le soir, Fahd raconte tout à sa mère."
+   },
+   {
+    "role": 0,
+    "text": "Le maître-nageur est très courageux, maman. Il a sauvé un garçon qui se noyait !"
+   },
+   {
+    "role": 1,
+    "text": "Je suis fière de toi, mon fils. Tu as été sage de refuser. Il faut toujours demander la permission et respecter les règles."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0648,
+   0.1683,
+   0.9352,
+   0.4928
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p164.webp",
+    "alt": "Demander l’autorisation, page 164"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que demande Fahd à sa maman ?",
+    "answer": "D’aller à la piscine",
+    "other": "D’aller au cinéma",
+    "line": 1
+   },
+   {
+    "text": "Qu’a fait le maître-nageur ?",
+    "answer": "Il a sauvé un garçon",
+    "other": "Il est parti",
+    "line": 11
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u05-p178-oral",
+  "level": "ce6",
+  "unit": 5,
+  "printedPage": 178,
+  "pdfPage": 178,
+  "type": "oral",
+  "title": "Le mariage précoce des fillettes",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document parle d’un problème grave : le mariage des fillettes. La première photo montre une très jeune mariée, le visage caché, entourée de femmes."
+   },
+   {
+    "role": 0,
+    "text": "Dans certaines régions, des familles marient encore leurs filles très jeunes, parfois à quatorze ou quinze ans. La petite mariée n’est pas contente : elle aurait préféré continuer à aller à l’école et jouer avec ses amies."
+   },
+   {
+    "role": -1,
+    "text": "La deuxième photo montre un homme âgé à côté d’une jeune fille voilée."
+   },
+   {
+    "role": 0,
+    "text": "Souvent, le mari est beaucoup plus âgé qu’elle. Elle quitte sa famille et doit tenir une maison alors qu’elle est encore une enfant."
+   },
+   {
+    "role": -1,
+    "text": "La troisième photo montre une jeune maman qui porte un bébé dans ses bras."
+   },
+   {
+    "role": 0,
+    "text": "Une fillette n’est pas prête à devenir mère. Son corps est encore fragile, et elle ne sait pas toujours comment s’occuper d’un bébé ni le soigner."
+   },
+   {
+    "role": 0,
+    "text": "Au Maroc, la loi fixe l’âge du mariage à dix-huit ans. Une fille doit d’abord étudier, grandir et choisir sa vie. Le mariage précoce prive les fillettes de leur enfance."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0714,
+   0.2295,
+   0.8653,
+   0.419
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p178.webp",
+    "alt": "Le mariage précoce des fillettes, page 178"
+   }
+  ],
+  "questions": [
+   {
+    "text": "La mariée est-elle contente ?",
+    "answer": "Non, elle aurait préféré aller à l’école",
+    "other": "Oui, très",
+    "line": 1
+   },
+   {
+    "text": "À quel âge la loi fixe-t-elle le mariage au Maroc ?",
+    "answer": "À dix-huit ans",
+    "other": "À douze ans",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u05-p182-oral",
+  "level": "ce6",
+  "unit": 5,
+  "printedPage": 182,
+  "pdfPage": 182,
+  "type": "oral",
+  "title": "Demander des informations",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Samia",
+   "La maman",
+   "Le médecin"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Samia a douze ans. Depuis ce matin, elle a mal au ventre et s’inquiète. Sa maman l’accompagne chez le médecin."
+   },
+   {
+    "role": 2,
+    "text": "Bonjour, Samia. Assieds-toi. Qu’est-ce qui ne va pas ?"
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, docteur. J’ai mal au bas du ventre, et j’ai remarqué un peu de sang. J’ai peur d’être malade."
+   },
+   {
+    "role": 2,
+    "text": "Rassure-toi, Samia, tu n’es pas malade. Ce sont tes premières règles. C’est tout à fait normal, cela veut dire que ton corps grandit."
+   },
+   {
+    "role": 0,
+    "text": "À quel âge les filles ont-elles leurs règles ?"
+   },
+   {
+    "role": 2,
+    "text": "Les premières règles arrivent en général entre dix et quatorze ans. À ce moment-là, il faut bien se laver chaque jour et utiliser des serviettes hygiéniques, que l’on change plusieurs fois par jour."
+   },
+   {
+    "role": 1,
+    "text": "Combien de temps durent-elles, docteur ?"
+   },
+   {
+    "role": 2,
+    "text": "Elles durent de trois à sept jours, et elles reviennent environ chaque mois."
+   },
+   {
+    "role": 0,
+    "text": "Est-ce que je peux faire du sport pendant cette période ?"
+   },
+   {
+    "role": 2,
+    "text": "Oui, bien sûr ! Un peu de sport fait même du bien et calme les douleurs. Bois beaucoup d’eau, et si tu as très mal, parle à ta maman."
+   },
+   {
+    "role": 1,
+    "text": "Merci, docteur. Tu vois, ma chérie, il n’y a rien de grave."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p182.webp",
+    "alt": "Demander des informations, page 182"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Samia est-elle vraiment malade ?",
+    "answer": "Non, ce sont ses premières règles",
+    "other": "Oui, elle a la grippe",
+    "line": 3
+   },
+   {
+    "text": "Peut-on pratiquer du sport pendant cette période ?",
+    "answer": "Oui, cela fait du bien",
+    "other": "Non, c’est interdit",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u05-p194-oral",
+  "level": "ce6",
+  "unit": 5,
+  "printedPage": 194,
+  "pdfPage": 194,
+  "type": "oral",
+  "title": "Accouchement autonome",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document parle de la naissance d’un bébé. Sur la première photo, une femme enceinte est assise par terre avec son mari, qui la regarde avec tendresse."
+   },
+   {
+    "role": 0,
+    "text": "Pendant neuf mois, le bébé grandit dans le ventre de sa maman. La future maman doit se reposer, bien manger et voir régulièrement le médecin ou la sage-femme."
+   },
+   {
+    "role": -1,
+    "text": "La deuxième photo montre une salle de maternité avec de petits berceaux transparents."
+   },
+   {
+    "role": 0,
+    "text": "La maternité est le service de l’hôpital où les femmes viennent accoucher. Les sages-femmes et les médecins les aident, puis ils surveillent la santé de la maman et du nouveau-né."
+   },
+   {
+    "role": -1,
+    "text": "Sur la troisième photo, le couple est assis sur le canapé. Le mari pose la main sur le ventre de sa femme et ils sourient."
+   },
+   {
+    "role": 0,
+    "text": "Aujourd’hui, on prépare aussi les parents à la naissance. Pendant des séances de préparation, la future maman apprend à respirer et à se détendre, et le papa apprend comment l’aider."
+   },
+   {
+    "role": 0,
+    "text": "Ainsi, le jour venu, la maman est plus autonome et plus confiante. Mais l’accouchement doit toujours se faire avec l’aide de personnes formées, dans un lieu sûr."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0661,
+   0.1486,
+   0.8633,
+   0.5495
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p194.webp",
+    "alt": "Accouchement autonome, page 194"
+   }
+  ],
+  "questions": [
+   {
+    "text": "À quoi sert une maternité ?",
+    "answer": "C’est là où les femmes viennent accoucher",
+    "other": "C’est une école",
+    "line": 3
+   },
+   {
+    "text": "Que font la femme et son mari ?",
+    "answer": "Ils se préparent à la naissance du bébé",
+    "other": "Ils regardent un film",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u06-p198-chant",
+  "level": "ce6",
+  "unit": 6,
+  "printedPage": 198,
+  "pdfPage": 198,
+  "type": "chant",
+  "title": "Impression de voyage",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Oscar Wilde",
+  "credit": "Oscar Wilde",
+  "lines": [
+   "La mer avait la couleur du saphir, et le ciel, dans",
+   "l’air, brûlait comme une opale chauffée : nous",
+   "hissâmes la voile; le vent soufflait avec force",
+   "du côté des pays bleus qui s’étendent vers l’Orient.",
+   "De la proue escarpée, je remarquai, avec, une attention",
+   "plus vive, Zacynthos, et chaque bois d’olivier,",
+   "et chaque baie, les falaises d’Ithaque,",
+   "et le pic neigeux de Lycaon, et toutes les collines",
+   "de l’Arcadie avec leur parure de fleurs.",
+   "Le battement de la voile contre le mât,",
+   "et les ondulations qui se faisaient",
+   "dans l’eau sur les côtés,",
+   "et les ondulations dans le rire",
+   "des jeunes filles,  à l’avant, pas d’autres bruits.",
+   "Quand l’Occident s’embrasa",
+   "et un rouge soleil se balança sur les mers,",
+   "j’étais, enfin, sur le sol de la Grèce."
+  ],
+  "hotspot": [
+   0.1555,
+   0.1973,
+   0.6383,
+   0.6922
+  ]
+ },
+ {
+  "id": "ce6-u06-p199-poesie",
+  "level": "ce6",
+  "unit": 6,
+  "printedPage": 199,
+  "pdfPage": 199,
+  "type": "poesie",
+  "title": "Voyager",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Gabriel García Márquez",
+  "credit": "Gabriel García Márquez",
+  "lines": [
+   "Voyager, c’est partir de chez soi",
+   "c’est quitter ses amis",
+   "c’est essayer de voler :",
+   "voler vers d’autres horizons",
+   "parcourir les routes",
+   "c’est tenter de changer.",
+   "Voyager, c’est s’habiller au top",
+   "c’est dire « je m’en fiche»",
+   "c’est vouloir rentrer. (…)",
+   "Voyager, c’est se sentir poète",
+   "écrire une carte postale. (…)",
+   "Voyager, c’est devenir mondain",
+   "c’est connaître d’autres gens,",
+   "c’est tout recommencer.",
+   "Commencer par tendre la main",
+   "apprendre des gens forts",
+   "c'est ressentir de la solitude.",
+   "Voyager, c'est partir de chez soi,",
+   "c'est s’habiller au top",
+   "dire tout et rien dans une carte postale.",
+   "C’est dormir dans un autre lit",
+   "sentir que le temps est court,",
+   "Voyager c’est rentrer."
+  ],
+  "hotspot": [
+   0.2503,
+   0.1722,
+   0.5834,
+   0.7688
+  ]
+ },
+ {
+  "id": "ce6-u06-p202-oral",
+  "level": "ce6",
+  "unit": 6,
+  "printedPage": 202,
+  "pdfPage": 202,
+  "type": "oral",
+  "title": "Parler de son voyage",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Meriem",
+   "Ali"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Meriem et Ali se promènent dans le parc. Au-dessus de leurs têtes, deux bulles montrent un paquebot et un avion. Autour d’eux, des photos de monuments du monde."
+   },
+   {
+    "role": 0,
+    "text": "Ali, tu as passé de belles vacances ? Tu as l’air bronzé !"
+   },
+   {
+    "role": 1,
+    "text": "Oh oui ! J’ai fait un grand voyage avec mes parents. Nous avons visité l’Espagne, l’Italie, la Grèce, la Turquie et l’Égypte."
+   },
+   {
+    "role": 0,
+    "text": "Cinq pays ! Raconte-moi !"
+   },
+   {
+    "role": 1,
+    "text": "À Madrid, nous avons vu la fontaine de Cybèle. À Rome, le Colisée. En Grèce, les maisons blanches de Santorin. À Istanbul, la Mosquée bleue, et en Égypte, les pyramides et le Sphinx !"
+   },
+   {
+    "role": 0,
+    "text": "L’Espagne, l’Italie et la Grèce sont en Europe. L’Égypte est en Afrique, comme le Maroc. Et la Turquie ?"
+   },
+   {
+    "role": 1,
+    "text": "La Turquie est entre l’Europe et l’Asie. L’année prochaine, je voudrais aller en Thaïlande, en Asie."
+   },
+   {
+    "role": -1,
+    "text": "Meriem montre la bulle avec le grand paquebot blanc."
+   },
+   {
+    "role": 0,
+    "text": "Moi aussi, j’aime voyager, parce qu’on découvre d’autres cultures et d’autres cuisines. Mais je n’aime pas l’avion, j’ai peur ! Je préfère voyager en bateau, en croisière."
+   },
+   {
+    "role": 1,
+    "text": "Et mon frère, lui, ne veut jamais quitter la maison !"
+   },
+   {
+    "role": 0,
+    "text": "Ah, c’est un casanier ! On appelle ainsi les gens qui aiment rester chez eux."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p202.webp",
+    "alt": "Parler de son voyage, page 202"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Combien de pays Ali a-t-il visités ?",
+    "answer": "Cinq pays",
+    "other": "Deux pays",
+    "line": 3
+   },
+   {
+    "text": "Par quel moyen Meriem préfère-t-elle voyager ?",
+    "answer": "En bateau",
+    "other": "En avion",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u06-p216-oral",
+  "level": "ce6",
+  "unit": 6,
+  "printedPage": 216,
+  "pdfPage": 216,
+  "type": "oral",
+  "title": "Les bienfaits du voyage",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document parle des bienfaits du voyage. Sur la première photo, des randonneurs marchent sur la neige en montagne. Sur la deuxième, un groupe d’amis regarde une carte au bord d’un port."
+   },
+   {
+    "role": 0,
+    "text": "Voyager, c’est vivre de nouvelles aventures : marcher en montagne, se baigner dans la mer, visiter des monuments et des villes inconnues."
+   },
+   {
+    "role": -1,
+    "text": "Les amis de la deuxième photo semblent chercher leur chemin et rient ensemble."
+   },
+   {
+    "role": 0,
+    "text": "Pendant un voyage, on rencontre des personnes différentes : des habitants qui parlent une autre langue, d’autres voyageurs, de nouveaux amis. On apprend leurs coutumes et on devient plus ouvert."
+   },
+   {
+    "role": -1,
+    "text": "En bas de la page, des photos montrent des plats : brochettes, riz, feuilles de vigne farcies, curry et petites assiettes colorées."
+   },
+   {
+    "role": 0,
+    "text": "On peut aussi goûter des plats nouveaux : la paella en Espagne, les pâtes en Italie, le curry en Inde ou les brochettes en Turquie."
+   },
+   {
+    "role": 0,
+    "text": "Le voyage repose le corps et l’esprit. On revient chez soi plein de souvenirs, avec une meilleure connaissance du monde."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p216.webp",
+    "alt": "Les bienfaits du voyage, page 216"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qui peut-on rencontrer pendant un voyage ?",
+    "answer": "Des habitants, des voyageurs, de nouveaux amis",
+    "other": "Personne",
+    "line": 3
+   },
+   {
+    "text": "Que peut-on manger pendant un voyage ?",
+    "answer": "Des plats nouveaux comme la paella ou le curry",
+    "other": "Toujours le même plat",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u06-p220-oral",
+  "level": "ce6",
+  "unit": 6,
+  "printedPage": 220,
+  "pdfPage": 220,
+  "type": "oral",
+  "title": "Parler de ses vacances",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Sirine",
+   "Jamal"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Après les vacances d’été, Sirine et Jamal se retrouvent dans le parc. Sur les photos, des randonneurs marchent dans une prairie de montagne, et une plage est pleine de monde."
+   },
+   {
+    "role": 0,
+    "text": "Salut, Jamal ! Moi, j’ai passé mes vacances à la mer, comme chaque année. J’adore la plage et le soleil !"
+   },
+   {
+    "role": 1,
+    "text": "Salut, Sirine ! Moi, j’ai passé mes dernières vacances à la montagne, dans le Haut Atlas, avec mon oncle."
+   },
+   {
+    "role": 0,
+    "text": "À la montagne ? Mais on doit s’ennuyer là-bas !"
+   },
+   {
+    "role": 1,
+    "text": "C’est ce que je pensais avant. Je voyais les vacances comme des journées sur mon téléphone. Aujourd’hui, je trouve que mon séjour à la montagne était extraordinaire."
+   },
+   {
+    "role": 0,
+    "text": "Pourquoi ? À la mer aussi, il y a le grand air !"
+   },
+   {
+    "role": 1,
+    "text": "Oui, mais à la montagne, il y a le calme, les randonnées, les villages berbères et le ciel plein d’étoiles. Et il n’y avait pas de réseau !"
+   },
+   {
+    "role": -1,
+    "text": "Jamal sourit en se rappelant les soirées autour du feu."
+   },
+   {
+    "role": 1,
+    "text": "Des vacances sans réseaux sociaux permettent de parler avec sa famille, de lire et d’observer la nature."
+   },
+   {
+    "role": 0,
+    "text": "Et tu as fait beaucoup de marche ?"
+   },
+   {
+    "role": 1,
+    "text": "J’ai traversé une partie de la chaîne de l’Atlas. L’année prochaine, je compte faire la chaîne du Rif."
+   },
+   {
+    "role": 0,
+    "text": "Tu me donnes envie ! L’été prochain, je viendrai avec toi à la montagne."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p220.webp",
+    "alt": "Parler de ses vacances, page 220"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où Jamal a-t-il passé ses dernières vacances ?",
+    "answer": "À la montagne",
+    "other": "À la mer",
+    "line": 2
+   },
+   {
+    "text": "Que permettent des vacances sans réseaux sociaux ?",
+    "answer": "Parler avec sa famille, lire, observer la nature",
+    "other": "Jouer en ligne",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "ce6-u06-p232-oral",
+  "level": "ce6",
+  "unit": 6,
+  "printedPage": 232,
+  "pdfPage": 232,
+  "type": "oral",
+  "title": "Ibn Battouta, le Marco Polo musulman",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document présente un grand voyageur. Sur la couverture du livre, un homme en turban est assis au bord de la mer, un livre rouge à la main. Plus bas, une vieille carte du monde montre ses routes."
+   },
+   {
+    "role": 0,
+    "text": "Ibn Battouta est né à Tanger en 1304. À vingt et un ans, il est parti faire le pèlerinage à La Mecque. Mais il ne s’est pas arrêté là : il a voyagé pendant presque trente ans !"
+   },
+   {
+    "role": 0,
+    "text": "Il a parcouru l’Afrique du Nord, l’Égypte, l’Arabie, la Perse, l’Inde, jusqu’en Chine. Il voyageait à dos de chameau, à cheval et en bateau. On l’appelle « le Marco Polo musulman »."
+   },
+   {
+    "role": -1,
+    "text": "Sur la carte, des lignes bleues relient les pays, avec des caravanes de chameaux et des bateaux."
+   },
+   {
+    "role": 0,
+    "text": "La carte servait à connaître les routes et à ne pas se perdre. De nos jours, des applications sur le téléphone, avec le GPS, remplacent les cartes en papier."
+   },
+   {
+    "role": -1,
+    "text": "Dans la première illustration, l’homme tient son livre et regarde au loin."
+   },
+   {
+    "role": 0,
+    "text": "De retour au Maroc, il a raconté ses aventures. Son livre, la Rihla, décrit les villes, les peuples et les coutumes qu’il a découverts. C’est un trésor pour l’histoire."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0643,
+   0.1538,
+   0.8633,
+   0.496
+  ],
+  "panels": [
+   {
+    "src": "pages/ce6/std/p232.webp",
+    "alt": "Ibn Battouta, le Marco Polo musulman, page 232"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où Ibn Battouta est-il né ?",
+    "answer": "À Tanger",
+    "other": "À Oujda",
+    "line": 1
+   },
+   {
+    "text": "À quoi sert la carte ?",
+    "answer": "À connaître les routes et ne pas se perdre",
+    "other": "À dessiner",
+    "line": 4
+   }
+  ],
+  "narrated": true
+ }
+]

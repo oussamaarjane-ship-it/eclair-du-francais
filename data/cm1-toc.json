@@ -1,0 +1,1085 @@
+{
+ "level": "cm1",
+ "pageCount": 240,
+ "printedOffset": 0,
+ "front": [
+  {
+   "page": 1,
+   "title": "Page de titre"
+  },
+  {
+   "page": 6,
+   "title": "Sommaire"
+  }
+ ],
+ "units": [
+  {
+   "n": 1,
+   "start": 8,
+   "end": 45,
+   "entries": [
+    {
+     "page": 8,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "C’est la rentrée des classes"
+    },
+    {
+     "page": 9,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Premier jour de classe"
+    },
+    {
+     "page": 10,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur son école"
+    },
+    {
+     "page": 12,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Parler de soi et d’autrui"
+    },
+    {
+     "page": 14,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 16,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaître et utiliser les différents"
+    },
+    {
+     "page": 17,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 18,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Identifier le verbe, son infinitif et son groupe"
+    },
+    {
+     "page": 19,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 20,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Écrire le pluriel des noms et des adjectifs"
+    },
+    {
+     "page": 21,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 22,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Savoir utiliser le dictionnaire"
+    },
+    {
+     "page": 23,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 24,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": "Production écrite"
+    },
+    {
+     "page": 25,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 26,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Mon premier jour d’école"
+    },
+    {
+     "page": 28,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 30,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer l’appartenance / Exprimer la possession"
+    },
+    {
+     "page": 32,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 34,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Utiliser les différentes formes de phrases"
+    },
+    {
+     "page": 35,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 36,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer les verbes « avoir » , « être »"
+    },
+    {
+     "page": 37,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 38,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Écrire le féminin des noms"
+    },
+    {
+     "page": 39,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 40,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Connaître les familles de mots"
+    },
+    {
+     "page": 41,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 42,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Le Petit Robert"
+    },
+    {
+     "page": 44,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "start": 46,
+   "end": 83,
+   "entries": [
+    {
+     "page": 46,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Merci ! … les abeilles"
+    },
+    {
+     "page": 47,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Ouvre-moi, mon frère !"
+    },
+    {
+     "page": 48,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur la solidarité sociale"
+    },
+    {
+     "page": 50,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Dire ce que l’on ressent / Parler de sa journée"
+    },
+    {
+     "page": 52,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 54,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Distinguer le groupe sujet et le groupe verbal"
+    },
+    {
+     "page": 55,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 56,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer les verbes du 2ème groupe"
+    },
+    {
+     "page": 57,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 58,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Écrire le son [S]"
+    },
+    {
+     "page": 59,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 60,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Connaître les synonymes"
+    },
+    {
+     "page": 61,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 62,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": "Production écrite"
+    },
+    {
+     "page": 64,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "La fête"
+    },
+    {
+     "page": 66,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 68,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Raconter / Commenter un événement passé"
+    },
+    {
+     "page": 70,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 72,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Distinguer le nom commun et le nom propre"
+    },
+    {
+     "page": 73,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 74,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer les verbes du 3ème groupe"
+    },
+    {
+     "page": 75,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 76,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Distinguer les homophones : (a / à), (est / et),"
+    },
+    {
+     "page": 77,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 78,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Connaître la polysémie"
+    },
+    {
+     "page": 79,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 80,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Faire le récit d'une journée ordinaire"
+    },
+    {
+     "page": 82,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "start": 84,
+   "end": 121,
+   "entries": [
+    {
+     "page": 84,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Rue des enfants de mon quartier"
+    },
+    {
+     "page": 85,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Comme un arbre"
+    },
+    {
+     "page": 86,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur son quartier"
+    },
+    {
+     "page": 88,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Décrire un paysage de campagne"
+    },
+    {
+     "page": 90,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 92,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaître les déterminants"
+    },
+    {
+     "page": 93,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 94,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer les verbes irréguliers au présent"
+    },
+    {
+     "page": 95,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 96,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Distinguer les homonymes :"
+    },
+    {
+     "page": 97,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 98,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Reconnaître l’antonymie"
+    },
+    {
+     "page": 99,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 100,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": "Production écrite"
+    },
+    {
+     "page": 102,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Casablanca, vue du ciel"
+    },
+    {
+     "page": 104,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 106,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer une préférence"
+    },
+    {
+     "page": 108,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 110,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaître les compléments d’objet"
+    },
+    {
+     "page": 111,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 112,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer les verbes pronominaux"
+    },
+    {
+     "page": 113,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 114,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Écrire les noms terminés par"
+    },
+    {
+     "page": 115,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 116,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Connaître et distinguer préfixes et suffixes"
+    },
+    {
+     "page": 117,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 118,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Les plus belles villes du Maroc"
+    },
+    {
+     "page": 120,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "start": 122,
+   "end": 159,
+   "entries": [
+    {
+     "page": 122,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Nous avons le droit…"
+    },
+    {
+     "page": 123,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "La croisade des enfants"
+    },
+    {
+     "page": 124,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dépliant sur les droits et devoirs"
+    },
+    {
+     "page": 126,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer une permission / une interdiction"
+    },
+    {
+     "page": 128,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 130,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaître le masculin et le féminin du nom"
+    },
+    {
+     "page": 131,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 132,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer les verbes du 1er et du 2ème groupe"
+    },
+    {
+     "page": 133,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 134,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les lettres finales muettes  dans les noms"
+    },
+    {
+     "page": 135,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 136,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Les adverbes"
+    },
+    {
+     "page": 137,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 138,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": "Production écrite"
+    },
+    {
+     "page": 140,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Droits et devoirs des enfants"
+    },
+    {
+     "page": 142,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 144,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Raconter un événement"
+    },
+    {
+     "page": 146,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 148,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaître le singulier et le pluriel du nom"
+    },
+    {
+     "page": 149,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 150,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer les verbes irréguliers les plus fréquents"
+    },
+    {
+     "page": 151,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 152,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les mots invariables"
+    },
+    {
+     "page": 153,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 154,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Formation des noms d'action avec un suffixe :"
+    },
+    {
+     "page": 155,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 156,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Le respect des parents"
+    },
+    {
+     "page": 158,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "start": 160,
+   "end": 197,
+   "entries": [
+    {
+     "page": 160,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "La poupée Terre"
+    },
+    {
+     "page": 161,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "L’arbre et l’enfant"
+    },
+    {
+     "page": 162,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dépliant sensibilisant l’élève"
+    },
+    {
+     "page": 164,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Expliquer en invoquant les raisons"
+    },
+    {
+     "page": 166,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 168,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Identifier l'adjectif qualificatif épithète"
+    },
+    {
+     "page": 169,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 170,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer les verbes du 1er et du 2ème groupe"
+    },
+    {
+     "page": 171,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 172,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "L’infinitif en « -er » ou le participe passé en « -é »"
+    },
+    {
+     "page": 173,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 174,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Le  champ lexical"
+    },
+    {
+     "page": 175,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 176,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": "Production écrite"
+    },
+    {
+     "page": 178,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Humains ! Votre planète est en danger !"
+    },
+    {
+     "page": 180,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 182,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Faire des propositions"
+    },
+    {
+     "page": 184,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 186,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Identifier l’attribut du sujet"
+    },
+    {
+     "page": 187,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 188,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer  les verbes  « avoir », « être » et quelques"
+    },
+    {
+     "page": 189,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 190,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "L’accord de l'adjectif qualificatif épithète"
+    },
+    {
+     "page": 191,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 192,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Distinguer le sens propre et le sens figuré"
+    },
+    {
+     "page": 193,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 194,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "La Journée nationale de l’arbre"
+    },
+    {
+     "page": 196,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "start": 198,
+   "end": 235,
+   "entries": [
+    {
+     "page": 198,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Viens vite !"
+    },
+    {
+     "page": 199,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Voyages"
+    },
+    {
+     "page": 200,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dépliant publicitaire  pour des sites"
+    },
+    {
+     "page": 202,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander son chemin / indiquer une adresse"
+    },
+    {
+     "page": 204,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 206,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaître le complément du nom"
+    },
+    {
+     "page": 207,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 208,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer à l'impératif présent"
+    },
+    {
+     "page": 209,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 210,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "L'accord du sujet et du verbe aux temps simples"
+    },
+    {
+     "page": 211,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 212,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Le gentilé (l’habitant d’un pays ou d’une ville)"
+    },
+    {
+     "page": 213,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 214,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": "Production écrite"
+    },
+    {
+     "page": 216,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Un séjour à Agadir"
+    },
+    {
+     "page": 218,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 220,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander / Donner une information"
+    },
+    {
+     "page": 222,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 224,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaître les compléments circonstanciels"
+    },
+    {
+     "page": 225,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 226,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer à l'imparfait de l'indicatif"
+    },
+    {
+     "page": 227,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 228,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "L'accord du sujet et du verbe aux temps composés"
+    },
+    {
+     "page": 229,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 230,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Distinguer les registres de langue"
+    },
+    {
+     "page": 231,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 232,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Les Cascades d'Ouzoud au Maroc"
+    },
+    {
+     "page": 234,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 236,
+     "kind": "annexes",
+     "label": "Annexes",
+     "title": ""
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "page": 236,
+   "title": "Annexes"
+  }
+ ]
+}

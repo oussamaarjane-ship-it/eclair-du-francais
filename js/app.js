@@ -155,7 +155,7 @@ document.addEventListener("click",event=>{
     return;
   }
   const id=target.hash?.slice(1)||target.dataset.id||"";
-  if(!/^(cp|ce1|ce2)-u[0-9]{2}-p[0-9]{3}-(oral|quiz|exercice|chant)$/.test(id))return;
+  if(!/^(cp|ce1|ce2|cm1|cm2|ce6)-u[0-9]{2}-p[0-9]{3}-(oral|quiz|exercice|chant|poesie)$/.test(id))return;
   if(target.matches('button.k-chant'))return;
   if(!$("home").hidden||!$("reader").hidden){
     fromActivity={id,hash:location.hash,y:window.scrollY,home:!$("home").hidden,
@@ -177,7 +177,7 @@ async function route(){
   scrollBack=null;
   if(previous?.home&&previous.filter)store.set("filter",previous.filter);
   $("audioStatus").hidden=true;
-  if(document.fullscreenElement===$("reader")&&!/^(cp|ce1|ce2)(-p[0-9]{1,3})?$/.test(h)) document.exitFullscreen().catch(()=>{});
+  if(document.fullscreenElement===$("reader")&&!/^(cp|ce1|ce2|cm1|cm2|ce6)(-p[0-9]{1,3})?$/.test(h)) document.exitFullscreen().catch(()=>{});
 
   stopAudio();
   stopSpeech();
@@ -198,13 +198,13 @@ async function route(){
     if(dest) $(dest).scrollIntoView({behavior:reduceMotion?"instant":"smooth"}); else scrollTo({top:0,behavior:"instant"});
     return;
   }
-  if ((m = h.match(/^(cp|ce1|ce2)(?:-p(\d{1,3}))?$/)) && level(m[1])){
+  if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)(?:-p(\d{1,3}))?$/)) && level(m[1])){
     const saved = store.get("pos." + m[1]);
     await openReader(m[1], m[2] ? +m[2] : (saved || 1));
     if(previous&&!previous.home)restorePosition(previous);
     return;
   }
-  if ((m = h.match(/^(cp|ce1|ce2)-u\d{2}-p\d{3}-[a-z]+$/)) && level(m[1])){
+  if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)-u\d{2}-p\d{3}-[a-z]+$/)) && level(m[1])){
     const acts = await getJSON(level(m[1]).activities);
     const a = acts.find(x => x.id === h);
     if(location.hash.slice(1)!==h)return;
@@ -487,11 +487,11 @@ function renderHot(){
   $("pageTools").hidden=!here.length;
   $("pageTools").innerHTML=here.map(a=>{
     const chant=a.type==="chant",oral=a.type==="oral",poem=a.type==="poesie";
-    const label=chant?"Chant et paroles":oral?"Dialogue":poem?"Écouter la poésie":"Je m’entraîne";
+    const label=chant?(a.audio?"Chant et paroles":"Lire le chant"):oral?"Dialogue":poem?"Écouter la poésie":"Je m’entraîne";
     const icon=chant||poem?"musicI":oral?"bookI":"quizzI";
     return `<a class="btn btn-small ${chant?"btn-gold":""}" href="#${a.id}"><svg class="r-icon" aria-hidden="true"><use href="#${icon}"/></svg>${label}</a>`;
   }).join("");
-  R.acts.filter(a => a.pdfPage === R.page && a.hotspot && (a.type !== "chant" || a.audio)).forEach(a => {
+  R.acts.filter(a => a.pdfPage === R.page && a.hotspot && (a.type !== "chant" || a.audio || a.lines)).forEach(a => {
     const [x, y, w, h] = a.hotspot, b = document.createElement("button");
 
     b.type = "button"; b.className = "hot"; b.dataset.id = a.id;
@@ -500,7 +500,7 @@ function renderHot(){
     b.classList.add("k-" + a.type);
     b.setAttribute("aria-label", chant ? `Écouter le chant « ${a.title} »` : `${a.action} : ${a.title}`);
     b.title=b.getAttribute("aria-label");
-    b.addEventListener("click", () => { if (Date.now() - (R.swiped || 0) < 180) return; chant ? miniToggle(a) : (location.hash = a.id); });
+    b.addEventListener("click", () => { if (Date.now() - (R.swiped || 0) < 180) return; chant && a.audio ? miniToggle(a) : (location.hash = a.id); });
     $("stage").append(b);
   });
 }
@@ -702,7 +702,7 @@ function openActivity(a){
   const book=store.get("pos."+lv.id);
   if (book!==a.pdfPage) store.set("pos."+lv.id,a.pdfPage);
   if(a.type!=="chant" && !(fromActivity?.id===a.id && fromActivity?.origin==="workshop")) store.set("filter",[lv.id,a.unit,"all"]);
-  ({ chant: renderChant, oral: renderOral, exercice: renderExercise, quiz:renderQuiz, poesie:renderPoem })[a.type](a, lv, el);
+  ({ chant: a.audio ? renderChant : renderPoem, oral: renderOral, exercice: renderExercise, quiz:renderQuiz, poesie:renderPoem })[a.type](a, lv, el);
   if (document.body.classList.contains("over")) {el.scrollTop = 0;el.querySelector(".backArrow")?.focus({preventScroll:true})} else scrollTo({top:0,behavior:"instant"});
 }
 
@@ -798,16 +798,17 @@ function fmt(s){ s = Math.max(0, s || 0); return `${Math.floor(s / 60)}:${String
 function renderPoem(a, lv, el){
   const art = { src: `pages/${lv.id}/std/p${pad3(a.pdfPage)}.webp`, w: 1001, h: 1415, alt: `${a.title}, page ${a.printedPage} du manuel` };
   if (a.audio) return renderChant({ ...a, lyrics: a.lines, art, credit: a.credit || a.author }, lv, el);
+  const sung = a.type === "chant", what = sung ? "le chant" : "la poésie";
   el.innerHTML = actHead(a, lv) + `<div class="a-body"><div class="song poem">
     <div class="art-frame" style="aspect-ratio:${art.w}/${art.h};width:min(100%, calc(72vh * ${art.w / art.h}));margin-inline:auto">
       <img src="${esc(art.src)}" width="${art.w}" height="${art.h}" alt="${esc(art.alt)}">
     </div>
     <div class="sheet">
-      <div class="player" role="group" aria-label="Lecture de la poésie"><div class="p-row">
-        <button class="btn btn-gold" id="pRead" type="button" hidden>Écouter la poésie</button>
+      <div class="player" role="group" aria-label="Lecture de ${what}"><div class="p-row">
+        <button class="btn btn-gold" id="pRead" type="button" hidden>Écouter ${what}</button>
         <button class="btn" id="pStop" type="button" hidden>Arrêter</button>
       </div></div>
-      <ol class="lyrics" id="lyrics" aria-label="Texte de la poésie">${a.lines.map(l => l === "" ? `<li class="gap" aria-hidden="true"></li>` : `<li><button type="button">${esc(l)}</button></li>`).join("")}</ol>
+      <ol class="lyrics" id="lyrics" aria-label="Texte de ${what}">${a.lines.map(l => l === "" ? `<li class="gap" aria-hidden="true"></li>` : `<li><button type="button">${esc(l)}</button></li>`).join("")}</ol>
       <p class="hint" id="pInfo" role="status"></p>
       <p class="hint credit">${esc(a.author)}</p>
     </div>
@@ -820,7 +821,7 @@ function renderPoem(a, lv, el){
     read.hidden = !ok || !stop.hidden;
     read.closest(".player").hidden = !ok;
     lines.forEach(b => b.disabled = !ok);
-    info.textContent = ok ? "Touche un vers pour écouter la poésie à partir de ce vers." : "Lis la poésie à voix haute. Pour l’écouter, active une voix française sur ton appareil.";
+    info.textContent = ok ? `Touche un vers pour écouter ${what} à partir de ce vers.` : `Lis ${sung?"le chant":"la poésie"} à voix haute. Pour l’écouter, active une voix française sur ton appareil.`;
   };
   const reset = () => { stopSpeech(); stop.hidden = true; lines.forEach(b => b.classList.remove("on")); refresh(); };
   function say(i, token){
@@ -833,7 +834,7 @@ function renderPoem(a, lv, el){
     u.voice = v; u.lang = v.lang; u.rate = lv.id === "cp" ? .8 : .86; u.pitch = 1;
     const pause = lines[i].parentElement.nextElementSibling?.classList.contains("gap") ? 700 : 260;
     u.onend = () => { if (token === voiceSession) setTimeout(() => say(i + 1, token), pause); };
-    u.onerror = () => { if (token === voiceSession){ reset(); info.textContent = "La voix est indisponible. Lis la poésie à voix haute."; } };
+    u.onerror = () => { if (token === voiceSession){ reset(); info.textContent = `La voix est indisponible. Lis ${sung?"le chant":"la poésie"} à voix haute.`; } };
     speechSynthesis.speak(u);
   }
   const start = i => { stopSpeech(); read.hidden = true; stop.hidden = false; say(i, voiceSession); };

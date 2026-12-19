@@ -1,0 +1,2583 @@
+[
+ {
+  "id": "cm1-u01-p008-chant",
+  "level": "cm1",
+  "unit": 1,
+  "printedPage": 8,
+  "pdfPage": 8,
+  "type": "chant",
+  "title": "C’est la rentrée des classes",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Anny et Jean-Marc Versini",
+  "credit": "Anny et Jean-Marc Versini",
+  "lines": [
+   "C’est la rentrée des classes",
+   "Toute l’école est en fête.",
+   "C’est la rentrée des classes",
+   "Pour tous les enfants, c’est la fête.",
+   "Dans le préau de l’école,",
+   "On s’amuse et on rigole.",
+   "On retrouve ses copains",
+   "Et tous ceux qu’on aime bien.",
+   "",
+   "(Refrain)",
+   "",
+   "La maîtresse est très jolie",
+   "Elle sourit tout le temps",
+   "Et console les petits",
+   "Qui réclament leur maman.",
+   "",
+   "(Refrain)",
+   "",
+   "On va jouer et chanter",
+   "Dessiner et colorier",
+   "Mais aussi apprendre à lire,",
+   "À compter et à écrire",
+   "",
+   "(Refrain)"
+  ],
+  "hotspot": [
+   0.0858,
+   0.2143,
+   0.4062,
+   0.6062
+  ]
+ },
+ {
+  "id": "cm1-u01-p009-poesie",
+  "level": "cm1",
+  "unit": 1,
+  "printedPage": 9,
+  "pdfPage": 9,
+  "type": "poesie",
+  "title": "Premier jour de classe",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Karine Persillet",
+  "credit": "Karine Persillet",
+  "lines": [
+   "Les longues vacances se terminent",
+   "Tous les enfants ont bonne mine.",
+   "Dans le cartable neuf se cachent",
+   "Stylos, cahiers, feutres et gouaches.",
+   "Chacun découvre, alors, sa classe",
+   "Et s'installe à sa nouvelle place.",
+   "On regarde de tous les côtés,",
+   "Le maître a tout préparé.",
+   "Il se présente gentiment",
+   "Puis chaque élève en fait autant.",
+   "On sort les trousses et les cahiers.",
+   "C'est parti pour bien travailler !"
+  ],
+  "hotspot": [
+   0.4778,
+   0.2341,
+   0.4338,
+   0.5254
+  ]
+ },
+ {
+  "id": "cm1-u01-p012-oral",
+  "level": "cm1",
+  "unit": 1,
+  "printedPage": 12,
+  "pdfPage": 12,
+  "type": "oral",
+  "title": "Parler de soi et d’autrui",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Khalid",
+   "Sami",
+   "M. Alaoui"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est le premier jour de l’année, devant l’école. Deux garçons font connaissance près du mur de briques. Un peu plus loin, le maître, M. Alaoui, les observe en souriant."
+   },
+   {
+    "role": 1,
+    "text": "Salut ! Je suis nouveau ici. Je m’appelle Sami. Et toi ?"
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, Sami ! Moi, c’est Khalid. J’ai neuf ans. Tu as des frères et sœurs ?"
+   },
+   {
+    "role": 1,
+    "text": "Non, je suis fils unique. Et toi ?"
+   },
+   {
+    "role": -1,
+    "text": "Dans la bulle de Khalid, on voit une grande fille qui tient un bébé dans ses bras."
+   },
+   {
+    "role": 0,
+    "text": "Moi, j’ai une grande sœur, Lina. Elle a quatorze ans. Elle est gentille, amusante et un peu bavarde !"
+   },
+   {
+    "role": 0,
+    "text": "Et j’ai un petit frère, Adam. Il a seulement un an. C’est le bébé de la maison."
+   },
+   {
+    "role": 1,
+    "text": "Tu as de la chance ! Qu’est-ce que tu aimes faire le week-end ?"
+   },
+   {
+    "role": 0,
+    "text": "J’adore lire des bandes dessinées et jouer au football avec mes cousins."
+   },
+   {
+    "role": -1,
+    "text": "Dans la bulle de Sami, on voit un garçon qui nage dans une piscine."
+   },
+   {
+    "role": 1,
+    "text": "Moi, je fais de la natation. Je vais à la piscine trois fois par semaine. Je suis calme et patient, alors j’aime bien nager longtemps."
+   },
+   {
+    "role": 2,
+    "text": "Bonjour, les garçons ! Je vois que vous êtes déjà amis. Allez, la cloche va sonner, on entre en classe !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0714,
+   0.2446,
+   0.8571,
+   0.3986
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p012.webp",
+    "alt": "Parler de soi et d’autrui, page 12"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quel âge a la sœur de Khalid ?",
+    "answer": "Quatorze ans",
+    "other": "Neuf ans",
+    "line": 5
+   },
+   {
+    "text": "Quel est le loisir de Sami ?",
+    "answer": "La natation",
+    "other": "Le football",
+    "line": 10
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u01-p026-oral",
+  "level": "cm1",
+  "unit": 1,
+  "printedPage": 26,
+  "pdfPage": 26,
+  "type": "oral",
+  "title": "Mon premier jour d’école",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur",
+   "Maman",
+   "La maîtresse"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Le narrateur est un homme. Il raconte un souvenir d’enfance : son tout premier jour d’école."
+   },
+   {
+    "role": 0,
+    "text": "Je me souviens très bien de ce matin-là. J’étais un petit enfant, et maman préparait mon cartable sur la table de la cuisine."
+   },
+   {
+    "role": -1,
+    "text": "Sur la première image, la maman montre une boîte à goûter au petit garçon. Sur la table, il y a un cartable neuf, une bouteille d’eau et des crayons."
+   },
+   {
+    "role": 1,
+    "text": "Regarde, mon chéri : voici ton goûter, ta bouteille d’eau et tes crayons neufs. Tout est prêt dans ton cartable !"
+   },
+   {
+    "role": 0,
+    "text": "J’étais content d’avoir des affaires neuves, mais j’avais un peu peur."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième image, devant la porte de l’école, la maman fait au revoir de la main. Le petit garçon la regarde partir, son cartable sur le dos."
+   },
+   {
+    "role": 1,
+    "text": "Sois sage et écoute bien la maîtresse. Je viens te chercher à midi !"
+   },
+   {
+    "role": 0,
+    "text": "Je n’ai pas pleuré, mais mon cœur battait très fort."
+   },
+   {
+    "role": -1,
+    "text": "Sur la troisième image, l’enfant entre dans la cour de l’école primaire. Le drapeau du Maroc flotte au-dessus de l’entrée. La maîtresse accueille les élèves."
+   },
+   {
+    "role": 2,
+    "text": "Bienvenue à tous ! Ici, on lève la main pour parler et on se range deux par deux."
+   },
+   {
+    "role": 0,
+    "text": "La vie à l’école n’était pas facile au début : je devais apprendre de nouvelles règles. Mais très vite, je me suis fait des amis, et ce jour est devenu un beau souvenir."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0717,
+   0.1958,
+   0.8553,
+   0.4278
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p026.webp",
+    "alt": "Mon premier jour d’école, page 26"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Comment le narrateur se sentait-il avec ses affaires neuves ?",
+    "answer": "Content",
+    "other": "Fâché",
+    "line": 4
+   },
+   {
+    "text": "Que devait-il apprendre à l’école ?",
+    "answer": "De nouvelles règles",
+    "other": "Une chanson",
+    "line": 10
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u01-p030-oral",
+  "level": "cm1",
+  "unit": 1,
+  "printedPage": 30,
+  "pdfPage": 30,
+  "type": "oral",
+  "title": "Exprimer l’appartenance / Exprimer la possession",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Karim",
+   "Maman",
+   "Youssef"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est le soir, dans la chambre de Karim. Sur le lit, il y a un pull rouge. Maman a l’air étonnée."
+   },
+   {
+    "role": 1,
+    "text": "Karim, à qui est ce pull rouge sur ton lit ? Ce n’est pas le tien !"
+   },
+   {
+    "role": 0,
+    "text": "Si, maman, c’est le mien… enfin, non. C’est celui de ma sœur Nora. J’ai oublié mon pull à l’école, alors j’ai mis le sien pour ne pas avoir froid."
+   },
+   {
+    "role": 1,
+    "text": "Ton pull est resté à l’école ? Il faut aller le chercher demain matin."
+   },
+   {
+    "role": -1,
+    "text": "Dans le cadre, on voit Karim en classe, le matin même. Son voisin, Youssef, lui montre une feuille sur la table."
+   },
+   {
+    "role": 2,
+    "text": "Karim, regarde cette feuille ! Il n’y a pas de nom dessus. Elle est à toi ?"
+   },
+   {
+    "role": 0,
+    "text": "Oui, c’est la mienne ! J’ai oublié d’écrire mon nom en haut de la feuille."
+   },
+   {
+    "role": 2,
+    "text": "Fais attention : la maîtresse a dit que si elle ne retrouve pas le propriétaire d’une feuille, elle la met à la poubelle !"
+   },
+   {
+    "role": 0,
+    "text": "Merci, Youssef ! Cette fois, j’écris mon nom tout de suite."
+   },
+   {
+    "role": 1,
+    "text": "Tu vois, Karim : il faut faire attention à tes affaires. Chaque chose doit être à sa place !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0723,
+   0.2221,
+   0.8571,
+   0.4208
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p030.webp",
+    "alt": "Exprimer l’appartenance / Exprimer, page 30"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Pourquoi Karim a-t-il mis le pull de sa sœur ?",
+    "answer": "Il a oublié son pull à l’école",
+    "other": "Il aime la couleur rouge",
+    "line": 2
+   },
+   {
+    "text": "Qu’a-t-il oublié d’écrire sur sa feuille ?",
+    "answer": "Son nom",
+    "other": "La date",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u01-p042-oral",
+  "level": "cm1",
+  "unit": 1,
+  "printedPage": 42,
+  "pdfPage": 42,
+  "type": "oral",
+  "title": "Le Petit Robert",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le conteur",
+   "Robert",
+   "Maman"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Voici une petite histoire. Le petit garçon s’appelle Robert. Ce matin, il s’habille tout seul pour la première fois."
+   },
+   {
+    "role": 1,
+    "text": "Maman, regarde ! Je me suis habillé tout seul !"
+   },
+   {
+    "role": -1,
+    "text": "Maman lève les yeux de son livre. Elle regarde Robert de la tête aux pieds et elle a l’air surprise."
+   },
+   {
+    "role": 2,
+    "text": "Oh, Robert… Ta chemise est boutonnée de travers ! Et ton pantalon est à l’envers."
+   },
+   {
+    "role": 1,
+    "text": "À l’envers ? Mais je l’ai mis très vite !"
+   },
+   {
+    "role": -1,
+    "text": "Robert retourne dans sa chambre. Dans le premier cadre, il essaie de remettre sa chemise. Dans le deuxième, il revient avec sa casquette sur la tête."
+   },
+   {
+    "role": 2,
+    "text": "Et ta casquette ? La visière est derrière ! Et tes chaussures sont inversées : le pied droit est à gauche !"
+   },
+   {
+    "role": 1,
+    "text": "Oh là là ! Tout est à l’envers aujourd’hui !"
+   },
+   {
+    "role": 2,
+    "text": "Ce n’est pas grave, mon chéri. Assieds-toi, on va tout remettre à l’endroit ensemble."
+   },
+   {
+    "role": 0,
+    "text": "Et depuis ce jour, avant de sortir, Robert vérifie toujours ses vêtements devant le miroir."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0695,
+   0.2275,
+   0.8588,
+   0.4723
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p042.webp",
+    "alt": "Le Petit Robert, page 42"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Comment s’appelle le petit garçon ?",
+    "answer": "Robert",
+    "other": "Albert",
+    "line": 0
+   },
+   {
+    "text": "Comment Robert a-t-il mis son pantalon ?",
+    "answer": "À l’envers",
+    "other": "À l’endroit",
+    "line": 3
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u02-p046-chant",
+  "level": "cm1",
+  "unit": 2,
+  "printedPage": 46,
+  "pdfPage": 46,
+  "type": "chant",
+  "title": "Merci ! … les abeilles",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Pierre Lozère",
+  "credit": "Pierre Lozère",
+  "lines": [
+   "Qui sont-elles ? Où vont-elles ?",
+   "Elles ont des ailes. Elles ont des ailes.",
+   "Qui sont-elles ? Où vont-elles ?",
+   "Elles font la cire et le miel.",
+   "",
+   "Sortant de leurs alvéoles,",
+   "Les ouvrières s’envolent",
+   "Courageuses, elles reviennent",
+   "Chargées de pollen.",
+   "",
+   "(Refrain)",
+   "",
+   "",
+   "Quittant la ruche et la reine,",
+   "Elles butinent dans la plaine",
+   "De retour un peu plus tard",
+   "Chargées de nectar",
+   "",
+   "(Refrain)",
+   "",
+   "",
+   "Un essaim qui tourbillonne",
+   "Une escadrille qui bourdonne",
+   "Une usine en réduction",
+   "Que nous admirons.",
+   "",
+   "(Refrain)"
+  ],
+  "hotspot": [
+   0.113,
+   0.2162,
+   0.4428,
+   0.6239
+  ]
+ },
+ {
+  "id": "cm1-u02-p047-poesie",
+  "level": "cm1",
+  "unit": 2,
+  "printedPage": 47,
+  "pdfPage": 47,
+  "type": "poesie",
+  "title": "Ouvre-moi, mon frère !",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "René Philombé",
+  "credit": "René Philombé",
+  "lines": [
+   "J’ai frappé à ta porte",
+   "J’ai frappé à ton cœur",
+   "Pour avoir bon lit",
+   "Pour avoir bon feu",
+   "Pourquoi me repousser ?",
+   "Ouvre-moi, mon frère !",
+   "Pourquoi me demander",
+   "si je suis d’Afrique,",
+   "si je suis d’Amérique,",
+   "si je suis d’Asie,",
+   "si je suis d’Europe ?",
+   "Ouvre-moi, mon frère !",
+   "Pourquoi me demander",
+   "la longueur de mon nez,",
+   "l’épaisseur de ma bouche,",
+   "la couleur de ma peau",
+   "et le nom de mon dieu ?",
+   "Ouvre-moi, mon frère !",
+   "Ouvre-moi ta porte",
+   "Ouvre-moi ton cœur",
+   "Car je suis un homme",
+   "L’homme de tous les temps",
+   "L’homme de tous les cieux",
+   "L’homme qui te ressemble !"
+  ],
+  "hotspot": [
+   0.4749,
+   0.2083,
+   0.4382,
+   0.695
+  ]
+ },
+ {
+  "id": "cm1-u02-p050-oral",
+  "level": "cm1",
+  "unit": 2,
+  "printedPage": 50,
+  "pdfPage": 50,
+  "type": "oral",
+  "title": "Dire ce que l’on ressent / Parler de sa journée",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Hamza",
+   "Mamie"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Le soir, Hamza téléphone à sa grand-mère. Autour de lui, quatre bulles montrent les moments de sa journée."
+   },
+   {
+    "role": 1,
+    "text": "Allô, Hamza ? Comment vas-tu, mon petit ?"
+   },
+   {
+    "role": 0,
+    "text": "Bonsoir, Mamie ! Je vais bien. J’ai dix ans maintenant, tu sais ! Je vais te raconter ma journée."
+   },
+   {
+    "role": -1,
+    "text": "Dans la première bulle, Hamza s’étire dans son lit. Sur le réveil, il est sept heures."
+   },
+   {
+    "role": 0,
+    "text": "Ce matin, je me suis levé à sept heures. J’étais heureux, parce que c’était le premier jour à l’école Ibn Khaldoun."
+   },
+   {
+    "role": -1,
+    "text": "Dans la deuxième bulle, on voit une salle de classe avec des tables et des élèves."
+   },
+   {
+    "role": 0,
+    "text": "En classe, j’étais un peu inquiet. J’ai peur des dictées ! Mais la maîtresse est très gentille."
+   },
+   {
+    "role": -1,
+    "text": "Dans la troisième bulle, Hamza court dans la cour. Dans la quatrième, il partage son goûter avec un camarade."
+   },
+   {
+    "role": 0,
+    "text": "À la récréation, j’ai joué à cache-cache, et à midi, j’ai mangé avec mon nouvel ami Ilyas."
+   },
+   {
+    "role": 1,
+    "text": "Et ce soir, tu as fait tes devoirs ?"
+   },
+   {
+    "role": 0,
+    "text": "Oui, Mamie, j’ai fait mes devoirs après l’école. Mais je regrette une chose : je n’ai pas eu le temps de jouer avec mon petit frère."
+   },
+   {
+    "role": 1,
+    "text": "Tu joueras avec lui demain. Je suis fière de toi, Hamza !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0714,
+   0.198,
+   0.8571,
+   0.4426
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p050.webp",
+    "alt": "Dire ce que l’on ressent / Parler de sa journée, page 50"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Dans quelle école va Hamza ?",
+    "answer": "L’école Ibn Khaldoun",
+    "other": "L’école Al Massira",
+    "line": 4
+   },
+   {
+    "text": "De quoi Hamza a-t-il peur ?",
+    "answer": "Des dictées",
+    "other": "Du chien",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u02-p064-oral",
+  "level": "cm1",
+  "unit": 2,
+  "printedPage": 64,
+  "pdfPage": 64,
+  "type": "oral",
+  "title": "La fête",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Elodie",
+   "Maman",
+   "Laura",
+   "Papa"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est l’anniversaire d’Elodie. Il y a des ballons et des guirlandes partout. Mais au début, la fête ne commence pas très bien."
+   },
+   {
+    "role": -1,
+    "text": "Sur la première petite image, Elodie est seule dans un coin, triste, une carte à la main, pendant que les autres enfants se donnent des cadeaux."
+   },
+   {
+    "role": 1,
+    "text": "Elodie, pourquoi es-tu triste ? C’est ta fête aujourd’hui !"
+   },
+   {
+    "role": 0,
+    "text": "Personne ne me parle, maman. Mes amis jouent entre eux, et moi, je suis toute seule."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième petite image, Elodie lève les bras, toute contente : son amie Laura vient d’arriver avec ses parents."
+   },
+   {
+    "role": 2,
+    "text": "Joyeux anniversaire, Elodie ! Pardon pour le retard, il y avait des embouteillages !"
+   },
+   {
+    "role": 0,
+    "text": "Laura ! Tu es venue ! Maintenant, la fête peut vraiment commencer !"
+   },
+   {
+    "role": -1,
+    "text": "Sur la grande image, tout le monde est réuni. Papa apporte un énorme cadeau rouge et jaune, et les enfants applaudissent."
+   },
+   {
+    "role": 3,
+    "text": "Et voici une surprise pour la reine de la fête ! Ouvre-le vite, Elodie !"
+   },
+   {
+    "role": 0,
+    "text": "Merci, papa ! Merci à tous ! C’est le plus bel anniversaire de ma vie !"
+   },
+   {
+    "role": 2,
+    "text": "Allez, on met de la musique et on danse !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0234,
+   0.1888,
+   0.9496,
+   0.5271
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p064.webp",
+    "alt": "La fête, page 64"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qui est triste au début de la fête ?",
+    "answer": "Elodie",
+    "other": "Laura",
+    "line": 2
+   },
+   {
+    "text": "Pourquoi Laura arrive-t-elle en retard ?",
+    "answer": "À cause des embouteillages",
+    "other": "Elle était malade",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u02-p068-oral",
+  "level": "cm1",
+  "unit": 2,
+  "printedPage": 68,
+  "pdfPage": 68,
+  "type": "oral",
+  "title": "Raconter / Commenter un événement passé",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Anas",
+   "Mehdi"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Dans la cour de l’école, Anas arrive avec le bras dans une écharpe. Son ami Mehdi s’approche, très étonné."
+   },
+   {
+    "role": 1,
+    "text": "Anas ! Qu’est-ce qui t’est arrivé ? Tu as le bras cassé ?"
+   },
+   {
+    "role": 0,
+    "text": "Oui… Ça s’est passé dimanche dernier, chez mon grand-père, à la campagne."
+   },
+   {
+    "role": -1,
+    "text": "Dans la première bulle, on voit un garçon qui tombe d’une échelle, sous un pommier. Le panier de pommes tombe aussi."
+   },
+   {
+    "role": 0,
+    "text": "Je suis monté sur une échelle pour cueillir des pommes. J’ai grimpé trop haut, l’échelle a glissé et je suis tombé sur le bras."
+   },
+   {
+    "role": 1,
+    "text": "Aïe ! Tu as dû avoir très mal !"
+   },
+   {
+    "role": 0,
+    "text": "Oh oui, j’ai pleuré très fort ! Mon grand-père m’a emmené tout de suite à l’hôpital."
+   },
+   {
+    "role": -1,
+    "text": "Dans la deuxième bulle, Anas est couché dans un lit d’hôpital. Un médecin et une infirmière s’occupent de lui."
+   },
+   {
+    "role": 0,
+    "text": "À l’hôpital, le médecin m’a fait une radio. Ensuite, l’infirmière m’a mis un plâtre. Je dois le garder un mois."
+   },
+   {
+    "role": 1,
+    "text": "Pauvre Anas ! Mais ne t’inquiète pas : je porterai ton cartable jusqu’à la fin du mois !"
+   },
+   {
+    "role": 0,
+    "text": "Merci, Mehdi ! Tu es un vrai ami."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0714,
+   0.2178,
+   0.8586,
+   0.4161
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p068.webp",
+    "alt": "Raconter / Commenter un événement passé, page 68"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quand l’accident s’est-il passé ?",
+    "answer": "Dimanche dernier",
+    "other": "Hier matin",
+    "line": 2
+   },
+   {
+    "text": "Qu’a fait le médecin à l’hôpital ?",
+    "answer": "Une radio",
+    "other": "Une piqûre",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u02-p080-oral",
+  "level": "cm1",
+  "unit": 2,
+  "printedPage": 80,
+  "pdfPage": 80,
+  "type": "oral",
+  "title": "Faire le récit d'une journée ordinaire",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Farid",
+   "Maman",
+   "Papa"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Farid raconte une journée ordinaire de sa vie. Les quatre images montrent les moments de cette journée."
+   },
+   {
+    "role": -1,
+    "text": "Sur la première image, il est sept heures. Farid prend son petit-déjeuner dans la cuisine avec sa maman."
+   },
+   {
+    "role": 0,
+    "text": "Ce matin, je me suis réveillé à sept heures. D’abord, j’ai pris mon petit-déjeuner avec maman : du pain, de l’huile d’olive et un verre de lait."
+   },
+   {
+    "role": 1,
+    "text": "Mange bien, Farid ! Tu vas avoir besoin d’énergie aujourd’hui."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième image, l’horloge indique onze heures et demie. Farid joue au football avec ses amis."
+   },
+   {
+    "role": 0,
+    "text": "Ensuite, à onze heures et demie, j’ai joué au football avec mes copains. J’ai marqué un but !"
+   },
+   {
+    "role": -1,
+    "text": "Sur la troisième image, le soir, Farid est debout devant la télévision, les bras croisés. Ses parents sont assis sur le canapé."
+   },
+   {
+    "role": 0,
+    "text": "L’après-midi, j’ai voulu regarder la télévision, mais papa n’était pas d’accord."
+   },
+   {
+    "role": 2,
+    "text": "Pas de télévision avant les devoirs, Farid !"
+   },
+   {
+    "role": -1,
+    "text": "Sur la dernière image, Farid est assis à son bureau, dans sa chambre. Il écrit dans son cahier."
+   },
+   {
+    "role": 0,
+    "text": "Alors, je suis monté dans ma chambre et j’ai fait mes devoirs. Enfin, je me suis couché tôt. C’était une journée ordinaire, mais bien remplie !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0693,
+   0.2386,
+   0.8609,
+   0.4944
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p080.webp",
+    "alt": "Faire le récit d'une journée ordinaire, page 80"
+   }
+  ],
+  "questions": [
+   {
+    "text": "À quelle heure Farid s’est-il réveillé ?",
+    "answer": "À sept heures",
+    "other": "À neuf heures",
+    "line": 2
+   },
+   {
+    "text": "Qu’a fait Farid à onze heures et demie ?",
+    "answer": "Il a joué au football",
+    "other": "Il a regardé la télévision",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u03-p084-chant",
+  "level": "cm1",
+  "unit": 3,
+  "printedPage": 84,
+  "pdfPage": 84,
+  "type": "chant",
+  "title": "Rue des enfants de mon quartier",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Jean Naty-Boyer",
+  "credit": "Jean Naty-Boyer",
+  "lines": [
+   "Dans une rue de mon quartier,",
+   "Tous les enfants peuvent jouer.",
+   "Les petits, les moyens, les grands",
+   "On l’appelle rue des enfants.",
+   "Les grands jouent de la guitare",
+   "S'asseyant au bord du trottoir",
+   "Les moyens tapent dans le ballon",
+   "Qu'ils envoient sur les maisons.",
+   "Les petits font des bateaux",
+   "Qui flottent dans le caniveau.",
+   "C’est une rue bien tranquille, quelque part dans notre ville",
+   "C’est une rue bien tranquille, quelque part dans notre ville.",
+   "Les autos roulent doucement,",
+   "Et s’arrêtent très souvent",
+   "Alors les enfants s’approchent",
+   "Et les deux mains dans les poches",
+   "Ils écoutent les questions",
+   "Que leur posent les gens qui vont",
+   "Dans cette rue bien tranquille, quelque part dans notre ville",
+   "Dans cette rue bien tranquille, quelque part dans notre ville.",
+   "Et d’un geste de la main,",
+   "Ils indiquent le chemin",
+   "La maison que vous cherchez",
+   "Est tout près du boulanger",
+   "Mais ne restez pas ici",
+   "Stationner est interdit",
+   "Car cette rue bien tranquille est la seule dans notre ville",
+   "Car cette rue bien tranquille est la seule dans notre ville."
+  ],
+  "hotspot": [
+   0.1026,
+   0.1666,
+   0.6175,
+   0.657
+  ]
+ },
+ {
+  "id": "cm1-u03-p085-poesie",
+  "level": "cm1",
+  "unit": 3,
+  "printedPage": 85,
+  "pdfPage": 85,
+  "type": "poesie",
+  "title": "Comme un arbre",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Maxime Le Forestier",
+  "credit": "Maxime Le Forestier",
+  "lines": [
+   "Comme un arbre dans la ville,",
+   "Je suis né dans le béton,",
+   "Coincé entre deux maisons",
+   "Sans abri sans domicile,",
+   "Comme un arbre dans la ville.",
+   "Comme un arbre dans la ville",
+   "J’ai grandi loin des futaies",
+   "Où mes frères des forêts",
+   "Ont fondé une famille",
+   "Comme un arbre dans la ville.",
+   "Entre béton et bitume,",
+   "Pour pousser je me débats",
+   "Mais mes branches volent bas,",
+   "Si près des autos qui fument,",
+   "Entre béton et bitume.",
+   "Comme un arbre dans la ville,",
+   "J’ai la fumée des usines",
+   "Pour prison, et mes racines",
+   "On les recouvre des grilles",
+   "Comme un arbre dans la ville.",
+   "Comme un arbre dans la ville,",
+   "J’ai des chansons sur mes feuilles,",
+   "Qui s’envolent sous l’œil",
+   "De vos fenêtres serviles",
+   "Comme un arbre dans la ville.",
+   "Entre béton et bitume,",
+   "On m’arrachera des rues,",
+   "Pour bâtir où j’ai vécu",
+   "Des parkings d’honneur posthume,",
+   "Entre béton et bitume.",
+   "Comme un arbre dans la ville.",
+   "Ami, fais après ma mort,",
+   "Barricades de mon corps",
+   "Et du feu de mes brindilles,",
+   "Comme un arbre dans la ville."
+  ],
+  "hotspot": [
+   0.4751,
+   0.1681,
+   0.3503,
+   0.7689
+  ]
+ },
+ {
+  "id": "cm1-u03-p088-oral",
+  "level": "cm1",
+  "unit": 3,
+  "printedPage": 88,
+  "pdfPage": 88,
+  "type": "oral",
+  "title": "Décrire un paysage de campagne",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Yassine",
+   "La maîtresse"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "En classe, la maîtresse a demandé à Yassine de décrire un paysage de campagne qu’il a vu pendant les vacances, chez ses grands-parents."
+   },
+   {
+    "role": 1,
+    "text": "Yassine, tu nous as dit que tu as passé le printemps à la campagne. Décris-nous ce paysage, s’il te plaît."
+   },
+   {
+    "role": 0,
+    "text": "Oui, madame. Ce jour-là, le ciel était bleu, avec quelques nuages blancs. C’était le printemps : l’herbe était verte et il y avait des fleurs jaunes partout."
+   },
+   {
+    "role": -1,
+    "text": "Sur la grande image, un garçon regarde la campagne : une prairie, des arbres, un ruisseau et un champ doré."
+   },
+   {
+    "role": 0,
+    "text": "Au loin, au bord de la forêt, il y avait une petite maison violette avec un toit de paille."
+   },
+   {
+    "role": -1,
+    "text": "Dans le premier cadre, on voit la maison près des arbres. Devant elle coule un ruisseau, avec un petit pont rouge."
+   },
+   {
+    "role": 1,
+    "text": "Et qu’y avait-il entre cette maison et la petite colline ?"
+   },
+   {
+    "role": 0,
+    "text": "Entre la maison et la colline, il y avait un ruisseau. L’eau était claire et on pouvait le traverser sur un petit pont."
+   },
+   {
+    "role": -1,
+    "text": "Dans le deuxième cadre, on voit de près un champ de blé, avec des coquelicots rouges."
+   },
+   {
+    "role": 0,
+    "text": "Plus près de moi, il y avait un grand champ de blé doré, plein de coquelicots rouges. C’était calme et magnifique !"
+   },
+   {
+    "role": 1,
+    "text": "Bravo, Yassine ! Grâce à ta description, nous avons tous voyagé à la campagne."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0715,
+   0.203,
+   0.8568,
+   0.3971
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p088.webp",
+    "alt": "Décrire un paysage de campagne, page 88"
+   }
+  ],
+  "questions": [
+   {
+    "text": "En quelle saison est le paysage décrit ?",
+    "answer": "Au printemps",
+    "other": "En hiver",
+    "line": 2
+   },
+   {
+    "text": "Comment était le champ de blé ?",
+    "answer": "Doré, plein de coquelicots",
+    "other": "Vert et vide",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u03-p102-oral",
+  "level": "cm1",
+  "unit": 3,
+  "printedPage": 102,
+  "pdfPage": 102,
+  "type": "oral",
+  "title": "Casablanca, vue du ciel",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le guide",
+   "Une touriste"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Une guide montre à des touristes une grande photo de Casablanca prise du ciel, en fin d’après-midi."
+   },
+   {
+    "role": 0,
+    "text": "Mesdames et messieurs, voici Casablanca, vue du ciel ! C’est la plus grande ville du Maroc."
+   },
+   {
+    "role": 0,
+    "text": "Au premier plan, vous voyez le quartier ancien : la médina, avec ses maisons blanches serrées les unes contre les autres."
+   },
+   {
+    "role": 1,
+    "text": "Et cette très haute tour, là, à gauche ?"
+   },
+   {
+    "role": 0,
+    "text": "C’est le minaret de la grande mosquée Hassan II. Il se détache sur le ciel. La mosquée est construite au bord de l’océan Atlantique."
+   },
+   {
+    "role": -1,
+    "text": "Au dernier plan, l’océan touche l’horizon. À droite, de grands immeubles modernes se dressent près de la côte."
+   },
+   {
+    "role": 1,
+    "text": "Et ces grands immeubles, à droite ?"
+   },
+   {
+    "role": 0,
+    "text": "Ce sont les tours du quartier moderne. Casablanca mélange l’ancien et le moderne : c’est ce qui la rend si belle."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0702,
+   0.2517,
+   0.8571,
+   0.4205
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p102.webp",
+    "alt": "Casablanca, vue du ciel, page 102"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où est situé le quartier ancien ?",
+    "answer": "Au premier plan",
+    "other": "À l’horizon",
+    "line": 2
+   },
+   {
+    "text": "Qu’est-ce qui se détache sur le ciel ?",
+    "answer": "La grande mosquée",
+    "other": "Un navire",
+    "line": 4
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u03-p106-oral",
+  "level": "cm1",
+  "unit": 3,
+  "printedPage": 106,
+  "pdfPage": 106,
+  "type": "oral",
+  "title": "Exprimer une préférence",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Nadia",
+   "Reda"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Nadia et Reda regardent quatre images : des embouteillages en ville, une rue avec un café et une école, une route de montagne et une campagne verte avec une rivière."
+   },
+   {
+    "role": 0,
+    "text": "Moi, je préfère la campagne. L’air est pur, il n’y a pas de bruit, et on peut se promener au bord de la rivière."
+   },
+   {
+    "role": 1,
+    "text": "Moi, j’aime mieux la ville ! Regarde : il y a des écoles, des cafés, des magasins et des bus partout."
+   },
+   {
+    "role": 0,
+    "text": "Oui, mais en ville, il y a trop de voitures. Les embouteillages, c’est fatigant, et la pollution, c’est mauvais pour la santé !"
+   },
+   {
+    "role": 1,
+    "text": "C’est vrai. Mais à la campagne, on attend longtemps le car sur la route, et l’hôpital est loin."
+   },
+   {
+    "role": -1,
+    "text": "Sur l’image de la route de montagne, un homme fait signe à un vieux car chargé de bagages."
+   },
+   {
+    "role": 0,
+    "text": "Je reconnais que la vie à la campagne n’est pas toujours facile. Mais je choisis la nature, parce que j’adore les animaux et le calme."
+   },
+   {
+    "role": 1,
+    "text": "Et moi, je préfère la ville, parce que tout est près de chez moi. Chacun ses goûts !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0705,
+   0.2152,
+   0.8597,
+   0.4167
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p106.webp",
+    "alt": "Exprimer une préférence, page 106"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Pourquoi Nadia préfère-t-elle la campagne ?",
+    "answer": "L’air est pur et c’est calme",
+    "other": "Il y a des magasins",
+    "line": 1
+   },
+   {
+    "text": "Pourquoi Reda préfère-t-il la ville ?",
+    "answer": "Tout est près de chez lui",
+    "other": "Il aime les animaux",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u03-p118-oral",
+  "level": "cm1",
+  "unit": 3,
+  "printedPage": 118,
+  "pdfPage": 118,
+  "type": "oral",
+  "title": "Les plus belles villes du Maroc",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le présentateur",
+   "Salma"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "À la radio de l’école, Salma présente quatre photos des plus belles villes du Maroc avec un présentateur."
+   },
+   {
+    "role": 0,
+    "text": "Salma, quelle est la ville de la première photo ?"
+   },
+   {
+    "role": 1,
+    "text": "C’est Tanger ! On voit sa grande baie. Tanger relie la mer Méditerranée à l’océan Atlantique."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième photo, une ville aux maisons bleues est posée sur la montagne."
+   },
+   {
+    "role": 1,
+    "text": "La deuxième, c’est Chefchaouen. Elle est connue pour sa couleur bleue. On dit que le bleu rappelle le ciel et garde les maisons fraîches."
+   },
+   {
+    "role": -1,
+    "text": "Sur la troisième photo, une haute tour se dresse au milieu des palmiers."
+   },
+   {
+    "role": 0,
+    "text": "Et cette belle tour, sur la troisième photo ?"
+   },
+   {
+    "role": 1,
+    "text": "C’est la Koutoubia, à Marrakech ! Marrakech est la ville où il y a le plus de divertissements : la place Jamaâ El Fna, les jardins, les souks…"
+   },
+   {
+    "role": -1,
+    "text": "Sur la dernière photo, on voit une longue plage en forme d’arc."
+   },
+   {
+    "role": 1,
+    "text": "Enfin, voici Agadir. Les touristes y viennent nombreux pour sa grande plage et son soleil toute l’année."
+   },
+   {
+    "role": 0,
+    "text": "Merci, Salma ! Le Maroc a vraiment de très belles villes."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.1004,
+   0.2465,
+   0.8116,
+   0.4667
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p118.webp",
+    "alt": "Les plus belles villes du Maroc, page 118"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quelle ville relie une mer à un océan ?",
+    "answer": "Tanger",
+    "other": "Agadir",
+    "line": 2
+   },
+   {
+    "text": "Quelle ville est connue pour sa couleur bleue ?",
+    "answer": "Chefchaouen",
+    "other": "Marrakech",
+    "line": 4
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u04-p122-chant",
+  "level": "cm1",
+  "unit": 4,
+  "printedPage": 122,
+  "pdfPage": 122,
+  "type": "chant",
+  "title": "Nous avons le droit…",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Jean Humenry",
+  "credit": "Jean Humenry",
+  "lines": [
+   "Nous avons le droit à la liberté,",
+   "Nous avons le droit à l’égalité,",
+   "Nous avons le droit d’être reconnus,",
+   "Nous avons le droit d’être défendus,",
+   "Nous avons le droit d’avoir une maison,",
+   "Nous avons le droit à l’éducation,",
+   "Nous avons le droit de pouvoir manger,",
+   "Nous avons le droit d’être aimés.",
+   "",
+   "On voit qu’autour de nous",
+   "Des enfants malheureux",
+   "Ne mangent pas à leur faim",
+   "Au fond de leurs banlieues.",
+   "D’autres sont mal logés",
+   "D’autres sont maltraités.",
+   "S’il vous plaît",
+   "Respectez",
+   "Les droits des enfants !"
+  ],
+  "hotspot": [
+   0.073,
+   0.1995,
+   0.4759,
+   0.6198
+  ]
+ },
+ {
+  "id": "cm1-u04-p123-poesie",
+  "level": "cm1",
+  "unit": 4,
+  "printedPage": 123,
+  "pdfPage": 123,
+  "type": "poesie",
+  "title": "La croisade des enfants",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Jacques Higelin",
+  "credit": "Jacques Higelin",
+  "lines": [
+   "Pourra-t-on un jour vivre sur la terre",
+   "Sans colère, sans mépris",
+   "Sans chercher ailleurs qu’au fond de son cœur",
+   "La réponse au mystère de la vie ?",
+   "",
+   "Dans le ventre de l’univers",
+   "Des milliards d’étoiles",
+   "Naissent et meurent à chaque instant",
+   "Où l’homme apprend la guerre à ses enfants",
+   "",
+   "J’suis trop p’tit pour me prendre au sérieux",
+   "Trop sérieux pour faire le jeu des grands",
+   "Assez grand pour affronter la vie",
+   "Trop petit pour être malheureux",
+   "",
+   "Verra-t-on enfin les êtres humains",
+   "Rire aux larmes de leurs peurs",
+   "Enterrer les armes, écouter leur cœur",
+   "Qui se bat, qui se bat pour la vie ?",
+   "",
+   "J’suis trop p’tit pour me prendre au sérieux",
+   "Trop sérieux pour faire le jeu des grands",
+   "Assez grand pour affronter la vie",
+   "Trop petit pour être malheureux"
+  ],
+  "hotspot": [
+   0.3763,
+   0.1746,
+   0.5473,
+   0.736
+  ]
+ },
+ {
+  "id": "cm1-u04-p126-oral",
+  "level": "cm1",
+  "unit": 4,
+  "printedPage": 126,
+  "pdfPage": 126,
+  "type": "oral",
+  "title": "Exprimer une permission / une interdiction",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Adam",
+   "Maman"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est l’après-midi, dans un grand jardin public. Au fond, des enfants jouent au football et des parents les surveillent. Adam s’approche de sa maman."
+   },
+   {
+    "role": 0,
+    "text": "Maman, est-ce que je peux aller jouer au football avec les garçons ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui, tu peux y aller, mais seulement une demi-heure. Et tu ne dois pas sortir du jardin !"
+   },
+   {
+    "role": 0,
+    "text": "Merci, maman ! Tu sais, la maîtresse nous a expliqué que jouer est un droit pour tous les enfants."
+   },
+   {
+    "role": 1,
+    "text": "C’est vrai. De quels droits vous a-t-elle parlé ?"
+   },
+   {
+    "role": 0,
+    "text": "Du droit à l’éducation, du droit à la santé et du droit de jouer. La semaine prochaine, elle va nous parler de nos devoirs."
+   },
+   {
+    "role": 1,
+    "text": "Très bien. Et n’oublie pas ton devoir à toi : en rentrant, il faut finir tes exercices de mathématiques avant le dîner."
+   },
+   {
+    "role": 0,
+    "text": "Promis, maman ! À tout à l’heure !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0714,
+   0.2193,
+   0.8571,
+   0.3566
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p126.webp",
+    "alt": "Exprimer une permission / une interdiction, page 126"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que demande Adam à sa maman ?",
+    "answer": "Aller jouer au football",
+    "other": "Acheter une glace",
+    "line": 1
+   },
+   {
+    "text": "De quoi la maîtresse parlera-t-elle la semaine prochaine ?",
+    "answer": "Des devoirs",
+    "other": "Des vacances",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u04-p140-oral",
+  "level": "cm1",
+  "unit": 4,
+  "printedPage": 140,
+  "pdfPage": 140,
+  "type": "oral",
+  "title": "Droits et devoirs des enfants",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La maîtresse",
+   "Inès",
+   "Omar"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "En classe, la maîtresse montre un tableau avec deux colonnes : les droits et les devoirs. À côté, il y a une affiche de l’UNICEF : « Les enfants ont des droits »."
+   },
+   {
+    "role": 0,
+    "text": "Aujourd’hui, nous parlons des enfants du monde entier, qu’ils habitent à la ville ou à la campagne. Inès, qu’est-ce qu’un droit ?"
+   },
+   {
+    "role": 1,
+    "text": "Un droit, c’est ce que nous pouvons avoir ou faire, comme aller à l’école, être protégé, s’exprimer et se distraire."
+   },
+   {
+    "role": 0,
+    "text": "Très bien. Et toi, Omar, qu’est-ce qu’un devoir ?"
+   },
+   {
+    "role": 2,
+    "text": "Un devoir, c’est une règle que nous devons respecter : respecter la loi, être solidaire et protéger l’environnement."
+   },
+   {
+    "role": 0,
+    "text": "Exactement. Nous avons tous des droits, mais nous avons aussi le devoir de respecter les droits des autres enfants."
+   },
+   {
+    "role": 1,
+    "text": "Alors, si je veux qu’on m’écoute, je dois aussi écouter mes camarades !"
+   },
+   {
+    "role": 0,
+    "text": "Bravo ! Droits et devoirs vont toujours ensemble."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0714,
+   0.2269,
+   0.8592,
+   0.4741
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p140.webp",
+    "alt": "Droits et devoirs des enfants, page 140"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Lequel de ces mots est un droit ?",
+    "answer": "L’éducation",
+    "other": "Le respect de la loi",
+    "line": 2
+   },
+   {
+    "text": "Que doit-on respecter, selon Omar ?",
+    "answer": "La loi",
+    "other": "Le football",
+    "line": 4
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u04-p144-oral",
+  "level": "cm1",
+  "unit": 4,
+  "printedPage": 144,
+  "pdfPage": 144,
+  "type": "oral",
+  "title": "Raconter un événement",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Lina",
+   "Maman"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Lina rentre de l’école, son cartable sur le dos. Sa maman l’attend dans le salon. Lina a l’air bouleversée."
+   },
+   {
+    "role": 1,
+    "text": "Bonsoir, ma chérie. Tu as l’air toute pâle ! Qu’est-ce qui se passe ?"
+   },
+   {
+    "role": 0,
+    "text": "Maman, j’ai vu un accident ce matin, devant l’école, à huit heures moins cinq."
+   },
+   {
+    "role": -1,
+    "text": "Dans la première bulle, on voit une rue devant un mur. Un petit garçon traverse en courant, et une voiture orange arrive très vite."
+   },
+   {
+    "role": 0,
+    "text": "J’étais sur le trottoir avec mes amies. Un petit garçon a traversé la rue en courant, sans regarder. Une voiture orange l’a renversé."
+   },
+   {
+    "role": 1,
+    "text": "Oh mon Dieu ! Qui était le fautif ?"
+   },
+   {
+    "role": 0,
+    "text": "Le conducteur roulait trop vite, mais le garçon n’a pas traversé au passage piéton."
+   },
+   {
+    "role": -1,
+    "text": "Dans la deuxième bulle, une ambulance est arrivée. Des infirmiers s’occupent de l’enfant allongé."
+   },
+   {
+    "role": 1,
+    "text": "Est-ce que l’enfant était gravement blessé ?"
+   },
+   {
+    "role": 0,
+    "text": "Non, heureusement ! Il avait seulement mal à la jambe. L’ambulance est arrivée et les infirmiers l’ont emmené à l’hôpital."
+   },
+   {
+    "role": 1,
+    "text": "Tu vois, ma chérie, il faut toujours traverser sur le passage piéton et regarder des deux côtés."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0714,
+   0.2337,
+   0.8571,
+   0.4403
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p144.webp",
+    "alt": "Raconter un événement, page 144"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où était Lina pendant l’accident ?",
+    "answer": "Sur le trottoir",
+    "other": "Dans la voiture",
+    "line": 4
+   },
+   {
+    "text": "Qui a pris l’enfant en charge ?",
+    "answer": "Les infirmiers de l’ambulance",
+    "other": "La maîtresse",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u04-p156-oral",
+  "level": "cm1",
+  "unit": 4,
+  "printedPage": 156,
+  "pdfPage": 156,
+  "type": "oral",
+  "title": "Le respect des parents",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le conseiller",
+   "Hiba"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "À la radio de l’école, un conseiller parle du respect des parents. Il commente trois photos."
+   },
+   {
+    "role": -1,
+    "text": "Sur la première photo, une maman parle à sa fille, mais la fille se bouche les oreilles."
+   },
+   {
+    "role": 0,
+    "text": "Regardez cette fillette : elle se bouche les oreilles quand sa maman lui parle. Ce comportement est inacceptable."
+   },
+   {
+    "role": 1,
+    "text": "Alors, que faut-il faire quand nos parents ont quelque chose à nous dire ?"
+   },
+   {
+    "role": 0,
+    "text": "Il faut les écouter jusqu’au bout, les regarder et leur répondre poliment, sans crier."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième photo, toute la famille fait le ménage ensemble dans le salon."
+   },
+   {
+    "role": 0,
+    "text": "Ici, les enfants aident leurs parents à ranger la maison. Voilà un comportement correct !"
+   },
+   {
+    "role": -1,
+    "text": "Sur la troisième photo, devant l’école, une fille embrasse sa maman."
+   },
+   {
+    "role": 1,
+    "text": "Et sur la dernière photo, la petite fille dit au revoir à sa maman avec un bisou !"
+   },
+   {
+    "role": 0,
+    "text": "Oui. Respecter ses parents, c’est leur parler avec douceur, les aider et leur montrer notre amour. C’est un devoir de chaque enfant."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0707,
+   0.2178,
+   0.8548,
+   0.3037
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p156.webp",
+    "alt": "Le respect des parents, page 156"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que faut-il faire quand nos parents nous parlent ?",
+    "answer": "Les écouter jusqu’au bout",
+    "other": "Se boucher les oreilles",
+    "line": 4
+   },
+   {
+    "text": "Que font les enfants sur la deuxième photo ?",
+    "answer": "Ils aident à ranger la maison",
+    "other": "Ils regardent la télévision",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u05-p160-chant",
+  "level": "cm1",
+  "unit": 5,
+  "printedPage": 160,
+  "pdfPage": 160,
+  "type": "chant",
+  "title": "La poupée Terre",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Pierre Chêne",
+  "credit": "Pierre Chêne",
+  "lines": [
+   "Si j'avais une poupée, je l'appellerais Terre.",
+   "Elle aurait des beaux yeux, des yeux bleus de rivière.",
+   "Elle aurait un manteau de fleurs et de forêts,",
+   "Où tous les animaux aimeraient se cacher.",
+   "",
+   "Elle aurait une robe de lacs et d'océans,",
+   "Qui couvrirait ses pieds de vagues de diamants.",
+   "Elle aurait des cheveux de brume et de nuages",
+   "Et des larmes de pluie parfois sur le visage.",
+   "",
+   "Je la consolerais et je dirais aux grands,",
+   "Arrêtez de souiller sa robe d'océans.",
+   "Arrêtez de brûler son manteau de forêts,",
+   "Regardez ses cheveux rongés par vos fumées.",
+   "",
+   "Enlevez vos poisons de ses beaux yeux rivières,",
+   "Laissez les animaux vivre en paix avec Terre.",
+   "Je la protégerais et je dirais aux grands,",
+   "Que cette poupée-là appartient aux enfants."
+  ],
+  "hotspot": [
+   0.1022,
+   0.2183,
+   0.6115,
+   0.6132
+  ]
+ },
+ {
+  "id": "cm1-u05-p161-poesie",
+  "level": "cm1",
+  "unit": 5,
+  "printedPage": 161,
+  "pdfPage": 161,
+  "type": "poesie",
+  "title": "L’arbre et l’enfant",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Jean-Luc Coudray",
+  "credit": "Jean-Luc Coudray",
+  "lines": [
+   "Un jour que je me promenais",
+   "Au fond de la grande forêt",
+   "J’ai rencontré un vieux sapin",
+   "Qui avait un très gros chagrin.",
+   "Il avait l’air si malheureux",
+   "Moi j’en avais les larmes aux yeux",
+   "Je suis allé le consoler",
+   "Et c’est alors qu’il m’a parlé.",
+   "Tu sais, petit, j’aimais la vie",
+   "Mais aujourd’hui tout est fini",
+   "Le monde a perdu la raison",
+   "La pluie est devenue poison.",
+   "Va voir les hommes dans leur usine",
+   "Dis-leur d’arrêter les machines",
+   "Dis-leur qu’il reste un peu d’espoir",
+   "Dis-leur avant qu’il ne soit trop tard.",
+   "Et maintenant, faut qu’on se quitte",
+   "Allez ! Va vite, petit, va vite",
+   "Alors, j’ai couru comme un fou",
+   "Et j’ai crié : arrêtez tout !"
+  ],
+  "hotspot": [
+   0.4715,
+   0.18,
+   0.4338,
+   0.6188
+  ]
+ },
+ {
+  "id": "cm1-u05-p164-oral",
+  "level": "cm1",
+  "unit": 5,
+  "printedPage": 164,
+  "pdfPage": 164,
+  "type": "oral",
+  "title": "Expliquer en invoquant les raisons",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Ziad",
+   "Papa"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est dimanche. Ziad et son papa garent leur voiture à l’entrée d’une grande forêt. Sous les arbres, des familles pique-niquent et des enfants jouent."
+   },
+   {
+    "role": 0,
+    "text": "Waouh, papa ! Cette forêt est magnifique ! Les arbres sont si grands et l’air sent bon."
+   },
+   {
+    "role": 1,
+    "text": "Je savais que tu aimerais cet endroit. Je te propose de faire une longue promenade, puis de pique-niquer près de la source."
+   },
+   {
+    "role": 0,
+    "text": "Pourquoi est-ce que tant de gens viennent ici le dimanche ?"
+   },
+   {
+    "role": 1,
+    "text": "C’est parce que la forêt est calme et fraîche. On se repose loin du bruit de la ville."
+   },
+   {
+    "role": -1,
+    "text": "Près des tables de pique-nique, on voit des papiers et des bouteilles en plastique par terre."
+   },
+   {
+    "role": 0,
+    "text": "Papa, regarde ces bouteilles par terre ! Je suis inquiet pour cette belle nature. Si chacun jette ses déchets, la forêt va mourir."
+   },
+   {
+    "role": 1,
+    "text": "Tu as raison. C’est pour cela que les panneaux rappellent aux visiteurs de ne pas allumer de feu et de ne rien jeter."
+   },
+   {
+    "role": 0,
+    "text": "Alors, que faut-il faire pour garder l’endroit propre ?"
+   },
+   {
+    "role": 1,
+    "text": "Il faut ramasser nos déchets et les mettre dans un sac. Nous les jetterons dans la poubelle à la sortie."
+   },
+   {
+    "role": 0,
+    "text": "D’accord ! Et je ramasserai aussi ces bouteilles. La forêt sera contente !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0702,
+   0.2186,
+   0.8571,
+   0.4318
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p164.webp",
+    "alt": "Expliquer en invoquant les raisons, page 164"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que propose le père à son fils ?",
+    "answer": "Une promenade et un pique-nique",
+    "other": "Un match de football",
+    "line": 2
+   },
+   {
+    "text": "Pourquoi Ziad s’inquiète-t-il ?",
+    "answer": "Il voit des déchets par terre",
+    "other": "Il a perdu son ballon",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u05-p178-oral",
+  "level": "cm1",
+  "unit": 5,
+  "printedPage": 178,
+  "pdfPage": 178,
+  "type": "oral",
+  "title": "Humains ! Votre planète est en danger !",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La voix de la Terre",
+   "Un enfant"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document est un texte explicatif, pour nous mettre en garde. Sur la première image, la Terre a un œil qui pleure."
+   },
+   {
+    "role": 0,
+    "text": "Humains, écoutez-moi ! Je suis votre planète, et je suis triste. Je pleure, parce que je suis malade."
+   },
+   {
+    "role": 1,
+    "text": "Malade ? Mais de quoi souffres-tu ?"
+   },
+   {
+    "role": 0,
+    "text": "Je souffre de la pollution : la fumée des usines salit mon air, les déchets salissent mes mers, et on coupe mes forêts."
+   },
+   {
+    "role": -1,
+    "text": "Sur la troisième image, la moitié d’un champ est verte, l’autre moitié est sèche et fissurée."
+   },
+   {
+    "role": 0,
+    "text": "À cause du réchauffement, mes terres deviennent sèches et l’eau manque. La santé de tous les êtres vivants est menacée."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième image, deux mains protègent la Terre. Sur la quatrième, des mains tiennent une petite plante."
+   },
+   {
+    "role": 1,
+    "text": "Que pouvons-nous faire pour te protéger ?"
+   },
+   {
+    "role": 0,
+    "text": "Chaque jour, faites de bons gestes : fermez le robinet, éteignez la lumière, triez vos déchets et plantez des arbres."
+   },
+   {
+    "role": 1,
+    "text": "Je promets de prendre soin de toi. Tu es notre seule maison !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0696,
+   0.2261,
+   0.859,
+   0.4237
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p178.webp",
+    "alt": "Humains ! Votre planète est en danger !, page 178"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qui est triste dans ce texte ?",
+    "answer": "La planète Terre",
+    "other": "Un oiseau",
+    "line": 1
+   },
+   {
+    "text": "Quel bon geste est cité ?",
+    "answer": "Fermer le robinet",
+    "other": "Jeter les déchets dans la mer",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u05-p182-oral",
+  "level": "cm1",
+  "unit": 5,
+  "printedPage": 182,
+  "pdfPage": 182,
+  "type": "oral",
+  "title": "Faire des propositions",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Hamza",
+   "Sara",
+   "Le moniteur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est l’été, sur une plage très fréquentée. Les gens bronzent, nagent et jouent. Mais Hamza remarque quelque chose."
+   },
+   {
+    "role": 0,
+    "text": "Regarde, Sara : il y a des bouteilles, des sacs et des emballages partout sur le sable !"
+   },
+   {
+    "role": 1,
+    "text": "C’est vrai. Les baigneurs laissent leurs déchets après le pique-nique. Ce n’est pas un bon geste du tout !"
+   },
+   {
+    "role": 0,
+    "text": "J’ai une proposition à faire : et si on nettoyait la plage tous ensemble ?"
+   },
+   {
+    "role": 2,
+    "text": "Excellente idée, Hamza ! Je vous propose de commencer demain matin. Je vous donnerai des gants et des sacs."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième image, le lendemain, les enfants et un adulte ramassent les déchets avec des râteaux et des sacs verts et rouges."
+   },
+   {
+    "role": 1,
+    "text": "Dans quel sac met-on les bouteilles en plastique ?"
+   },
+   {
+    "role": 2,
+    "text": "Dans le sac vert, on met le plastique et le verre, pour les recycler. Dans le sac rouge, on met les autres déchets."
+   },
+   {
+    "role": 0,
+    "text": "On pourrait aussi faire des affiches pour dire aux baigneurs de garder la plage propre !"
+   },
+   {
+    "role": 2,
+    "text": "Bravo ! C’est une action exceptionnelle. Grâce à vous, la plage sera belle pour tout le monde."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.07,
+   0.1803,
+   0.8634,
+   0.4962
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p182.webp",
+    "alt": "Faire des propositions, page 182"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qu’ont décidé de faire les enfants ?",
+    "answer": "Nettoyer la plage",
+    "other": "Construire un château de sable",
+    "line": 3
+   },
+   {
+    "text": "Que met-on dans le sac vert ?",
+    "answer": "Le plastique et le verre",
+    "other": "Les restes de nourriture",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u05-p194-oral",
+  "level": "cm1",
+  "unit": 5,
+  "printedPage": 194,
+  "pdfPage": 194,
+  "type": "oral",
+  "title": "La Journée nationale de l’arbre",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La journaliste",
+   "Le garde forestier"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "À la radio, une journaliste interroge un garde forestier à l’occasion de la Journée nationale de l’arbre."
+   },
+   {
+    "role": 0,
+    "text": "Monsieur, pourquoi la forêt est-elle si importante ?"
+   },
+   {
+    "role": 1,
+    "text": "La forêt nous donne de l’oxygène, du bois et des fruits. Elle abrite les animaux et elle protège le sol contre l’érosion."
+   },
+   {
+    "role": -1,
+    "text": "Sur la première photo, un vieil arbre se dresse seul dans un grand espace. Sur la deuxième, quelqu’un serre un tronc dans ses bras."
+   },
+   {
+    "role": 0,
+    "text": "Pourtant, chaque année, beaucoup d’arbres disparaissent. Pourquoi ?"
+   },
+   {
+    "role": 1,
+    "text": "Les principales causes de la déforestation sont les incendies, la sécheresse et la coupe des arbres."
+   },
+   {
+    "role": 0,
+    "text": "Quand célèbre-t-on la Journée nationale de l’arbre ?"
+   },
+   {
+    "role": 1,
+    "text": "Au Maroc, on la célèbre le vingt et un mars, au début du printemps."
+   },
+   {
+    "role": -1,
+    "text": "Sur la troisième photo, des enfants et des adultes plantent un jeune arbre avec des pelles."
+   },
+   {
+    "role": 1,
+    "text": "Ce jour-là, les élèves et leurs familles plantent des arbres. Chaque arbre planté, c’est un poumon de plus pour notre pays."
+   },
+   {
+    "role": 0,
+    "text": "La protection de l’environnement est donc l’affaire de tous !"
+   },
+   {
+    "role": 1,
+    "text": "Exactement : tous les habitants du pays sont concernés."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0711,
+   0.2071,
+   0.8571,
+   0.4819
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p194.webp",
+    "alt": "La Journée nationale de l’arbre, page 194"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quand célèbre-t-on la Journée nationale de l’arbre ?",
+    "answer": "Le 21 mars",
+    "other": "Le 1er janvier",
+    "line": 7
+   },
+   {
+    "text": "Quelle est une cause de la déforestation ?",
+    "answer": "Les incendies",
+    "other": "La pluie",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u06-p198-chant",
+  "level": "cm1",
+  "unit": 6,
+  "printedPage": 198,
+  "pdfPage": 198,
+  "type": "chant",
+  "title": "Viens vite !",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Sophie Claudel",
+  "credit": "Sophie Claudel",
+  "lines": [
+   "Prends ton sac et ta carte",
+   "L’heure est venue, il faut qu’on parte.",
+   "Nous ferons le tour de la terre,",
+   "Le Nord sera notre repère.",
+   "",
+   "À pied, à vélo ou en voiture,",
+   "Nous voyagerons à toute allure !",
+   "En scooter ou en hélicoptère,",
+   "Nous serons des globe-trotters.",
+   "",
+   "Le monde entier nous attend :",
+   "Six continents, mers et océans.",
+   "Tiens-toi prêt à embarquer,",
+   "Viens vite, il faut y aller !"
+  ],
+  "hotspot": [
+   0.0995,
+   0.0472,
+   0.5263,
+   0.6632
+  ]
+ },
+ {
+  "id": "cm1-u06-p199-poesie",
+  "level": "cm1",
+  "unit": 6,
+  "printedPage": 199,
+  "pdfPage": 199,
+  "type": "poesie",
+  "title": "Voyages",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Ernest Pérochon",
+  "credit": "Ernest Pérochon",
+  "lines": [
+   "Je voudrais faire des voyages,",
+   "Aller très vite, aller très loin…",
+   "Je voudrais voir tous les rivages",
+   "Des mers que je ne connais point.",
+   "",
+   "Mais je n’ai qu’une patinette",
+   "Et un petit cheval de bois !",
+   "Le cheval a mauvaise tête,",
+   "La patinette fuit sous moi.",
+   "",
+   "Si j’avais une bicyclette,",
+   "J’irais, dès le soleil levant,",
+   "Par les routes blanches et nettes ;",
+   "J’irais plus vite que le vent.",
+   "",
+   "Si j’avais une automobile,",
+   "Je roulerais au clair matin ;",
+   "Je roulerais de ville en ville,",
+   "Jusqu’aux murailles de Pékin.",
+   "",
+   "Je voudrais une paire d’ailes",
+   "Pour m’envoler au ciel profond,",
+   "Parmi les vives hirondelles…",
+   "Qu’on me donne un petit avion !",
+   "",
+   "Ou bien des bottes de sept lieues…",
+   "Car je suis un petit Poucet",
+   "Qui voit passer des choses bleues,",
+   "Comme si l’enchanteur passait."
+  ],
+  "hotspot": [
+   0.4867,
+   0.1689,
+   0.4091,
+   0.7712
+  ]
+ },
+ {
+  "id": "cm1-u06-p202-oral",
+  "level": "cm1",
+  "unit": 6,
+  "printedPage": 202,
+  "pdfPage": 202,
+  "type": "oral",
+  "title": "Demander son chemin / indiquer une adresse",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le touriste",
+   "Ilyas"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est le matin, devant la gare d’une grande ville. Il est neuf heures. Un touriste avec un gros sac à dos s’approche d’un jeune garçon, Ilyas."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, jeune homme ! Excuse-moi, je cherche l’hôtel Atlas. Est-ce que c’est loin ? Je dois prendre un taxi ?"
+   },
+   {
+    "role": 1,
+    "text": "Bonjour, monsieur ! Non, ce n’est pas loin. Vous n’avez pas besoin de taxi, vous pouvez y aller à pied."
+   },
+   {
+    "role": 0,
+    "text": "Très bien ! Comment je peux y arriver ?"
+   },
+   {
+    "role": 1,
+    "text": "D’abord, prenez la grande rue en face de la gare. Allez tout droit jusqu’au bout de la rue. Là, vous trouverez une place avec une fontaine."
+   },
+   {
+    "role": -1,
+    "text": "Le touriste écoute attentivement et regarde dans la direction qu’Ilyas lui montre."
+   },
+   {
+    "role": 1,
+    "text": "L’hôtel Atlas est juste derrière la fontaine, à côté de la pharmacie."
+   },
+   {
+    "role": 0,
+    "text": "Merci ! Et s’il est complet, y a-t-il un autre hôtel près d’ici ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui, l’hôtel des Roses. Il se trouve à gauche de la gare, en face de la poste."
+   },
+   {
+    "role": 0,
+    "text": "Merci beaucoup ! Tu es très gentil."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0691,
+   0.2286,
+   0.8613,
+   0.4033
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p202.webp",
+    "alt": "Demander son chemin / indiquer une adresse, page 202"
+   }
+  ],
+  "questions": [
+   {
+    "text": "L’hôtel Atlas est juste derrière quoi ?",
+    "answer": "La fontaine",
+    "other": "La gare",
+    "line": 6
+   },
+   {
+    "text": "Où se trouve le second hôtel ?",
+    "answer": "En face de la poste",
+    "other": "Au bord de la mer",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u06-p216-oral",
+  "level": "cm1",
+  "unit": 6,
+  "printedPage": 216,
+  "pdfPage": 216,
+  "type": "oral",
+  "title": "Un séjour à Agadir",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le guide"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce texte s’adresse aux touristes. Sur la grande photo, une ville côtière s’illumine le soir, au pied d’une montagne."
+   },
+   {
+    "role": 0,
+    "text": "Bienvenue à Agadir ! C’est une ville côtière, au sud du Maroc, au bord de l’océan Atlantique."
+   },
+   {
+    "role": 0,
+    "text": "Grâce à son soleil et à sa douceur, on peut la visiter toute l’année. Elle est dotée d’une immense plage et de beaux hôtels."
+   },
+   {
+    "role": -1,
+    "text": "Sur la montagne, des lettres lumineuses brillent au-dessus de la ville."
+   },
+   {
+    "role": 0,
+    "text": "Montez à la kasbah d’Agadir Oufella : elle offre une vue panoramique sur toute la ville et sur la baie."
+   },
+   {
+    "role": 0,
+    "text": "Dans les petits restaurants du port, vous mangerez du poisson frais grillé. Au souk El Had, vous achèterez des produits locaux et artisanaux."
+   },
+   {
+    "role": -1,
+    "text": "Sur les petites photos, on voit des flamants dans un parc, des jardins et une oasis."
+   },
+   {
+    "role": 0,
+    "text": "Visitez aussi la Vallée des Oiseaux, et la réserve naturelle de Souss Massa, qui abrite de nombreux oiseaux rares. Non loin d’Agadir, vous découvrirez Taroudant et Tiznit."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0736,
+   0.1904,
+   0.8562,
+   0.3652
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p216.webp",
+    "alt": "Un séjour à Agadir, page 216"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Agadir est-elle une ville côtière ?",
+    "answer": "Oui",
+    "other": "Non",
+    "line": 1
+   },
+   {
+    "text": "Où peut-on acheter des produits artisanaux ?",
+    "answer": "Au souk El Had",
+    "other": "À la kasbah",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u06-p220-oral",
+  "level": "cm1",
+  "unit": 6,
+  "printedPage": 220,
+  "pdfPage": 220,
+  "type": "oral",
+  "title": "Demander / Donner une information",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Amine",
+   "Papa"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Devant Bab Boujloud, à Fès, Amine et son papa regardent un groupe de touristes qui descend d’un bus touristique."
+   },
+   {
+    "role": 0,
+    "text": "Papa, regarde tous ces touristes ! D’où viennent-ils ?"
+   },
+   {
+    "role": 1,
+    "text": "Ils viennent d’Angleterre. Tu vois, la dame en jupe bleue a un petit drapeau anglais accroché à son sac à dos."
+   },
+   {
+    "role": 0,
+    "text": "Pourquoi viennent-ils au Maroc ?"
+   },
+   {
+    "role": 1,
+    "text": "Ils viennent pour découvrir notre culture, nos monuments, la médina de Fès et notre cuisine."
+   },
+   {
+    "role": -1,
+    "text": "À gauche, un monsieur en djellaba blanche et en tarbouche rouge leur montre la porte avec la main."
+   },
+   {
+    "role": 0,
+    "text": "Et qui est ce monsieur en djellaba ?"
+   },
+   {
+    "role": 1,
+    "text": "C’est un guide touristique. Il porte un badge et il leur explique l’histoire de la ville."
+   },
+   {
+    "role": 0,
+    "text": "Ils ont l’air très contents !"
+   },
+   {
+    "role": 1,
+    "text": "Oui, parce que Fès est une ville magnifique, et les Marocains sont accueillants."
+   },
+   {
+    "role": 0,
+    "text": "Quand je serai grand, je voudrais devenir guide touristique, moi aussi !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0714,
+   0.2111,
+   0.8588,
+   0.3914
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p220.webp",
+    "alt": "Demander / Donner une information, page 220"
+   }
+  ],
+  "questions": [
+   {
+    "text": "De quelle nationalité sont les touristes ?",
+    "answer": "Anglaise",
+    "other": "Espagnole",
+    "line": 2
+   },
+   {
+    "text": "Qu’aimerait devenir Amine ?",
+    "answer": "Guide touristique",
+    "other": "Pilote",
+    "line": 10
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm1-u06-p232-oral",
+  "level": "cm1",
+  "unit": 6,
+  "printedPage": 232,
+  "pdfPage": 232,
+  "type": "oral",
+  "title": "Les Cascades d'Ouzoud au Maroc",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le guide"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur les photos, une grande chute d’eau tombe d’une falaise rouge, au milieu d’une végétation verte. Des touristes marchent sur un chemin de pierres."
+   },
+   {
+    "role": 0,
+    "text": "Au Maroc, un touriste peut découvrir des déserts, des montagnes et des cascades. Après Marrakech, beaucoup vont aux cascades d’Ouzoud, dans le Moyen Atlas."
+   },
+   {
+    "role": 0,
+    "text": "Ces lieux sont verts et frais. Quand il fait chaud, les visiteurs viennent profiter de la fraîcheur de l’eau."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième photo, des visiteurs descendent un sentier vers le pied de la cascade."
+   },
+   {
+    "role": 0,
+    "text": "Pour arriver au pied de la cascade, il faut descendre des escaliers. L’accès est un peu difficile : prévoyez de bonnes chaussures."
+   },
+   {
+    "role": 0,
+    "text": "Pendant la descente, vous croiserez des singes magots. Pour approcher des chutes, vous pouvez monter dans une petite barque."
+   },
+   {
+    "role": 0,
+    "text": "Les restaurants se trouvent au bord de l’eau. On y mange un bon tajine en écoutant le bruit de la cascade."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0703,
+   0.2332,
+   0.8604,
+   0.4704
+  ],
+  "panels": [
+   {
+    "src": "pages/cm1/std/p232.webp",
+    "alt": "Les Cascades d'Ouzoud au Maroc, page 232"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Que faut-il faire pour arriver au pied de la cascade ?",
+    "answer": "Descendre des escaliers",
+    "other": "Prendre un ascenseur",
+    "line": 4
+   },
+   {
+    "text": "Que croise-t-on pendant la descente ?",
+    "answer": "Des singes",
+    "other": "Des renards",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ }
+]

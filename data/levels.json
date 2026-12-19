@@ -28,5 +28,35 @@
   "activities": "data/ce2-activities.json",
   "cover": "media/covers/ce2.webp",
   "color": "#e0457b"
+ },
+ {
+  "id": "cm1",
+  "name": "CM1",
+  "grade": "4e année du primaire",
+  "pages": 240,
+  "toc": "data/cm1-toc.json",
+  "activities": "data/cm1-activities.json",
+  "cover": "media/covers/cm1.webp",
+  "color": "#14a3c7"
+ },
+ {
+  "id": "cm2",
+  "name": "CM2",
+  "grade": "5e année du primaire",
+  "pages": 242,
+  "toc": "data/cm2-toc.json",
+  "activities": "data/cm2-activities.json",
+  "cover": "media/covers/cm2.webp",
+  "color": "#8a5cd6"
+ },
+ {
+  "id": "ce6",
+  "name": "6e",
+  "grade": "6e année du primaire",
+  "pages": 240,
+  "toc": "data/ce6-toc.json",
+  "activities": "data/ce6-activities.json",
+  "cover": "media/covers/ce6.webp",
+  "color": "#d9483b"
  }
 ]

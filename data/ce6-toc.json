@@ -1,0 +1,1001 @@
+{
+ "level": "ce6",
+ "pageCount": 240,
+ "printedOffset": 0,
+ "front": [
+  {
+   "page": 1,
+   "title": "Page de titre"
+  },
+  {
+   "page": 6,
+   "title": "Sommaire"
+  }
+ ],
+ "units": [
+  {
+   "n": 1,
+   "start": 8,
+   "end": 45,
+   "entries": [
+    {
+     "page": 8,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Mon doux pays, le Maroc !"
+    },
+    {
+     "page": 9,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Dialogue entre les civilisations"
+    },
+    {
+     "page": 10,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur la civilisation marocaine"
+    },
+    {
+     "page": 12,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Offrir un cadeau, offrir à boire ou à manger"
+    },
+    {
+     "page": 14,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 16,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaître et identifier les types de phrases"
+    },
+    {
+     "page": 17,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 18,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les verbes du 1er groupe en (eler) et en (eter)"
+    },
+    {
+     "page": 20,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Utilisier les accents"
+    },
+    {
+     "page": 21,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 22,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Utiliser le dictionnaire (1)"
+    },
+    {
+     "page": 24,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": "Production écrite"
+    },
+    {
+     "page": 25,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 26,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "La Koutoubia"
+    },
+    {
+     "page": 28,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 30,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Faire un compliment, accepter un compliment"
+    },
+    {
+     "page": 32,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 34,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Transformer les phrases déclaratives"
+    },
+    {
+     "page": 35,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 36,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les verbes du 2ème groupe au présent de"
+    },
+    {
+     "page": 38,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les homonymes (se/ ce/ ceux), (a/ à), (est/ et)"
+    },
+    {
+     "page": 39,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 40,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Utiliser le dictionnaire (2)"
+    },
+    {
+     "page": 41,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 42,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Le palais El Badii"
+    },
+    {
+     "page": 44,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "start": 46,
+   "end": 83,
+   "entries": [
+    {
+     "page": 46,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Bien placés, bien choisis…"
+    },
+    {
+     "page": 47,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "L’école des beaux-arts"
+    },
+    {
+     "page": 48,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur  l’un des beaux-arts"
+    },
+    {
+     "page": 50,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer la certitude"
+    },
+    {
+     "page": 52,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 54,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Utiliser les déterminants : (Articles définis et indéfinis/"
+    },
+    {
+     "page": 55,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 56,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer les verbes du 3ème groupe au présent"
+    },
+    {
+     "page": 57,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 58,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Distinguer ses - ces - c’est - s’est / leur - leurs"
+    },
+    {
+     "page": 59,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 60,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Reconnaître des homonymes"
+    },
+    {
+     "page": 61,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 62,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": "Production écrite"
+    },
+    {
+     "page": 63,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 64,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Parler d’un spectacle ou d’une exposition"
+    },
+    {
+     "page": 66,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 68,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer ses sentiments, ses émotions"
+    },
+    {
+     "page": 70,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 72,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaître le groupe nominal sujet et le groupe verbal"
+    },
+    {
+     "page": 73,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 74,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les verbes pronominaux au présent de l’indicatif"
+    },
+    {
+     "page": 75,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 76,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Distinguer les homonymes (prêt/ près) et (peu/ peux/ peut)"
+    },
+    {
+     "page": 77,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 78,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Utiliser les synonymes"
+    },
+    {
+     "page": 79,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 80,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Le musée Mohammed VI d’art moderne et contemporain"
+    },
+    {
+     "page": 82,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "start": 84,
+   "end": 121,
+   "entries": [
+    {
+     "page": 84,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Trois microbes"
+    },
+    {
+     "page": 85,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "La santé"
+    },
+    {
+     "page": 86,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser une présentation PPT sur"
+    },
+    {
+     "page": 88,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Prescrire/proscrire"
+    },
+    {
+     "page": 90,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 92,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaître le COD et le COI"
+    },
+    {
+     "page": 93,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 94,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer les verbes du 1er groupe,"
+    },
+    {
+     "page": 95,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 96,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Distinguer « quel / qu’elle » et « quel (le) s / qu’elles »"
+    },
+    {
+     "page": 97,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 98,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Utiliser le lexique thématique"
+    },
+    {
+     "page": 99,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 100,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": "Production écrite"
+    },
+    {
+     "page": 101,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 102,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Gardons notre beau sourire"
+    },
+    {
+     "page": 104,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 106,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Lexique relatif à l’hygiène buccodentaire"
+    },
+    {
+     "page": 108,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 110,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaître les pronoms démonstratifs"
+    },
+    {
+     "page": 111,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 112,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les verbes en « cer », « ger », ayer », « oyer »,"
+    },
+    {
+     "page": 113,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 114,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Reconnaître les mots invariables"
+    },
+    {
+     "page": 115,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 116,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Utiliser les antonymes"
+    },
+    {
+     "page": 117,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 118,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Interview d’un médecin nutritionniste"
+    },
+    {
+     "page": 120,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "start": 122,
+   "end": 159,
+   "entries": [
+    {
+     "page": 122,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Travail bien heureux"
+    },
+    {
+     "page": 123,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Au travail !"
+    },
+    {
+     "page": 124,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser des produits à vendre aux parents"
+    },
+    {
+     "page": 126,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Exprimer l’obligation"
+    },
+    {
+     "page": 128,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 130,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaitre le CCL, CCT, CCM"
+    },
+    {
+     "page": 131,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 132,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Les verbes du 2ème et 3ème groupe à l’imparfait"
+    },
+    {
+     "page": 133,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 134,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Le pluriel des noms en « al, ail, eu, ou »"
+    },
+    {
+     "page": 135,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 136,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "La dérivation (1)"
+    },
+    {
+     "page": 137,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 138,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": "Production écrite"
+    },
+    {
+     "page": 140,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "La vie du businessman"
+    },
+    {
+     "page": 142,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 144,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander à quelqu’un de faire quelque chose"
+    },
+    {
+     "page": 146,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 148,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Reconnaitre l’adjectif qualificatif"
+    },
+    {
+     "page": 149,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 150,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer des verbes au futur simple"
+    },
+    {
+     "page": 151,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 152,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les lettres finales muettes"
+    },
+    {
+     "page": 153,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 154,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Dérivation (2)"
+    },
+    {
+     "page": 155,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 156,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Technicisation des métiers"
+    },
+    {
+     "page": 158,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "start": 160,
+   "end": 197,
+   "entries": [
+    {
+     "page": 160,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Vous parler ? Non. Je ne peux pas."
+    },
+    {
+     "page": 161,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Ah ! Laissez-moi crier"
+    },
+    {
+     "page": 162,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser un dossier sur la santé génésique"
+    },
+    {
+     "page": 164,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander l’autorisation"
+    },
+    {
+     "page": 166,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 168,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Quel est le sujet dans la première phrase ? Que devient ce sujet dans la seconde"
+    },
+    {
+     "page": 170,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "L’impératif présent"
+    },
+    {
+     "page": 172,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Le pluriel des noms composés"
+    },
+    {
+     "page": 173,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 174,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Utiliser des expressions françaises imagées"
+    },
+    {
+     "page": 176,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": "Production écrite"
+    },
+    {
+     "page": 178,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Le mariage précoce des fillettes"
+    },
+    {
+     "page": 180,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 182,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Demander des informations"
+    },
+    {
+     "page": 184,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 186,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Le discours direct et le discours indirect"
+    },
+    {
+     "page": 187,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 188,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer des verbes au passé composé"
+    },
+    {
+     "page": 189,
+     "kind": "langue",
+     "label": "Étude de la langue",
+     "title": ""
+    },
+    {
+     "page": 190,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les accents"
+    },
+    {
+     "page": 192,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Des proverbes français"
+    },
+    {
+     "page": 194,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Accouchement autonome"
+    },
+    {
+     "page": 196,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "start": 198,
+   "end": 235,
+   "entries": [
+    {
+     "page": 198,
+     "kind": "chant",
+     "label": "Chant",
+     "title": "Impression de voyage"
+    },
+    {
+     "page": 199,
+     "kind": "poeme",
+     "label": "Poésie",
+     "title": "Voyager"
+    },
+    {
+     "page": 200,
+     "kind": "projet",
+     "label": "Projet de classe",
+     "title": "Réaliser une feuille de route pour planifier ses vacances"
+    },
+    {
+     "page": 202,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Parler de son voyage"
+    },
+    {
+     "page": 204,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 206,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "La comparaison"
+    },
+    {
+     "page": 208,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Conjuguer les verbes au conditionnel présent"
+    },
+    {
+     "page": 210,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Les noms féminins terminés par [e], [te] ou [tje]"
+    },
+    {
+     "page": 212,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "Utiliser le lexique thématique"
+    },
+    {
+     "page": 214,
+     "kind": "ecrit",
+     "label": "Production écrite",
+     "title": "Production écrite"
+    },
+    {
+     "page": 216,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Les bienfaits du voyage"
+    },
+    {
+     "page": 218,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 220,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Parler de ses vacances"
+    },
+    {
+     "page": 222,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 224,
+     "kind": "grammaire",
+     "label": "Grammaire",
+     "title": "Les adjectif numéraux"
+    },
+    {
+     "page": 226,
+     "kind": "conjugaison",
+     "label": "Conjugaison",
+     "title": "Pour aller sur cette île, il faut que vous preniez le bateau."
+    },
+    {
+     "page": 228,
+     "kind": "orthographe",
+     "label": "Orthographe",
+     "title": "Marquer les accords dans un texte"
+    },
+    {
+     "page": 230,
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "title": "La polysémie"
+    },
+    {
+     "page": 232,
+     "kind": "oral",
+     "label": "Activité orale",
+     "title": "Ibn Battouta, le Marco Polo musulman"
+    },
+    {
+     "page": 234,
+     "kind": "lecture",
+     "label": "Lecture",
+     "title": ""
+    },
+    {
+     "page": 236,
+     "kind": "annexes",
+     "label": "Annexes",
+     "title": ""
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "page": 236,
+   "title": "Annexes"
+  }
+ ]
+}

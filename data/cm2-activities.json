@@ -1,0 +1,2565 @@
+[
+ {
+  "id": "cm2-u01-p008-chant",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 8,
+  "pdfPage": 8,
+  "type": "chant",
+  "title": "Mon doux pays le Maroc !",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Bousselham Jamal",
+  "credit": "Bousselham Jamal",
+  "lines": [
+   "Belles montagnes et fraîches vallées,",
+   "Grand océan de sable blanc, vastes oasis,",
+   "Terre de mes ancêtres où ma graine a germé,",
+   "Là où le paysage et la poésie coalisent !",
+   "Je n’ai jamais oublié mes traditions et ma langue,",
+   "Les couleurs et les parfums des fleurs,",
+   "Mon espoir est un voyage sur une route longue,",
+   "Traversant les dunes de sable et de bonheur !",
+   "Mon pays est un pont entre deux continents,",
+   "Deux civilisations. L’Europe et l’Afrique !",
+   "Notre terre est une variété de roches et de sédiments,",
+   "Un paysage de sable et de forêts, beau et magnifique !",
+   "Le paysage de mon pays est unique, Le mixage entre la",
+   "forêt et la mer est typique,",
+   "Très loin dans le Sahara, le ciel éclaire la terre,",
+   "Vous les touristes, venez nombreux respirer notre air !"
+  ],
+  "hotspot": [
+   0.074,
+   0.2077,
+   0.6036,
+   0.5737
+  ]
+ },
+ {
+  "id": "cm2-u01-p009-poesie",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 9,
+  "pdfPage": 9,
+  "type": "poesie",
+  "title": "Le Maroc, mon beau pays",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Hajar Chagdali",
+  "credit": "Hajar Chagdali",
+  "lines": [
+   "Dans ton sein, je suis née",
+   "Je savais que je devrais t’aimer.",
+   "Dans ton amour , j’ai grandi",
+   "Tu es mon tout, mon abri.",
+   "À mes yeux, tu es formidable",
+   "Avec ton climat très agréable.",
+   "Tu es un pays doux et paisible",
+   "Avec ta beauté irrésistible.",
+   "Tu es un pays orné de mers,",
+   "D’Oasis et de déserts.",
+   "De rivières, de cascades",
+   "Et des montagnes qu’on escalade.",
+   "J’adore parcourir tes sentiers fleuris",
+   "Dorénavant, c’est la vie qui me sourit.",
+   "En courant dans tes champs à toute allure",
+   "Le vent me caresse la figure.",
+   "Tu es un pays ouvert de verdure.",
+   "Et bondé de champs de blé mûr.",
+   "Tu es un pays connu par ta richesse",
+   "Un pays unique, plein de joliesse.",
+   "Tes nuits tellement fraîches,",
+   "Tes journées bien ensoleillées.",
+   "Et tes cultures très variées",
+   "Rendent chaque visiteur émerveillé.",
+   "Tues un grand bijou de l’Afrique",
+   "Illuminé par tes monuments historiques.",
+   "Mon pays natal, tu es mon vrai bonheur",
+   "Mon pays doux, tu es une douceur[……]"
+  ],
+  "hotspot": [
+   0.4217,
+   0.1653,
+   0.4994,
+   0.7857
+  ]
+ },
+ {
+  "id": "cm2-u01-p012-oral",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 12,
+  "pdfPage": 12,
+  "type": "oral",
+  "title": "Parler de soi et d’autrui",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Ilyas",
+   "Papa",
+   "Maman"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "De retour à la maison, Ilyas raconte à ses parents le voyage scolaire qu’il a fait à Rabat. Il a l’air très heureux. Sa petite sœur joue sur le tapis."
+   },
+   {
+    "role": 1,
+    "text": "Alors, Ilyas, comment s’est passé ton voyage à Rabat ?"
+   },
+   {
+    "role": 0,
+    "text": "C’était génial, papa ! D’abord, nous sommes arrivés à l’hôtel à dix heures du matin. Nous avons déposé nos sacs dans les chambres."
+   },
+   {
+    "role": 2,
+    "text": "Et qu’est-ce qu’on vous a servi au déjeuner ?"
+   },
+   {
+    "role": 0,
+    "text": "Comme entrée, une salade marocaine. Ensuite, le plat principal : un tajine de poulet aux olives. Et comme dessert, des oranges à la cannelle !"
+   },
+   {
+    "role": -1,
+    "text": "Autour de la grande image, de petites photos montrent la tour Hassan, la Corniche du Bouregreg, la kasbah des Oudayas et la médina de Rabat."
+   },
+   {
+    "role": 0,
+    "text": "En début d’après-midi, nous avons visité la tour Hassan et le mausolée Mohammed V. Puis nous nous sommes promenés sur la corniche du Bouregreg."
+   },
+   {
+    "role": 1,
+    "text": "Et le lendemain ?"
+   },
+   {
+    "role": 0,
+    "text": "Le lendemain, nous avons visité la kasbah des Oudayas, avec ses ruelles blanches et bleues. Enfin, nous avons fait des achats dans la médina."
+   },
+   {
+    "role": 2,
+    "text": "Tu as donc beaucoup aimé ce séjour !"
+   },
+   {
+    "role": 0,
+    "text": "Oh oui, maman ! C’était le plus beau voyage de ma vie. Rabat est une ville magnifique."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p012.webp",
+    "alt": "Parler de soi et d’autrui, page 12"
+   }
+  ],
+  "questions": [
+   {
+    "text": "À quelle heure les élèves sont-ils arrivés à l’hôtel ?",
+    "answer": "À dix heures",
+    "other": "À midi",
+    "line": 2
+   },
+   {
+    "text": "Quel lieu ont-ils visité le lendemain ?",
+    "answer": "La kasbah des Oudayas",
+    "other": "La tour Eiffel",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u01-p026-oral",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 26,
+  "pdfPage": 26,
+  "type": "oral",
+  "title": "La fête de l’Achoura à Marrakech",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur",
+   "Une grand-mère",
+   "Un enfant"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document est une narration. Il raconte comment les familles de Marrakech célèbrent la fête de l’Achoura."
+   },
+   {
+    "role": 0,
+    "text": "À Marrakech, l’Achoura est une grande fête que les familles et surtout les enfants attendent avec impatience. Elle est célébrée le dixième jour du mois de Moharram."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième petite image, une maman et une grand-mère préparent des gâteaux dans la cuisine."
+   },
+   {
+    "role": 0,
+    "text": "Les préparatifs durent une dizaine de jours. Les femmes préparent des gâteaux, des fruits secs et des friandises, qu’elles présentent sur de grands plateaux."
+   },
+   {
+    "role": 1,
+    "text": "Venez, les enfants, goûter les gâteaux aux amandes ! Mais gardez-en pour les voisins !"
+   },
+   {
+    "role": -1,
+    "text": "Sur la première petite image, des enfants jouent de petits tambours dans la ruelle."
+   },
+   {
+    "role": 0,
+    "text": "Toute la semaine, les enfants jouent de la taarija, un petit tambour fait en terre cuite. Ils demandent aux passants : « Haq Baba Achour ! »"
+   },
+   {
+    "role": 2,
+    "text": "Regarde, grand-mère ! J’ai reçu une nouvelle taarija et des jouets pour l’Achoura !"
+   },
+   {
+    "role": -1,
+    "text": "Sur la troisième petite image, la famille est réunie autour d’un grand couscous."
+   },
+   {
+    "role": 0,
+    "text": "La veille de l’Achoura, les enfants reçoivent des jouets et des cadeaux. Le soir, toute la famille se réunit autour du plat préféré : le couscous à la viande séchée, la guedida."
+   },
+   {
+    "role": -1,
+    "text": "Sur la grande image, la nuit, des enfants dansent autour d’un feu, sur une place pleine de monde, pendant que des musiciens chantent."
+   },
+   {
+    "role": 0,
+    "text": "Après le dîner, les garçons sautent au-dessus des petits feux de joie. Ils expriment ainsi leur joie et leur courage. Le matin de l’Achoura, les adultes partagent avec les pauvres, pour faire le bien."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0723,
+   0.2707,
+   0.8554,
+   0.3494
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p026.webp",
+    "alt": "La fête de l’Achoura à Marrakech, page 26"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quel instrument jouent les enfants ?",
+    "answer": "La taarija, un petit tambour",
+    "other": "La flûte",
+    "line": 6
+   },
+   {
+    "text": "Quel est le plat préféré de la veille de l’Achoura ?",
+    "answer": "Le couscous à la guedida",
+    "other": "La harira",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u01-p030-oral",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 30,
+  "pdfPage": 30,
+  "type": "oral",
+  "title": "Situer une action dans le temps",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Maman",
+   "Papa",
+   "Nabil",
+   "Salma"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Toute la famille est assise sur le canapé devant la télévision. Sur les petites images, on voit une chambre bien rangée, des moutons au souk et des épices."
+   },
+   {
+    "role": 0,
+    "text": "Vous savez, il ne reste plus que dix jours avant l’Aïd al-Adha, la fête du sacrifice. Il faut commencer les préparatifs !"
+   },
+   {
+    "role": 1,
+    "text": "Tu as raison. Je pense acheter le mouton samedi prochain, au souk."
+   },
+   {
+    "role": 0,
+    "text": "Je voudrais que tu achètes aussi les épices pour la viande : du cumin, du paprika et du ras el hanout."
+   },
+   {
+    "role": 2,
+    "text": "Papa, est-ce que je peux t’accompagner au souk ? Je veux choisir le mouton avec toi !"
+   },
+   {
+    "role": 1,
+    "text": "D’accord, Nabil. Tu es grand maintenant, tu vas m’aider."
+   },
+   {
+    "role": 3,
+    "text": "Et moi, maman, qu’est-ce que je fais ?"
+   },
+   {
+    "role": 0,
+    "text": "Salma, toi, tu m’aideras à ranger ta chambre et celle de Nabil. Nabil, toi, tu sortiras les poubelles et tu laveras le balcon."
+   },
+   {
+    "role": 0,
+    "text": "Tous les préparatifs devraient être terminés avant jeudi soir."
+   },
+   {
+    "role": 1,
+    "text": "Et cette année, nous célébrerons la fête chez grand-père, à Fès. Toute la famille sera réunie !"
+   },
+   {
+    "role": 3,
+    "text": "Super ! J’ai hâte !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.2834,
+   0.2121,
+   0.6446,
+   0.3073
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p030.webp",
+    "alt": "Situer une action dans le temps, page 30"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Combien de jours reste-t-il avant la fête du sacrifice ?",
+    "answer": "Dix jours",
+    "other": "Deux jours",
+    "line": 1
+   },
+   {
+    "text": "Où la famille célébrera-t-elle la fête ?",
+    "answer": "Chez grand-père, à Fès",
+    "other": "À la plage",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u01-p042-oral",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 42,
+  "pdfPage": 42,
+  "type": "oral",
+  "title": "La fantasia à Meknès",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le guide",
+   "Une élève"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce document est une description. Sur la grande photo, des cavaliers en blanc sont alignés sur leurs chevaux, fusils levés. Sur les petites photos, on voit une grande porte, un bassin et des ruines romaines."
+   },
+   {
+    "role": 0,
+    "text": "Bienvenue à Meknès, l’une des quatre villes impériales du Maroc, avec Fès, Marrakech et Rabat."
+   },
+   {
+    "role": 1,
+    "text": "Et cette grande porte, sur la première petite photo ?"
+   },
+   {
+    "role": 0,
+    "text": "C’est Bab Mansour, la plus belle porte de Meknès. Plus loin, voici le bassin de l’Agdal, et près de la ville, les ruines romaines de Volubilis."
+   },
+   {
+    "role": 0,
+    "text": "Chaque année, à l’occasion de la fête d’Al Mouloud, Meknès organise de grandes festivités. La veille de la fête, la ville s’anime : on joue du tambour, de la ghaïta et du bendir dans les rues et sur les places."
+   },
+   {
+    "role": -1,
+    "text": "Sur la grande photo, les cavaliers attendent le signal pour lancer leurs chevaux au galop."
+   },
+   {
+    "role": 0,
+    "text": "La fantasia se rapporte à une ancienne tradition guerrière. Les cavaliers galopent ensemble, puis tirent au même moment avec leurs fusils."
+   },
+   {
+    "role": 1,
+    "text": "Quels chevaux utilise-t-on ?"
+   },
+   {
+    "role": 0,
+    "text": "On utilise le cheval barbe, ou arabe-barbe. Il est rapide, résistant et très courageux."
+   },
+   {
+    "role": 0,
+    "text": "Le mot « fantasia » vient de l’espagnol et signifie « spectacle ». Ici, on l’appelle aussi « tbourida », à cause de la poudre des fusils."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p042.webp",
+    "alt": "La fantasia à Meknès, page 42"
+   }
+  ],
+  "questions": [
+   {
+    "text": "À quelle occasion organise-t-on les festivités ?",
+    "answer": "La fête d’Al Mouloud",
+    "other": "Le jour de l’an",
+    "line": 4
+   },
+   {
+    "text": "Quelle race de chevaux utilise-t-on ?",
+    "answer": "Le cheval barbe",
+    "other": "Le poney",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u02-p046-chant",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 46,
+  "pdfPage": 46,
+  "type": "chant",
+  "title": "Métiers et professions",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Céline C.",
+  "credit": "Céline C.",
+  "lines": [
+   "Des années que tu travailles pour tes élèves",
+   "En faisant de ton mieux",
+   "Les faire grandir, c’était ton plus grand rêve",
+   "Et aujourd’hui, mission accomplie",
+   "D’années en années, tu auras tout donné",
+   "Pour ta classe, ton école",
+   "À présent, nous voulons te remercier",
+   "Dam da da da da dam ...",
+   "Merci pour tout ce que tu as donné,",
+   "De ta personne et de ton temps",
+   "Tu sais que tu vas vraiment nous manquer",
+   "Notre école aimerait tant te garder",
+   "Merci pour tout ce que tu as créé",
+   "Pour que les enfants se sentent chez eux",
+   "Pour toujours tu resteras notre invité",
+   "L’école c’est chez toi à tout jamais,",
+   "Merci pour tout ce que tu as fait...",
+   "Toute l’année scolaire, tu bosses et tu gères",
+   "Et même pendant la nuit",
+   "Car d’après toi, il y a toujours à faire",
+   "Pour que tout soit parfait aujourd’hui",
+   "Tu as toujours le petit mot qui calme",
+   "Qui apaise les tensions",
+   "Dans cette école, tu y as mis ton âme",
+   "Dam, dam...",
+   "Merci pour tout ce que tu as donné,",
+   "De ta personne et de ton temps",
+   "Tu sais que tu vas vraiment nous manquer",
+   "Notre école aimerait tant te garder",
+   "Merci pour tout ce que tu as créé",
+   "Pour que les enfants se sentent chez eux",
+   "Pour toujours tu resteras notre invité",
+   "L’école c’est chez toi à tout jamais,",
+   "Passe quand tu veux , tout sera prêt...[...]"
+  ],
+  "hotspot": [
+   0.0975,
+   0.165,
+   0.4924,
+   0.7895
+  ]
+ },
+ {
+  "id": "cm2-u02-p047-poesie",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 47,
+  "pdfPage": 47,
+  "type": "poesie",
+  "title": "Les métiers",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Jean Aicard",
+  "credit": "Jean Aicard",
+  "lines": [
+   "Sans le paysan, aurais-tu du pain ?",
+   "C’est avec le blé qu’on fait la farine ;",
+   "L’homme et les enfants,",
+   "tous mourraient de faim,",
+   "",
+   "Si dans la vallée et sur la colline",
+   "On ne labourait soir et matin.",
+   "Sans le boulanger, qui ferait la miche ?",
+   "Sans le bûcheron, – roi de la forêt –,",
+   "Sans poutres, comment est-ce qu’on ferait",
+   "La maison du pauvre et celle du riche ?",
+   "Même notre chien n’aurait pas sa niche !",
+   "",
+   "Où dormirais-tu, dis, sans le maçon ?",
+   "C’est si bon d’avoir sa chaude maison",
+   "Où l’on est à table, ensemble, en famille !",
+   "",
+   "Qui cuirait la soupe, au feu qui pétille,",
+   "Sans le charbonnier qui fit le charbon ?",
+   "",
+   "Aime le soldat, qui doit te défendre !",
+   "Aime bien ta mère, avec son cœur tendre !",
+   "C’est pour la défendre aussi qu’il se bat.",
+   "Quand les ennemis viendront pour te prendre,",
+   "Que deviendrais-tu sans le bon soldat ?",
+   "",
+   "Aimez les métiers, le mien et les vôtres !",
+   "On voit bien des sots, pas un sot métier ;",
+   "Et toute la terre est comme un chantier",
+   "Où chaque métier sert à tous les autres,",
+   "Et tout travailleur sert le monde entier."
+  ],
+  "hotspot": [
+   0.0752,
+   0.1639,
+   0.8513,
+   0.45
+  ]
+ },
+ {
+  "id": "cm2-u02-p050-oral",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 50,
+  "pdfPage": 50,
+  "type": "oral",
+  "title": "Comment devient-on agriculteur ?",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La journaliste",
+   "Louisa"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur la photo, de longues rangées de salades poussent dans un grand champ. Une journaliste interviewe Louisa, une agricultrice."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, madame. Pouvez-vous vous présenter ?"
+   },
+   {
+    "role": 1,
+    "text": "Bonjour ! Je m’appelle Louisa, je suis agricultrice. Je cultive des légumes : des salades, des tomates et des carottes."
+   },
+   {
+    "role": 0,
+    "text": "Qu’est-ce qui vous a poussée à devenir agricultrice ?"
+   },
+   {
+    "role": 1,
+    "text": "Par amour de la nature et de la terre ! Et ce n’est pas un métier réservé aux hommes : beaucoup de femmes travaillent la terre."
+   },
+   {
+    "role": 0,
+    "text": "Faut-il faire des études pour exercer ce métier ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui, j’ai suivi une formation agricole de deux ans. C’est très utile pour connaître les sols, les plantes et les machines."
+   },
+   {
+    "role": 0,
+    "text": "Quelles sont les qualités d’une bonne agricultrice ?"
+   },
+   {
+    "role": 1,
+    "text": "Il faut être patiente, courageuse et curieuse. L’avantage, c’est qu’on travaille en plein air et qu’on nourrit les gens. Le grand inconvénient, c’est la météo : la sécheresse peut tout détruire."
+   },
+   {
+    "role": 0,
+    "text": "Quel conseil donnez-vous à un jeune qui veut se lancer ?"
+   },
+   {
+    "role": 1,
+    "text": "Aujourd’hui, les gens veulent manger des produits bio. Je lui conseille de se renseigner à la Chambre d’agriculture. Ce n’est pas un métier facile, mais c’est un beau métier !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p050.webp",
+    "alt": "Comment devient-on agriculteur ?, page 50"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Comment s’appelle la personne interviewée ?",
+    "answer": "Louisa",
+    "other": "Leïla",
+    "line": 2
+   },
+   {
+    "text": "Quel est le grand inconvénient de ce métier ?",
+    "answer": "La météo et la sécheresse",
+    "other": "Le bruit de la ville",
+    "line": 8
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u02-p064-oral",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 64,
+  "pdfPage": 64,
+  "type": "oral",
+  "title": "Parler du métier de développeur",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le journaliste",
+   "Adil"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur les photos, un homme écrit du code sur plusieurs écrans. Autour d’un visage, on lit des mots comme PHP, Java ou HTML5. Plus loin, une équipe travaille sur des ordinateurs."
+   },
+   {
+    "role": 0,
+    "text": "Adil, quel est votre métier ?"
+   },
+   {
+    "role": 1,
+    "text": "Je suis informaticien développeur. J’écris des programmes et je crée des sites internet et des applications."
+   },
+   {
+    "role": 0,
+    "text": "Vous avez choisi ce métier par passion ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui, par passion ! Depuis tout petit, j’aime comprendre comment marchent les ordinateurs."
+   },
+   {
+    "role": 0,
+    "text": "Et ce langage bizarre, sur l’écran ?"
+   },
+   {
+    "role": 1,
+    "text": "C’est du code, en JavaScript. C’est la langue que comprennent les ordinateurs. PHP, Java ou HTML sont d’autres langages de programmation."
+   },
+   {
+    "role": 0,
+    "text": "Quelles qualités faut-il pour faire votre métier ?"
+   },
+   {
+    "role": 1,
+    "text": "Il faut être logique, patient et rigoureux. Par exemple, quand un programme ne marche pas, je cherche l’erreur ligne par ligne."
+   },
+   {
+    "role": 0,
+    "text": "Vous préférez travailler seul ou en groupe ?"
+   },
+   {
+    "role": 1,
+    "text": "En groupe ! Nous partageons nos idées et nous avançons plus vite. Et l’avantage, c’est qu’on trouve facilement du travail dans ce domaine."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p064.webp",
+    "alt": "Parler du métier de développeur, page 64"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quelle est la profession d’Adil ?",
+    "answer": "Informaticien développeur",
+    "other": "Médecin",
+    "line": 2
+   },
+   {
+    "text": "Adil préfère-t-il travailler seul ou en groupe ?",
+    "answer": "En groupe",
+    "other": "Seul",
+    "line": 10
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u02-p068-oral",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 68,
+  "pdfPage": 68,
+  "type": "oral",
+  "title": "Demander les informations nécessaires",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le médecin",
+   "M. Kabbaj"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Dans son cabinet, un médecin accueille un patient avec un grand sourire. Le patient marche difficilement."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, monsieur Kabbaj. Asseyez-vous. Je remarque que vous boitez. Qu’est-ce qui ne va pas ?"
+   },
+   {
+    "role": 1,
+    "text": "Bonjour, docteur. J’ai très mal à la cheville droite depuis hier soir."
+   },
+   {
+    "role": 0,
+    "text": "Que vous est-il arrivé, exactement ?"
+   },
+   {
+    "role": 1,
+    "text": "Je jouais au football avec mon fils. J’ai sauté pour attraper le ballon et je suis mal retombé sur le pied."
+   },
+   {
+    "role": -1,
+    "text": "Sur les photos, le médecin ausculte un patient allongé, prend la tension d’un autre, puis rédige une ordonnance."
+   },
+   {
+    "role": 0,
+    "text": "Je vais vous examiner avant de vous prescrire quoi que ce soit. Allongez-vous, s’il vous plaît. Je vais appuyer doucement… Ça fait mal ici ?"
+   },
+   {
+    "role": 1,
+    "text": "Aïe ! Oui, docteur, juste là !"
+   },
+   {
+    "role": 0,
+    "text": "Rassurez-vous : ce n’est pas une fracture. Vous avez une entorse, c’est-à-dire que les ligaments de la cheville sont étirés."
+   },
+   {
+    "role": 1,
+    "text": "Ouf ! J’avais peur que ce soit cassé."
+   },
+   {
+    "role": 0,
+    "text": "Moi aussi, je craignais une fracture. Vous allez mettre de la glace, garder la jambe au repos une semaine, et prendre ce médicament contre la douleur."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p068.webp",
+    "alt": "Demander les informations nécessaires, page 68"
+   }
+  ],
+  "questions": [
+   {
+    "text": "De quoi souffre le patient ?",
+    "answer": "D’une entorse à la cheville",
+    "other": "D’un mal de dents",
+    "line": 8
+   },
+   {
+    "text": "Que craignait le médecin ?",
+    "answer": "Une fracture",
+    "other": "Une grippe",
+    "line": 10
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u02-p080-oral",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 80,
+  "pdfPage": 80,
+  "type": "oral",
+  "title": "Des professions scientifiques",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le présentateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Ce texte présente un métier scientifique. Sur la grande photo, des chercheurs en blouse blanche travaillent dans un laboratoire, devant des microscopes."
+   },
+   {
+    "role": 0,
+    "text": "Le biologiste est un scientifique qui étudie les êtres vivants : les plantes, les animaux et les êtres humains."
+   },
+   {
+    "role": 0,
+    "text": "Grâce au microscope, il décortique les phénomènes vivants. Il isole des cellules, des microbes ou des molécules et il les étudie."
+   },
+   {
+    "role": -1,
+    "text": "Sur les petites photos, on voit des cellules agrandies au microscope : les unes sont bleues, les autres sont vertes, comme celles d’une feuille."
+   },
+   {
+    "role": 0,
+    "text": "Le biologiste peut se spécialiser dans la santé. Il analyse alors des microbes et des virus pour mettre au point de nouveaux médicaments."
+   },
+   {
+    "role": 0,
+    "text": "Il peut aussi travailler dans l’agroalimentaire : un mot formé de « agriculture » et « alimentation ». Là, il contrôle la qualité de ce que nous mangeons."
+   },
+   {
+    "role": 0,
+    "text": "Enfin, le biologiste diffuse ses résultats dans des revues scientifiques et lors de congrès, pour que tout le monde en profite."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p080.webp",
+    "alt": "Des professions scientifiques, page 80"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quel instrument utilise le biologiste ?",
+    "answer": "Le microscope",
+    "other": "Le marteau",
+    "line": 2
+   },
+   {
+    "text": "Que met-il au point dans le domaine de la santé ?",
+    "answer": "De nouveaux médicaments",
+    "other": "De nouvelles voitures",
+    "line": 4
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u03-p084-chant",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 82,
+  "pdfPage": 84,
+  "type": "chant",
+  "title": "La santé",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Chanson québécoise",
+  "credit": "Chanson québécoise",
+  "lines": [
+   "Afin de bien s’amuser",
+   "Étudier ou travailler",
+   "Faut de la santé",
+   "Manger de bons aliments",
+   "Bien se brosser les dents",
+   "Faire du sport activement",
+   "Se laver bien proprement",
+   "Se coucher quand vient le temps",
+   "Et tout faire modérément.",
+   "",
+   "Qu’est-ce qui vaut plus que de l’argent ?",
+   "Et qu’on ne peut acheter ?",
+   "C’est la santé.",
+   "Afin de vivre longtemps",
+   "Qu’est-ce qu’on veut tous posséder ?",
+   "C’est la santé.",
+   "Afin de bien s’amuser",
+   "Étudier ou travailler",
+   "Faut de la santé",
+   "Manger de bons aliments",
+   "Bien se brosser les dents",
+   "Faire du sport activement",
+   "Se laver bien proprement",
+   "Se coucher quand vient le temps",
+   "Et tout faire modérément.",
+   "",
+   "La la la la la la la la la, la la la la la la la la la",
+   "Qu’est-ce qui vaut plus que de l’argent ?",
+   "Et qu’on ne peut acheter ?",
+   "C’est la santé.",
+   "Afin de vivre longtemps",
+   "Qu’est-ce qu’on veut tous posséder ?",
+   "C’est la santé.",
+   "Afin de mieux s’amuser",
+   "Étudier ou travailler",
+   "Faut de la santé",
+   "Et pour nous tous les enfants",
+   "Que faut-il pour devenir grand ?",
+   "De la santé.",
+   "Chaque enfant a un désir",
+   "C’est celui de découvrir",
+   "Il serait un grand trésor",
+   "Mais ce qu’il ignore encore",
+   "Celui qui est à sa portée",
+   "Ce trésor c’est la santé",
+   "",
+   "Qu’est-ce qui vaut plus que de l’argent ?",
+   "Et qu’on ne peut acheter",
+   "C’est la santé ?",
+   "Afin de vivre longtemps.",
+   "Qu’est-ce qu’on veut tous posséder ?",
+   "C’est la santé."
+  ],
+  "hotspot": [
+   0.08,
+   0.1593,
+   0.8259,
+   0.7057
+  ]
+ },
+ {
+  "id": "cm2-u03-p085-poesie",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 83,
+  "pdfPage": 85,
+  "type": "poesie",
+  "title": "Le sport",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Jean-Marie Prévost",
+  "credit": "Jean-Marie Prévost",
+  "lines": [
+   "Certains diraient du sport qu’il est difficile.",
+   "D’autres encore qu’il est bien inutile,",
+   "Mais tous, petits et grands, avons un jour pratiqué",
+   "Un entraînement, une discipline, des agrées.",
+   "",
+   "Mais, bien qu’il soit amplement prouvé,",
+   "Qu’en exercer un ou plusieurs est bon pour la santé,",
+   "Il m’est difficile d’encore m’imaginer,",
+   "Au foot, au tennis, ou même de pagayer.",
+   "",
+   "Pourtant, du sport, moi aussi, j’en ai fait,",
+   "Du judo, de l’aviron, et même du canoë.",
+   "Le dimanche, j’allais à la pêche ou à la chasse,",
+   "Suivant les saisons, j’aimais, oui, mais hélas.",
+   "",
+   "Le temps s’en vient, le temps s’en va,",
+   "Et aujourd’hui, je ne sais pas,",
+   "Si sur les pistes j’irais courir encore,",
+   "Avec mon neveu acharné de sport.",
+   "",
+   "L’athlétisme est, je vous le confirme,",
+   "Considérée comme reine des disciplines,",
+   "«  vite, plus haut, plus fort »",
+   "C’est tellement beau de faire du sport !"
+  ],
+  "hotspot": [
+   0.2436,
+   0.172,
+   0.5729,
+   0.6821
+  ]
+ },
+ {
+  "id": "cm2-u03-p088-oral",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 86,
+  "pdfPage": 88,
+  "type": "oral",
+  "title": "Donner des conseils / des recommandations",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Amine",
+   "Youssef"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "C’est le matin, devant l’entrée du bureau. Amine arrive en souriant, son téléphone à la main. Son collègue Youssef a les yeux rouges et l’air grincheux."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, Youssef ! Oh là là, tu as une mine affreuse ce matin. Tu es malade ?"
+   },
+   {
+    "role": 1,
+    "text": "Non… Je suis juste épuisé. Hier soir, j’ai regardé des séries jusqu’à trois heures du matin."
+   },
+   {
+    "role": 0,
+    "text": "Jusqu’à trois heures ! Si j’étais à ta place, je me coucherais beaucoup plus tôt."
+   },
+   {
+    "role": 1,
+    "text": "Ne t’inquiète pas : cet après-midi, je ferai une longue sieste pour récupérer."
+   },
+   {
+    "role": 0,
+    "text": "Le sommeil du jour ne remplace pas le sommeil de la nuit, tu sais. Il vaut mieux dormir la nuit."
+   },
+   {
+    "role": 1,
+    "text": "Mais j’ai l’habitude ! La nuit, je joue en ligne ou je regarde la télévision. Et le jour, je bois beaucoup de café pour tenir le coup."
+   },
+   {
+    "role": 0,
+    "text": "Je ne te donne pas raison du tout. Tu devrais penser à ton bien-être ! Un bon sommeil te rendra plus calme, plus efficace au travail et plus patient avec ta famille."
+   },
+   {
+    "role": 1,
+    "text": "Tu as peut-être raison… Ce soir, j’essaie de me coucher à dix heures."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p088.webp",
+    "alt": "Donner des conseils / des recommandations, page 86"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qu’a fait Youssef la veille ?",
+    "answer": "Il a regardé des séries très tard",
+    "other": "Il a fait du sport",
+    "line": 2
+   },
+   {
+    "text": "Que conseille Amine à Youssef ?",
+    "answer": "Se coucher plus tôt",
+    "other": "Boire plus de café",
+    "line": 3
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u03-p102-oral",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 100,
+  "pdfPage": 102,
+  "type": "oral",
+  "title": "Comment être maître de son bien-être ?",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La présentatrice"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur les photos, des personnes s’endorment sur leur bureau. Une jeune femme a un énorme rocher sur la tête. Un homme dort, épuisé, sur un canapé jaune."
+   },
+   {
+    "role": 0,
+    "text": "Beaucoup de personnes se plaignent d’être fatiguées en permanence. Quand cette fatigue dure plus de six mois, on parle de fatigue chronique. Elle touche les jeunes comme les adultes."
+   },
+   {
+    "role": 0,
+    "text": "Ces personnes se sentent faibles, elles ont du mal à se concentrer et elles s’endorment n’importe où. Souvent, elles prennent des fortifiants, sans connaître l’origine du mal."
+   },
+   {
+    "role": -1,
+    "text": "Sur la photo du rocher, la tête de la jeune femme est écrasée contre son ordinateur : c’est le poids de la fatigue."
+   },
+   {
+    "role": 0,
+    "text": "Le plus souvent, cette fatigue est liée à notre mode de vie. Sauter le petit-déjeuner, grignoter des sucreries ou manger trop gras fatigue le corps."
+   },
+   {
+    "role": 0,
+    "text": "Se coucher tard et dormir trop peu dérègle notre rythme. Le stress et les disputes avec nos proches augmentent aussi le risque."
+   },
+   {
+    "role": 0,
+    "text": "Il n’existe pas de médicament miracle. Pour retrouver le bien-être, il faut manger équilibré, dormir huit heures par nuit, faire du sport et prendre le temps de se détendre."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p102.webp",
+    "alt": "Comment être maître de son bien-être ?, page 100"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Combien de temps dure une fatigue chronique ?",
+    "answer": "Plus de six mois",
+    "other": "Une journée",
+    "line": 1
+   },
+   {
+    "text": "Existe-t-il un médicament miracle ?",
+    "answer": "Non",
+    "other": "Oui",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u03-p106-oral",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 104,
+  "pdfPage": 106,
+  "type": "oral",
+  "title": "Exprimer l’obligation",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le médecin",
+   "Houda",
+   "La maman"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur la première photo, une jeune fille se tient le ventre, pliée en deux. Sur la deuxième, elle est assise avec sa maman devant une femme médecin, dans son cabinet."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, mademoiselle. Comment t’appelles-tu, et qu’est-ce qui ne va pas ?"
+   },
+   {
+    "role": 1,
+    "text": "Je m’appelle Houda. J’ai très mal au ventre et j’ai envie de vomir depuis hier soir."
+   },
+   {
+    "role": 0,
+    "text": "Qu’as-tu mangé hier ?"
+   },
+   {
+    "role": 1,
+    "text": "À midi, j’ai acheté un sandwich chez un marchand ambulant, près de l’école. Il était au thon et à la mayonnaise."
+   },
+   {
+    "role": 2,
+    "text": "Et il faisait très chaud, docteur. Le sandwich n’était pas conservé au frais."
+   },
+   {
+    "role": 0,
+    "text": "Je vois. C’était un repas toxique : la mayonnaise et le thon se gâtent vite à la chaleur. Houda, tu as une intoxication alimentaire."
+   },
+   {
+    "role": 0,
+    "text": "Je te donne tout de suite un médicament contre les nausées. Tu dois prendre ce traitement pendant cinq jours, et il faut boire beaucoup d’eau."
+   },
+   {
+    "role": 1,
+    "text": "Je ne mangerai plus n’importe quoi, c’est promis !"
+   },
+   {
+    "role": 0,
+    "text": "Très bien. Il est obligatoire de vérifier que les aliments sont frais et bien conservés. Un repas sain doit être propre, frais et équilibré."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p106.webp",
+    "alt": "Exprimer l’obligation, page 104"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Comment s’appelle la patiente ?",
+    "answer": "Houda",
+    "other": "Hiba",
+    "line": 2
+   },
+   {
+    "text": "Pendant combien de jours Houda doit-elle prendre son traitement ?",
+    "answer": "Cinq jours",
+    "other": "Un mois",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u03-p118-oral",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 116,
+  "pdfPage": 118,
+  "type": "oral",
+  "title": "Comment surpasser un état handicapant ?",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur les photos, une fille en fauteuil roulant joue au ballon, une élève écrit au tableau, des lettres en points en relief et une main qui lit du bout des doigts. À droite, un livre : « Louis Braille, l’enfant de la nuit »."
+   },
+   {
+    "role": 0,
+    "text": "Louis Braille est né en France, en 1809. À l’âge de trois ans, en jouant dans l’atelier de son père, il se blesse à l’œil avec un outil. Peu après, il devient aveugle."
+   },
+   {
+    "role": 0,
+    "text": "Ses parents décident de l’envoyer à l’école du village, puis à l’Institution royale des jeunes aveugles de Paris."
+   },
+   {
+    "role": 0,
+    "text": "Là-bas, les élèves apprennent à lire avec de grosses lettres en relief. Mais ce système n’est pas efficace : les livres sont lourds et la lecture est très lente."
+   },
+   {
+    "role": -1,
+    "text": "Sur la photo des lettres en relief, chaque lettre de l’alphabet est formée de petits points."
+   },
+   {
+    "role": 0,
+    "text": "Les élèves essaient ensuite le code de Charles Barbier, fait de points. Mais il est trop compliqué et il ne permet pas d’écrire la ponctuation."
+   },
+   {
+    "role": 0,
+    "text": "Alors, à quinze ans, Louis Braille invente son propre alphabet : six points en relief suffisent pour former toutes les lettres. Les aveugles peuvent enfin lire et écrire seuls, et rapidement."
+   },
+   {
+    "role": 0,
+    "text": "Aujourd’hui, le braille est utilisé dans le monde entier. C’est la preuve qu’on peut surmonter un handicap grâce au courage et à l’intelligence."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p118.webp",
+    "alt": "Comment surpasser un état handicapant ?, page 116"
+   }
+  ],
+  "questions": [
+   {
+    "text": "De quel pays Louis Braille est-il originaire ?",
+    "answer": "De la France",
+    "other": "Du Maroc",
+    "line": 1
+   },
+   {
+    "text": "Combien de points forment l’alphabet braille ?",
+    "answer": "Six",
+    "other": "Dix",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u04-p122-chant",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 120,
+  "pdfPage": 122,
+  "type": "chant",
+  "title": "Sécurité routière",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Écoliers d’Édouard Vaillant",
+  "credit": "Écoliers d’Édouard Vaillant",
+  "lines": [
+   "Observe bien quand tu es sur la route",
+   "Regarde bien l'autoroute",
+   "Gare-toi bien dans le parking",
+   "Fais attention, c'est pas du karting !",
+   "Observe bien quand tu es sur la route",
+   "Regarde bien l'autoroute",
+   "Gare-toi bien dans le parking",
+   "Fais attention, c'est pas du karting !",
+   "Respecte la sécurité",
+   "Surtout quand tu roules dans ton quartier",
+   "Fais attention à la nature",
+   "Tiens le volant dans ta voiture",
+   "Laisse, laisse passer la voiture",
+   "N'oublie pas d'attacher ta ceinture !",
+   "Laisse, laisse,",
+   "Laisse, laisse,",
+   "Ouais laisse, laisse",
+   "Vas-y laisse, laisse !",
+   "Faut regarder les panneaux",
+   "Ne roule pas vite avec les motos",
+   "Fais attention à la vitesse",
+   "Ne roule pas à fond la caisse !",
+   "Fais attention aux collisions",
+   "Laisse passer les gens au piéton",
+   "Fais attention aux dérapages",
+   "Ne fonce pas dans les garages !",
+   "Laisse passer la voiture",
+   "N'oublie pas d'attacher ta ceinture !",
+   "Laisse passer la voiture",
+   "N'oublie pas d'attacher ta ceinture !",
+   "Observe bien quand tu es sur la route",
+   "Regarde bien l'autoroute",
+   "Gare-toi bien dans le parking",
+   "Fais attention, c'est pas du karting !"
+  ],
+  "hotspot": [
+   0.1225,
+   0.1911,
+   0.4894,
+   0.7389
+  ]
+ },
+ {
+  "id": "cm2-u04-p123-poesie",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 121,
+  "pdfPage": 123,
+  "type": "poesie",
+  "title": "L’embouteillage",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Jacques Charpentreau",
+  "credit": "Jacques Charpentreau",
+  "lines": [
+   "Feu vert Feu vert Feu vert ! Le chemin est ouvert !",
+   "Tortues blanches, tortues grises, tortues noires,",
+   "Tortues têtues Tintamarre !",
+   "Les autos crachotent,",
+   "Toussotent, cahotent",
+   "Quatre centimètres, puis toutes s’arrêtent.",
+   "Feu rouge Feu rouge Feu rouge !",
+   "Pas une ne bouge !",
+   "Tortues jaunes, tortues beiges, tortues noires,",
+   "Tortues têtues Tintamarre ! Hoquettent, s’entêtent,",
+   "Quatre millimètres,",
+   "Pare-chocs à pare-chocs",
+   "Les voitures stoppent.",
+   "Blanches, grises, vertes, bleues,",
+   "Tortues à la queue leu leu,",
+   "Jaunes, rouges, beiges, noires,",
+   "Tortues têtues Tintamarre !",
+   "Bloquées dans vos carapaces",
+   "Regardez-moi bien : je passe !"
+  ],
+  "hotspot": [
+   0.3567,
+   0.1911,
+   0.543,
+   0.6796
+  ]
+ },
+ {
+  "id": "cm2-u04-p126-oral",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 124,
+  "pdfPage": 126,
+  "type": "oral",
+  "title": "Comment prévenir une panne",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le garagiste",
+   "M. Tazi"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur les photos, un garagiste parle avec un client devant le capot ouvert. On voit aussi un disque de frein, de l’huile qu’on verse dans le moteur et une machine qui contrôle les roues."
+   },
+   {
+    "role": 1,
+    "text": "Bonjour ! Alors, ma voiture est prête ? Je peux la récupérer tout de suite ?"
+   },
+   {
+    "role": 0,
+    "text": "Pas encore, monsieur Tazi. Vous m’avez dit que vous entendiez un grincement étrange quand vous freiniez ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui, c’est pour ça que je l’ai déposée ici. J’avais un peu peur."
+   },
+   {
+    "role": 0,
+    "text": "J’ai fait un diagnostic complet. D’abord, vos plaquettes de frein sont usées. C’est ce qui provoquait le grincement."
+   },
+   {
+    "role": 1,
+    "text": "Usées ? Mais elles sont presque neuves !"
+   },
+   {
+    "role": 0,
+    "text": "Quand on freine trop brusquement et trop souvent, les freins s’usent vite. Ensuite, je dois faire la vidange : l’huile du moteur est noire."
+   },
+   {
+    "role": 0,
+    "text": "Il y a aussi un problème de parallélisme : vos roues ne sont pas bien alignées. La voiture risque de perdre sa trajectoire. Ce n’est pas un problème anodin !"
+   },
+   {
+    "role": 1,
+    "text": "Je comprends. Je reviendrai demain. Désormais, je ferai l’entretien de ma voiture régulièrement : c’est une question de sécurité."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p126.webp",
+    "alt": "Comment prévenir une panne, page 124"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Qu’est-ce qui provoquait le grincement ?",
+    "answer": "Les plaquettes de frein usées",
+    "other": "Le klaxon",
+    "line": 4
+   },
+   {
+    "text": "Que doit faire le garagiste pour le moteur ?",
+    "answer": "La vidange",
+    "other": "Changer le volant",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u04-p140-oral",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 138,
+  "pdfPage": 140,
+  "type": "oral",
+  "title": "Utilisateurs de motos, soyez vigilants !",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "L’agent de sécurité routière"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur la première photo, un motard roule au milieu des voitures et des bus, en ville. Sur la deuxième, un autre motard se faufile entre deux files de voitures."
+   },
+   {
+    "role": 0,
+    "text": "Utilisateurs de motos, ce message est pour vous ! Évitez les angles morts des camions et des bus : le conducteur ne peut pas vous voir."
+   },
+   {
+    "role": 0,
+    "text": "À l’arrêt, au feu rouge, restez bien visibles. Vous risquez d’être heurtés par une voiture qui ne vous a pas remarqués."
+   },
+   {
+    "role": 0,
+    "text": "Respectez les piétons : ralentissez près des passages piétons et des écoles."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième photo, le motard passe très près des voitures. C’est dangereux et interdit."
+   },
+   {
+    "role": 0,
+    "text": "Une moto accélère plus vite qu’une voiture. Quand vous accélérez, gardez vos distances et adaptez votre allure aux autres usagers de la route."
+   },
+   {
+    "role": 0,
+    "text": "Quand il pleut, la route devient glissante : roulez doucement et évitez de freiner brusquement. Dans le brouillard, allumez vos feux pour être vus."
+   },
+   {
+    "role": 0,
+    "text": "Et surtout, portez toujours un casque et des gants. Soyez vigilants !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.071,
+   0.2256,
+   0.8575,
+   0.4613
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p140.webp",
+    "alt": "Utilisateurs de motos, soyez vigilants !, page 138"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quel endroit les motards doivent-ils éviter ?",
+    "answer": "Les angles morts des camions",
+    "other": "Les trottoirs larges",
+    "line": 1
+   },
+   {
+    "text": "Que faut-il faire dans le brouillard ?",
+    "answer": "Allumer ses feux",
+    "other": "Accélérer",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u04-p144-oral",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 142,
+  "pdfPage": 144,
+  "type": "oral",
+  "title": "Exprimer l’accord total ou partiel / exprimer le désaccord",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Omar",
+   "Yassine"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur la photo, des voitures roulent vite sur une route. Au bord, un panneau indique soixante kilomètres à l’heure. Omar conduit ; son ami Yassine est assis à côté de lui."
+   },
+   {
+    "role": 1,
+    "text": "Omar, ralentis ! Tu roules beaucoup trop vite !"
+   },
+   {
+    "role": 0,
+    "text": "Nous allons au stade et le match commence dans dix minutes. Je ne veux pas être en retard !"
+   },
+   {
+    "role": 1,
+    "text": "Je comprends, mais regarde le panneau : la vitesse est limitée à soixante. Tu n’as pas le droit de dépasser cette vitesse."
+   },
+   {
+    "role": 0,
+    "text": "Mais la route est presque vide, et les autres voitures roulent vite aussi !"
+   },
+   {
+    "role": 1,
+    "text": "Ce que tu dis est vrai, mais ce n’est pas une raison. Si un enfant traverse, tu ne pourras pas t’arrêter."
+   },
+   {
+    "role": 0,
+    "text": "De toute façon, le code de la route est fait pour nous punir avec des amendes."
+   },
+   {
+    "role": 1,
+    "text": "Je ne suis pas du tout d’accord ! La loi n’est pas d’abord faite pour punir : le code de la route sert à protéger la vie de tout le monde."
+   },
+   {
+    "role": 1,
+    "text": "S’il te plaît, ralentis et attache ta ceinture. Je préfère arriver en retard que ne jamais arriver !"
+   },
+   {
+    "role": 0,
+    "text": "Bon… Tu as raison, Yassine. Je ralentis."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p144.webp",
+    "alt": "Exprimer l’accord total ou partiel / exprimer le désaccord, page 142"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où se dirigent les deux amis ?",
+    "answer": "Au stade",
+    "other": "À l’école",
+    "line": 2
+   },
+   {
+    "text": "Selon Yassine, à quoi sert le code de la route ?",
+    "answer": "À protéger la vie",
+    "other": "À punir les conducteurs",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u04-p156-oral",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 154,
+  "pdfPage": 156,
+  "type": "oral",
+  "title": "Piétons ! Le code est aussi fait pour vous !",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "L’agent de police"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur les photos, on voit un grand passage piéton, des gens qui traversent n’importe où, un père et son enfant sur le passage, et une jeune fille avec un casque audio sur les oreilles."
+   },
+   {
+    "role": 0,
+    "text": "La route appartient à tous ses usagers : les automobilistes, les motards, les cyclistes et les piétons. Le code de la route est donc aussi fait pour vous, les piétons !"
+   },
+   {
+    "role": 0,
+    "text": "Le piéton doit marcher sur le trottoir. Les enfants, les personnes âgées ou celles qui marchent avec une canne ou un fauteuil roulant doivent être particulièrement prudents."
+   },
+   {
+    "role": 0,
+    "text": "Sur la chaussée, le piéton est prioritaire sur le passage piéton. Mais il ne peut pas traverser n’importe quand : il doit attendre que le feu des piétons soit vert."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième photo, des gens traversent au milieu de la rue, loin du passage piéton. C’est dangereux."
+   },
+   {
+    "role": 0,
+    "text": "Il ne faut pas traverser n’importe où : il faut emprunter le passage piéton. Et jamais en courant, ni avec un casque sur les oreilles, car on n’entend pas les voitures arriver."
+   },
+   {
+    "role": 0,
+    "text": "Chaque année, beaucoup de piétons sont victimes d’accidents. Souvent, c’est parce qu’ils n’ont pas respecté ces règles simples."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p156.webp",
+    "alt": "Piétons ! Le code est aussi fait pour vous !, page 154"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Où le piéton doit-il marcher ?",
+    "answer": "Sur le trottoir",
+    "other": "Au milieu de la route",
+    "line": 2
+   },
+   {
+    "text": "Pourquoi est-il dangereux de traverser avec un casque audio ?",
+    "answer": "On n’entend pas les voitures",
+    "other": "On voit mal",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u05-p160-chant",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 158,
+  "pdfPage": 160,
+  "type": "chant",
+  "title": "La citoyenneté",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Chanson de la citoyenneté",
+  "credit": "Chanson de la citoyenneté",
+  "lines": [
+   "Est-ce que je suis heureux ?",
+   "Ai-je brisé les cœurs ?",
+   "Où est le bonheur ?",
+   "Comment être joyeux ?",
+   "Garder cette citoyenneté,",
+   "Maintenir le respect,",
+   "Au cœur de la liberté,",
+   "Vivre dans la paix.",
+   "",
+   "Amis ? Ennemis ?",
+   "Pas le droit de rejeter.",
+   "Vivons en communauté,",
+   "Restons en harmonie.",
+   "Malgré nos différences,",
+   "Respecter toutes les croyances,",
+   "Bannir l’indifférence.",
+   "Être citoyen, aimer son prochain,",
+   "Joie, j’arpente ton chemin.",
+   "",
+   "Incivilité, racisme, ennemis, Tout ça c’est fini.",
+   "Ensemble, être citoyen,",
+   "Restons des êtres humains.",
+   "Plus de guerre.",
+   "S’aimer est plus important.",
+   "De concert,",
+   "Gardons nos vies animées pour longtemps.",
+   "Aujourd’hui nous allons chanter."
+  ],
+  "hotspot": [
+   0.4004,
+   0.1703,
+   0.5225,
+   0.7084
+  ]
+ },
+ {
+  "id": "cm2-u05-p161-poesie",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 159,
+  "pdfPage": 161,
+  "type": "poesie",
+  "title": "Ma citoyenneté",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Fattoum Abidi",
+  "credit": "Fattoum Abidi",
+  "lines": [
+   "Ma citoyenneté",
+   "Me tend la main,",
+   "M’enveloppe dans sa robe,",
+   "Et elle m’incite à défendre ma patrie.",
+   "La patrie est mon identité",
+   "Elle est mon intégrité",
+   "Elle est ma dignité",
+   "Et elle est ma fierté.",
+   "Ma citoyenneté,",
+   "Habite dans mes trames,",
+   "Elle se réveille chaque jour",
+   "Avec mes rames.",
+   "Ma citoyenneté,",
+   "C’est mon identité,",
+   "Ma joie de vivre",
+   "De circuler librement dans ma patrie. […]",
+   "Les citoyens de chaque pays,",
+   "Sont appelés à épauler",
+   "Leurs patries",
+   "Et celles d’autrui.",
+   "Un citoyen a ses droits et a ses devoirs,",
+   "On doit les remplir, les respecter,",
+   "Les soutenir",
+   "Et les développer pour le bien de tous."
+  ],
+  "hotspot": [
+   0.2678,
+   0.1599,
+   0.4643,
+   0.7199
+  ]
+ },
+ {
+  "id": "cm2-u05-p164-oral",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 162,
+  "pdfPage": 164,
+  "type": "oral",
+  "title": "Chacun son tour ! Un apprentissage nécessaire",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La journaliste",
+   "Mme Bennani"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur la première photo, des clients font la queue avec leurs chariots devant un magasin. Sur la deuxième, des élèves lèvent la main pour prendre la parole en classe."
+   },
+   {
+    "role": 0,
+    "text": "Bonjour, madame Bennani. Vous êtes psychologue pour enfants. Aujourd’hui, nous parlons du tour de rôle. Est-ce un apprentissage essentiel ?"
+   },
+   {
+    "role": 1,
+    "text": "Oui, il est essentiel ! Attendre son tour permet de vivre ensemble dans le respect, à l’école, au magasin ou dans le bus."
+   },
+   {
+    "role": 0,
+    "text": "Un enfant est-il patient naturellement ?"
+   },
+   {
+    "role": 1,
+    "text": "Non, un petit enfant veut tout, tout de suite. Mais il est capable de le devenir. Devant un enfant impulsif, l’adulte doit rester calme et lui expliquer qu’il faut attendre."
+   },
+   {
+    "role": 0,
+    "text": "À quel âge un enfant peut-il se retenir ?"
+   },
+   {
+    "role": 1,
+    "text": "Vers trois ans. À cet âge, il comprend les règles d’un jeu, et c’est le jeu qui l’aide à attendre son tour."
+   },
+   {
+    "role": 0,
+    "text": "Avez-vous des astuces pour les parents ?"
+   },
+   {
+    "role": 1,
+    "text": "Avec un tout petit, on fait rouler un ballon : « à moi, à toi ». Dans une aire de jeux, on lui montre les autres enfants qui attendent devant le toboggan."
+   },
+   {
+    "role": 1,
+    "text": "Enfin, on le fait réfléchir : « Et si tout le monde passait devant toi, serais-tu content ? »"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p164.webp",
+    "alt": "Chacun son tour ! Un apprentissage nécessaire, page 162"
+   }
+  ],
+  "questions": [
+   {
+    "text": "À quel âge un enfant peut-il se retenir ?",
+    "answer": "Vers trois ans",
+    "other": "À un an",
+    "line": 6
+   },
+   {
+    "text": "Qu’est-ce qui aide l’enfant à attendre son tour ?",
+    "answer": "Le jeu",
+    "other": "La télévision",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u05-p178-oral",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 176,
+  "pdfPage": 178,
+  "type": "oral",
+  "title": "Gaspillage alimentaire",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le présentateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur les photos, d’énormes tas de fruits, de légumes, de pain et d’emballages sont jetés. Une banderole dit : « Gaspillage alimentaire »."
+   },
+   {
+    "role": 0,
+    "text": "Le gaspillage alimentaire est un véritable scandale. Dans le monde, environ un tiers de la nourriture produite finit à la poubelle."
+   },
+   {
+    "role": 0,
+    "text": "Pourtant, tous les humains n’ont pas accès à la nourriture : plus de huit cents millions de personnes souffrent encore de la faim."
+   },
+   {
+    "role": -1,
+    "text": "Sur la deuxième photo, des salades, des légumes et des produits encore emballés sont entassés."
+   },
+   {
+    "role": 0,
+    "text": "Pour répondre aux besoins croissants, les producteurs coupent des forêts pour cultiver plus. Cette déforestation massive fait disparaître des animaux et des plantes."
+   },
+   {
+    "role": 0,
+    "text": "Ils utilisent aussi des engrais chimiques et des pesticides pour augmenter les récoltes. Cette agriculture intensive détruit les sols et pollue l’eau."
+   },
+   {
+    "role": 0,
+    "text": "De la production à notre assiette, chacun peut agir : acheter seulement ce dont on a besoin, bien conserver les aliments et cuisiner les restes."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p178.webp",
+    "alt": "Gaspillage alimentaire, page 176"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quelle part de la nourriture finit à la poubelle ?",
+    "answer": "Environ un tiers",
+    "other": "La moitié",
+    "line": 1
+   },
+   {
+    "text": "Que détruit l’agriculture intensive ?",
+    "answer": "Les sols",
+    "other": "Les nuages",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u05-p182-oral",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 180,
+  "pdfPage": 182,
+  "type": "oral",
+  "title": "Décrire, expliquer un fléau, proposer",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La journaliste",
+   "M. Abdou Diouf"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur la photo, un garçon lève un seau vide au-dessus de sa tête. Derrière lui, des femmes et des enfants attendent avec des seaux et des bidons pour avoir de l’eau."
+   },
+   {
+    "role": 0,
+    "text": "Monsieur Abdou Diouf, vous êtes expert des questions de l’eau. Quel est ce fléau qui menace le monde ?"
+   },
+   {
+    "role": 1,
+    "text": "C’est la pénurie d’eau douce. Aujourd’hui, des millions de personnes n’ont pas accès à l’eau potable."
+   },
+   {
+    "role": 0,
+    "text": "Quelles régions sont les plus menacées ?"
+   },
+   {
+    "role": 1,
+    "text": "L’Afrique, le Moyen-Orient et une partie de l’Asie. Et dans les années à venir, la situation risque de s’aggraver."
+   },
+   {
+    "role": 0,
+    "text": "Quels sont les effets de cette pénurie ?"
+   },
+   {
+    "role": 1,
+    "text": "Des maladies, des récoltes perdues, des animaux qui meurent, et des enfants qui passent des heures à chercher de l’eau au lieu d’aller à l’école."
+   },
+   {
+    "role": 0,
+    "text": "Le climat est-il le seul responsable ?"
+   },
+   {
+    "role": 1,
+    "text": "Non. Il y a aussi le gaspillage, la pollution des rivières et l’augmentation de la population."
+   },
+   {
+    "role": 1,
+    "text": "Il faut agir à deux niveaux : à grande échelle, construire des barrages et dessaler l’eau de mer ; à petite échelle, fermer le robinet et réparer les fuites."
+   },
+   {
+    "role": 0,
+    "text": "Ce n’est donc pas un problème facile à régler…"
+   },
+   {
+    "role": 1,
+    "text": "Non, mais si chacun fait un geste, nous pouvons y arriver."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p182.webp",
+    "alt": "Décrire, expliquer un fléau, proposer, page 180"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Quel fléau menace la population mondiale ?",
+    "answer": "La pénurie d’eau douce",
+    "other": "Le froid",
+    "line": 2
+   },
+   {
+    "text": "Que peut-on faire à petite échelle ?",
+    "answer": "Fermer le robinet",
+    "other": "Construire un barrage",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u05-p194-oral",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 192,
+  "pdfPage": 194,
+  "type": "oral",
+  "title": "Préservons les espaces publics !",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "La présentatrice"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur la photo, un banc public est couvert de graffitis. Par terre, autour du banc, traînent des bouteilles en plastique, des papiers et des canettes."
+   },
+   {
+    "role": 0,
+    "text": "L’espace public appartient à tous les citoyens. On le considère comme un patrimoine commun, qu’il faut protéger et transmettre."
+   },
+   {
+    "role": 0,
+    "text": "Aujourd’hui, plus de la moitié de la population mondiale vit en ville. Mais ces espaces urbains se dégradent."
+   },
+   {
+    "role": 0,
+    "text": "Il existe trois types de dégradations : celles du climat, comme la pluie qui abîme les murs ; celles de l’usure, comme les bancs qui vieillissent ; et celles des citoyens, comme les graffitis et les déchets."
+   },
+   {
+    "role": -1,
+    "text": "Sur le dos du banc, quelqu’un a écrit des graffitis. Personne ne peut plus s’y asseoir pour se reposer."
+   },
+   {
+    "role": 0,
+    "text": "Certaines personnes détériorent l’espace public par négligence ou par manque de respect. Quand un jardin se dégrade, plus personne ne veut y venir."
+   },
+   {
+    "role": 0,
+    "text": "Les espaces publics doivent rester propres et accueillants. C’est la responsabilité de chacun d’entre nous, et c’est nous tous qui en profitons."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.0723,
+   0.1447,
+   0.8545,
+   0.3201
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p194.webp",
+    "alt": "Préservons les espaces publics !, page 192"
+   }
+  ],
+  "questions": [
+   {
+    "text": "À qui appartient l’espace public ?",
+    "answer": "À tous les citoyens",
+    "other": "Au maire seulement",
+    "line": 1
+   },
+   {
+    "text": "Donne un exemple de dégradation due aux citoyens.",
+    "answer": "Les graffitis",
+    "other": "La pluie",
+    "line": 3
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u06-p198-chant",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 196,
+  "pdfPage": 198,
+  "type": "chant",
+  "title": "Le vent dans les voiles",
+  "action": "Écouter le chant",
+  "skill": "Chant",
+  "author": "Les Enfantastiques",
+  "credit": "Les Enfantastiques",
+  "lines": [
+   "Le vent dans les voiles",
+   "La grande aventure",
+   "Suivre les étoiles",
+   "Annonçant l’azur",
+   "Braver la tempête",
+   "Toujours loin devant",
+   "Comme un tête à tête",
+   "Avec l’océan",
+   "Avec l’océan",
+   "Larguer les amarres",
+   "Et quitter le port",
+   "Bien tenir la barre",
+   "Bâbord et tribord",
+   "Voguer vers nos rêves",
+   "Tracés au sextant",
+   "Voyager sans trêve",
+   "Au soleil levant",
+   "Au soleil levant",
+   "Voguer vers nos rêves",
+   "Tracés au sextant",
+   "Voyager sans trêve",
+   "Au soleil levant",
+   "Au soleil levant",
+   "Vieux loup solitaire",
+   "Ou jeune moussaillon",
+   "Autour de la Terre",
+   "Cap sur l’horizon",
+   "Les yeux dans les yeux",
+   "De sa destinée",
+   "Filer à plein nœud",
+   "Vers la liberté",
+   "Vers la liberté",
+   "Les yeux dans les yeux",
+   "De sa destinée",
+   "Filer à plein nœud",
+   "Vers la liberté"
+  ],
+  "hotspot": [
+   0.0861,
+   0.1547,
+   0.4338,
+   0.7958
+  ]
+ },
+ {
+  "id": "cm2-u06-p199-poesie",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 197,
+  "pdfPage": 199,
+  "type": "poesie",
+  "title": "Voyage au Maroc",
+  "action": "Écouter la poésie",
+  "skill": "Poésie",
+  "author": "Roger Blandignères",
+  "credit": "Roger Blandignères",
+  "lines": [
+   "Voyage tant désiré, au bout de la lassitude,",
+   "Traversant les mers dans d’autres latitudes ;",
+   "Atterrissant dans ce pays où le soleil est roi,",
+   "Où la beauté des paysages met mon cœur en émoi.",
+   "De Tanger à Marrakech côtoyant l’Atlas jusqu’aux plages d’Essaouira,",
+   "Dans tes souks je m’émerveille, d’Ouarzazate à Casablanca ;",
+   "Encore plus ébahi devant les médinas de Tetouan ou Meknès ;",
+   "Comment ne pas parler du Ksar d’Ait-Benhaddou ou des trésors de Fès.",
+   "Cuisine des délices aux goûts incroyables et épicés,",
+   "Succulente tajine agrémenté de Keftas parfois relevées ;",
+   "Goûteux couscous, mes papilles sont attisées ;",
+   "Pourquoi ne pas aimer ta pastilla, gâteau feuilleté au poisson ou au poulet.",
+   "Pompeux serait de continuer, devant toutes ces merveilles,",
+   "Oh toi superbe Maroc, les jours passent et ne sont jamais pareil ;",
+   "Je suis en admiration dans ce jardin des Majorelles aux multiples couleurs,",
+   "Enivré par ces essences aux milles senteurs.",
+   "Retourne-toi étranger, regarde l’esprit marocain,",
+   "Tu comprendras alors qu’il est chaleureux et humain ;",
+   "Riche de ses valeurs et de ses traditions,",
+   "Pays de rêve, tu toucheras nos émotions."
+  ],
+  "hotspot": [
+   0.0889,
+   0.1765,
+   0.8095,
+   0.6402
+  ]
+ },
+ {
+  "id": "cm2-u06-p202-oral",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 200,
+  "pdfPage": 202,
+  "type": "oral",
+  "title": "Proposer - suggérer - Accepter - hésiter - s'excuser",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Aïcha",
+   "Sania",
+   "Nadia",
+   "Fatima"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur les images, on voit un clap de cinéma, une bobine de film et une statuette dorée, l’Oscar. Aïcha veut aller au cinéma demain soir et cherche quelqu’un pour l’accompagner. Elle appelle ses amies au téléphone."
+   },
+   {
+    "role": 0,
+    "text": "Allô, Sania ? Demain soir, il y a un très bon film au cinéma Rif. Je te propose de venir avec moi !"
+   },
+   {
+    "role": 1,
+    "text": "Oh, j’aimerais bien, mais je suis vraiment désolée : demain, c’est l’anniversaire de ma mère. Excuse-moi !"
+   },
+   {
+    "role": -1,
+    "text": "Aïcha raccroche, un peu déçue, et appelle une autre amie."
+   },
+   {
+    "role": 0,
+    "text": "Allô, Nadia ? Ça te dirait de venir au cinéma demain soir ?"
+   },
+   {
+    "role": 2,
+    "text": "Euh… Je ne sais pas… J’ai un examen lundi. Non, il vaut mieux que je reste réviser. Pardon, Aïcha !"
+   },
+   {
+    "role": -1,
+    "text": "Enfin, Aïcha appelle Fatima, une amie mariée."
+   },
+   {
+    "role": 0,
+    "text": "Allô, Fatima ? Que dirais-tu d’une soirée au cinéma demain, avec ton mari ?"
+   },
+   {
+    "role": 3,
+    "text": "Attends, je lui demande… Il est d’accord ! C’est une excellente idée, nous acceptons avec plaisir !"
+   },
+   {
+    "role": 0,
+    "text": "Super ! Rendez-vous devant le cinéma à huit heures."
+   },
+   {
+    "role": 3,
+    "text": "Parfait ! À demain, Aïcha !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p202.webp",
+    "alt": "Proposer - suggérer - Accepter - hésiter - s'excuser, page 200"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Pourquoi Sania ne peut-elle pas venir ?",
+    "answer": "C’est l’anniversaire de sa mère",
+    "other": "Elle est malade",
+    "line": 2
+   },
+   {
+    "text": "À quelle heure est le rendez-vous ?",
+    "answer": "À huit heures",
+    "other": "À midi",
+    "line": 9
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u06-p216-oral",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 214,
+  "pdfPage": 216,
+  "type": "oral",
+  "title": "Voyages fabuleux",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur la photo, une jeune femme debout dans un véhicule tout-terrain regarde un troupeau d’éléphants dans la savane."
+   },
+   {
+    "role": 0,
+    "text": "Le voyage permet de découvrir le monde, ses paysages et ses peuples. Partons vers une destination fabuleuse : l’Afrique de l’Est."
+   },
+   {
+    "role": 0,
+    "text": "Ce qui caractérise cette région, ce sont ses immenses savanes, où vivent en liberté des éléphants, des lions, des girafes et des zèbres."
+   },
+   {
+    "role": 0,
+    "text": "Un voyage au cœur des savanes africaines s’appelle un safari. Dans ces territoires vivent aussi des peuples, comme les Masaï, qui élèvent des troupeaux."
+   },
+   {
+    "role": -1,
+    "text": "Les éléphants ne semblent pas avoir peur du véhicule : ils sont habitués à voir des visiteurs."
+   },
+   {
+    "role": 0,
+    "text": "Autrefois, pendant un safari, on chassait les animaux. Aujourd’hui, c’est interdit, car il faut protéger ces espèces menacées."
+   },
+   {
+    "role": 0,
+    "text": "Les voyageurs partent maintenant pour observer et photographier les animaux. Ils se déplacent dans des véhicules tout-terrain, qui les protègent des animaux sauvages."
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p216.webp",
+    "alt": "Evocation, page 214"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Comment appelle-t-on un voyage dans la savane africaine ?",
+    "answer": "Un safari",
+    "other": "Une croisière",
+    "line": 3
+   },
+   {
+    "text": "Que font les voyageurs aujourd’hui pendant un safari ?",
+    "answer": "Ils photographient les animaux",
+    "other": "Ils chassent les lions",
+    "line": 6
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u06-p220-oral",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 218,
+  "pdfPage": 220,
+  "type": "oral",
+  "title": "Exprimer sa fascination",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Mehdi",
+   "Ahmed"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur les images, on voit des femmes en kimonos colorés avec des ombrelles, des sushis, un temple rouge et le drapeau du Japon. Mehdi et Ahmed parlent de voyages."
+   },
+   {
+    "role": 0,
+    "text": "Ahmed, tu sais de quoi je rêve ? De visiter le Japon ! C’est mon pays préféré."
+   },
+   {
+    "role": 1,
+    "text": "Pourquoi le Japon ?"
+   },
+   {
+    "role": 0,
+    "text": "J’adore les mangas, les kimonos et les sushis. Et c’est un pays à la fois très ancien et très moderne."
+   },
+   {
+    "role": 1,
+    "text": "Moi, je connais un peu le Japon, grâce à mon père. Il est allé à Tokyo l’année dernière pour son travail."
+   },
+   {
+    "role": 0,
+    "text": "C’est vrai ? Et qu’est-ce qu’il en a pensé ?"
+   },
+   {
+    "role": 1,
+    "text": "Il était fasciné ! Il m’a dit : « C’est extraordinaire ! » Les gratte-ciel de Tokyo sont immenses, et pourtant on trouve de vieux temples au milieu de la ville."
+   },
+   {
+    "role": 1,
+    "text": "Sous la ville, il y a un énorme métro. Les passagers japonais sont très silencieux : ils lisent ou dorment sans déranger personne."
+   },
+   {
+    "role": 0,
+    "text": "Incroyable ! Les Japonais sont vraiment respectueux et disciplinés. Un jour, j’irai là-bas, c’est sûr !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.19,
+   0.88,
+   0.45
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p220.webp",
+    "alt": "Communication, page 218"
+   }
+  ],
+  "questions": [
+   {
+    "text": "De quoi rêve Mehdi ?",
+    "answer": "De visiter le Japon",
+    "other": "D’aller en Égypte",
+    "line": 1
+   },
+   {
+    "text": "Que trouve-t-on sous la ville de Tokyo ?",
+    "answer": "Un énorme métro",
+    "other": "Une rivière",
+    "line": 7
+   }
+  ],
+  "narrated": true
+ },
+ {
+  "id": "cm2-u06-p232-oral",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 230,
+  "pdfPage": 232,
+  "type": "oral",
+  "title": "Un séjour en pleine nature",
+  "action": "Découvrir le dialogue",
+  "skill": "Activité orale",
+  "roles": [
+   "Le narrateur"
+  ],
+  "dialogue": [
+   {
+    "role": -1,
+    "text": "Sur la photo, à la campagne, un tracteur tire une remorque chargée de bottes de foin. Des enfants marchent dans l’herbe."
+   },
+   {
+    "role": 0,
+    "text": "De temps en temps, beaucoup de citadins préfèrent partir à la campagne. Ils veulent fuir le bruit et la pollution de la ville."
+   },
+   {
+    "role": 0,
+    "text": "À la campagne, vous pourriez visiter une ferme, des champs et des vergers. Vous y trouveriez des vaches dans l’étable, des moutons et des poules dans la basse-cour."
+   },
+   {
+    "role": 0,
+    "text": "En observant les animaux, vous découvririez leur vie. Vous apprendriez aussi à traire une vache ou à ramasser les œufs."
+   },
+   {
+    "role": -1,
+    "text": "Sur la photo, le tracteur transporte le foin qui nourrira les animaux pendant l’hiver."
+   },
+   {
+    "role": 0,
+    "text": "Vous pourriez faire des randonnées à travers les champs, du vélo ou de l’équitation, et admirer les couchers de soleil. Si vous avez une canne, vous pourriez même pêcher dans la rivière."
+   },
+   {
+    "role": 0,
+    "text": "Vous pourriez cueillir des fruits et récolter des légumes, tout en profitant de l’air pur. Un séjour à la campagne, c’est un vrai bain de nature et de calme !"
+   }
+  ],
+  "adaptation": true,
+  "hotspot": [
+   0.06,
+   0.13,
+   0.88,
+   0.5
+  ],
+  "panels": [
+   {
+    "src": "pages/cm2/std/p232.webp",
+    "alt": "Un séjour en pleine nature, page 230"
+   }
+  ],
+  "questions": [
+   {
+    "text": "Pourquoi les citadins partent-ils à la campagne ?",
+    "answer": "Pour fuir le bruit et la pollution",
+    "other": "Pour faire des achats",
+    "line": 1
+   },
+   {
+    "text": "Quel loisir peut-on pratiquer avec une canne ?",
+    "answer": "La pêche",
+    "other": "Le tennis",
+    "line": 5
+   }
+  ],
+  "narrated": true
+ }
+]
