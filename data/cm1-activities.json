@@ -42,6 +42,41 @@
    0.2143,
    0.4062,
    0.6062
+  ],
+  "audio": "media/cm1/cm1-u01-p008-chant.mp3",
+  "duration": 149.24,
+  "art": {
+   "src": "pages/cm1/std/p008.webp",
+   "small": "pages/cm1/std/p008.webp",
+   "w": 1001,
+   "h": 1415,
+   "alt": "C’est la rentrée des classes, page 8 du manuel"
+  },
+  "lyrics": [
+   "C’est la rentrée des classes",
+   "Toute l’école est en fête.",
+   "C’est la rentrée des classes",
+   "Pour tous les enfants, c’est la fête.",
+   "Dans le préau de l’école,",
+   "On s’amuse et on rigole.",
+   "On retrouve ses copains",
+   "Et tous ceux qu’on aime bien.",
+   "",
+   "(Refrain)",
+   "",
+   "La maîtresse est très jolie",
+   "Elle sourit tout le temps",
+   "Et console les petits",
+   "Qui réclament leur maman.",
+   "",
+   "(Refrain)",
+   "",
+   "On va jouer et chanter",
+   "Dessiner et colorier",
+   "Mais aussi apprendre à lire,",
+   "À compter et à écrire",
+   "",
+   "(Refrain)"
   ]
  },
  {
