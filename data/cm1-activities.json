@@ -1926,6 +1926,36 @@
    0.2183,
    0.6115,
    0.6132
+  ],
+  "audio": "media/cm1/cm1-u05-p160-chant.mp3",
+  "duration": 113.21,
+  "art": {
+   "src": "pages/cm1/std/p160.webp",
+   "small": "pages/cm1/std/p160.webp",
+   "w": 1001,
+   "h": 1415,
+   "alt": "La poupée Terre, page 160 du manuel"
+  },
+  "lyrics": [
+   "Si j'avais une poupée, je l'appellerais Terre.",
+   "Elle aurait des beaux yeux, des yeux bleus de rivière.",
+   "Elle aurait un manteau de fleurs et de forêts,",
+   "Où tous les animaux aimeraient se cacher.",
+   "",
+   "Elle aurait une robe de lacs et d'océans,",
+   "Qui couvrirait ses pieds de vagues de diamants.",
+   "Elle aurait des cheveux de brume et de nuages",
+   "Et des larmes de pluie parfois sur le visage.",
+   "",
+   "Je la consolerais et je dirais aux grands,",
+   "Arrêtez de souiller sa robe d'océans.",
+   "Arrêtez de brûler son manteau de forêts,",
+   "Regardez ses cheveux rongés par vos fumées.",
+   "",
+   "Enlevez vos poisons de ses beaux yeux rivières,",
+   "Laissez les animaux vivre en paix avec Terre.",
+   "Je la protégerais et je dirais aux grands,",
+   "Que cette poupée-là appartient aux enfants."
   ]
  },
  {
