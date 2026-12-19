@@ -221,7 +221,7 @@ function renderNav(){
 /* ---------- Accueil ---------- */
 async function renderHome(){
   show("home");
-  document.title = "L’Éclair du français";
+  document.title = "L’Éclair du français – Manuels de français CP, CE1, CE2";
   $("levelGrid").innerHTML = LEVELS.map(l => {
     const pos = +store.get("pos." + l.id) || 0, pct = pos ? Math.max(3, Math.round(pos / l.pages * 100)) : 0;
     const href = levelHref(l);
