@@ -950,17 +950,49 @@ $("tocList").addEventListener("click", e => { if (e.target.closest("a")) closeTo
 addEventListener("keydown", e => { if (e.key === "Escape"){ if (!$("toc").hidden) closeToc(); if (!$("lightbox").hidden){e.preventDefault();closeLightbox();} } });
 
 /* ---------- Activités ---------- */
+const KIND={oral:"Dialogue",quiz:"Exercice",exercice:"Exercice",chant:"Chant",poesie:"Poésie"};
+const TAB={oral:"J’écoute",quiz:"Je m’entraîne",exercice:"Je m’entraîne",chant:"Je chante",poesie:"Poésie"};
 function actHead(a, lv){
   const back=fromActivity?.id===a.id?fromActivity:null;
   const link=back?(back.hash||"#"):"#"+lv.id+"-p"+pad3(a.pdfPage);
   const label=back?.home?({songs:"Revenir aux chants",workshop:"Revenir aux activités",home:"Revenir à l’accueil"}[back.origin]):"Revenir à la page "+a.printedPage;
-  return `<div class="a-head"><div class="inner">
+  if(!PF.has(a.type))return `<div class="a-head"><div class="inner">
     <a class="backArrow" href="${esc(link)}" aria-label="${esc(label)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
     <div><span class="chip">${esc(lv.name)} · Unité ${a.unit} · Page ${a.printedPage}</span>
       <h1>${esc(a.title)}</h1>${a.subtitle ? `<p>${esc(a.subtitle)}</p>` : ""}</div>
     <a class="btn btn-ghost" href="#${lv.id}-p${pad3(a.pdfPage)}">Voir la page ${a.printedPage} du manuel</a>
-
   </div></div>`;
+  setTimeout(()=>weekTabs(a,lv),0);
+  return `<div class="a-head pf-head"><div class="inner">
+    <a class="backArrow" href="${esc(link)}" aria-label="${esc(label)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
+    <div class="pf-title"><p class="pf-crumb">${esc(lv.name)} › Unité ${a.unit} › Page ${a.printedPage}</p>
+      <h1><span class="pf-chip k-${a.type}">${KIND[a.type]}</span>${esc(a.title)}</h1></div>
+    <a class="pf-ghost" href="#${lv.id}-p${pad3(a.pdfPage)}">📖 Ouvrir la page ${a.printedPage}</a>
+    <nav class="pf-tabs" id="pfTabs" aria-label="Activités de la semaine"></nav>
+  </div></div>`;
+}
+const PF=new Set(["oral","quiz","exercice"]);
+async function weekTabs(a,lv){
+  const box=$("pfTabs");if(!box)return;
+  const [acts,toc]=await Promise.all([getJSON(lv.activities).catch(()=>[]),getJSON(lv.toc).catch(()=>null)]);
+  if(!box.isConnected)return;
+  const unit=acts.filter(x=>x.unit===a.unit&&PF.has(x.type)).sort((x,y)=>x.pdfPage-y.pdfPage);
+  const orals=unit.filter(x=>x.type==="oral").map(x=>x.pdfPage);
+  const start=Math.max(...orals.filter(p=>p<=a.pdfPage),-1), next=Math.min(...orals.filter(p=>p>a.pdfPage),999);
+  const u=toc?.units?.find(u=>u.n===a.unit), lo=start<0?(u?.start||0):start, hi=next===999?(u?.end||999)+1:next;
+  const week=unit.filter(x=>x.pdfPage>=lo&&x.pdfPage<hi);
+  const reads=(u?.entries||[]).filter(e=>/lecture|r[ée]cap/i.test(e.kind+" "+e.label)&&e.page>=lo&&e.page<hi);
+  const items=[...week.map(x=>({p:x.pdfPage,h:"#"+x.id,t:TAB[x.type],on:x.id===a.id,title:x.title})),...reads.map(e=>({p:e.page,h:`#${lv.id}-p${pad3(e.page)}`,t:/r[ée]cap/i.test(e.label+e.title)?"Récapitulatif":"Je lis",title:"Page "+e.page}))].sort((x,y)=>x.p-y.p);
+  box.innerHTML=items.map(i=>`<a href="${esc(i.h)}" title="${esc(i.title)} · p. ${i.p}"${i.on?' aria-current="page"':""}>${esc(i.t)} <small>p. ${i.p}</small></a>`).join("");
+}
+function pageCard(a,lv,cls=""){
+  const [x,y,w,h]=a.hotspot||[0,0,0,0];
+  return `<div class="pf-card pf-doc ${cls}"><div class="pf-docscroll"><div class="pf-docpage"><img src="${pageSrc(lv.id,a.pdfPage)}" alt="Page ${a.printedPage} du manuel" decoding="async">${a.hotspot?`<i class="pf-hl" style="left:${x*100}%;top:${y*100}%;width:${w*100}%;height:${h*100}%"></i>`:""}</div></div><small class="pf-cap">${a.hotspot?"L’activité est encadrée sur la page "+a.printedPage:"Page "+a.printedPage+" du manuel"}</small></div>`;
+}
+function focusDoc(el,a){
+  const sc=el.querySelector(".pf-docscroll"),im=sc?.querySelector("img");if(!im||!a.hotspot)return;
+  const go=()=>{sc.scrollTop=Math.max(0,a.hotspot[1]*im.clientHeight-40)};
+  im.complete?go():im.addEventListener("load",go,{once:true});
 }
 function openActivity(a){
   const lv = level(a.level);
@@ -969,6 +1001,8 @@ function openActivity(a){
   document.title = `${a.title} · ${lv.name} · L’Éclair du français`;
   store.set("last", { level: lv.id, page: a.pdfPage });
   const el = $("activity");
+  el.classList.toggle("pf",PF.has(a.type));
+  document.body.classList.toggle("pf-on",PF.has(a.type));
   const book=store.get("pos."+lv.id);
   if (book!==a.pdfPage) store.set("pos."+lv.id,a.pdfPage);
   if(a.type!=="chant" && !(fromActivity?.id===a.id && fromActivity?.origin==="workshop")) store.set("filter",[lv.id,a.unit,"all"]);
@@ -1178,9 +1212,20 @@ function renderOral(a,lv,el){
     return '<button class="panel" '+frame+' data-i="'+i+'" aria-label="Agrandir l’image '+(i+1)+'"><img '+crop+' src="'+esc(p.src)+'" alt="'+esc(p.alt)+'">'+(single?'':'<span class="n">'+(i+1)+'</span>')+'</button>';
   }).join('');
   const who=r=>r<0?"Le conteur":a.roles[r];
-  const bubbles=a.dialogue.map(({role,text},i)=>'<button class="bubble '+(role<0?'narrator':'person'+role)+'" data-line="'+i+'"><strong>'+esc(who(role))+'</strong><span>'+esc(text)+'</span></button>').join('');
+  const COL=["#2056df","#1f9e69","#8a4fd6","#d9480f","#0b6f8c","#c2185b"],col=r=>r<0?"#c47b10":COL[r%COL.length];
+  const ini=r=>r<0?"📖":esc((a.roles[r]||"?").replace(/^(L[ea]s?|L’|Le|La)\s*/i,"").charAt(0).toUpperCase());
+  const bubbles=a.dialogue.map(({role,text},i)=>`<button class="bubble pf-line ${role<0?"narrator":"person"+role}" data-line="${i}" style="--rc:${col(role)}"><i class="pf-av">${ini(role)}</i><span class="pf-bub"><strong>${esc(who(role))}</strong><span>${esc(text)}</span></span></button>`).join('');
   const listenLabel=a.narrated?"Écouter l’histoire":"Écouter le dialogue";
-  el.innerHTML=actHead(a,lv)+'<div class="a-body"><div class="scenes"><div><div class="panels '+(single?'solo':'')+'">'+panels+'</div><button class="btn btn-small btn-ghost-dark" id="observe">Agrandir '+(single?'la page':'les images')+'</button></div><div class="talk"><h2>À toi de jouer !</h2><p>'+(a.narrated?'Écoute l’histoire, image par image, puis joue la scène.':'Scène imaginée à partir du manuel.')+'</p><div class="saycontrols"><button class="btn btn-small" id="listenAll" hidden>'+listenLabel+'</button><label>Je joue <select id="myPart"><option value="-1">tous les rôles</option>'+a.roles.map((r,i)=>'<option value="'+i+'">'+esc(r)+'</option>').join('')+'</select></label></div><div class="speech">'+bubbles+'</div><p id="voiceInfo" role="status"></p></div></div><div id="training"></div></div>';
+  const legend=[...(a.dialogue.some(d=>d.role<0)?[-1]:[]),...a.roles.map((r,i)=>i)].map(r=>`<span style="--rc:${col(r)}"><i></i>${esc(who(r))}</span>`).join("");
+  el.innerHTML=actHead(a,lv)+`<div class="a-body pf-body"><div class="pf-grid">
+    <div class="pf-card pf-scene"><div class="panels ${single?"solo":""}">${panels}</div>
+      <button class="pf-zoom" id="observe" type="button">⤢ Agrandir ${single?"la page":"les images"}</button>
+      <div class="pf-player"><button class="pf-play" id="listenAll" type="button" hidden aria-label="${listenLabel}"><svg viewBox="0 0 24 24"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-pause" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button><div class="pf-ptxt"><strong id="pfNow">${listenLabel}</strong><div class="pf-track"><i id="pfBar"></i></div></div><span class="pf-count" id="pfCount">0 / ${a.dialogue.length}</span></div>
+    </div>
+    <div class="pf-card talk pf-talk"><div class="pf-legend">${legend}</div><div class="speech">${bubbles}</div>
+      <div class="pf-foot"><label class="pf-sel">🎭 Je joue <select id="myPart"><option value="-1">tous les rôles</option>${a.roles.map((r,i)=>`<option value="${i}">${esc(r)}</option>`).join("")}</select></label><p id="voiceInfo" role="status"></p><button class="pf-cta" id="toQuestions" type="button">Questions →</button></div>
+    </div></div><div id="training" class="pf-card pf-ex"></div></div>`;
+  $("toQuestions").onclick=()=>$("training").scrollIntoView({behavior:reduceMotion?"auto":"smooth",block:"start"});
   el.querySelectorAll(".panel").forEach(b=>b.onclick=()=>openLightbox(a,+b.dataset.i,b));
   $("observe").onclick=e=>openLightbox(a,0,e.currentTarget);
   const all=$("listenAll"),part=$("myPart"),info=$("voiceInfo");
@@ -1200,7 +1245,7 @@ function renderOral(a,lv,el){
   function reset(){
     stopSpeech();
   $("reader").inert=false;speaking=false;waiting=-1;
-    all.textContent=listenLabel;
+    all.classList.remove("on");$("pfNow")&&($("pfNow").textContent=listenLabel);
     lines.forEach(b=>b.classList.remove("current"));
     el.querySelectorAll(".panel").forEach(b=>b.classList.remove("speaking"));
     refresh();
@@ -1210,16 +1255,17 @@ function renderOral(a,lv,el){
     if(i===lines.length){reset();return}
     const {role,text,panel}=a.dialogue[i];
     lines.forEach((b,j)=>b.classList.toggle("current",i===j));
+    if($("pfBar")){$("pfBar").style.width=((i+1)/lines.length*100)+"%";$("pfCount").textContent=(i+1)+" / "+lines.length;$("pfNow").textContent=role<0?"Le conteur raconte…":a.roles[role]+" parle…"}
     if(panel!==undefined)el.querySelectorAll(".panel").forEach((b,j)=>b.classList.toggle("speaking",j===panel));
     lines[i].scrollIntoView({block:"nearest",behavior:reduceMotion?"auto":"smooth"});
     if(chain&&role>=0&&+part.value===role){
-      waiting=i;all.textContent="Continuer";
+      waiting=i;all.classList.remove("on");$("pfNow").textContent="À toi : "+a.roles[role]+" ! Puis appuie sur ▶";
       info.textContent="À toi, "+a.roles[role]+" ! Lis la phrase puis appuie sur Continuer.";
       return;
     }
     const [kind,k]=castOf(a,role),u=utter(text,kind,k,lv.id);
     if(!u){reset();return}
-    speaking=true;all.textContent="Arrêter";
+    speaking=true;all.classList.add("on");
     info.textContent=role<0?"Le conteur raconte.":a.roles[role]+" parle.";
     u.onend=()=>{if(token!==voiceSession)return;if(chain)setTimeout(()=>speak(i+1,true,token),290);else reset()};
     u.onerror=()=>{if(token===voiceSession){reset();info.textContent="La voix est indisponible. Lis le dialogue à voix haute."}};
@@ -1238,36 +1284,51 @@ function renderOral(a,lv,el){
   quizBox(a,$("training"),reset);
 }
 function renderQuiz(a,lv,el){
-  el.innerHTML=actHead(a,lv)+'<div class="a-body"><div id="training"></div></div>';
+  el.innerHTML=actHead(a,lv)+`<div class="a-body pf-body"><div class="pf-grid pf-grid-ex">${pageCard(a,lv)}<div id="training" class="pf-card pf-ex"></div></div></div>`;
+  focusDoc(el,a);
   quizBox(a,$("training"));
 }
 function quizBox(a,box,interrupt=()=>{}){
   let score=0, i=0;
+  const n=a.questions.length;
   function showQuestion(focus){
-    if(i===a.questions.length){
+    if(i===n){
       store.set("done."+a.id,true);
-      box.innerHTML='<h2>Bravo, tu as terminé !</h2><p>Bonnes réponses au premier essai · '+score+' sur '+i+'</p><div class="quizEnd"><button id="restart" class="btn">Recommencer</button><a class="btn btn-gold" href="#activites">Autres activités</a></div>';
+      box.innerHTML=`<div class="pf-steps">${a.questions.map(()=>'<i class="d"></i>').join("")}</div><div class="pf-end"><div class="pf-medal">${score===n?"🏆":score>=n/2?"⭐":"👍"}</div><h2>Bravo, tu as terminé !</h2><p>Bonnes réponses au premier essai : <b>${score} sur ${n}</b></p><div class="pf-endbtn"><button id="restart" class="pf-ghost2" type="button">↻ Recommencer</button><a class="pf-cta" href="#activites">Autres activités</a></div></div>`;
       $("restart").onclick=()=>{score=i=0;showQuestion(true)};
       $("restart").focus();return;
     }
     const q=a.questions[i], choices=Math.random()<.5?[q.answer,q.other]:[q.other,q.answer];
-    let tried=false,done=false;
-    box.innerHTML='<span class="quizStep">'+(a.dialogue?"J’ai compris":"Je m’entraîne")+' · '+(i+1)+' / '+a.questions.length+'</span><h2 tabindex="-1">'+esc(q.text)+'</h2><div class="alternatives">'+choices.map(t=>'<button>'+esc(t)+'</button>').join('')+'</div><p class="reply" role="status"></p><button class="btn" hidden id="continueQ">'+(i+1===a.questions.length?"Voir mon résultat":"Question suivante")+'</button>';
-    if(focus)box.querySelector('h2').focus();
-    const answers=[...box.querySelectorAll(".alternatives button")],feedback=box.querySelector(".reply");
+    let tried=false,done=false,sel=-1;
+    box.innerHTML=`<div class="pf-steps" aria-hidden="true">${a.questions.map((_,k)=>`<i class="${k<i?"d":k===i?"c":""}"></i>`).join("")}</div>
+      <p class="pf-lab">${a.dialogue?"J’ai compris":"Je m’entraîne"} · Question ${i+1} sur ${n}</p>
+      <h2 tabindex="-1">${esc(q.text)}</h2>
+      <div class="alternatives pf-opts" role="radiogroup">${choices.map(t=>`<button type="button" role="radio" aria-checked="false"><i></i><span>${esc(t)}</span></button>`).join("")}</div>
+      <p class="reply" role="status"></p>
+      <div class="pf-foot"><button class="pf-listen" id="sayQ" type="button"><b>🔊</b>Écouter la question</button><button class="pf-cta" id="continueQ" type="button" disabled>Vérifier</button></div>`;
+    if(focus)box.querySelector('h2').focus({preventScroll:!!a.dialogue});
+    const answers=[...box.querySelectorAll(".pf-opts button")],feedback=box.querySelector(".reply"),cta=$("continueQ");
+    $("sayQ").onclick=()=>{interrupt();say(q.text.replace(/…|\.{3}/g," "))};
     answers.forEach((b,j)=>b.onclick=()=>{
       if(done)return;
+      sel=j;answers.forEach((x,k)=>x.setAttribute("aria-checked",k===j));
+      feedback.textContent="";feedback.className="reply";cta.disabled=false;
+    });
+    cta.onclick=()=>{
+      if(done){i++;showQuestion(true);return}
+      if(sel<0)return;
       interrupt();
-      if(choices[j]!==q.answer){
-        tried=true;b.disabled=true;b.classList.add("wrong");feedback.textContent="Essaie encore. "+(a.dialogue?"Relis la réplique "+(a.dialogue[q.line].role<0?"du conteur":"de "+a.roles[a.dialogue[q.line].role])+".":"Relis bien la phrase.");
-        answers[1-j].focus();return;
+      const b=answers[sel];
+      if(choices[sel]!==q.answer){
+        tried=true;b.disabled=true;b.classList.add("wrong");b.setAttribute("aria-checked","false");sel=-1;cta.disabled=true;
+        feedback.className="reply try";feedback.textContent="Essaie encore. "+(a.dialogue?"Relis la réplique "+(a.dialogue[q.line].role<0?"du conteur":"de "+a.roles[a.dialogue[q.line].role])+".":"Relis bien la phrase.");
+        return;
       }
       score+=tried?0:1;done=true;
       answers.forEach(btn=>btn.disabled=true);b.classList.add("correct");
-      feedback.textContent="Bravo ! "+(a.dialogue?"« "+a.dialogue[q.line].text+" »":q.answer);
-      $("continueQ").hidden=false;$("continueQ").focus();
-    });
-    $("continueQ").onclick=()=>{i++;showQuestion(true)};
+      feedback.className="reply ok";feedback.textContent="✓ Bravo ! "+(a.dialogue?"« "+a.dialogue[q.line].text+" »":q.answer);
+      cta.textContent=i+1===n?"Voir mon résultat":"Question suivante →";cta.focus();
+    };
   }
   showQuestion(false);
 }
@@ -1311,7 +1372,8 @@ function say(text){
 }
 function renderExercise(a, lv, el){
   const st = { i: 0, firstTry: 0, tried: false, done: false };
-  el.innerHTML = actHead(a, lv) + `<div class="a-body"><div class="ex" id="ex"></div></div>`;
+  el.innerHTML = actHead(a, lv) + `<div class="a-body pf-body"><div class="pf-grid pf-grid-ex">${pageCard(a,lv)}<div class="ex pf-card pf-ex" id="ex"></div></div></div>`;
+  focusDoc(el,a);
   const box = el.querySelector("#ex");
   const draw = () => {
     if (st.done){

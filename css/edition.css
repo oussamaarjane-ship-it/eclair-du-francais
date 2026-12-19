@@ -342,3 +342,107 @@ body.over .a-head .btn-ghost{display:none}
 .lr-txt small{font:800 11px/1 var(--round);letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
 .lr-txt strong{font:800 19px/1.15 var(--round)}.lr-txt em{font:600 13.5px/1.3 var(--read);font-style:normal;color:#5a6a95}
 .lr-txt b{margin-top:6px;color:var(--c);font:800 15px/1 var(--round)}
+/* ---------- Activités : style « Plateforme » ---------- */
+body.in-activity.pf-on{background:#f4f6fb;color:var(--heroInk)}
+body.in-activity.pf-on .sky{display:none}
+#activity.pf{color:var(--heroInk)}
+#activity.pf .pf-head{background:#fff;border-bottom:1px solid #e3e9f4;padding:16px clamp(16px,4vw,40px) 0}
+body.over #activity.pf{background:#f4f6fbf5}
+body.over #activity.pf .pf-head{background:#fffffff2}
+#activity.pf .pf-head .inner{max-width:1200px;display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"b t g" "n n n";align-items:center;gap:6px 18px}
+#activity.pf .backArrow{grid-area:b;background:#edf3ff;color:#1447b3;box-shadow:none}
+#activity.pf .pf-title{grid-area:t;min-width:0}
+.pf-crumb{margin:0;font:700 14px/1.3 var(--read);color:#6a7899}
+#activity.pf h1{margin:3px 0 0;font:900 clamp(24px,2.5vw,32px)/1.15 var(--round);color:var(--heroInk);text-shadow:none;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pf-chip{font:800 13px/1 var(--round);padding:7px 12px;border-radius:999px;background:#eaf1ff;color:#1d5be0;letter-spacing:0}
+.pf-chip.k-oral{background:#f1ecff;color:#6a3fd6}
+.pf-ghost{grid-area:g;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border:1.5px solid #d4dcec;border-radius:12px;color:#24345f;background:#fff;font:800 15px/1 var(--round);text-decoration:none;white-space:nowrap}
+.pf-ghost:hover{border-color:#1d5be0;color:#1d5be0}
+.pf-tabs{grid-area:n;display:flex;gap:26px;overflow-x:auto;scrollbar-width:none;margin-top:8px}
+.pf-tabs a{flex:none;padding:12px 0 11px;font:800 15px/1 var(--round);color:#6a7899;text-decoration:none;border-bottom:3px solid transparent}
+.pf-tabs a small{font-weight:700;opacity:.7;font-size:12px}
+.pf-tabs a:hover{color:#1d5be0}
+.pf-tabs a[aria-current]{color:#1d5be0;border-color:#1d5be0}
+#activity.pf .pf-body{max-width:1200px;padding:22px clamp(16px,4vw,40px) 50px}
+.pf-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;align-items:start}
+.pf-grid-ex{grid-template-columns:minmax(280px,420px) minmax(0,1fr)}
+.pf-card{background:#fff;border:1px solid #e3e8f2;border-radius:18px;box-shadow:0 8px 24px -18px #15397855;color:var(--heroInk)}
+/* page du manuel */
+.pf-doc{position:sticky;top:16px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.pf-docscroll{max-height:min(68vh,620px);overflow:auto;border-radius:10px;scrollbar-width:thin}
+.pf-docpage{position:relative}.pf-docpage img{display:block;width:100%;height:auto;border-radius:8px}
+.pf-hl{position:absolute;border:3px solid #f2a516;border-radius:10px;background:#f2a5161f;box-shadow:0 0 0 4000px #0b1d4f14}
+.pf-cap{display:block;background:#122968;color:#fff;border-radius:10px;padding:9px 12px;font:700 13.5px/1.3 var(--read)}
+/* exercice */
+#activity.pf #training.pf-ex,#activity.pf .pf-ex{max-width:none;margin:0;text-align:left;padding:28px clamp(18px,3vw,38px);border-radius:18px}
+.pf-grid+#training.pf-ex{margin-top:24px!important}
+.pf-steps{display:flex;gap:8px;margin-bottom:22px}.pf-steps i{flex:1;height:6px;border-radius:6px;background:#e5eaf3}.pf-steps .d{background:#2fb36b}.pf-steps .c{background:#1d5be0}
+.pf-lab{margin:0;font:900 13px/1.2 var(--round);letter-spacing:.1em;text-transform:uppercase;color:#1d5be0}
+#activity.pf .pf-ex h2{margin:10px 0 22px;font:800 clamp(22px,2.2vw,28px)/1.3 var(--round);color:var(--heroInk);outline:none}
+#activity.pf .pf-opts{display:flex;flex-direction:column;gap:12px;margin:0}
+#activity.pf .pf-opts button{display:flex;align-items:center;gap:14px;min-height:62px;padding:14px 18px;text-align:left;border:2px solid #dbe2ef;background:#fff;border-radius:14px;color:var(--heroInk);font:800 20px/1.3 var(--round);cursor:pointer;transition:border-color .15s,background .15s}
+.pf-opts button i{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #b9c4da;background:#fff;transition:border .15s}
+#activity.pf .pf-opts button:enabled:hover{border-color:#9db6ea}
+#activity.pf .pf-opts button[aria-checked=true]{border-color:#1d5be0;background:#f3f7ff}
+.pf-opts button[aria-checked=true] i{border:7px solid #1d5be0}
+#activity.pf .pf-opts button.correct{border-color:#2fb36b;background:#effaf4;color:#14703f}
+.pf-opts button.correct i{border:7px solid #2fb36b}
+#activity.pf .pf-opts button.wrong{border-color:#e08a8a;background:#fff4f2;color:#9b3434;opacity:.85}
+.pf-opts button.wrong i{border-color:#e08a8a;background:#e08a8a}
+#activity.pf .reply{min-height:26px;margin:14px 0 0;font:800 16.5px/1.4 var(--read);color:#5a6a95}
+#activity.pf .reply.ok{color:#14703f}#activity.pf .reply.try{color:#c0471a}
+.pf-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid #eef1f7;margin-top:22px;padding-top:18px}
+.pf-listen{display:inline-flex;align-items:center;gap:10px;border:0;background:none;font:800 15px/1 var(--round);color:#24345f;cursor:pointer;padding:0}
+.pf-listen b{width:40px;height:40px;border-radius:50%;background:#eaf1ff;display:grid;place-items:center}
+.pf-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border:0;border-radius:12px;background:#1d5be0;color:#fff;font:900 16.5px/1 var(--round);cursor:pointer;text-decoration:none;box-shadow:0 3px 0 #1442a8;transition:filter .15s}
+.pf-cta:hover{filter:brightness(1.08)}.pf-cta:disabled{background:#b9c8ea;box-shadow:none;cursor:default}
+.pf-ghost2{min-height:48px;padding:0 22px;border:1.5px solid #d4dcec;border-radius:12px;background:#fff;color:#24345f;font:800 16px/1 var(--round);cursor:pointer}
+.pf-end{text-align:center;padding:10px 0}.pf-medal{font-size:54px}.pf-end p{color:#5a6a95;font:600 17px/1.4 var(--read)}.pf-endbtn{display:flex;gap:12px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+/* exercices à images (type exercice) */
+#activity.pf .ex.pf-ex{max-width:none}
+/* dialogue */
+.pf-scene{padding:14px;position:sticky;top:16px}
+#activity.pf .pf-scene .panels{max-width:none;gap:10px}
+#activity.pf .pf-scene .panel{border-radius:10px;overflow:hidden}
+.pf-zoom{margin:10px 0 0;border:0;background:#edf3ff;color:#1447b3;border-radius:10px;padding:9px 14px;font:800 14px/1 var(--round);cursor:pointer}
+.pf-player{display:flex;align-items:center;gap:12px;margin-top:12px;background:#122968;color:#fff;border-radius:14px;padding:11px 14px}
+.pf-play{flex:none;width:46px;height:46px;border-radius:50%;border:0;background:#ffc53d;color:#122968;display:grid;place-items:center;cursor:pointer}
+.pf-play svg{width:22px;height:22px;fill:currentColor}.pf-play .i-pause,.pf-play.on .i-play{display:none}.pf-play.on .i-pause{display:block}
+.pf-ptxt{flex:1;min-width:0}.pf-ptxt strong{display:block;font:800 15px/1.2 var(--round);margin-bottom:7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pf-track{height:6px;border-radius:6px;background:#ffffff33;overflow:hidden}.pf-track i{display:block;height:100%;width:0;background:#ffc53d;border-radius:6px;transition:width .3s}
+.pf-count{font:800 14px/1 var(--round);font-variant-numeric:tabular-nums;opacity:.85}
+#activity.pf .pf-talk{padding:20px clamp(16px,2vw,26px);text-align:left;border-radius:18px}
+.pf-legend{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pf-legend span{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:#f4f7fd;font:800 13.5px/1 var(--round)}
+.pf-legend i{width:10px;height:10px;border-radius:50%;background:var(--rc)}
+#activity.pf .speech{gap:12px;max-height:min(62vh,600px);overflow:auto;padding:4px 6px 4px 2px;scrollbar-width:thin}
+#activity.pf .bubble.pf-line{display:flex;gap:12px;align-items:flex-start;width:100%;padding:0;border:0;background:none;border-radius:0;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.pf-av{flex:none;width:38px;height:38px;border-radius:50%;background:var(--rc);color:#fff;display:grid;place-items:center;font:900 14px/1 var(--round);font-style:normal}
+.pf-bub{display:block;padding:10px 15px;border-radius:4px 16px 16px 16px;background:#f4f7fd;border:2px solid transparent;font:600 16.5px/1.45 var(--read);color:var(--heroInk);max-width:92%;transition:border-color .15s,background .15s}
+.pf-bub strong{display:block;font:900 12.5px/1.2 var(--round);color:var(--rc);margin-bottom:3px}
+#activity.pf .bubble.narrator{border:0;background:none;width:100%}
+#activity.pf .bubble.narrator .pf-bub{background:#fff8e6;font-style:italic;color:#6b4d0a}
+#activity.pf .bubble.pf-line:hover .pf-bub{border-color:#c9d7f3}
+#activity.pf .bubble.pf-line.mine .pf-bub{border-color:var(--rc);border-style:dashed}
+#activity.pf .bubble.pf-line.current .pf-bub{border-color:#1d5be0;border-style:solid;background:#eef4ff}
+#activity.pf .pf-talk .pf-foot{margin-top:16px}
+.pf-sel{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #d4dcec;border-radius:10px;padding:6px 10px;font:800 14.5px/1 var(--round)}
+.pf-sel select{border:0;background:none;font:800 14.5px/1 var(--round);color:#1d5be0}
+#activity.pf #voiceInfo{flex:1 1 100%;order:3;margin:0;font:600 13.5px/1.3 var(--read);color:#6a7899}
+@media(max-width:900px){
+ .pf-grid,.pf-grid-ex{grid-template-columns:minmax(0,1fr)}
+ .pf-doc,.pf-scene{position:static}
+ .pf-docscroll{max-height:42vh}
+ #activity.pf .pf-head .inner{grid-template-columns:auto 1fr;grid-template-areas:"b t" "g g" "n n"}
+ .pf-ghost{justify-self:start;min-height:38px;font-size:14px}
+ #activity.pf .speech{max-height:none}
+}
+@media(max-width:560px){#activity.pf .pf-opts button{font-size:18px;min-height:54px}.pf-cta{width:100%}.pf-foot{gap:10px}}
+#activity.pf .pf-crumb{color:#6a7899;margin:0}
+#activity.pf .pf-body{max-width:1280px}
+#activity.pf .pf-head .inner{max-width:1200px;margin:0 auto}
+#activity.pf .pf-scene .panels.solo .panel{width:100%;max-width:none}
+#activity.pf .pf-scene .panel img{box-shadow:none}
+#activity.pf .pf-scene .panels.solo{grid-template-columns:minmax(0,1fr)}
+#activity.pf .pf-scene .panel{display:block;box-shadow:0 0 0 1px #e3e8f2}
+#activity.pf .pf-scene .panels:not(.solo){grid-template-columns:repeat(2,minmax(0,1fr))}
