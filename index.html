@@ -107,8 +107,7 @@
       <div class="rwhere" aria-live="polite" aria-atomic="true">
         <span id="readerLevel"></span><span id="readerTitle"></span>
       </div>
-      <button class="rtool" id="sizeBtn" type="button" aria-pressed="false" title="Agrandir la page"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8M10.5 7.5v6M7.5 10.5h6"/></svg><span>Agrandir</span></button>
-      <button class="rtool" id="toolsBtn" type="button" aria-expanded="false" title="Plus d’outils : disposition, miniatures, téléchargement, impression, zoom"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span>Outils</span></button>
+      <div id="pageTools" hidden></div>
       <div class="r-layout" role="group" aria-label="Disposition des pages">
         <button class="rtool" type="button" data-layout="scroll" aria-pressed="true" title="Défilement continu"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><rect x="6" y="2" width="12" height="9" rx="1.5"/><rect x="6" y="13" width="12" height="9" rx="1.5"/></svg><span>Défilement</span></button>
         <button class="rtool" type="button" data-layout="double" aria-pressed="false" title="Deux pages côte à côte"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><rect x="2" y="4" width="9" height="16" rx="1.5"/><rect x="13" y="4" width="9" height="16" rx="1.5"/></svg><span>2 pages</span></button>
@@ -124,7 +123,6 @@
       </button>
     </div>
     <div class="rbody">
-      <aside class="unitrail" id="unitRail" aria-label="Parcours de l’unité"></aside>
       <aside class="thumbs" id="thumbs" hidden aria-label="Miniatures des pages"></aside>
       <div class="flow" id="flow" hidden tabindex="0" role="region" aria-label="Pages du manuel, défilement continu"></div>
       <div class="stage-wrap" id="stageWrap">
@@ -138,11 +136,6 @@
         <button class="turn next" id="nextPage" type="button" aria-label="Page suivante" title="Page suivante"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
       </div>
     </div>
-    <nav class="unit-foot" id="unitFoot" aria-label="Leçon précédente, exercices et leçon suivante">
-      <a class="uf-step prev" id="secPrev" href="#"></a>
-      <div id="pageTools" hidden></div>
-      <a class="uf-step next" id="secNext" href="#"></a>
-    </nav>
     <div class="r-controls">
       <form class="goto" id="gotoForm">
         <label for="pageInput">Page</label>

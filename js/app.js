@@ -373,7 +373,7 @@ function sectionOf(n){
   return { unit: u, entry };
 }
 const port = $("pagePort"), paper = $("stage");
-let viewSize=store.get("pageViewB")==="read"?"read":"fit", ratio=1, baseWidth=0;
+let viewSize=store.get("pageView")==="fit"?"fit":"read", ratio=1, baseWidth=0;
 let paintFrame=0, navigation=0;
 function pageMetrics(){
   const style=getComputedStyle(port);
@@ -415,13 +415,12 @@ function sizePage(anchor){
   $("zoomLabel").textContent=Math.round(width/baseWidth*100)+" %";
   $("readMode").setAttribute("aria-pressed",viewSize==="read"&&ratio===1);
   $("fitMode").setAttribute("aria-pressed",viewSize==="fit");
-  sizeLabel(viewSize!=="fit");
   $("zoomOut").disabled=width<=Math.min(fit,read*.7)+1;
   $("zoomIn").disabled=width>=baseWidth*3-.5;
   upgradeImage();
 }
 function chooseMode(mode){
-  viewSize=mode;ratio=1;store.set("pageViewB",mode);sizePage();
+  viewSize=mode;ratio=1;store.set("pageView",mode);sizePage();
 }
 function magnify(scale,x,y,focus){
   if(!baseWidth||!Number.isFinite(scale))return;
@@ -533,12 +532,12 @@ async function openReader(lvId, page){
     presentPage(lv,page,0);
   }
   scrollTo({top:0,behavior:"instant"});
-  markToc();renderRail();
+  markToc();
 }
 
 /* ---------- Défilement continu, double page et miniatures ---------- */
 const flow=$("flow");
-let layout=store.get("layoutB")||"single",flowZoom=1,flowFit="width",flowPage=0,flowIO=null,flowVis=new Map(),flowLock=0;
+let layout=store.get("layout")||"scroll",flowZoom=1,flowFit="width",flowPage=0,flowIO=null,flowVis=new Map(),flowLock=0;
 const flowOn=()=>layout!=="single";
 function realLayout(){return layout==="double"&&innerWidth<1000?"scroll":layout}
 function applyLayout(){
@@ -548,11 +547,11 @@ function applyLayout(){
   flow.classList.toggle("double",lay==="double");
   document.querySelectorAll(".r-layout [data-layout]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.layout===layout));
   document.querySelector('.r-layout [data-layout="double"]').disabled=innerWidth<1000;
-  if(thumbsOpen===null)setThumbs(false,false);
+  if(thumbsOpen===null)setThumbs(innerWidth>=1180&&flowOn(),false);
 }
 document.querySelectorAll(".r-layout [data-layout]").forEach(b=>b.onclick=()=>{
   if(layout===b.dataset.layout)return;
-  const page=R.page;layout=b.dataset.layout;store.set("layoutB",layout);flowZoom=1;
+  const page=R.page;layout=b.dataset.layout;store.set("layout",layout);flowZoom=1;
   applyLayout();
   if(flowOn()){buildFlow(level(R.lv),true);flowTo(page,false)}
   else{$("stageWrap").dataset.lv="";openReader(R.lv,page)}
@@ -599,7 +598,6 @@ function sizeFlow(){
   $("zoomLabel").textContent=Math.round(w/cap*100)+" %";
   $("readMode").setAttribute("aria-pressed",flowFit==="width"&&flowZoom===1);
   $("fitMode").setAttribute("aria-pressed",flowFit==="page"&&flowZoom===1);
-  sizeLabel(flowFit!=="page"||flowZoom>1);
   $("zoomOut").disabled=flowZoom<=.5;$("zoomIn").disabled=flowZoom>=3;
   if(keep)flowTo(keep,false);
 }
@@ -621,7 +619,7 @@ function setFlowPage(n){
   $("readerTitle").textContent=sec?.entry?.title||sec?.entry?.label||"Manuel de français";
   $("pageInput").value=n;$("bookSeek").value=n;
   $("prevPage").disabled=n<=1;$("nextPage").disabled=n>=lv.pages;
-  renderHot();markToc();markThumb();updateDownload();renderRail();
+  renderHot();markToc();markThumb();updateDownload();
 }
 let thumbsOpen=null;
 function setThumbs(on,save=true){
@@ -958,91 +956,6 @@ $("tocBtn").addEventListener("click", () => {
   cur?.scrollIntoView({ block: "center" });
   (cur || $("tocClose")).focus();
 });
-/* ---------- Parcours de l’unité (colonne de gauche) ---------- */
-const RAIL_ICON={chant:"🎵",poeme:"📜",projet:"🤝",oral:"💬",lecture:"📖",grammaire:"🧩",conjugaison:"⏱️",orthographe:"✍️",vocabulaire:"🔤",ecrit:"📝",langue:"🔎",consolidation:"🔁",evaluation:"⭐",annexes:"📎"};
-function railItems(u){
-  /* une leçon va jusqu’à la suivante ; les pages d’exercices sans titre restent avec leur leçon */
-  const list=[];
-  u.entries.forEach(e=>{if(e.kind==="langue"&&!e.title&&list.length)return;list.push({...e})});
-  list.forEach((e,i)=>e.end=(list[i+1]?.page??u.end+1)-1);
-  const groups=[];let g=null;
-  list.forEach(e=>{
-    if(!g||e.kind==="oral"){g={title:e.kind==="oral"?e.title:"Ouverture de l’unité",items:[]};groups.push(g)}
-    g.items.push(e);
-  });
-  return {list,groups};
-}
-function railFlat(){
-  return (R.toc?.units||[]).flatMap(u=>railItems(u).list.map(e=>({...e,unit:u.n})));
-}
-function seenPages(){return new Set(store.get("seen."+R.lv)||[])}
-function markSeen(n){
-  const s=seenPages();if(s.has(n))return s;
-  s.add(n);store.set("seen."+R.lv,[...s].slice(-600));return s;
-}
-function renderRail(){
-  const box=$("unitRail"),t=R.toc,lv=level(R.lv);
-  if(!t||!lv){box.hidden=true;return}
-  box.hidden=false;
-  const n=R.page,seen=markSeen(n);
-  const u=t.units.find(u=>n>=u.start&&n<=u.end);
-  const chips=`<div class="ur-units" role="group" aria-label="Changer d’unité">${t.units.map(x=>`<a href="#${R.lv}-p${pad3(x.start)}" ${x===u?'aria-current="true"':""} aria-label="Unité ${x.n}">${x.n}</a>`).join("")}</div>`;
-  const item=(e,cur)=>{
-    const done=!cur&&[...Array(e.end-e.page+1)].some((_,k)=>seen.has(e.page+k));
-    const small=(e.title&&e.title!==e.label?esc(e.title)+" · ":"")+"p. "+e.page;
-    return `<a class="ur-item${cur?" on":""}${done?" done":""}" href="#${R.lv}-p${pad3(e.page)}" data-p="${e.page}" ${cur?'aria-current="page"':""}><i aria-hidden="true">${RAIL_ICON[e.kind]||"📄"}</i><span><b>${esc(e.label)}</b><small>${small}</small></span>${done?'<em aria-label="déjà vu">✓</em>':""}</a>`;
-  };
-  if(!u){
-    box.innerHTML=`<div class="ur-card"><small>${esc(lv.name)}</small><b>Le manuel</b>${chips}</div><div class="ur-list">`+
-      t.units.map(x=>`<a class="ur-item" href="#${R.lv}-p${pad3(x.start)}"><i aria-hidden="true">📘</i><span><b>Unité ${x.n}</b><small>p. ${x.start} à ${x.end}</small></span></a>`).join("")+
-      [...t.front,...(t.back||[])].map(e=>`<a class="ur-item${e.page<=n&&!(t.back||[]).concat(t.front).some(x=>x.page<=n&&x.page>e.page)?" on":""}" href="#${R.lv}-p${pad3(e.page)}"><i aria-hidden="true">📄</i><span><b>${esc(e.title)}</b><small>p. ${e.page}</small></span></a>`).join("")+`</div>`;
-  }else{
-    const {list,groups}=railItems(u);
-    const cur=list.find(e=>n>=e.page&&n<=e.end)||list[0];
-    const doneCount=list.filter(e=>e===cur||[...Array(e.end-e.page+1)].some((_,k)=>seen.has(e.page+k))).length;
-    box.innerHTML=`<div class="ur-card"><small>${esc(lv.name)} · Unité ${u.n}</small><b>Mon parcours</b><div class="ur-bar" role="progressbar" aria-label="Leçons vues" aria-valuemin="0" aria-valuemax="${list.length}" aria-valuenow="${doneCount}"><i style="width:${Math.round(doneCount/list.length*100)}%"></i></div>${chips}</div><div class="ur-list">`+
-      groups.map(g=>{
-        const open=g.items.includes(cur);
-        if(open)return `<div class="ur-group open"><h4>${esc(g.title)}</h4>${g.items.map(e=>item(e,e===cur)).join("")}</div>`;
-        const all=g.items.every(e=>[...Array(e.end-e.page+1)].some((_,k)=>seen.has(e.page+k)));
-        return `<a class="ur-group ur-closed${all?" done":""}" href="#${R.lv}-p${pad3(g.items[0].page)}"><span><b>${esc(g.title)}</b><small>${g.items.length} leçon${g.items.length>1?"s":""} · p. ${g.items[0].page}</small></span>${all?'<em aria-label="déjà vu">✓</em>':'<em aria-hidden="true">›</em>'}</a>`;
-      }).join("")+`</div>`;
-  }
-  const on=box.querySelector(".ur-item.on");
-  if(on){const r=on.getBoundingClientRect(),b=box.getBoundingClientRect();if(r.top<b.top||r.bottom>b.bottom||r.left<b.left||r.right>b.right)on.scrollIntoView({block:"nearest",inline:"center"})}
-  /* pied : leçon précédente / suivante */
-  const flat=railFlat(),i=flat.findIndex(e=>n>=e.page&&n<=e.end);
-  const step=(el,e,dir)=>{
-    el.hidden=!e;if(!e)return;
-    el.href="#"+R.lv+"-p"+pad3(e.page);
-    el.innerHTML=dir<0?`<span aria-hidden="true">‹</span> ${esc(e.label)}`:`${esc(e.label)} <span aria-hidden="true">›</span>`;
-    el.title=(dir<0?"Leçon précédente : ":"Leçon suivante : ")+(e.title||e.label)+", page "+e.page;
-  };
-  if(i<0){const nx=flat.find(e=>e.page>n),pv=[...flat].reverse().find(e=>e.page<n);step($("secPrev"),pv,-1);step($("secNext"),nx,1)}
-  else{step($("secPrev"),flat[i-1],-1);step($("secNext"),flat[i+1],1)}
-}
-$("unitRail").addEventListener("click",e=>{
-  const a=e.target.closest("a[href^='#']");if(!a||!flowOn())return;
-  const m=a.getAttribute("href").match(/-p(\d+)$/);if(m){e.preventDefault();goPage(+m[1])}
-});
-$("unitFoot").addEventListener("click",e=>{
-  const a=e.target.closest("a.uf-step");if(!a||!flowOn())return;
-  const m=a.getAttribute("href").match(/-p(\d+)$/);if(m){e.preventDefault();goPage(+m[1])}
-});
-function sizeLabel(big){
-  $("sizeBtn").setAttribute("aria-pressed",big);
-  $("sizeBtn").querySelector("span").textContent=big?"Page entière":"Agrandir";
-  $("sizeBtn").title=big?"Voir la page entière":"Agrandir la page";
-}
-$("sizeBtn").onclick=()=>{
-  if(flowOn()){flowFit=flowFit==="page"&&flowZoom===1?"width":"page";flowZoom=1;sizeFlow();return}
-  chooseMode(viewSize==="fit"&&ratio===1?"read":"fit");
-};
-$("toolsBtn").onclick=()=>{
-  const on=!$("reader").classList.contains("tools");
-  $("reader").classList.toggle("tools",on);$("toolsBtn").setAttribute("aria-expanded",on);
-  requestAnimationFrame(()=>flowOn()?sizeFlow():resizeReading());
-};
 const closeToc = () => { $("toc").hidden = true; $("tocBtn").setAttribute("aria-expanded", "false"); };
 $("tocClose").addEventListener("click", () => { closeToc(); $("tocBtn").focus(); });
 $("toc").addEventListener("click", e => { if (e.target === $("toc")) closeToc(); });
