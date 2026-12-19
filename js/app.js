@@ -587,12 +587,12 @@ function buildFlow(lv,force){
 function sizeFlow(){
   if(!flowOn()||!flow.clientWidth||!R.lv)return;
   const cs=getComputedStyle(flow),W=flow.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),H=flow.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-34;
-  const dbl=flow.classList.contains("double"),cap=dbl?Math.min((W-18)/2,920):Math.min(W,980);
+  const dbl=flow.classList.contains("double"),cap=dbl?Math.min((W-18)/2,600):Math.min(W,680);
   const base=flowFit==="page"?Math.min(cap,H*2001/2830):cap;
   const w=Math.max(120,Math.floor(base*flowZoom));
   const keep=R.page;
   flow.style.setProperty("--fw",w+"px");
-  const hd=w*devicePixelRatio>1150;
+  const hd=w*devicePixelRatio>1700;
   if(flow.dataset.hd!==String(hd)){flow.dataset.hd=hd;flow.querySelectorAll(".fp img").forEach((im,i)=>{im.src=pageSrc(R.lv,i+1,hd)})}
   $("zoomLabel").textContent=Math.round(w/cap*100)+" %";
   $("readMode").setAttribute("aria-pressed",flowFit==="width"&&flowZoom===1);
