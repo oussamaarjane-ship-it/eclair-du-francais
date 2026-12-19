@@ -789,7 +789,7 @@ function sayDialogue(a){
   sayStart(items,{title:a.title,href:"#"+a.id,hot:a.id,lv:a.level});
 }
 /* Texte d’une zone de lecture, découpé en phrases. */
-function sentences(t){return(t.match(/[^.!?…]+(?:[.!?…]+[»"”)]*|$)/g)||[t]).map(x=>x.trim()).filter(Boolean)}
+function sentences(t){t=t.replace(/\s+[-–/]\s+/g,", ").replace(/^[-–•]\s*/,"");return(t.match(/[^.!?…]+(?:[.!?…]+[»"”)]*|$)/g)||[t]).map(x=>x.trim()).filter(Boolean)}
 function sayZone(lvId,page,zones,i){
   const hot=`read-${lvId}-${page}`;
   if(sayHot===hot&&!sayBar.hidden){$("sPlay").click();return}
