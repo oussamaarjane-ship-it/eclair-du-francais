@@ -34,6 +34,33 @@
    0.2077,
    0.6036,
    0.5737
+  ],
+  "audio": "media/cm2/cm2-u01-p008-chant.mp3",
+  "duration": 108.84,
+  "art": {
+   "src": "pages/cm2/std/p008.webp",
+   "small": "pages/cm2/std/p008.webp",
+   "w": 1001,
+   "h": 1415,
+   "alt": "Mon doux pays le Maroc !, page 8 du manuel"
+  },
+  "lyrics": [
+   "Belles montagnes et fraîches vallées,",
+   "Grand océan de sable blanc, vastes oasis,",
+   "Terre de mes ancêtres où ma graine a germé,",
+   "Là où le paysage et la poésie coalisent !",
+   "Je n’ai jamais oublié mes traditions et ma langue,",
+   "Les couleurs et les parfums des fleurs,",
+   "Mon espoir est un voyage sur une route longue,",
+   "Traversant les dunes de sable et de bonheur !",
+   "Mon pays est un pont entre deux continents,",
+   "Deux civilisations. L’Europe et l’Afrique !",
+   "Notre terre est une variété de roches et de sédiments,",
+   "Un paysage de sable et de forêts, beau et magnifique !",
+   "Le paysage de mon pays est unique, Le mixage entre la",
+   "forêt et la mer est typique,",
+   "Très loin dans le Sahara, le ciel éclaire la terre,",
+   "Vous les touristes, venez nombreux respirer notre air !"
   ]
  },
  {
