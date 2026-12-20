@@ -455,3 +455,4 @@ body.over #activity.pf .pf-head{background:#fffffff2}
 @media(max-width:560px){#activity.pf .ex .pic{height:150px}#activity.pf .ex .phrase{font-size:24px}}
 #activity.pf .ex .pic{display:flex;align-items:center;justify-content:center;box-sizing:border-box}
 #activity.pf .ex .pic img{height:auto;width:auto;max-height:100%;max-width:100%;min-height:0;flex:0 1 auto}
+.poem #pAudio{display:block;width:100%;margin-top:10px}.poem #pAudio[hidden]{display:none}.poem .p-row{flex-wrap:wrap;gap:10px}
