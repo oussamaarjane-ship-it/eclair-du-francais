@@ -90,15 +90,9 @@ function poemSets(){
       cur.push(t);
     });
     if (cur.length) stanzas.push(cur);
-    const groups = [];
+    const out = [];
     stanzas.forEach(s => {
       const key = s.join("|"); if (seen.has(key)) return; seen.add(key);   // le refrain une seule fois
-      const prev = groups[groups.length - 1];
-      if (prev && prev.length < 4 && prev.length + s.length <= 8) prev.push(...s);   // couplets de 2 vers : on les regroupe
-      else groups.push([...s]);
-    });
-    const out = [];
-    groups.forEach(s => {
       for (let i = 0; i < s.length; i += 7){ const part = s.slice(i, i + 7); if (part.length >= 3) out.push(part); else if (out.length) out[out.length - 1].push(...part); }
     });
     return { a, stanzas: out.slice(0, 3) };
