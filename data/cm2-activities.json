@@ -210,6 +210,142 @@
   ]
  },
  {
+  "id": "cm2-u01-p017-quiz",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 17,
+  "pdfPage": 17,
+  "type": "quiz",
+  "title": "La phrase verbale et la phrase nominale",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.06,
+   0.412,
+   0.88,
+   0.3
+  ],
+  "questions": [
+   {
+    "text": "Quelle phrase est nominale ?",
+    "answer": "Histoire à lire.",
+    "other": "Ne fumez pas dans les lieux publics !"
+   },
+   {
+    "text": "Une phrase nominale est une phrase…",
+    "answer": "sans verbe conjugué",
+    "other": "avec un verbe conjugué"
+   },
+   {
+    "text": "Quelle phrase est verbale ?",
+    "answer": "Les promotions arrivent.",
+    "other": "L’arrivée des grandes promotions."
+   }
+  ]
+ },
+ {
+  "id": "cm2-u01-p019-quiz",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 19,
+  "pdfPage": 19,
+  "type": "quiz",
+  "title": "Le présent de l’indicatif",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.06,
+   0.303,
+   0.88,
+   0.341
+  ],
+  "questions": [
+   {
+    "text": "« Tous les matins, je croise la boulangère. » exprime…",
+    "answer": "un fait habituel",
+    "other": "un événement passé"
+   },
+   {
+    "text": "« Demain, je présente mon exposé. » exprime…",
+    "answer": "un événement qui se passera après",
+    "other": "un fait habituel"
+   },
+   {
+    "text": "Marcel (appeler) ses amis — au présent :",
+    "answer": "Marcel appelle",
+    "other": "Marcel appele"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u01-p021-quiz",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 21,
+  "pdfPage": 21,
+  "type": "quiz",
+  "title": "Le genre et le nombre",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.06,
+   0.367,
+   0.88,
+   0.404
+  ],
+  "questions": [
+   {
+    "text": "Mes (chattes) que j’ai adoptées sont très…",
+    "answer": "mignonnes",
+    "other": "mignon"
+   },
+   {
+    "text": "Sa (grande / grand) bouche rieuse…",
+    "answer": "grande",
+    "other": "grand"
+   },
+   {
+    "text": "Mon père a acheté une (luxueux) voiture (blanc).",
+    "answer": "luxueuse voiture blanche",
+    "other": "luxueux voiture blanc"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u01-p023-quiz",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 23,
+  "pdfPage": 23,
+  "type": "quiz",
+  "title": "Les niveaux de langue",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.06,
+   0.267,
+   0.88,
+   0.457
+  ],
+  "questions": [
+   {
+    "text": "Le mot « boulot » appartient au langage…",
+    "answer": "familier",
+    "other": "soutenu"
+   },
+   {
+    "text": "Le mot « domicile » appartient au langage…",
+    "answer": "soutenu",
+    "other": "familier"
+   },
+   {
+    "text": "« J’en ai marre de ma bagnole. » est au registre…",
+    "answer": "familier",
+    "other": "courant"
+   }
+  ]
+ },
+ {
   "id": "cm2-u01-p026-oral",
   "level": "cm2",
   "unit": 1,
@@ -403,6 +539,142 @@
    "man",
    "boy",
    "girl"
+  ]
+ },
+ {
+  "id": "cm2-u01-p035-quiz",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 35,
+  "pdfPage": 35,
+  "type": "quiz",
+  "title": "Le verbe et ses compléments",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.06,
+   0.487,
+   0.88,
+   0.3
+  ],
+  "questions": [
+   {
+    "text": "Dans « Ce restaurant prépare des plats savoureux », le COD est…",
+    "answer": "des plats savoureux",
+    "other": "ce restaurant"
+   },
+   {
+    "text": "Dans « L’historien rapporte les exploits aux nouvelles générations », « aux nouvelles générations » est un…",
+    "answer": "COI",
+    "other": "COD"
+   },
+   {
+    "text": "Le COD répond à la question…",
+    "answer": "quoi ? ou qui ? après le verbe",
+    "other": "où ? ou quand ?"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u01-p037-quiz",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 37,
+  "pdfPage": 37,
+  "type": "quiz",
+  "title": "Le futur simple",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.06,
+   0.401,
+   0.88,
+   0.3
+  ],
+  "questions": [
+   {
+    "text": "« Tu seras sans doute ébloui. » exprime…",
+    "answer": "une supposition",
+    "other": "un conseil"
+   },
+   {
+    "text": "« Pour une vue panoramique, vous irez au Borj Nord. » exprime…",
+    "answer": "un conseil",
+    "other": "une promesse"
+   },
+   {
+    "text": "Je (partir) à travers les champs — au futur :",
+    "answer": "Je partirai",
+    "other": "Je partirais"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u01-p039-quiz",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 39,
+  "pdfPage": 39,
+  "type": "quiz",
+  "title": "Accorder le verbe avec son sujet",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.06,
+   0.397,
+   0.88,
+   0.376
+  ],
+  "questions": [
+   {
+    "text": "L’air des montagnes (fortifie / fortifient) les poumons.",
+    "answer": "fortifie",
+    "other": "fortifient"
+   },
+   {
+    "text": "Les rues de la ville (grouille / grouillent) de promeneurs.",
+    "answer": "grouillent",
+    "other": "grouille"
+   },
+   {
+    "text": "Mon amie et moi (préparons / préparent) la radio scolaire.",
+    "answer": "préparons",
+    "other": "préparent"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u01-p041-quiz",
+  "level": "cm2",
+  "unit": 1,
+  "printedPage": 41,
+  "pdfPage": 41,
+  "type": "quiz",
+  "title": "Les différents sens d’un mot (La polysémie)",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.06,
+   0.234,
+   0.88,
+   0.446
+  ],
+  "questions": [
+   {
+    "text": "« Cette crème est à base de lait » : « base » veut dire…",
+    "answer": "principal ingrédient",
+    "other": "installation militaire"
+   },
+   {
+    "text": "« Les soldats ont quitté la base » : « base » veut dire…",
+    "answer": "ensemble d’installations militaires",
+    "other": "partie inférieure d’une chose"
+   },
+   {
+    "text": "Quel mot manque : « la … de l’Atlas », « une … de télévision », « une … de vélo » ?",
+    "answer": "chaîne",
+    "other": "glace"
+   }
   ]
  },
  {
@@ -742,6 +1014,142 @@
   ]
  },
  {
+  "id": "cm2-u02-p055-quiz",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 55,
+  "pdfPage": 55,
+  "type": "quiz",
+  "title": "Le complément du nom / Les prépositions",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.06,
+   0.452,
+   0.88,
+   0.321
+  ],
+  "questions": [
+   {
+    "text": "Une machine … laver.",
+    "answer": "à",
+    "other": "de"
+   },
+   {
+    "text": "Le chef … orchestre.",
+    "answer": "d’",
+    "other": "à"
+   },
+   {
+    "text": "Quel est le complément du nom dans « la porte du garage » ?",
+    "answer": "du garage",
+    "other": "la porte"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u02-p057-quiz",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 57,
+  "pdfPage": 57,
+  "type": "quiz",
+  "title": "Le passé composé",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.06,
+   0.453,
+   0.88,
+   0.319
+  ],
+  "questions": [
+   {
+    "text": "Quel verbe se conjugue avec « être » au passé composé ?",
+    "answer": "tomber",
+    "other": "comprendre"
+   },
+   {
+    "text": "Elle (aller) — au passé composé :",
+    "answer": "elle est allée",
+    "other": "elle a allé"
+   },
+   {
+    "text": "Vous (rédiger) — au passé composé :",
+    "answer": "vous avez rédigé",
+    "other": "vous êtes rédigé"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u02-p059-quiz",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 59,
+  "pdfPage": 59,
+  "type": "quiz",
+  "title": "L’accord du participe passé avec l’auxiliaire « être » et « avoir »",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.06,
+   0.297,
+   0.88,
+   0.512
+  ],
+  "questions": [
+   {
+    "text": "Mes ancêtres sont (né / nés / nées) dans ce petit village.",
+    "answer": "nés",
+    "other": "né"
+   },
+   {
+    "text": "Deux valises ont été (égaré / égarés / égarées) par Léa.",
+    "answer": "égarées",
+    "other": "égarés"
+   },
+   {
+    "text": "(Elles / Ils) sont devenues toutes rouges.",
+    "answer": "Elles",
+    "other": "Ils"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u02-p061-quiz",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 61,
+  "pdfPage": 61,
+  "type": "quiz",
+  "title": "Sens propre / sens figuré",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.06,
+   0.282,
+   0.88,
+   0.486
+  ],
+  "questions": [
+   {
+    "text": "« Il a perdu la clé de la maison » : « clé » est au sens…",
+    "answer": "propre",
+    "other": "figuré"
+   },
+   {
+    "text": "« Le boxeur a mordu la poussière » est au sens…",
+    "answer": "figuré",
+    "other": "propre"
+   },
+   {
+    "text": "« Jouer avec le feu » veut dire…",
+    "answer": "jouer avec le danger",
+    "other": "jouer avec des allumettes"
+   }
+  ]
+ },
+ {
   "id": "cm2-u02-p064-oral",
   "level": "cm2",
   "unit": 2,
@@ -925,6 +1333,142 @@
   "cast": [
    "man",
    "man"
+  ]
+ },
+ {
+  "id": "cm2-u02-p073-quiz",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 73,
+  "pdfPage": 73,
+  "type": "quiz",
+  "title": "Les déterminants (interrogatifs, exclamatifs, adjectifs cardinaux)",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.06,
+   0.392,
+   0.88,
+   0.383
+  ],
+  "questions": [
+   {
+    "text": "… métier préfères-tu pratiquer ?",
+    "answer": "Quel",
+    "other": "Quelle"
+   },
+   {
+    "text": "Vers … destination se dirige ce train ?",
+    "answer": "quelle",
+    "other": "quel"
+   },
+   {
+    "text": "« 17 » s’écrit…",
+    "answer": "dix-sept",
+    "other": "dix-cept"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u02-p075-quiz",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 75,
+  "pdfPage": 75,
+  "type": "quiz",
+  "title": "L’imparfait de l’indicatif",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.06,
+   0.316,
+   0.88,
+   0.417
+  ],
+  "questions": [
+   {
+    "text": "« Un soleil brillant illuminait la cour. » est…",
+    "answer": "une description",
+    "other": "une habitude"
+   },
+   {
+    "text": "« Nous faisions nos courses le samedi. » exprime…",
+    "answer": "une habitude",
+    "other": "une description"
+   },
+   {
+    "text": "Robinson (cultive) des navets — à l’imparfait :",
+    "answer": "il cultivait",
+    "other": "il cultiva"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u02-p077-quiz",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 77,
+  "pdfPage": 77,
+  "type": "quiz",
+  "title": "Écrire au présent et à l’imparfait : les verbes qui se terminent par -ier /-iller/-yer/-gner/-cer/-ger",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.06,
+   0.436,
+   0.88,
+   0.336
+  ],
+  "questions": [
+   {
+    "text": "Ces biologistes (essayer) un vaccin — à l’imparfait :",
+    "answer": "essayaient",
+    "other": "essayent"
+   },
+   {
+    "text": "Nous (avancer) en claquant des dents — à l’imparfait :",
+    "answer": "nous avancions",
+    "other": "nous avançions"
+   },
+   {
+    "text": "Nous (remercier) notre maîtresse — à l’imparfait :",
+    "answer": "nous remerciions",
+    "other": "nous remercions"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u02-p079-quiz",
+  "level": "cm2",
+  "unit": 2,
+  "printedPage": 79,
+  "pdfPage": 79,
+  "type": "quiz",
+  "title": "Famille des mots",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.06,
+   0.345,
+   0.88,
+   0.227
+  ],
+  "questions": [
+   {
+    "text": "Quel mot est de la même famille que « soleil » ?",
+    "answer": "ensoleillé",
+    "other": "solide"
+   },
+   {
+    "text": "Quel mot est de la même famille que « lait » ?",
+    "answer": "laitier",
+    "other": "lent"
+   },
+   {
+    "text": "Quel mot est de la même famille que « règle » ?",
+    "answer": "dérégler",
+    "other": "ralentir"
+   }
   ]
  },
  {
@@ -1271,6 +1815,142 @@
   ]
  },
  {
+  "id": "cm2-u03-p093-quiz",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 93,
+  "pdfPage": 93,
+  "type": "quiz",
+  "title": "Types et formes de phrases",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.06,
+   0.403,
+   0.88,
+   0.348
+  ],
+  "questions": [
+   {
+    "text": "« Pratiques-tu une activité sportive ? » est une phrase…",
+    "answer": "interrogative",
+    "other": "impérative"
+   },
+   {
+    "text": "« Mange équilibré et veille à ta santé ! » est une phrase…",
+    "answer": "impérative",
+    "other": "exclamative"
+   },
+   {
+    "text": "« Ma mère n’aime guère les épinards. » à la forme affirmative :",
+    "answer": "Ma mère aime les épinards.",
+    "other": "Ma mère aime guère les épinards."
+   }
+  ]
+ },
+ {
+  "id": "cm2-u03-p095-quiz",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 95,
+  "pdfPage": 95,
+  "type": "quiz",
+  "title": "Le futur proche",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.06,
+   0.347,
+   0.88,
+   0.37
+  ],
+  "questions": [
+   {
+    "text": "Sa maman lui (préparer) un repas — au futur proche :",
+    "answer": "va préparer",
+    "other": "préparera"
+   },
+   {
+    "text": "Nous (manger) équilibré — au futur proche :",
+    "answer": "nous allons manger",
+    "other": "nous mangerons"
+   },
+   {
+    "text": "Le futur proche se forme avec…",
+    "answer": "aller + infinitif",
+    "other": "avoir + participe passé"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u03-p097-quiz",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 97,
+  "pdfPage": 97,
+  "type": "quiz",
+  "title": "Écrire « on » « on n’»",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.06,
+   0.336,
+   0.88,
+   0.254
+  ],
+  "questions": [
+   {
+    "text": "« … ne sait pas si c’est la fin de l’année. »",
+    "answer": "On",
+    "other": "On n’"
+   },
+   {
+    "text": "« … a pas du tout hâte d’être à sa place. »",
+    "answer": "On n’",
+    "other": "On"
+   },
+   {
+    "text": "Pour choisir « on n’ », on cherche…",
+    "answer": "le deuxième mot de la négation (pas, jamais…)",
+    "other": "un nom après le verbe"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u03-p099-quiz",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 99,
+  "pdfPage": 99,
+  "type": "quiz",
+  "title": "Le champ lexical",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.06,
+   0.417,
+   0.88,
+   0.269
+  ],
+  "questions": [
+   {
+    "text": "Quel est l’intrus : feuillage, pommier, poulie, écorce, bourgeon ?",
+    "answer": "poulie",
+    "other": "écorce"
+   },
+   {
+    "text": "« craie, cahier, récréation » : quel champ lexical ?",
+    "answer": "l’école",
+    "other": "la cuisine"
+   },
+   {
+    "text": "Un synonyme de « transmissible » est…",
+    "answer": "contagieuse",
+    "other": "banale"
+   }
+  ]
+ },
+ {
   "id": "cm2-u03-p102-oral",
   "level": "cm2",
   "unit": 3,
@@ -1437,6 +2117,108 @@
   ]
  },
  {
+  "id": "cm2-u03-p111-quiz",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 111,
+  "pdfPage": 111,
+  "type": "quiz",
+  "title": "L’adjectif épithète et attribut",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.06,
+   0.334,
+   0.88,
+   0.402
+  ],
+  "questions": [
+   {
+    "text": "Dans « Ils communiquent par des gestes expressifs », « expressifs » est…",
+    "answer": "épithète",
+    "other": "attribut"
+   },
+   {
+    "text": "Dans « Les virus sont contagieux », « contagieux » est…",
+    "answer": "attribut",
+    "other": "épithète"
+   },
+   {
+    "text": "Dans « Ce loup a l’air affamé », le verbe d’état est…",
+    "answer": "a l’air",
+    "other": "loup"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u03-p113-quiz",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 113,
+  "pdfPage": 113,
+  "type": "quiz",
+  "title": "Le passé simple",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.06,
+   0.295,
+   0.88,
+   0.387
+  ],
+  "questions": [
+   {
+    "text": "Vous (être) surpris de la nouvelle — au passé simple :",
+    "answer": "Vous fûtes",
+    "other": "Vous étiez"
+   },
+   {
+    "text": "Ahmed (finir) ses devoirs — au passé simple :",
+    "answer": "Ahmed finit",
+    "other": "Ahmed finissait"
+   },
+   {
+    "text": "Ils (prendre) leurs précautions — au passé simple :",
+    "answer": "Ils prirent",
+    "other": "Ils prenèrent"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u03-p115-quiz",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 115,
+  "pdfPage": 115,
+  "type": "quiz",
+  "title": "Le participe présent et l’adjectif verbal",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.06,
+   0.258,
+   0.88,
+   0.471
+  ],
+  "questions": [
+   {
+    "text": "La pluie a rendu les chemins…",
+    "answer": "glissants",
+    "other": "glissant"
+   },
+   {
+    "text": "J’ai assisté à une scène…",
+    "answer": "terrifiante",
+    "other": "terrifiant"
+   },
+   {
+    "text": "Ces tâches (fatiguer) le personnel devraient être réduites.",
+    "answer": "fatiguant",
+    "other": "fatigantes"
+   }
+  ]
+ },
+ {
   "id": "cm2-u03-p118-oral",
   "level": "cm2",
   "unit": 3,
@@ -1513,6 +2295,40 @@
   "narrated": true,
   "cast": [
    "narrator"
+  ]
+ },
+ {
+  "id": "cm2-u03-p117-quiz",
+  "level": "cm2",
+  "unit": 3,
+  "printedPage": 117,
+  "pdfPage": 117,
+  "type": "quiz",
+  "title": "Les mots d’origine étrangère / Les mots d’origine latine",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.06,
+   0.294,
+   0.88,
+   0.503
+  ],
+  "questions": [
+   {
+    "text": "Le mot « piano » vient de l’…",
+    "answer": "italien",
+    "other": "japonais"
+   },
+   {
+    "text": "Le mot « karaté » vient du…",
+    "answer": "japonais",
+    "other": "anglais"
+   },
+   {
+    "text": "Un « iceberg », c’est…",
+    "answer": "un énorme morceau de glace flottante",
+    "other": "un oiseau marin"
+   }
   ]
  },
  {
@@ -1743,6 +2559,142 @@
   ]
  },
  {
+  "id": "cm2-u04-p131-quiz",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 131,
+  "pdfPage": 131,
+  "type": "quiz",
+  "title": "Pronoms possessifs et démonstratifs",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.06,
+   0.446,
+   0.88,
+   0.415
+  ],
+  "questions": [
+   {
+    "text": "Ma mère est institutrice, … est femme au foyer.",
+    "answer": "la sienne",
+    "other": "le sien"
+   },
+   {
+    "text": "Vos bagages sont lourds mais … sont légers.",
+    "answer": "les nôtres",
+    "other": "le nôtre"
+   },
+   {
+    "text": "Le sac d’Ali est plus lourd que … de Mehdi.",
+    "answer": "celui",
+    "other": "celle"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u04-p133-quiz",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 133,
+  "pdfPage": 133,
+  "type": "quiz",
+  "title": "Le présent de l’impératif",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.06,
+   0.581,
+   0.88,
+   0.252
+  ],
+  "questions": [
+   {
+    "text": "(Être) prudent — impératif, 2e personne du singulier :",
+    "answer": "Sois prudent.",
+    "other": "Es prudent."
+   },
+   {
+    "text": "(Respecter) le code de la route — 2e personne du pluriel :",
+    "answer": "Respectez le code de la route.",
+    "other": "Respectiez le code de la route."
+   },
+   {
+    "text": "« Nous utilisons le clignotant » à l’impératif :",
+    "answer": "Utilisons le clignotant.",
+    "other": "Nous utilisons le clignotant !"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u04-p135-quiz",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 135,
+  "pdfPage": 135,
+  "type": "quiz",
+  "title": "Leur, leurs/ m’a, m’as, ma",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.06,
+   0.562,
+   0.88,
+   0.247
+  ],
+  "questions": [
+   {
+    "text": "Les conducteurs attachent … ceinture de sécurité.",
+    "answer": "leur",
+    "other": "leurs"
+   },
+   {
+    "text": "Je … demande de traverser prudemment.",
+    "answer": "leur",
+    "other": "leurs"
+   },
+   {
+    "text": "Le policier … assuré que mes papiers étaient légaux.",
+    "answer": "m’a",
+    "other": "ma"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u04-p137-quiz",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 137,
+  "pdfPage": 137,
+  "type": "quiz",
+  "title": "Les préfixes et les suffixes",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.06,
+   0.447,
+   0.88,
+   0.341
+  ],
+  "questions": [
+   {
+    "text": "Comment s’appelle le petit du renard ?",
+    "answer": "le renardeau",
+    "other": "le renardon"
+   },
+   {
+    "text": "Quel est le contraire de « logique » ?",
+    "answer": "illogique",
+    "other": "inlogique"
+   },
+   {
+    "text": "Dans « refaire », le préfixe est…",
+    "answer": "re-",
+    "other": "faire"
+   }
+  ]
+ },
+ {
   "id": "cm2-u04-p140-oral",
   "level": "cm2",
   "unit": 4,
@@ -1911,6 +2863,108 @@
   ]
  },
  {
+  "id": "cm2-u04-p149-quiz",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 149,
+  "pdfPage": 149,
+  "type": "quiz",
+  "title": "Les pronoms personnels – sujet / COD - COI",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.06,
+   0.387,
+   0.88,
+   0.414
+  ],
+  "questions": [
+   {
+    "text": "« … as intérêt à être vigilant. »",
+    "answer": "Tu",
+    "other": "Il"
+   },
+   {
+    "text": "Imad m’a parlé de toi. Il … apprécie énormément.",
+    "answer": "t’",
+    "other": "lui"
+   },
+   {
+    "text": "Mes voisins ont perdu un proche, je … présente mes condoléances.",
+    "answer": "leur",
+    "other": "les"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u04-p151-quiz",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 151,
+  "pdfPage": 151,
+  "type": "quiz",
+  "title": "Le conditionnel présent",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.06,
+   0.414,
+   0.88,
+   0.245
+  ],
+  "questions": [
+   {
+    "text": "L’automobiliste (regretter) son excès de vitesse — au conditionnel :",
+    "answer": "regretterait",
+    "other": "regrettera"
+   },
+   {
+    "text": "Le taux d’accidents (diminuer) si tout le monde respectait le code.",
+    "answer": "diminuerait",
+    "other": "diminuait"
+   },
+   {
+    "text": "Il (falloir) les sensibiliser — au conditionnel :",
+    "answer": "il faudrait",
+    "other": "il fallait"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u04-p153-quiz",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 153,
+  "pdfPage": 153,
+  "type": "quiz",
+  "title": "défini contracté",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.06,
+   0.392,
+   0.88,
+   0.331
+  ],
+  "questions": [
+   {
+    "text": "Dans « Des voix s’élèvent », « des » est…",
+    "answer": "un article indéfini",
+    "other": "un article défini contracté"
+   },
+   {
+    "text": "Dans « la couleur des panneaux », « des » remplace…",
+    "answer": "de + les",
+    "other": "un + des"
+   },
+   {
+    "text": "« On a placé des panneaux » au singulier :",
+    "answer": "On a placé un panneau.",
+    "other": "On a placé de panneau."
+   }
+  ]
+ },
+ {
   "id": "cm2-u04-p156-oral",
   "level": "cm2",
   "unit": 4,
@@ -1983,6 +3037,40 @@
   "narrated": true,
   "cast": [
    "man"
+  ]
+ },
+ {
+  "id": "cm2-u04-p155-quiz",
+  "level": "cm2",
+  "unit": 4,
+  "printedPage": 155,
+  "pdfPage": 155,
+  "type": "quiz",
+  "title": "Les synonymes et les antonymes",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.06,
+   0.4,
+   0.88,
+   0.393
+  ],
+  "questions": [
+   {
+    "text": "Un synonyme de « remporter » est…",
+    "answer": "gagner",
+    "other": "éliminer"
+   },
+   {
+    "text": "Quel est l’antonyme de « accélérer » ?",
+    "answer": "ralentir",
+    "other": "foncer"
+   },
+   {
+    "text": "Quel est l’antonyme de « départ » ?",
+    "answer": "arrivée",
+    "other": "détour"
+   }
   ]
  },
  {
@@ -2208,6 +3296,142 @@
   ]
  },
  {
+  "id": "cm2-u05-p169-quiz",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 169,
+  "pdfPage": 169,
+  "type": "quiz",
+  "title": "Phrase simple / Phrase complexe",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.06,
+   0.391,
+   0.88,
+   0.406
+  ],
+  "questions": [
+   {
+    "text": "« L’enfant cire ses souliers adroitement. » est une phrase…",
+    "answer": "simple",
+    "other": "complexe"
+   },
+   {
+    "text": "« Je crois que tu conduis bien. » est une phrase…",
+    "answer": "complexe",
+    "other": "simple"
+   },
+   {
+    "text": "Une phrase complexe contient…",
+    "answer": "plusieurs verbes conjugués",
+    "other": "un seul verbe conjugué"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u05-p171-quiz",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 171,
+  "pdfPage": 171,
+  "type": "quiz",
+  "title": "Le futur antérieur",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.06,
+   0.357,
+   0.88,
+   0.407
+  ],
+  "questions": [
+   {
+    "text": "Au coucher du soleil, je (rentrer) — au futur antérieur :",
+    "answer": "je serai rentré",
+    "other": "je rentrerai"
+   },
+   {
+    "text": "À midi, mon père (franchir) les frontières — au futur antérieur :",
+    "answer": "aura franchi",
+    "other": "franchira"
+   },
+   {
+    "text": "Dans « Ce système nous aura évité 80 % des accidents », le verbe est au…",
+    "answer": "futur antérieur",
+    "other": "futur simple"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u05-p173-quiz",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 173,
+  "pdfPage": 173,
+  "type": "quiz",
+  "title": "Les homonymes : (ce - se - ceux) - (à - a) (son - sont) et (et - est)",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.06,
+   0.539,
+   0.88,
+   0.265
+  ],
+  "questions": [
+   {
+    "text": "… bénévole aide une autre personne sans la faire payer.",
+    "answer": "Ce",
+    "other": "Se"
+   },
+   {
+    "text": "Une action destinée à aider … qui sont dans le besoin.",
+    "answer": "ceux",
+    "other": "ce"
+   },
+   {
+    "text": "Le citoyen … droit … l’éducation.",
+    "answer": "a / à",
+    "other": "à / a"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u05-p175-quiz",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 175,
+  "pdfPage": 175,
+  "type": "quiz",
+  "title": "Comparaison",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.06,
+   0.523,
+   0.88,
+   0.206
+  ],
+  "questions": [
+   {
+    "text": "Dans « Il est lent comme la tortue », le comparant est…",
+    "answer": "la tortue",
+    "other": "il"
+   },
+   {
+    "text": "Dans « Ce bénévole est fort comme un lion », le comparé est…",
+    "answer": "ce bénévole",
+    "other": "un lion"
+   },
+   {
+    "text": "Quel mot sert d’outil de comparaison ?",
+    "answer": "comme",
+    "other": "fort"
+   }
+  ]
+ },
+ {
   "id": "cm2-u05-p178-oral",
   "level": "cm2",
   "unit": 5,
@@ -2380,6 +3604,108 @@
   ]
  },
  {
+  "id": "cm2-u05-p187-quiz",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 187,
+  "pdfPage": 187,
+  "type": "quiz",
+  "title": "La proposition relative / La proposition complétive",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.06,
+   0.348,
+   0.88,
+   0.3
+  ],
+  "questions": [
+   {
+    "text": "« Le problème dont souffre cette région… » contient une proposition…",
+    "answer": "relative",
+    "other": "complétive"
+   },
+   {
+    "text": "« La télévision annonce que le pays connaîtra des intempéries » contient une proposition…",
+    "answer": "complétive",
+    "other": "relative"
+   },
+   {
+    "text": "Dans « La fille qui m’accompagne est ma cousine », « qui » remplace…",
+    "answer": "la fille",
+    "other": "ma cousine"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u05-p189-quiz",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 189,
+  "pdfPage": 189,
+  "type": "quiz",
+  "title": "Le passé récent",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.06,
+   0.429,
+   0.88,
+   0.3
+  ],
+  "questions": [
+   {
+    "text": "Je (rentrer) d’un voyage — au passé récent :",
+    "answer": "Je viens de rentrer",
+    "other": "Je vais rentrer"
+   },
+   {
+    "text": "Cet appareil (tomber) en panne — au passé récent :",
+    "answer": "vient de tomber",
+    "other": "va tomber"
+   },
+   {
+    "text": "Le passé récent se forme avec…",
+    "answer": "venir de + infinitif",
+    "other": "aller + infinitif"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u05-p191-quiz",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 191,
+  "pdfPage": 191,
+  "type": "quiz",
+  "title": "Les accents / Le doublement des consonnes",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.06,
+   0.411,
+   0.88,
+   0.3
+  ],
+  "questions": [
+   {
+    "text": "Quel mot est bien écrit ?",
+    "answer": "élève",
+    "other": "éléve"
+   },
+   {
+    "text": "Quel mot est bien écrit ?",
+    "answer": "verdâtre",
+    "other": "vérdâtre"
+   },
+   {
+    "text": "Quel mot est bien écrit ?",
+    "answer": "trottoir",
+    "other": "trotoir"
+   }
+  ]
+ },
+ {
   "id": "cm2-u05-p194-oral",
   "level": "cm2",
   "unit": 5,
@@ -2452,6 +3778,40 @@
   "narrated": true,
   "cast": [
    "woman"
+  ]
+ },
+ {
+  "id": "cm2-u05-p193-quiz",
+  "level": "cm2",
+  "unit": 5,
+  "printedPage": 193,
+  "pdfPage": 193,
+  "type": "quiz",
+  "title": "Sigles et abréviations",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.06,
+   0.278,
+   0.88,
+   0.34
+  ],
+  "questions": [
+   {
+    "text": "« un dico », c’est…",
+    "answer": "un dictionnaire",
+    "other": "un dicton"
+   },
+   {
+    "text": "« un hebdo », c’est…",
+    "answer": "un hebdomadaire",
+    "other": "un hébergement"
+   },
+   {
+    "text": "L’ONU, c’est…",
+    "answer": "l’Organisation des Nations Unies",
+    "other": "l’Office National Unifié"
+   }
   ]
  },
  {
@@ -2699,6 +4059,142 @@
   ]
  },
  {
+  "id": "cm2-u06-p207-quiz",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 207,
+  "pdfPage": 207,
+  "type": "quiz",
+  "title": "La double pronominalisation",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.06,
+   0.297,
+   0.88,
+   0.395
+  ],
+  "questions": [
+   {
+    "text": "« Le père offre un cadeau à son fils » avec deux pronoms :",
+    "answer": "Le père le lui offre.",
+    "other": "Le père lui le offre."
+   },
+   {
+    "text": "« Je donne une fleur à ma mère » avec deux pronoms :",
+    "answer": "Je la lui donne.",
+    "other": "Je lui la donne."
+   },
+   {
+    "text": "« Il a transmis le message à son ami. » Non, il ne…",
+    "answer": "le lui a pas transmis",
+    "other": "lui l’a pas transmis"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u06-p209-quiz",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 209,
+  "pdfPage": 209,
+  "type": "quiz",
+  "title": "Le plus-que-parfait",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.06,
+   0.557,
+   0.88,
+   0.244
+  ],
+  "questions": [
+   {
+    "text": "Sylvain et Lucie (organiser) un voyage — au plus-que-parfait :",
+    "answer": "avaient organisé",
+    "other": "ont organisé"
+   },
+   {
+    "text": "Nous (passer) nos vacances à la campagne — au plus-que-parfait :",
+    "answer": "nous avions passé",
+    "other": "nous passions"
+   },
+   {
+    "text": "Mes amis et moi (partir) — au plus-que-parfait :",
+    "answer": "nous étions partis",
+    "other": "nous avions partis"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u06-p211-quiz",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 211,
+  "pdfPage": 211,
+  "type": "quiz",
+  "title": "Distinguer quel(s), quelle(s), qu’elle(s)",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.06,
+   0.445,
+   0.88,
+   0.292
+  ],
+  "questions": [
+   {
+    "text": "… est votre numéro de sécurité sociale ?",
+    "answer": "Quel",
+    "other": "Qu’elle"
+   },
+   {
+    "text": "… vive passion pour les longs voyages !",
+    "answer": "Quelle",
+    "other": "Qu’elle"
+   },
+   {
+    "text": "Je crois … ont bien profité de ce séjour.",
+    "answer": "qu’elles",
+    "other": "quelles"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u06-p213-quiz",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 213,
+  "pdfPage": 213,
+  "type": "quiz",
+  "title": "Exprimer un sentiment / un jugement",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.06,
+   0.383,
+   0.88,
+   0.294
+  ],
+  "questions": [
+   {
+    "text": "La tristesse est un sentiment…",
+    "answer": "négatif",
+    "other": "positif"
+   },
+   {
+    "text": "La peur et l’effroi sont des sentiments…",
+    "answer": "proches",
+    "other": "opposés"
+   },
+   {
+    "text": "Nabil tape du pied et regarde sa montre : il est…",
+    "answer": "impatient",
+    "other": "soulagé"
+   }
+  ]
+ },
+ {
   "id": "cm2-u06-p216-oral",
   "level": "cm2",
   "unit": 6,
@@ -2859,6 +4355,108 @@
   ]
  },
  {
+  "id": "cm2-u06-p225-quiz",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 225,
+  "pdfPage": 225,
+  "type": "quiz",
+  "title": "L’adverbe",
+  "action": "Je m’entraîne",
+  "skill": "Grammaire",
+  "hotspot": [
+   0.06,
+   0.441,
+   0.88,
+   0.3
+  ],
+  "questions": [
+   {
+    "text": "Quel est l’adverbe dans « Ils ont rarement vu des paysages pareils » ?",
+    "answer": "rarement",
+    "other": "pareils"
+   },
+   {
+    "text": "Quel est l’adverbe dans « Ces paysans sont très généreux » ?",
+    "answer": "très",
+    "other": "généreux"
+   },
+   {
+    "text": "Quel est l’adverbe dans « Nous attendons impatiemment l’ouverture » ?",
+    "answer": "impatiemment",
+    "other": "ouverture"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u06-p227-quiz",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 227,
+  "pdfPage": 227,
+  "type": "quiz",
+  "title": "Le présent du subjonctif",
+  "action": "Je m’entraîne",
+  "skill": "Conjugaison",
+  "hotspot": [
+   0.06,
+   0.442,
+   0.88,
+   0.3
+  ],
+  "questions": [
+   {
+    "text": "Je suis étonné que cette région (être) aussi belle.",
+    "answer": "soit",
+    "other": "est"
+   },
+   {
+    "text": "Nous souhaitons que tu nous (rejoindre) au club.",
+    "answer": "rejoignes",
+    "other": "rejoins"
+   },
+   {
+    "text": "Il y a peu de chance que le magasin (ouvrir) ses portes.",
+    "answer": "ouvre",
+    "other": "ouvrira"
+   }
+  ]
+ },
+ {
+  "id": "cm2-u06-p229-quiz",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 229,
+  "pdfPage": 229,
+  "type": "quiz",
+  "title": "Les mots composés",
+  "action": "Je m’entraîne",
+  "skill": "Orthographe",
+  "hotspot": [
+   0.06,
+   0.562,
+   0.88,
+   0.3
+  ],
+  "questions": [
+   {
+    "text": "Quel est un mot composé ?",
+    "answer": "garde-robe",
+    "other": "porte en bois"
+   },
+   {
+    "text": "Quel est le pluriel de « coffre-fort » ?",
+    "answer": "des coffres-forts",
+    "other": "des coffre-forts"
+   },
+   {
+    "text": "Quel est un mot composé ?",
+    "answer": "pied-à-terre",
+    "other": "pied plat"
+   }
+  ]
+ },
+ {
   "id": "cm2-u06-p232-oral",
   "level": "cm2",
   "unit": 6,
@@ -2931,6 +4529,40 @@
   "narrated": true,
   "cast": [
    "narrator"
+  ]
+ },
+ {
+  "id": "cm2-u06-p231-quiz",
+  "level": "cm2",
+  "unit": 6,
+  "printedPage": 231,
+  "pdfPage": 231,
+  "type": "quiz",
+  "title": "Mots génériques et mots spécifiques",
+  "action": "Je m’entraîne",
+  "skill": "Vocabulaire",
+  "hotspot": [
+   0.06,
+   0.428,
+   0.88,
+   0.512
+  ],
+  "questions": [
+   {
+    "text": "Dans « reptile – cobra », le mot générique est…",
+    "answer": "reptile",
+    "other": "cobra"
+   },
+   {
+    "text": "Dans « couleur – rouge », le mot générique est…",
+    "answer": "couleur",
+    "other": "rouge"
+   },
+   {
+    "text": "Quel mot est spécifique pour « fleur » ?",
+    "answer": "rose",
+    "other": "habit"
+   }
   ]
  }
 ]
