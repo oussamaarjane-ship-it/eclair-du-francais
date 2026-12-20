@@ -1121,7 +1121,7 @@ function fmt(s){ s = Math.max(0, s || 0); return `${Math.floor(s / 60)}:${String
 /* Poésie : l’enregistrement s’il existe, sinon la voix française de l’appareil. */
 function renderPoem(a, lv, el){
   const art = { src: `pages/${lv.id}/std/p${pad3(a.pdfPage)}.webp`, w: 1001, h: 1415, alt: `${a.title}, page ${a.printedPage} du manuel` };
-  if (a.audio) return renderChant({ ...a, lyrics: a.lines, art, credit: a.credit || a.author }, lv, el);
+  if (a.audio && a.type === "chant") return renderChant({ ...a, lyrics: a.lines, art, credit: a.credit || a.author }, lv, el);
   const sung = a.type === "chant", what = sung ? "le chant" : "la poésie";
   el.innerHTML = actHead(a, lv) + `<div class="a-body"><div class="song poem">
     <div class="art-frame" style="aspect-ratio:${art.w}/${art.h};width:min(100%, calc(72vh * ${art.w / art.h}));margin-inline:auto">
@@ -1129,9 +1129,10 @@ function renderPoem(a, lv, el){
     </div>
     <div class="sheet">
       <div class="player" role="group" aria-label="Lecture de ${what}"><div class="p-row">
-        <button class="btn btn-gold" id="pRead" type="button" hidden>Écouter ${what}</button>
+        <button class="btn btn-gold" id="pRead" type="button" hidden>🗣️ Lire ${what} à voix haute</button>
         <button class="btn" id="pStop" type="button" hidden>Arrêter</button>
-      </div></div>
+        ${a.audio?`<button class="btn" id="pRec" type="button">🎧 Écouter l’enregistrement</button>`:""}
+      </div>${a.audio?`<audio id="pAudio" preload="none" controls hidden src="${esc(a.audio)}"></audio>`:""}</div>
       <ol class="lyrics" id="lyrics" aria-label="Texte de ${what}">${a.lines.map(l => l === "" ? `<li class="gap" aria-hidden="true"></li>` : `<li><button type="button">${esc(l)}</button></li>`).join("")}</ol>
       <p class="hint" id="pInfo" role="status"></p>
       <p class="hint credit">${esc(a.author)}</p>
@@ -1154,14 +1155,17 @@ function renderPoem(a, lv, el){
     const v = voice();
     lines.forEach((b, j) => b.classList.toggle("on", i === j));
     lines[i].scrollIntoView({ block: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
-    const u = new SpeechSynthesisUtterance(lines[i].textContent);
-    if (v){ u.voice = v; u.lang = v.lang; } else u.lang = "fr-FR"; u.rate = lv.id === "cp" ? .76 : .82; u.pitch = 1;
+    const u = utter(lines[i].textContent, "reader", 0, lv.id) || new SpeechSynthesisUtterance(lines[i].textContent);
+    if (!u.voice && v){ u.voice = v; u.lang = v.lang; } else if (!u.lang) u.lang = "fr-FR";
     const pause = lines[i].parentElement.nextElementSibling?.classList.contains("gap") ? 1100 : 520;
     u.onend = () => { if (token === voiceSession) setTimeout(() => say(i + 1, token), pause); };
     u.onerror = () => { if (token === voiceSession){ reset(); info.textContent = `La voix est indisponible. Lis ${sung?"le chant":"la poésie"} à voix haute.`; } };
     speechSynthesis.speak(u);
   }
-  const start = i => { stopSpeech(); read.hidden = true; stop.hidden = false; say(i, voiceSession); };
+  const rec = $("pRec"), pa = $("pAudio");
+  if (rec) rec.onclick = () => { reset(); pa.hidden = false; pa.paused ? pa.play().catch(() => {}) : pa.pause(); };
+  if (pa) addEventListener("hashchange", () => pa.pause(), { once: true });
+  const start = i => { pa?.pause(); stopSpeech(); read.hidden = true; stop.hidden = false; say(i, voiceSession); };
   read.onclick = () => start(0);
   stop.onclick = reset;
   lines.forEach((b, i) => b.onclick = () => start(i));
