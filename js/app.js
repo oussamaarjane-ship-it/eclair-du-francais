@@ -299,6 +299,7 @@ function filterLibrary(){
   $("libEmpty").hidden=!!shown;
 }
 $("libSearch").addEventListener("input",filterLibrary);
+if(matchMedia("(max-width: 520px)").matches)$("libSearch").placeholder="Chercher une unité, un thème…";   // texte complet trop long sur téléphone
 $("libFilter").addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
   $("libFilter").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
@@ -685,7 +686,7 @@ $("printBtn").onclick=()=>{
   const lv=R.lv,n=R.page,two=flow.classList.contains("double")&&flowOn();
   const pages=two?(n===1?[1]:n%2?[n-1,n]:[n,n+1].filter(x=>x<=level(lv).pages)):[n];
   const w=open("","_blank");if(!w)return;
-  w.document.write(`<!doctype html><title>${esc(level(lv).name)} – page ${pages.join("-")}</title><style>@page{margin:8mm}body{margin:0;display:flex;gap:6mm;justify-content:center}img{max-width:${two?"49%":"100%"};max-height:96vh;object-fit:contain}</style>${pages.map(p=>`<img src="${new URL(pageSrc(lv,p,true),location.href)}">`).join("")}<script>Promise.all([...document.images].map(i=>i.decode().catch(()=>0))).then(()=>{print()})<\/script>`);
+  w.document.write(`<!doctype html><title>${esc(level(lv).name)} – page ${pages.join("-")}</title><style>@page{margin:8mm}body{margin:0;display:flex;gap:6mm;justify-content:center}img{max-width:${two?"49%":"100%"};max-height:96vh;object-fit:contain}</style>${pages.map(p=>`<img src="${new URL(pageSrc(lv,p,true),document.baseURI)}">`).join("")}<script>Promise.all([...document.images].map(i=>i.decode().catch(()=>0))).then(()=>{print()})<\/script>`);
   w.document.close();
 };
 function renderHot(){
