@@ -130,7 +130,7 @@ function makeZoom(box, img, opts = {}){
 }
 
 /* ---------- Routeur ---------- */
-const views = ["home", "reader", "activity"];
+const views = ["home", "reader", "activity", "defis"];
 function show(view){
   const over = view === "activity" && !$("reader").hidden && !!R.lv;   // activité ouverte depuis la page
   views.forEach(v => $(v).hidden = v !== view && !(over && v === "reader"));
@@ -138,6 +138,8 @@ function show(view){
   document.body.classList.toggle("over", over); $("reader").inert=over;
   document.body.classList.toggle("in-reader", view === "reader");
   document.body.classList.toggle("in-activity", view === "activity");
+  document.body.classList.toggle("in-defis", view === "defis");
+  document.querySelectorAll(".tabs a").forEach(a => a.removeAttribute("aria-current"));
   document.querySelectorAll("#topNav a").forEach(a => a.removeAttribute("aria-current"));
 }
 
@@ -182,6 +184,7 @@ async function route(){
 
   stopAudio();
   stopSpeech();
+  if(typeof defisStop==="function")defisStop();
   $("reader").inert=false;
   audio.defaultPlaybackRate=audio.playbackRate=1;
 
@@ -199,6 +202,7 @@ async function route(){
     if(dest) $(dest).scrollIntoView({behavior:reduceMotion?"instant":"smooth"}); else scrollTo({top:0,behavior:"instant"});
     return;
   }
+  if (h==="defis"||h.startsWith("defis/")) return renderDefis(h);
   if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)(?:-p(\d{1,3}))?$/)) && level(m[1])){
     const saved = store.get("pos." + m[1]);
     await openReader(m[1], m[2] ? +m[2] : (saved || 1));
@@ -214,6 +218,8 @@ async function route(){
   location.replace("#");
 }
 addEventListener("hashchange", route);
+/* outils partagés avec js/defis.js (les défis de l’éclair) */
+window.eclair={$,esc,pad3,store,getJSON,show,level,frVoice:()=>frVoice(),get levels(){return LEVELS}};
 
 function renderNav(){
   $("topNav").innerHTML = LEVELS.map(l => `<a href="${esc(levelHref(l))}" data-lv="${l.id}">${esc(l.name)}</a>`).join("");
@@ -997,7 +1003,7 @@ async function weekTabs(a,lv){
   const week=unit.filter(x=>x.pdfPage>=lo&&x.pdfPage<hi);
   const reads=(u?.entries||[]).filter(e=>/lecture|r[ée]cap/i.test(e.kind+" "+e.label)&&e.page>=lo&&e.page<hi);
   const items=[...week.map(x=>({p:x.pdfPage,h:"#"+x.id,t:TAB[x.type],on:x.id===a.id,title:x.title})),...reads.map(e=>({p:e.page,h:`#${lv.id}-p${pad3(e.page)}`,t:/r[ée]cap/i.test(e.label+e.title)?"Récapitulatif":"Je lis",title:"Page "+e.page}))].sort((x,y)=>x.p-y.p);
-  box.innerHTML=items.map(i=>`<a href="${esc(i.h)}" title="${esc(i.title)} · p. ${i.p}"${i.on?' aria-current="page"':""}>${esc(i.t)} <small>p. ${i.p}</small></a>`).join("");
+  box.innerHTML=items.map(i=>`<a href="${esc(i.h)}" title="${esc(i.title)} · p. ${i.p}"${i.on?' aria-current="page"':""}>${esc(i.t)} <small>p. ${i.p}</small></a>`).join("")+`<a class="pf-defis" href="#defis/${lv.id}/${a.unit}" title="Les défis de l’unité ${a.unit}">⚡ Défis</a>`;
 }
 function pageCard(a,lv,cls=""){
   const [x,y,w,h]=a.hotspot||[0,0,0,0];

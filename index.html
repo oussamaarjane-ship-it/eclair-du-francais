@@ -25,6 +25,7 @@
 <link rel="stylesheet" href="css/app.css">
 <link rel="stylesheet" href="css/edition.css">
 <link rel="stylesheet" href="css/reader.css">
+<link rel="stylesheet" href="css/defis.css">
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
@@ -42,6 +43,7 @@
    <a href="#niveaux"><svg class="ico"><use href="#bookI"/></svg>Manuels</a>
    <a href="#chants"><svg class="ico"><use href="#musicI"/></svg>Chants</a>
    <a href="#activites"><svg class="ico"><use href="#quizzI"/></svg>Activités</a>
+   <a href="#defis" class="tab-defis"><span class="ico" aria-hidden="true">⚡</span>Défis</a>
   </nav>
   <nav class="top-nav" id="topNav" aria-label="Niveaux"></nav>
 </header>
@@ -172,6 +174,9 @@
 
   <!-- Activité -->
   <section id="activity" class="view" hidden></section>
+
+  <!-- Les défis de l’éclair -->
+  <section id="defis" class="view" hidden aria-label="Les défis de l’éclair"></section>
 </main>
 
 <dialog class="peek" id="peek" aria-labelledby="peekTitle">
@@ -196,5 +201,6 @@
 </div>
 
 <script src="js/app.js"></script>
+<script src="js/defis.js"></script>
 </body>
 </html>
