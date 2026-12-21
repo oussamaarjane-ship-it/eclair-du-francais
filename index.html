@@ -26,6 +26,7 @@
 <link rel="stylesheet" href="css/edition.css">
 <link rel="stylesheet" href="css/reader.css">
 <link rel="stylesheet" href="css/defis.css">
+<link rel="stylesheet" href="css/voyage.css">
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
@@ -44,6 +45,7 @@
    <a href="#chants"><svg class="ico"><use href="#musicI"/></svg>Chants</a>
    <a href="#activites"><svg class="ico"><use href="#quizzI"/></svg>Activités</a>
    <a href="#defis" class="tab-defis"><span class="ico" aria-hidden="true">⚡</span>Défis</a>
+   <a href="#voyage" class="tab-defis tab-voyage"><span class="ico" aria-hidden="true">🎒</span>Voyage</a>
   </nav>
   <nav class="top-nav" id="topNav" aria-label="Niveaux"></nav>
 </header>
@@ -81,6 +83,14 @@
      </div>
      <div class="library" id="levelGrid"></div>
      <p class="lib-empty" id="libEmpty" hidden>Aucun manuel ne correspond. Essaie un autre mot.</p>
+    </section>
+    <section class="band vy-band" id="voyageBand" aria-labelledby="vyBandTitle">
+     <a class="vy-promo" href="#voyage">
+      <img src="media/ui/cartable-aile-640.webp" alt="" width="640" height="454" loading="lazy">
+      <span class="vy-promo-txt"><small>Nouveau · CP → CE6</small><b id="vyBandTitle">Le voyage du cartable volant</b>
+       <span>Lettres magiques, autocollants à collectionner et un diplôme à chaque unité !</span></span>
+      <span class="vy-promo-go">▶ Partir en voyage</span>
+     </a>
     </section>
     <section class="band" id="songs" aria-labelledby="songsTitle" hidden>
       <div class="band-head"><h2 id="songsTitle">Mes chants</h2></div>
@@ -177,6 +187,9 @@
 
   <!-- Les défis de l’éclair -->
   <section id="defis" class="view" hidden aria-label="Les défis de l’éclair"></section>
+
+  <!-- Le voyage du cartable volant -->
+  <section id="voyage" class="view" hidden aria-label="Le voyage du cartable volant"></section>
 </main>
 
 <dialog class="peek" id="peek" aria-labelledby="peekTitle">
@@ -202,5 +215,6 @@
 
 <script src="js/app.js"></script>
 <script src="js/defis.js"></script>
+<script src="js/voyage.js"></script>
 </body>
 </html>

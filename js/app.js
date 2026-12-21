@@ -130,7 +130,7 @@ function makeZoom(box, img, opts = {}){
 }
 
 /* ---------- Routeur ---------- */
-const views = ["home", "reader", "activity", "defis"];
+const views = ["home", "reader", "activity", "defis", "voyage"];
 function show(view){
   const over = view === "activity" && !$("reader").hidden && !!R.lv;   // activité ouverte depuis la page
   views.forEach(v => $(v).hidden = v !== view && !(over && v === "reader"));
@@ -139,6 +139,7 @@ function show(view){
   document.body.classList.toggle("in-reader", view === "reader");
   document.body.classList.toggle("in-activity", view === "activity");
   document.body.classList.toggle("in-defis", view === "defis");
+  document.body.classList.toggle("in-voyage", view === "voyage");
   document.querySelectorAll(".tabs a").forEach(a => a.removeAttribute("aria-current"));
   document.querySelectorAll("#topNav a").forEach(a => a.removeAttribute("aria-current"));
 }
@@ -185,6 +186,7 @@ async function route(){
   stopAudio();
   stopSpeech();
   if(typeof defisStop==="function")defisStop();
+  if(typeof voyageStop==="function")voyageStop();
   $("reader").inert=false;
   audio.defaultPlaybackRate=audio.playbackRate=1;
 
@@ -203,6 +205,7 @@ async function route(){
     return;
   }
   if (h==="defis"||h.startsWith("defis/")) return renderDefis(h);
+  if (h==="voyage"||h.startsWith("voyage/")) return renderVoyage(h);
   if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)(?:-p(\d{1,3}))?$/)) && level(m[1])){
     const saved = store.get("pos." + m[1]);
     await openReader(m[1], m[2] ? +m[2] : (saved || 1));
