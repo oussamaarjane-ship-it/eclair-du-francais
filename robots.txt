@@ -1,4 +1,3 @@
+# Site pas encore lancé : remettre « Allow: / » au lancement
 User-agent: *
-Allow: /
-
-Sitemap: https://leclairdufrancais.ma/sitemap.xml
+Disallow: /

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>L’Éclair du français – Manuels de français du CP au CE6</title>
 <meta name="description" content="Les manuels L’Éclair du français du CP au CE6 en ligne : pages du manuel, chants, poésies récitées, dialogues et exercices interactifs pour l’école primaire.">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex, nofollow"><!-- AVANT LE LANCEMENT : remettre "index, follow" et retirer l’écran à code (bloc ACCES) -->
 <link rel="canonical" href="https://leclairdufrancais.ma/">
 <meta name="theme-color" content="#1167e6">
 <meta property="og:type" content="website">
@@ -29,6 +29,21 @@
 <link rel="stylesheet" href="css/voyage.css">
 </head>
 <body>
+<!-- ACCES : écran à code tant que le site n’est pas lancé. Pour l’enlever : supprimer ce bloc jusqu’à /ACCES. -->
+<style>#acces{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:20px;background:radial-gradient(900px 500px at 50% 0,#2a3fae,transparent 70%),#07123a;font-family:"Baloo 2","Trebuchet MS",system-ui,sans-serif;color:#fff}
+#acces form{width:min(420px,100%);text-align:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:26px;padding:30px 24px}
+#acces h1{margin:6px 0 4px;font-size:28px}#acces p{margin:0 0 18px;opacity:.85}
+#acces input{width:100%;font-family:inherit;font-weight:800;font-size:24px;box-sizing:border-box;text-align:center;letter-spacing:.15em;padding:14px;border-radius:14px;border:0;color:#07123a}
+#acces button{margin-top:14px;width:100%;min-height:52px;border:0;border-radius:999px;font-family:inherit;font-weight:800;font-size:19px;background:#ffc53d;color:#07123a;box-shadow:0 5px 0 #e99a00;cursor:pointer}
+#acces output{display:block;min-height:24px;margin-top:12px;color:#ffb4a2;font-weight:700}
+html.acces-ok #acces{display:none}html:not(.acces-ok) body>:not(#acces){visibility:hidden}</style>
+<div id="acces"><form id="accesForm" autocomplete="off"><div style="font-size:44px">🔒</div><h1>L’Éclair du français</h1><p>Le site ouvre bientôt. Entre le code d’accès.</p>
+<label class="sr" for="accesCode">Code d’accès</label><input id="accesCode" type="password" inputmode="numeric" required autofocus><button type="submit">Entrer</button><output id="accesMsg" role="alert"></output></form></div>
+<script>(()=>{const K="1b9pk53",h=s=>{let x=2166136261;for(const c of("eclair|"+s.trim().toUpperCase()))x=Math.imul(x^c.codePointAt(0),16777619)>>>0;return x.toString(36)};
+let ok=false;try{ok=localStorage.getItem("eclair.acces")===K}catch{}if(ok){document.documentElement.classList.add("acces-ok");return}
+document.getElementById("accesForm").onsubmit=e=>{e.preventDefault();const v=document.getElementById("accesCode").value;
+if(h(v)===K){try{localStorage.setItem("eclair.acces",K)}catch{}document.documentElement.classList.add("acces-ok")}else{document.getElementById("accesMsg").textContent="Code incorrect, réessaie.";}}})()</script>
+<!-- /ACCES -->
 <a class="skip" href="#main">Aller au contenu</a>
 <svg class="sr" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="bookI" viewBox="0 0 24 24"><path d="M12 6q-5-3-10-1v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
