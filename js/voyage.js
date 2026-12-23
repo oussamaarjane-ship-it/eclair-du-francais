@@ -334,7 +334,7 @@ function renderDiploma(lv, units, u){
   $("vyShare").onclick = async () => {
     const who = input.value.trim() || "Mon enfant";
     const text = `🎓 ${who} a obtenu le diplôme de l’unité ${u} (${unit.title}) du manuel ${lv.name} sur L’Éclair du français ! ⭐`;
-    const url = "https://leclairdufrancais.ma/";
+    const url = location.origin + location.pathname;
     if (navigator.share){ try { await navigator.share({ title: "Diplôme · L’Éclair du français", text, url }); return; } catch (e){ if (e?.name === "AbortError") return; } }
     open("https://wa.me/?text=" + encodeURIComponent(text + " " + url), "_blank", "noopener");
   };
