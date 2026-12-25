@@ -25,7 +25,7 @@ const wait = (p, id, k) => p.waitForFunction(([id, k]) => eclair.hors.status(id)
   // serveur coupé, navigateur redémarré
   await c.close(); srv.kill(); c = await run(); p = await c.newPage(); p.on("pageerror", e => errors.push(e.message));
   await p.goto(BASE + "index.html#cp-p014"); await p.waitForSelector("#fp-14 img"); await p.waitForFunction(() => { const i = document.querySelector("#fp-14 img"); return i.complete && i.naturalWidth > 500; });
-  ok(true, "redémarrage hors ligne : la page 14 s’affiche"); await shot(p, "hors-page14");
+  ok(true, "redémarrage hors ligne : la page 14 s’affiche"); await p.waitForTimeout(700); await shot(p, "hors-page14");
   ok(await p.evaluate(() => [...document.querySelectorAll("link[rel=stylesheet]")].every(l => l.sheet?.cssRules.length)), "styles présents");
   await p.goto(BASE + "index.html?eleve=1#cp-u01-p018-exercice"); await p.waitForSelector(".choices [data-c]"); ok(await p.evaluate(() => { const i = document.querySelector(".pic img"); return i.decode().then(() => i.naturalWidth > 0); }), "exercice et image hors ligne, depuis un lien élève");
   const media = await p.evaluate(async () => {
