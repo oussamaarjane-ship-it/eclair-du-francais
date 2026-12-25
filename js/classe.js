@@ -27,6 +27,7 @@ const ICON = {
   redo: I('<path d="m15 7 5 5-5 5M20 12H10a6 6 0 0 0 0 12" transform="translate(0 -3)"/>'),
   more: I('<circle cx="5" cy="12" r="1.500" fill="currentColor"/><circle cx="12" cy="12" r="1.500" fill="currentColor"/><circle cx="19" cy="12" r="1.500" fill="currentColor"/>'),
   full: I('<path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/>'),
+  share: I('<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2v2h-2zM16 17h2v3h-2zM19 18.500h1.500V20H19z"/>'),
   prev: I('<path d="m15 5-7 7 7 7"/>'), next: I('<path d="m9 5 7 7-7 7"/>'),
   play: I('<path d="M7 4v16l13-8z" fill="currentColor"/>'), pause: I('<path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"/>'),
   stop: I('<rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/>'), again: I('<path d="M5 12a7 7 0 1 0 2-5L4 10M4 4v6h6"/>')
@@ -108,7 +109,7 @@ function buildSheets(){
   return [{ id: "tableau:" + base[0].id, board: true, ratio: 16 / 9 }];
 }
 const frame = ([x, y, w, h]) => { const m = .015, X = Math.max(0, x - m), Y = Math.max(0, y - m); return [X, Y, Math.min(1, x + w + m) - X, Math.min(1, y + h + m) - Y]; };
-const printed = n => C.acts.find(a => a.pdfPage === n)?.printedPage ?? n - (C.toc?.printedOffset || 0);
+const printed = n => E.printedOf(C.toc, n);
 const sceneKey = () => shownIds().join("+");
 
 function show(){
@@ -522,7 +523,7 @@ function build(){
   <header class="cl-top"><div class="cl-where"><p id="clWhere" aria-live="polite"></p><p id="clTitle"></p></div>
     <nav class="cl-nav" aria-label="Pages"><button type="button" id="clPrev" aria-label="Page précédente">${ICON.prev}</button><form id="clGo"><label class="sr" for="clPage">Page</label><input id="clPage" type="number" min="1" inputmode="numeric"></form><button type="button" id="clNext" aria-label="Page suivante">${ICON.next}</button></nav>
     <div class="cl-acts" id="clActs"></div>
-    <button type="button" class="cl-full" id="clFull" aria-label="Plein écran" title="Plein écran">${ICON.full}</button><button type="button" class="cl-quit" id="clQuit">Quitter <span>la classe</span></button></header>
+    <button type="button" class="cl-share" id="clShare" aria-label="Partager avec la classe" title="Partager avec la classe">${ICON.share}</button><button type="button" class="cl-full" id="clFull" aria-label="Plein écran" title="Plein écran">${ICON.full}</button><button type="button" class="cl-quit" id="clQuit">Quitter <span>la classe</span></button></header>
   <div class="cl-view" id="clView"><div class="cl-rect" id="clRect" hidden></div><div id="clLaser"></div><button type="button" id="clBack" class="cl-btn gold" hidden>↩ Cadrage précédent</button></div>
   <aside id="clDock" hidden aria-label="Écoute et correction"></aside>
   <footer class="cl-foot"><div class="cl-opts" id="clOpts" hidden></div>
@@ -555,7 +556,7 @@ async function action(what){
 }
 
 function clicks(e){
-  const b = e.target.closest("button"); if (!b || b.closest("#clAsk")) return;
+  const b = e.target.closest("button"); if (!b || b.closest("#clAsk, #partage")) return;
   const d = b.dataset;
   if (!b.closest("#clMore") && b.id !== "clMoreBtn") closePop();
   if (b.closest(".cl-cache")){
@@ -575,7 +576,7 @@ function clicks(e){
   else if (d.line != null){ const i = +d.line; if (P.on && P.i === i && P.key === sceneSound()) pauseSound(); else playLine(i); }
   else if (d.pick != null) setFix({ pick: d.pick });
   else ({
-    clPrev: () => turn(-1), clNext: () => turn(1), clQuit: quit, clFull: fullscreen, clBack: frameBack, clBoard: toggleBoard, clUndo: undo, clRedo: redo,
+    clPrev: () => turn(-1), clNext: () => turn(1), clQuit: quit, clFull: fullscreen, clShare: () => E.partage.open(C.act ? C.act.id : `${C.lv}-p${pad3(C.page)}`), clBack: frameBack, clBoard: toggleBoard, clUndo: undo, clRedo: redo,
     clMoreBtn: () => { const m = q("#clMore"); m.hidden = !m.hidden; b.setAttribute("aria-expanded", !m.hidden); },
     clPlay: playAll, clStop: stopSound, clRec: playRec, clMask: () => { C.masked = !C.masked; dock(); },
     clAgain: () => { if (P.rec){ audio.currentTime = 0; audio.play().catch(() => {}); } else play(P.items.length ? P.items : soundItems(), P.key || sceneSound(), P.items.length ? P.i : 0, false); },
@@ -584,6 +585,7 @@ function clicks(e){
   })[b.id]?.();
 }
 function keys(e){
+  if (E.partage.box) return;                    // la fenêtre de partage gère ses touches
   e.stopPropagation();                          // le lecteur, derrière, ne doit pas réagir
   const typing = e.target.closest?.("input"), mod = e.ctrlKey || e.metaKey;
   if (e.key === "Tab"){

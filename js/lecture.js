@@ -77,7 +77,7 @@ async function open(lv, page){
   if (!items.length) return;
   if (G.on) close(false);
   E.quiet();
-  Object.assign(G, { on: true, lv, page, items, i: 0, group: -1, word: "", sons: sons[lv]?.[page] || [], quiz: here.find(a => a.type === "quiz" || a.type === "exercice"), printed: here[0]?.printedPage ?? page - (toc.printedOffset || 0), title: (oral || poem)?.title || "" });
+  Object.assign(G, { on: true, lv, page, items, i: 0, group: -1, word: "", sons: sons[lv]?.[page] || [], quiz: here.find(a => a.type === "quiz" || a.type === "exercice"), printed: E.printedOf(toc, page), title: (oral || poem)?.title || "" });
   const first = items.findIndex(x => !x.d && !/^(Unité \d|Activité |J[e’'])/.test(x.text)); G.i = Math.max(0, first);
   box = document.createElement("aside");
   box.id = "guide"; box.tabIndex = -1; box.setAttribute("role", "dialog"); box.setAttribute("aria-label", "Lecture guidée");

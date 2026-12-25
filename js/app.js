@@ -226,6 +226,8 @@ window.eclair={$,esc,pad3,store,getJSON,show,level,frVoice:()=>frVoice(),get lev
 /* accès au lecteur et à la voix pour les modules (classe interactive…) */
 Object.defineProperty(window.eclair,"voiceSession",{get:()=>voiceSession});
 Object.assign(window.eclair,{
+  /* numéro imprimé d’une page du fichier (CM2 : les pages 82 et 83 sont imprimées deux fois) */
+  printedOf:(toc,n)=>n-(toc?.printedOffset||0)+(toc?.printedShift&&n>=toc.printedShift.from?toc.printedShift.by:0),
   reduceMotion,pageSrc,thumbSrc,audio,parseVTT,
   loadTrack:(id,src)=>loadTrack(id,src),
   utter:(...x)=>utter(...x),castOf:(a,r)=>castOf(a,r),sentences:t=>sentences(t),
@@ -1012,7 +1014,7 @@ function actHead(a, lv){
     <div><span class="chip">${esc(lv.name)} · Unité ${a.unit} · Page ${a.printedPage}</span>
       <h1>${esc(a.title)}</h1>${a.subtitle ? `<p>${esc(a.subtitle)}</p>` : ""}</div>
     <a class="btn btn-ghost" href="#${lv.id}-p${pad3(a.pdfPage)}">Voir la page ${a.printedPage} du manuel</a>
-    <button class="btn btn-ghost" type="button" data-classe="${esc(a.id)}">Classe interactive</button>
+    <button class="btn btn-ghost" type="button" data-classe="${esc(a.id)}">Classe interactive</button><button type="button" class="btn btn-ghost" data-partage="${esc(a.id)}">Partager</button>
   </div></div>`;
   setTimeout(()=>weekTabs(a,lv),0);
   return `<div class="a-head pf-head"><div class="inner">
@@ -1020,7 +1022,7 @@ function actHead(a, lv){
     <div class="pf-title"><p class="pf-crumb">${esc(lv.name)} › Unité ${a.unit} › Page ${a.printedPage}</p>
       <h1><span class="pf-chip k-${a.type}">${KIND[a.type]}</span>${esc(a.title)}</h1></div>
     <div class="pf-links"><a class="pf-ghost" href="#${lv.id}-p${pad3(a.pdfPage)}">📖 Ouvrir la page ${a.printedPage}</a>
-      <button class="pf-ghost" type="button" data-classe="${esc(a.id)}">Classe interactive</button></div>
+      <button class="pf-ghost" type="button" data-classe="${esc(a.id)}">Classe interactive</button><button type="button" class="pf-ghost" data-partage="${esc(a.id)}">Partager</button></div>
     <nav class="pf-tabs" id="pfTabs" aria-label="Activités de la semaine"></nav>
   </div></div>`;
 }

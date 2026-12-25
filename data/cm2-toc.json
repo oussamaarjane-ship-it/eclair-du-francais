@@ -2,6 +2,10 @@
  "level": "cm2",
  "pageCount": 242,
  "printedOffset": 0,
+ "printedShift": {
+  "from": 84,
+  "by": -2
+ },
  "front": [
   {
    "page": 1,
