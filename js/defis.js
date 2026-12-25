@@ -18,6 +18,7 @@ const dfStars = () => store.get("defis") || {};
 function dfSaveStars(game, n){
   const all = dfStars(), k = `${DF.lv}-${DF.u}-${game}`;
   if ((all[k] || 0) < n){ all[k] = n; store.set("defis", all); }
+  window.eclair.trace?.("defis", k);
 }
 const dfStarOf = (game, lv = DF.lv, u = DF.u) => dfStars()[`${lv}-${u}-${game}`] || 0;
 const dfTotal = () => Object.values(dfStars()).reduce((a, b) => a + b, 0);

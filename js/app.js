@@ -1352,7 +1352,7 @@ function quizBox(a,box,interrupt=()=>{}){
   const n=a.questions.length;
   function showQuestion(focus){
     if(i===n){
-      store.set("done."+a.id,true);
+      store.set("done."+a.id,true);window.eclair.trace?.("activite",a.id,score,n);
       box.innerHTML=`<div class="pf-steps">${a.questions.map(()=>'<i class="d"></i>').join("")}</div><div class="pf-end"><div class="pf-medal">${score===n?"🏆":score>=n/2?"⭐":"👍"}</div><h2>Bravo, tu as terminé !</h2><p>Bonnes réponses au premier essai : <b>${score} sur ${n}</b></p><div class="pf-endbtn"><button id="restart" class="pf-ghost2" type="button">↻ Recommencer</button><a class="pf-cta" href="#activites">Autres activités</a></div></div>`;
       $("restart").onclick=()=>{score=i=0;showQuestion(true)};
       $("restart").focus();return;
@@ -1439,6 +1439,7 @@ function renderExercise(a, lv, el){
   const box = el.querySelector("#ex");
   const draw = () => {
     if (st.done){
+      store.set("done." + a.id, true); window.eclair.trace?.("activite", a.id, st.firstTry, a.items.length);
       box.innerHTML = `<p class="q">Bravo, tu as terminé !</p>
         <p class="fb ok">Tu as trouvé ${st.firstTry} réponse${st.firstTry > 1 ? "s" : ""} sur ${a.items.length} du premier coup.</p>
         <div class="ex-actions"><button class="btn btn-gold" id="again" type="button">Recommencer</button>
