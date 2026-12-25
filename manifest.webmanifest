@@ -1,0 +1,16 @@
+{
+  "name": "L’Éclair du français",
+  "short_name": "L’Éclair",
+  "description": "Les manuels de français du CP au CE6 : pages, chants, dialogues et exercices.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1167e6",
+  "icons": [
+    { "src": "media/ui/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "media/ui/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "media/ui/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

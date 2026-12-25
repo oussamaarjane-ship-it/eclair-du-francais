@@ -1,0 +1,26 @@
+/* L’Éclair du français — fenêtres « Hors connexion » et « Espace Parents » */
+.ec-win{--n:#0f2366;--b:#1d4fe0;position:fixed;inset:0;z-index:85;display:grid;place-items:center;padding:16px;background:#07123ab8;overflow:auto}
+.ec-win>div{position:relative;background:#fff;color:var(--n);border-radius:22px;padding:26px 28px;width:min(760px,100%);box-sizing:border-box}
+.ec-win>div:focus{outline:0}
+.ec-win :focus-visible{outline:4px solid #ff8a00;outline-offset:2px;box-shadow:none}
+.ec-win h2{margin:0 60px 10px 0;font:800 clamp(24px,3vw,32px)/1.15 var(--round);color:var(--n)}
+.ec-win h3{margin:0;font:700 19px/1.2 var(--round);color:var(--n)}
+.ec-win p{margin:0 0 14px;font-size:17px;line-height:1.45}
+.ec-win button,.ec-btn{min-height:46px;border:0;border-radius:12px;padding:6px 16px;background:#e7eeff;color:var(--n);font:700 16px/1.15 var(--round);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.ec-win button:hover,.ec-btn:hover{background:#d6e2ff}
+.ec-win .gold{background:#ffc53d}.ec-win .gold:hover{background:#ffd668}
+.ec-win .red{background:#c81e1e;color:#fff}.ec-win .red:hover{background:#a81818}
+.ec-x{position:absolute;right:16px;top:16px;width:46px;padding:0!important;font-size:20px!important}
+.ec-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.ec-tabs [aria-pressed=true]{background:var(--b);color:#fff}
+.hl-list{list-style:none;margin:0 0 14px;padding:0}
+.hl-list li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px 16px;align-items:center;padding:10px 0;border-top:1px solid #dfe7f8}
+.hl-n b{font:700 18px/1.2 var(--round);display:block}.hl-n span{font-size:15px;color:#44517f}
+.hl-size{font-size:15px;color:#44517f;white-space:nowrap}
+.hl-do{display:flex;gap:8px}
+.hl-list progress{grid-column:1/-1;width:100%;height:12px;accent-color:var(--b)}
+.hl-list li p{grid-column:1/-1;margin:0;font-size:15px;color:#7a3b00}
+.hl-note{font-size:15px!important;color:#44517f;margin:0!important}
+.foot-more{display:block;margin-top:10px}.foot-more button,.toc-more button{background:none;border:0;min-height:44px;padding:4px 12px;font:700 15px/1.2 var(--round);color:#1d4fe0;cursor:pointer;text-decoration:underline}
+.toc-more{display:flex;flex-wrap:wrap;gap:0 6px;border-top:1px solid #dfe7f8;padding:6px 8px;flex:none}
+@media(max-width:620px){.ec-win{padding:0;place-items:stretch}.ec-win>div{border-radius:0;padding:18px 16px;min-height:100%}.hl-list li{grid-template-columns:minmax(0,1fr) auto}.hl-do{grid-column:1/-1}.hl-do button{flex:1}}

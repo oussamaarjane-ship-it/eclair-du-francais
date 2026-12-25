@@ -46,7 +46,7 @@ function draw(){
   card.innerHTML = state === "right" && !r ? "" : `<div class="prof-h"><button type="button" data-prof="toggle" aria-expanded="${open}"><b>Professeur Éclair</b><span>${open ? "Replier" : state === "right" ? "Voir la règle" : "Un indice"}</span></button></div>
     ${open ? `<p role="status">${esc(text)}</p><button type="button" class="prof-off" data-prof="off">Ne plus m’aider</button>` : ""}`;
 }
-const wrong = () => { if (now && !off()){ now.state = "wrong"; now.open = true; draw(); } };          // l’élève peut réessayer tout de suite
+const wrong = () => { if (now && !off()){ now.state = "wrong"; now.open = true; draw(); now.card.scrollIntoView({ block: "nearest" }); } };          // l’élève peut réessayer tout de suite
 const right = () => { if (now && !off()){ now.state = "right"; now.open = true; draw(); } };          // la règle vient après la bonne réponse
 document.addEventListener("click", e => {
   const b = e.target.closest?.("[data-prof]"); if (!b || !now) return;

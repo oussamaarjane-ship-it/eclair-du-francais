@@ -31,6 +31,8 @@
 <link rel="stylesheet" href="css/lecture.css">
 <link rel="stylesheet" href="css/partage.css">
 <link rel="stylesheet" href="css/professeur.css">
+<link rel="stylesheet" href="css/fenetres.css">
+<link rel="manifest" href="manifest.webmanifest">
 </head>
 <body>
 <!-- ACCES : écran à code tant que le site n’est pas lancé. Pour l’enlever : supprimer ce bloc jusqu’à /ACCES. -->
@@ -124,7 +126,7 @@ if(h(v)===K){try{localStorage.setItem("eclair.acces",K)}catch{}document.document
       </div>
       <div id="workList" aria-live="polite"></div>
     </section>
-    <footer class="foot">L’Éclair du français · Toutes les leçons : <a href="cp/">CP</a>, <a href="ce1/">CE1</a>, <a href="ce2/">CE2</a>, <a href="cm1/">CM1</a>, <a href="cm2/">CM2</a> et <a href="ce6/">CE6</a></footer>
+    <footer class="foot">L’Éclair du français · Toutes les leçons : <a href="cp/">CP</a>, <a href="ce1/">CE1</a>, <a href="ce2/">CE2</a>, <a href="cm1/">CM1</a>, <a href="cm2/">CM2</a> et <a href="ce6/">CE6</a><span class="foot-more"><button type="button" data-hors="cp">Hors connexion</button></span></footer>
   </section>
   <!-- Lecteur -->
   <section id="reader" class="view" hidden aria-label="Lecteur du manuel">
@@ -201,6 +203,7 @@ if(h(v)===K){try{localStorage.setItem("eclair.acces",K)}catch{}document.document
         <div class="toc-head"><h2 id="tocTitle">Sommaire</h2><button class="btn btn-icon" id="tocClose" type="button" aria-label="Fermer le sommaire">✕</button></div>
         <nav id="bookLevels" aria-label="Manuels"></nav>
         <div class="toc-list" id="tocList"></div>
+        <div class="toc-more"><button type="button" data-hors="">Télécharger cette unité</button></div>
       </div>
     </div>
   </section>
@@ -245,5 +248,6 @@ if(h(v)===K){try{localStorage.setItem("eclair.acces",K)}catch{}document.document
 <script src="js/lecture.js"></script>
 <script src="js/vendor/qrcode.js"></script>
 <script src="js/partage.js"></script>
+<script src="js/hors-ligne.js"></script>
 </body>
 </html>
