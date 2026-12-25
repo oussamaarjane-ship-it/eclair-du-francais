@@ -118,7 +118,7 @@ function draw(){
       ${tone ? `<p class="gd-tone"><b>${tone[0]}</b>${tone[1]}</p>` : ""}${/,/.test(it.text) ? `<p class="gd-tone"><b>,</b>Une virgule : fais une petite pause.</p>` : ""}
       ${it.text.split(/\s+/).length > 5 ? `<p class="gd-tone"><b>◌</b>${it.who ? `Que veut dire ${esc(/^(le|la|les|l['’])/i.test(it.who) ? it.who.charAt(0).toLowerCase() + it.who.slice(1) : it.who)} ? Redis-le avec tes mots.` : "As-tu compris ? Redis cette phrase avec tes mots."}</p>` : ""}
       ${G.quiz ? `<a class="gd-link" href="#${esc(G.quiz.id)}">Vérifier avec l’exercice de la page</a>` : ""}</section>` : ""}
-    ${G.tip ? `<details class="gd-prof"><summary>Conseil du Professeur Éclair</summary><p>${esc(G.tip)}</p></details>` : ""}
+    ${G.tip ? `<details class="gd-prof"><summary>${E.prof.face("salut")}Conseil du Professeur Éclair</summary><p>${esc(G.tip)}</p></details>` : ""}
     <section class="gd-rec"><h3>À toi de lire</h3><div id="gdRec"></div><p class="gd-note" id="gdMsg" role="status"></p></section>
   </div>`;
   drawRec(); mark(it.b);

@@ -422,14 +422,14 @@ function fixView(){
     return `<div class="cl-none"><p>${acts.length ? "Correction vérifiée disponible pour :" : "Pas de corrigé vérifié pour cette page."}</p>
       ${acts.map(a => `<button type="button" class="cl-btn gold" data-act="${esc(a.id)}" data-tab="fix">${KINDS[a.type]} : ${esc(a.title)}</button>`).join("")}
       <p>${acts.length ? "Pour le reste de la page" : "Vous pouvez corriger vous-même"} : cachez la réponse, puis révélez-la, ou écrivez-la au stylo.</p>
-      ${E.prof.method(C.lv, C.toc, C.page) ? `<p class="cl-prof"><b>Professeur Éclair</b>${esc(E.prof.method(C.lv, C.toc, C.page))}</p>` : ""}<div class="cl-two"><button type="button" class="cl-btn" data-tool="cache">${ICON.cache}Cache</button><button type="button" class="cl-btn" data-tool="pen">${ICON.pen}Stylo</button></div></div>`;
+      ${E.prof.method(C.lv, C.toc, C.page) ? `<div class="cl-prof">${E.prof.face("salut")}<p><b>Professeur Éclair</b>${esc(E.prof.method(C.lv, C.toc, C.page))}</p></div>` : ""}<div class="cl-two"><button type="button" class="cl-btn" data-tool="cache">${ICON.cache}Cache</button><button type="button" class="cl-btn" data-tool="pen">${ICON.pen}Stylo</button></div></div>`;
   }
   const i = C.qi = clamp(C.act.type === "exercice" ? C.item : C.qi, 0, list.length - 1), x = list[i], st = C.fix[x.key] || {};
   return `<p class="cl-step">${i + 1} sur ${list.length} · ${esc(x.ask)}</p>
     <p class="cl-q">${esc(st.open ? x.full : x.text)}</p>
     <div class="cl-choices">${x.choices.map(c => `<button type="button" data-pick="${esc(c)}" aria-pressed="${st.pick === c}" ${st.open ? "disabled" : ""} class="${st.open ? c === x.answer ? "good" : st.pick === c ? "bad" : "" : ""}">${st.open && c === x.answer ? "✓ " : st.open && st.pick === c ? "✕ " : ""}${esc(c)}</button>`).join("")}</div>
     <p class="cl-why" role="status">${st.open ? `${st.pick ? st.pick === x.answer ? "<b>Bravo la classe !</b> " : `<b>La classe a proposé « ${esc(st.pick)} ».</b> ` : ""}${esc(x.why)}` : st.pick ? `Proposition de la classe : <b>${esc(st.pick)}</b>` : "Quelle est la proposition de la classe ?"}</p>
-    ${st.open ? "" : st.hint ? `<p class="cl-prof" role="status"><b>Professeur Éclair</b>${esc(E.prof.hint(C.act, i))}</p>` : `<button type="button" class="cl-btn" id="clHint">Indice du Professeur Éclair</button>`}
+    ${st.open ? "" : st.hint ? `<div class="cl-prof" role="status">${E.prof.face("pense")}<p><b>Professeur Éclair</b>${esc(E.prof.hint(C.act, i))}</p></div>` : `<button type="button" class="cl-btn" id="clHint">Indice du Professeur Éclair</button>`}
     <div class="cl-two"><button type="button" class="cl-btn gold" id="clReveal">${st.open ? "Masquer" : "Révéler"}</button><button type="button" class="cl-btn" id="clNextQ" ${i === list.length - 1 ? "disabled" : ""}>Suivant ${ICON.next}</button></div>
     ${i ? '<button type="button" class="cl-link" id="clPrevQ">← Précédent</button>' : ""}`;
 }

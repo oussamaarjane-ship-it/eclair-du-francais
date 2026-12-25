@@ -1,6 +1,6 @@
 /* L’Éclair du français — « Professeur Éclair » : un indice, le temps de réessayer, puis la règle.
    Tous les textes viennent de data/aides.json : ni compte, ni service extérieur.
-   Aucun dessin : le visuel officiel du personnage reste à fournir (voir outils/LISEZ-MOI.md). */
+   Le personnage est dessiné par outils/professeur-dessin.py : salut, pense (indice), bravo (règle). */
 "use strict";
 {
 const E = window.eclair;
@@ -29,6 +29,8 @@ function method(lv, toc, page){
   return m ? m[["cp", "ce1"].includes(lv) ? 0 : 1] || m[0] : "";
 }
 
+const face = pose => `<img class="prof-img" src="media/ui/professeur-${pose}.svg" alt="" width="200" height="212">`;
+
 /* ---------- parcours individuel : une petite carte sous la réponse ---------- */
 const off = () => store.get("prof") === "off";
 async function ask(after, a, i){
@@ -43,8 +45,8 @@ function draw(){
   if (off()){ card.className = "prof off"; card.innerHTML = '<button type="button" data-prof="on">Activer les indices du Professeur Éclair</button>'; return; }
   card.className = "prof" + (open ? " open" : "");
   const text = state === "right" ? r : h;
-  card.innerHTML = state === "right" && !r ? "" : `<div class="prof-h"><button type="button" data-prof="toggle" aria-expanded="${open}"><b>Professeur Éclair</b><span>${open ? "Replier" : state === "right" ? "Voir la règle" : "Un indice"}</span></button></div>
-    ${open ? `<p role="status">${esc(text)}</p><button type="button" class="prof-off" data-prof="off">Ne plus m’aider</button>` : ""}`;
+  card.innerHTML = state === "right" && !r ? "" : `${face(!open ? "salut" : state === "right" ? "bravo" : "pense")}<div class="prof-b"><div class="prof-h"><button type="button" data-prof="toggle" aria-expanded="${open}"><b>Professeur Éclair</b><span>${open ? "Replier" : state === "right" ? "Voir la règle" : "Un indice"}</span></button></div>
+    ${open ? `<p role="status">${esc(text)}</p><button type="button" class="prof-off" data-prof="off">Ne plus m’aider</button>` : ""}</div>`;
 }
 const wrong = () => { if (now && !off()){ now.state = "wrong"; now.open = true; draw(); now.card.scrollIntoView({ block: "nearest" }); } };          // l’élève peut réessayer tout de suite
 const right = () => { if (now && !off()){ now.state = "right"; now.open = true; draw(); } };          // la règle vient après la bonne réponse
@@ -54,6 +56,6 @@ document.addEventListener("click", e => {
   else { store.set("prof", b.dataset.prof === "off" ? "off" : "on"); now.open = b.dataset.prof === "on"; }
   draw(); now.card.querySelector("button")?.focus({ preventScroll: true });
 });
-window.eclair.prof = { load, hint, rule, because, method, ask, wrong, right };
+window.eclair.prof = { load, hint, rule, because, method, face, ask, wrong, right };
 load();
 }

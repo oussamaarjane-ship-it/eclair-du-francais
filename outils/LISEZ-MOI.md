@@ -10,6 +10,7 @@ Rien ici n’est nécessaire pour faire marcher le site.
 | `generer-offline.py` | `js/offline.js`, copie des données pour l’ouverture en `file://` |
 | `generer-hors-ligne.py` | `data/hors-ligne.json` et la version de `sw.js`, **toujours en dernier** |
 | `qr/exporter.js` | QR en SVG et index CSV, relus automatiquement |
+| `professeur-dessin.py` | les trois images du Professeur Éclair |
 | `preparer-lancement.py`, `LANCEMENT.md` | changement d’adresse, sur une copie |
 
 Après une modification de `data/`, `css/`, `js/`, `media/` ou `pages/` :
@@ -32,6 +33,5 @@ NIVEAU=ce1 node outils/tests/niveaux.js   # cp, ce1, ce2, cm1, cm2, ce6
 ```
 
 ## À fournir ou à valider
-- Le dessin officiel du **Professeur Éclair** n’est pas dans `media/`. L’aide est donc en texte. Pour l’ajouter : une image détourée, puis une balise dans `js/professeur.js` (`draw`).
 - `lecture-a-valider.csv` liste les passages de CP, CE1 et CE2 dont la reconnaissance automatique est douteuse. La lecture guidée les montre sans les lire à voix haute.
 - L’image de la gomme (`media/cp/cp-u01-p018-gomme.webp`) est petite : elle est floue en grand écran.

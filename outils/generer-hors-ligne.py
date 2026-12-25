@@ -19,7 +19,7 @@ def media(o):
 
 levels = json.loads((ROOT / "data/levels.json").read_text())
 own = {f for lv in levels for f in glob(f"data/{lv['id']}-*.json")}
-app = [f for f in glob("index.html", "manifest.webmanifest", "favicon.*", "apple-touch-icon.png", "css/*.css", "js/*.js", "js/vendor/*.js", "fonts/*.woff*", "data/*.json", "media/ui/*.webp", "media/ui/icone-*.png", "media/covers/*")
+app = [f for f in glob("index.html", "manifest.webmanifest", "favicon.*", "apple-touch-icon.png", "css/*.css", "js/*.js", "js/vendor/*.js", "fonts/*.woff*", "data/*.json", "media/ui/*.webp", "media/ui/*.svg", "media/ui/icone-*.png", "media/covers/*")
        if f not in own and f not in ("js/offline.js", "data/hors-ligne.json")]
 units = {}
 for lv in levels:
