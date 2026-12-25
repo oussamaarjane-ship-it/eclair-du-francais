@@ -16,7 +16,7 @@ const stickersOf = (lv, u) => prog()[`${lv}-${u}`] || {};          // { mot: 1 (
 function saveSticker(lv, u, w, gold){
   const all = prog(), k = `${lv}-${u}`, cur = all[k] || {};
   if ((cur[w] || 0) < (gold ? 2 : 1)) cur[w] = gold ? 2 : 1;
-  all[k] = cur; store.set("voyage", all);
+  all[k] = cur; store.set("voyage", all); window.eclair.trace?.("voyage", k);
 }
 const countOf = (lv, u) => Object.keys(stickersOf(lv, u)).length;
 const starsOf = (lv, u) => { const c = countOf(lv, u); return c >= 10 ? 3 : c >= 6 ? 2 : c >= 3 ? 1 : 0; };

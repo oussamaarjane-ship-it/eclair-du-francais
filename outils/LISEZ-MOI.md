@@ -1,0 +1,37 @@
+# Outils du site
+
+Rien ici n’est nécessaire pour faire marcher le site.
+
+| Fichier | Rôle |
+|---|---|
+| `controler-lecture.py` | contrôle les textes à lire ; écrit `lecture-a-valider.csv` |
+| `lecture-corrections.json` | zones relues à l’œil sur l’image |
+| `pages_lecons.py` | pages de leçon, plan du site, `robots.txt` |
+| `generer-offline.py` | `js/offline.js`, copie des données pour l’ouverture en `file://` |
+| `generer-hors-ligne.py` | `data/hors-ligne.json` et la version de `sw.js`, **toujours en dernier** |
+| `qr/exporter.js` | QR en SVG et index CSV, relus automatiquement |
+| `professeur-dessin.py` | les trois images du Professeur Éclair |
+| `preparer-lancement.py`, `LANCEMENT.md` | changement d’adresse, sur une copie |
+
+Après une modification de `data/`, `css/`, `js/`, `media/` ou `pages/` :
+```
+python3 outils/generer-offline.py && python3 outils/generer-hors-ligne.py
+```
+
+## Tests (Playwright, voix simulée)
+```
+python3 -m http.server 8766 &
+node outils/tests/classe.js        # séance témoin CP, annotations, cadrages
+node outils/tests/tactile.js       # tablette, téléphone, deux pages
+node outils/tests/lecture.js       # lecture guidée, micro
+JSQR=/chemin/jsQR.js node outils/tests/partage.js
+node outils/tests/professeur.js
+node outils/tests/hors-ligne.js    # lance et coupe son propre serveur
+node outils/tests/parents.js
+CODE=… node outils/tests/acces.js  # le code n’est écrit nulle part dans le dépôt
+NIVEAU=ce1 node outils/tests/niveaux.js   # cp, ce1, ce2, cm1, cm2, ce6
+```
+
+## À fournir ou à valider
+- `lecture-a-valider.csv` liste les passages de CP, CE1 et CE2 dont la reconnaissance automatique est douteuse. La lecture guidée les montre sans les lire à voix haute.
+- L’image de la gomme (`media/cp/cp-u01-p018-gomme.webp`) est petite : elle est floue en grand écran.

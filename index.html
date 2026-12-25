@@ -27,6 +27,12 @@
 <link rel="stylesheet" href="css/reader.css">
 <link rel="stylesheet" href="css/defis.css">
 <link rel="stylesheet" href="css/voyage.css">
+<link rel="stylesheet" href="css/classe.css">
+<link rel="stylesheet" href="css/lecture.css">
+<link rel="stylesheet" href="css/partage.css">
+<link rel="stylesheet" href="css/professeur.css">
+<link rel="stylesheet" href="css/fenetres.css">
+<link rel="manifest" href="manifest.webmanifest">
 </head>
 <body>
 <!-- ACCES : écran à code tant que le site n’est pas lancé. Pour l’enlever : supprimer ce bloc jusqu’à /ACCES. -->
@@ -120,7 +126,7 @@ if(h(v)===K){try{localStorage.setItem("eclair.acces",K)}catch{}document.document
       </div>
       <div id="workList" aria-live="polite"></div>
     </section>
-    <footer class="foot">L’Éclair du français · Toutes les leçons : <a href="cp/">CP</a>, <a href="ce1/">CE1</a>, <a href="ce2/">CE2</a>, <a href="cm1/">CM1</a>, <a href="cm2/">CM2</a> et <a href="ce6/">CE6</a></footer>
+    <footer class="foot">L’Éclair du français · Toutes les leçons : <a href="cp/">CP</a>, <a href="ce1/">CE1</a>, <a href="ce2/">CE2</a>, <a href="cm1/">CM1</a>, <a href="cm2/">CM2</a> et <a href="ce6/">CE6</a><span class="foot-more"><button type="button" data-parents="">Espace Parents</button><button type="button" data-hors="cp">Hors connexion</button></span></footer>
   </section>
   <!-- Lecteur -->
   <section id="reader" class="view" hidden aria-label="Lecteur du manuel">
@@ -145,6 +151,10 @@ if(h(v)===K){try{localStorage.setItem("eclair.acces",K)}catch{}document.document
       </button>
       <a class="rtool r-square r-extra" id="dlBtn" href="#" download aria-label="Télécharger la page" title="Télécharger la page"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg></a>
       <button class="rtool r-square r-extra" id="printBtn" type="button" aria-label="Imprimer la page" title="Imprimer la page"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button>
+      <button class="rtool" id="classeBtn" type="button" data-classe="" aria-label="Classe interactive" title="Classe interactive : projeter et annoter la page">
+        <svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="13" rx="1.5"/><path d="M8 21l4-4 4 4M7 12l3-3 2 2 4-4"/></svg><span>Classe interactive</span>
+      </button>
+      <button class="rtool r-square r-extra" id="shareBtn" type="button" data-partage="" aria-label="Partager avec la classe" title="Partager avec la classe (QR code)"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2v2h-2zM16 17h2v3h-2z"/></svg></button>
       <button class="rtool r-square" id="fsBtn" type="button" aria-label="Plein écran" title="Plein écran" hidden>
         <svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg>
       </button>
@@ -193,6 +203,7 @@ if(h(v)===K){try{localStorage.setItem("eclair.acces",K)}catch{}document.document
         <div class="toc-head"><h2 id="tocTitle">Sommaire</h2><button class="btn btn-icon" id="tocClose" type="button" aria-label="Fermer le sommaire">✕</button></div>
         <nav id="bookLevels" aria-label="Manuels"></nav>
         <div class="toc-list" id="tocList"></div>
+        <div class="toc-more"><button type="button" data-parents="">Espace Parents</button><button type="button" data-hors="">Télécharger cette unité</button></div>
       </div>
     </div>
   </section>
@@ -228,8 +239,16 @@ if(h(v)===K){try{localStorage.setItem("eclair.acces",K)}catch{}document.document
   </div>
 </div>
 
+<script src="js/config.js"></script>
 <script src="js/app.js"></script>
 <script src="js/defis.js"></script>
 <script src="js/voyage.js"></script>
+<script src="js/professeur.js"></script>
+<script src="js/classe.js"></script>
+<script src="js/lecture.js"></script>
+<script src="js/vendor/qrcode.js"></script>
+<script src="js/partage.js"></script>
+<script src="js/parents.js"></script>
+<script src="js/hors-ligne.js"></script>
 </body>
 </html>

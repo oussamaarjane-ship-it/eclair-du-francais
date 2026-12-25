@@ -1,0 +1,21 @@
+/* L’Éclair du français — « Partager avec la classe » et mode élève */
+body.eleve :is([data-classe],[data-partage],.vy-teach){display:none!important}
+#partage{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:16px;background:#07123ab8;overflow:auto}
+#partage>div{position:relative;display:grid;grid-template-columns:auto minmax(260px,400px);gap:30px;align-items:center;background:#fff;color:#0f2366;border-radius:22px;padding:28px;max-width:100%}
+#partage>div:focus{outline:0}
+#partage :focus-visible{outline:4px solid #ff8a00;outline-offset:2px;box-shadow:none}
+.pa-qr{width:min(74vh,52vw,680px);text-align:center}
+#partage .pa-qr svg{display:block;width:100%;height:auto;stroke:none}
+.pa-qr b{display:inline-block;background:#c81e1e;color:#fff;font:700 18px/1.2 var(--round);border-radius:8px;padding:7px 14px}
+.pa-txt{display:flex;flex-direction:column;gap:14px;min-width:0}
+#partage h2,#partage p{margin:0}
+#partage h2{font:800 clamp(25px,2.600vw,38px)/1.15 var(--round);color:#0f2366}
+#partage .pa-where{font:700 21px/1.2 var(--round);color:#1d4fe0;padding-right:44px}
+#partage button{min-height:48px;border:0;border-radius:12px;padding:6px 18px;background:#e7eeff;color:#0f2366;font:700 17px/1.1 var(--round);cursor:pointer}
+#partage button:hover{background:#d6e2ff}
+#partage .pa-copy{background:#ffc53d;font-size:20px;min-height:56px}
+#partage .pa-copy:hover{background:#ffd668}
+#partage .pa-x{position:absolute;right:14px;top:14px;width:48px;padding:0;font-size:20px}
+#paUrl{width:100%;box-sizing:border-box;border:1.500px solid #c9d4f2;border-radius:10px;padding:10px;font-size:14px;color:#44517f;background:#f6f8ff}
+.pa-also{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+@media(max-width:820px){#partage>div{grid-template-columns:minmax(0,1fr);gap:16px;padding:18px;justify-items:center}.pa-qr{width:min(70vw,44vh)}.pa-txt{width:100%;gap:10px}}

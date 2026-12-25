@@ -223,6 +223,35 @@ async function route(){
 addEventListener("hashchange", route);
 /* outils partagés avec js/defis.js (les défis de l’éclair) */
 window.eclair={$,esc,pad3,store,getJSON,show,level,frVoice:()=>frVoice(),get levels(){return LEVELS}};
+/* accès au lecteur et à la voix pour les modules (classe interactive…) */
+Object.defineProperty(window.eclair,"voiceSession",{get:()=>voiceSession});
+Object.assign(window.eclair,{
+  /* numéro imprimé d’une page du fichier (CM2 : les pages 82 et 83 sont imprimées deux fois) */
+  printedOf:(toc,n)=>n-(toc?.printedOffset||0)+(toc?.printedShift&&n>=toc.printedShift.from?toc.printedShift.by:0),
+  reduceMotion,pageSrc,thumbSrc,audio,parseVTT,
+  loadTrack:(id,src)=>loadTrack(id,src),
+  utter:(...x)=>utter(...x),castOf:(a,r)=>castOf(a,r),sentences:t=>sentences(t),
+  quiet(){stopAudio();hideMini();sayClose();stopSpeech()},
+  reader:{
+    get lv(){return R.lv},get page(){return R.page},
+    /* page, cadrage et mode de lecture : à noter avant une séance de classe, à remettre après */
+    snapshot(){
+      if(!R.lv||$("reader").hidden)return null;
+      const f=$("fp-"+R.page);
+      return {lv:R.lv,page:R.page,layout,flowZoom,flowFit,viewSize,ratio,left:flow.scrollLeft,
+        at:f?(flow.scrollTop-f.offsetTop)/Math.max(1,f.offsetHeight):0,top:port.scrollTop,side:port.scrollLeft};
+    },
+    restore(s){
+      if(!s||s.lv!==R.lv||$("reader").hidden||s.layout!==layout)return;
+      if(flowOn()){
+        const f=$("fp-"+s.page);if(!f)return;
+        flowZoom=s.flowZoom;flowFit=s.flowFit;setFlowPage(s.page);sizeFlow();
+        flowLock=Date.now()+250;
+        flow.scrollTo({top:f.offsetTop+s.at*f.offsetHeight,left:s.left,behavior:"instant"});
+      }else{viewSize=s.viewSize;ratio=s.ratio;sizePage();port.scrollTop=s.top;port.scrollLeft=s.side}
+    }
+  }
+});
 
 function renderNav(){
   $("topNav").innerHTML = LEVELS.map(l => `<a href="${esc(levelHref(l))}" data-lv="${l.id}">${esc(l.name)}</a>`).join("");
@@ -574,7 +603,7 @@ function captionFor(n){
     return `<a class="fp-act ${a.type}" href="#${a.id}">${chant||poem?"♪":oral?"💬":"✎"} ${label}</a>`;
   }).join("");
   const oral=acts.some(a=>a.type==="oral");
-  return `<figcaption><span class="fp-n">${n}</span>${read&&!oral?`<button type="button" class="fp-act read" data-read="${n}">🔊 Écouter la page</button>`:""}${btn}</figcaption>`;
+  return `<figcaption><span class="fp-n">${n}</span>${read&&!oral?`<button type="button" class="fp-act read" data-read="${n}">🔊 Écouter la page</button>`:""}${btn}${read||acts.some(a=>a.dialogue?.length||a.lines?.length||a.lyrics?.length)?`<button type="button" class="fp-act guide" data-guide="${n}">Lecture guidée</button>`:""}</figcaption>`;
 }
 function buildFlow(lv,force){
   const key=lv.id+":"+R.acts.length;
@@ -702,6 +731,7 @@ function renderHot(){
     return `<a class="btn btn-small ${chant?"btn-gold":""}" href="#${a.id}"><svg class="r-icon" aria-hidden="true"><use href="#${icon}"/></svg>${label}</a>`;
   }).join("");
   if(hasRead&&!here.some(a=>a.type==="oral")){$("pageTools").insertAdjacentHTML("beforeend",'<button type="button" class="read-hint" id="readPage">🔊 Écouter la page</button>');$("readPage").onclick=()=>sayZone(R.lv,R.page,R.read[R.page],0);}
+  if(hasRead||here.some(a=>a.dialogue?.length||a.lines?.length||a.lyrics?.length))$("pageTools").insertAdjacentHTML("beforeend",`<button type="button" class="read-hint" data-guide="${R.page}">Lecture guidée</button>`);
   R.acts.filter(a => a.pdfPage === R.page && a.hotspot && (a.type !== "chant" || a.audio || a.lines)).forEach(a => {
     const [x, y, w, h] = a.hotspot, b = document.createElement("button");
 
@@ -804,7 +834,7 @@ function sayZone(lvId,page,zones,i){
   if(sayHot===hot&&!sayBar.hidden){$("sPlay").click();return}
   /* une seule touche lit toute la page, de haut en bas */
   const order=zones.map((z,j)=>j).sort((x,y)=>zones[x].b[1]-zones[y].b[1]||zones[x].b[0]-zones[y].b[0]);
-  const items=order.flatMap(j=>sentences(zones[j].t).map((text,n,arr)=>({text,kind:"reader",k:0,who:"Lecture de la page",zone:`read-${lvId}-${page}-${j}`,pause:n===arr.length-1?1500:850})));
+  const items=order.flatMap(j=>sentences(zones[j].s||zones[j].t).map((text,n,arr)=>({text,kind:"reader",k:0,who:"Lecture de la page",zone:`read-${lvId}-${page}-${j}`,pause:n===arr.length-1?1500:850})));
   sayStart(items,{title:"Lecture de la page",href:"",hot,lv:lvId});
 }
 function miniToggle(a){
@@ -984,13 +1014,15 @@ function actHead(a, lv){
     <div><span class="chip">${esc(lv.name)} · Unité ${a.unit} · Page ${a.printedPage}</span>
       <h1>${esc(a.title)}</h1>${a.subtitle ? `<p>${esc(a.subtitle)}</p>` : ""}</div>
     <a class="btn btn-ghost" href="#${lv.id}-p${pad3(a.pdfPage)}">Voir la page ${a.printedPage} du manuel</a>
+    <button class="btn btn-ghost" type="button" data-classe="${esc(a.id)}">Classe interactive</button><button type="button" class="btn btn-ghost" data-partage="${esc(a.id)}">Partager</button>
   </div></div>`;
   setTimeout(()=>weekTabs(a,lv),0);
   return `<div class="a-head pf-head"><div class="inner">
     <a class="backArrow" href="${esc(link)}" aria-label="${esc(label)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
     <div class="pf-title"><p class="pf-crumb">${esc(lv.name)} › Unité ${a.unit} › Page ${a.printedPage}</p>
       <h1><span class="pf-chip k-${a.type}">${KIND[a.type]}</span>${esc(a.title)}</h1></div>
-    <a class="pf-ghost" href="#${lv.id}-p${pad3(a.pdfPage)}">📖 Ouvrir la page ${a.printedPage}</a>
+    <div class="pf-links"><a class="pf-ghost" href="#${lv.id}-p${pad3(a.pdfPage)}">📖 Ouvrir la page ${a.printedPage}</a>
+      <button class="pf-ghost" type="button" data-classe="${esc(a.id)}">Classe interactive</button><button type="button" class="pf-ghost" data-partage="${esc(a.id)}">Partager</button></div>
     <nav class="pf-tabs" id="pfTabs" aria-label="Activités de la semaine"></nav>
   </div></div>`;
 }
@@ -1320,7 +1352,7 @@ function quizBox(a,box,interrupt=()=>{}){
   const n=a.questions.length;
   function showQuestion(focus){
     if(i===n){
-      store.set("done."+a.id,true);
+      store.set("done."+a.id,true);window.eclair.trace?.("activite",a.id,score,n);
       box.innerHTML=`<div class="pf-steps">${a.questions.map(()=>'<i class="d"></i>').join("")}</div><div class="pf-end"><div class="pf-medal">${score===n?"🏆":score>=n/2?"⭐":"👍"}</div><h2>Bravo, tu as terminé !</h2><p>Bonnes réponses au premier essai : <b>${score} sur ${n}</b></p><div class="pf-endbtn"><button id="restart" class="pf-ghost2" type="button">↻ Recommencer</button><a class="pf-cta" href="#activites">Autres activités</a></div></div>`;
       $("restart").onclick=()=>{score=i=0;showQuestion(true)};
       $("restart").focus();return;
@@ -1333,6 +1365,7 @@ function quizBox(a,box,interrupt=()=>{}){
       <div class="alternatives pf-opts" role="radiogroup">${choices.map(t=>`<button type="button" role="radio" aria-checked="false"><i></i><span>${esc(t)}</span></button>`).join("")}</div>
       <p class="reply" role="status"></p>
       <div class="pf-foot"><button class="pf-listen" id="sayQ" type="button"><b>🔊</b>Écouter la question</button><button class="pf-cta" id="continueQ" type="button" disabled>Vérifier</button></div>`;
+    window.eclair.prof?.ask(box.querySelector(".reply"),a,i);
     if(focus)box.querySelector('h2').focus({preventScroll:!!a.dialogue});
     const answers=[...box.querySelectorAll(".pf-opts button")],feedback=box.querySelector(".reply"),cta=$("continueQ");
     $("sayQ").onclick=()=>{interrupt();say(q.text.replace(/…|\.{3}/g," "))};
@@ -1349,11 +1382,13 @@ function quizBox(a,box,interrupt=()=>{}){
       if(choices[sel]!==q.answer){
         tried=true;b.disabled=true;b.classList.add("wrong");b.setAttribute("aria-checked","false");sel=-1;cta.disabled=true;
         feedback.className="reply try";feedback.textContent="Essaie encore. "+(a.dialogue?"Relis la réplique "+(a.dialogue[q.line].role<0?"du conteur":"de "+a.roles[a.dialogue[q.line].role])+".":"Relis bien la phrase.");
+        window.eclair.prof?.wrong();
         return;
       }
       score+=tried?0:1;done=true;
       answers.forEach(btn=>btn.disabled=true);b.classList.add("correct");
       feedback.className="reply ok";feedback.textContent="✓ Bravo ! "+(a.dialogue?"« "+a.dialogue[q.line].text+" »":q.answer);
+      window.eclair.prof?.right();
       cta.textContent=i+1===n?"Voir mon résultat":"Question suivante →";cta.focus();
     };
   }
@@ -1404,6 +1439,7 @@ function renderExercise(a, lv, el){
   const box = el.querySelector("#ex");
   const draw = () => {
     if (st.done){
+      store.set("done." + a.id, true); window.eclair.trace?.("activite", a.id, st.firstTry, a.items.length);
       box.innerHTML = `<p class="q">Bravo, tu as terminé !</p>
         <p class="fb ok">Tu as trouvé ${st.firstTry} réponse${st.firstTry > 1 ? "s" : ""} sur ${a.items.length} du premier coup.</p>
         <div class="ex-actions"><button class="btn btn-gold" id="again" type="button">Recommencer</button>
@@ -1425,6 +1461,7 @@ function renderExercise(a, lv, el){
         <button class="btn" id="next" type="button" hidden>${st.i < a.items.length - 1 ? "Image suivante" : "Voir mon résultat"}</button>
       </div>`;
     const fb = box.querySelector("#fb");
+    window.eclair.prof?.ask(fb, a, st.i);
     box.querySelectorAll(".choices .btn").forEach(b => b.onclick = () => {
       const c = b.dataset.c;
       if (c === it.answer){
@@ -1433,12 +1470,14 @@ function renderExercise(a, lv, el){
         box.querySelectorAll(".choices .btn").forEach(x => { x.disabled = true; if (x !== b) x.classList.add("no"); });
         box.querySelector("#blank").textContent = c;
         fb.className = "fb ok"; fb.textContent = `Bravo ! On dit « ${c} ${it.noun} ».`;
+        window.eclair.prof?.right();
         say(`C’est ${c} ${it.noun}.`);
         const nx = box.querySelector("#next"); nx.hidden = false; nx.focus();
       } else {
         st.tried = true;
         b.classList.add("no"); b.disabled = true;
         fb.className = "fb try"; fb.textContent = `Pas tout à fait. Écoute bien et essaie encore !`;
+        window.eclair.prof?.wrong();
         box.querySelector(".choices .btn:not([disabled])")?.focus();
       }
     });
