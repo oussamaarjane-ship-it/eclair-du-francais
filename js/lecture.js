@@ -65,7 +65,7 @@ const q = s => box?.querySelector(s);
 const young = () => YOUNG.includes(G.lv);
 
 async function open(lv, page){
-  const [toc, read, acts, sons] = await Promise.all([getJSON(`data/${lv}-toc.json`), getJSON(`data/${lv}-read.json`).catch(() => ({})), getJSON(`data/${lv}-activities.json`).catch(() => []), getJSON("data/sons.json").catch(() => ({}))]);
+  const [toc, read, acts, sons] = await Promise.all([getJSON(`data/${lv}-toc.json`), getJSON(`data/${lv}-read.json`).catch(() => ({})), getJSON(`data/${lv}-activities.json`).catch(() => []), getJSON("data/sons.json").catch(() => ({})), E.prof.load()]);
   const list = Array.isArray(acts) ? acts : acts.activities || [], here = list.filter(a => a.pdfPage === page);
   const oral = here.find(a => a.type === "oral" && a.dialogue?.length), poem = here.find(a => (a.type === "poesie" || a.type === "chant") && (a.lines || a.lyrics)?.length);
   let items;
@@ -77,7 +77,7 @@ async function open(lv, page){
   if (!items.length) return;
   if (G.on) close(false);
   E.quiet();
-  Object.assign(G, { on: true, lv, page, items, i: 0, group: -1, word: "", sons: sons[lv]?.[page] || [], quiz: here.find(a => a.type === "quiz" || a.type === "exercice"), printed: E.printedOf(toc, page), title: (oral || poem)?.title || "" });
+  Object.assign(G, { on: true, lv, page, items, i: 0, group: -1, word: "", sons: sons[lv]?.[page] || [], quiz: here.find(a => a.type === "quiz" || a.type === "exercice"), printed: E.printedOf(toc, page), tip: E.prof.method(lv, toc, page), title: (oral || poem)?.title || "" });
   const first = items.findIndex(x => !x.d && !/^(Unité \d|Activité |J[e’'])/.test(x.text)); G.i = Math.max(0, first);
   box = document.createElement("aside");
   box.id = "guide"; box.tabIndex = -1; box.setAttribute("role", "dialog"); box.setAttribute("aria-label", "Lecture guidée");
@@ -118,6 +118,7 @@ function draw(){
       ${tone ? `<p class="gd-tone"><b>${tone[0]}</b>${tone[1]}</p>` : ""}${/,/.test(it.text) ? `<p class="gd-tone"><b>,</b>Une virgule : fais une petite pause.</p>` : ""}
       ${it.text.split(/\s+/).length > 5 ? `<p class="gd-tone"><b>◌</b>${it.who ? `Que veut dire ${esc(/^(le|la|les|l['’])/i.test(it.who) ? it.who.charAt(0).toLowerCase() + it.who.slice(1) : it.who)} ? Redis-le avec tes mots.` : "As-tu compris ? Redis cette phrase avec tes mots."}</p>` : ""}
       ${G.quiz ? `<a class="gd-link" href="#${esc(G.quiz.id)}">Vérifier avec l’exercice de la page</a>` : ""}</section>` : ""}
+    ${G.tip ? `<details class="gd-prof"><summary>Conseil du Professeur Éclair</summary><p>${esc(G.tip)}</p></details>` : ""}
     <section class="gd-rec"><h3>À toi de lire</h3><div id="gdRec"></div><p class="gd-note" id="gdMsg" role="status"></p></section>
   </div>`;
   drawRec(); mark(it.b);

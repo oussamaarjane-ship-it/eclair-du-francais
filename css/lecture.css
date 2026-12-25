@@ -58,3 +58,4 @@
 @media (min-width:1000px){body.in-guide #reader{padding-right:440px}}
 @media (max-width:640px){#guide{inset:auto 0 0;width:100%;height:78dvh;border-radius:20px 20px 0 0;overflow:hidden}#guide>header{padding-top:12px}@keyframes gd-in{from{transform:translateY(40px);opacity:0}}}
 @media (prefers-reduced-motion:reduce){#guide,.gd-live i{animation:none}.gd-text{transition:none}}
+.gd-prof{background:#eef3ff;border-radius:14px;font-size:17px;line-height:1.4}.gd-prof summary{cursor:pointer;padding:12px 14px;font:700 16px/1.3 var(--round)}.gd-prof p{padding:0 14px 12px}

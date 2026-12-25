@@ -1365,6 +1365,7 @@ function quizBox(a,box,interrupt=()=>{}){
       <div class="alternatives pf-opts" role="radiogroup">${choices.map(t=>`<button type="button" role="radio" aria-checked="false"><i></i><span>${esc(t)}</span></button>`).join("")}</div>
       <p class="reply" role="status"></p>
       <div class="pf-foot"><button class="pf-listen" id="sayQ" type="button"><b>🔊</b>Écouter la question</button><button class="pf-cta" id="continueQ" type="button" disabled>Vérifier</button></div>`;
+    window.eclair.prof?.ask(box.querySelector(".reply"),a,i);
     if(focus)box.querySelector('h2').focus({preventScroll:!!a.dialogue});
     const answers=[...box.querySelectorAll(".pf-opts button")],feedback=box.querySelector(".reply"),cta=$("continueQ");
     $("sayQ").onclick=()=>{interrupt();say(q.text.replace(/…|\.{3}/g," "))};
@@ -1381,11 +1382,13 @@ function quizBox(a,box,interrupt=()=>{}){
       if(choices[sel]!==q.answer){
         tried=true;b.disabled=true;b.classList.add("wrong");b.setAttribute("aria-checked","false");sel=-1;cta.disabled=true;
         feedback.className="reply try";feedback.textContent="Essaie encore. "+(a.dialogue?"Relis la réplique "+(a.dialogue[q.line].role<0?"du conteur":"de "+a.roles[a.dialogue[q.line].role])+".":"Relis bien la phrase.");
+        window.eclair.prof?.wrong();
         return;
       }
       score+=tried?0:1;done=true;
       answers.forEach(btn=>btn.disabled=true);b.classList.add("correct");
       feedback.className="reply ok";feedback.textContent="✓ Bravo ! "+(a.dialogue?"« "+a.dialogue[q.line].text+" »":q.answer);
+      window.eclair.prof?.right();
       cta.textContent=i+1===n?"Voir mon résultat":"Question suivante →";cta.focus();
     };
   }
@@ -1457,6 +1460,7 @@ function renderExercise(a, lv, el){
         <button class="btn" id="next" type="button" hidden>${st.i < a.items.length - 1 ? "Image suivante" : "Voir mon résultat"}</button>
       </div>`;
     const fb = box.querySelector("#fb");
+    window.eclair.prof?.ask(fb, a, st.i);
     box.querySelectorAll(".choices .btn").forEach(b => b.onclick = () => {
       const c = b.dataset.c;
       if (c === it.answer){
@@ -1465,12 +1469,14 @@ function renderExercise(a, lv, el){
         box.querySelectorAll(".choices .btn").forEach(x => { x.disabled = true; if (x !== b) x.classList.add("no"); });
         box.querySelector("#blank").textContent = c;
         fb.className = "fb ok"; fb.textContent = `Bravo ! On dit « ${c} ${it.noun} ».`;
+        window.eclair.prof?.right();
         say(`C’est ${c} ${it.noun}.`);
         const nx = box.querySelector("#next"); nx.hidden = false; nx.focus();
       } else {
         st.tried = true;
         b.classList.add("no"); b.disabled = true;
         fb.className = "fb try"; fb.textContent = `Pas tout à fait. Écoute bien et essaie encore !`;
+        window.eclair.prof?.wrong();
         box.querySelector(".choices .btn:not([disabled])")?.focus();
       }
     });

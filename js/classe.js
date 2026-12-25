@@ -406,19 +406,13 @@ function lit(){
 function say(t){ const m = root?.querySelector("#clMsg"); if (m) m.textContent = t; }
 
 /* ---------- correction collective ---------- */
-const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
-function because(noun, answer){
-  const fem = answer === "une", genre = fem ? "féminin" : "masculin";
-  return /^[aeiouyhàâéèêëîïôùûœ]/i.test(noun) ? `${cap(noun)} est un nom ${genre}. On dit donc ${answer} ${noun}.`
-    : `On dit ${fem ? "la" : "le"} ${noun}. ${cap(noun)} est un nom ${genre}. On dit donc ${answer} ${noun}.`;
-}
 function fixes(){
   const a = C.act; if (!a) return [];
-  if (a.type === "exercice") return a.items.map((it, i) => ({ key: `${a.id}#${i}`, ask: a.question, text: `C’est … ${it.noun}.`, choices: a.choices, answer: it.answer, full: `C’est ${it.answer} ${it.noun}.`, why: a.skill === "un-une" ? because(it.noun, it.answer) : "" }));
+  if (a.type === "exercice") return a.items.map((it, i) => ({ key: `${a.id}#${i}`, ask: a.question, text: `C’est … ${it.noun}.`, choices: a.choices, answer: it.answer, full: `C’est ${it.answer} ${it.noun}.`, why: a.skill === "un-une" ? E.prof.because(it.noun, it.answer) : "" }));
   return (a.questions || []).map((x, i) => {
     const flip = [...x.text].reduce((t, c) => t + c.charCodeAt(0), i) % 2, l = a.dialogue?.[x.line], hole = /…|\.{3}/.test(x.text);
-    return { key: `${a.id}#${i}`, ask: a.dialogue ? "A-t-on bien compris ?" : "Que faut-il choisir ?", text: x.text, choices: flip ? [x.answer, x.other] : [x.other, x.answer], answer: x.answer,
-      full: hole ? x.text.replace(/\s*(…|\.{3})/, " " + x.answer) : x.answer, why: l ? `${l.role < 0 ? "Le conteur" : a.roles[l.role]} dit : « ${l.text} »` : "" };
+    return { key: `${a.id}#${i}`, i, ask: a.dialogue ? "A-t-on bien compris ?" : "Que faut-il choisir ?", text: x.text, choices: flip ? [x.answer, x.other] : [x.other, x.answer], answer: x.answer,
+      full: hole ? x.text.replace(/\s*(…|\.{3})/, " " + x.answer) : x.answer, why: l ? `${l.role < 0 ? "Le conteur" : a.roles[l.role]} dit : « ${l.text} »` : E.prof.rule(a, i) };
   });
 }
 function fixView(){
@@ -428,13 +422,14 @@ function fixView(){
     return `<div class="cl-none"><p>${acts.length ? "Correction vérifiée disponible pour :" : "Pas de corrigé vérifié pour cette page."}</p>
       ${acts.map(a => `<button type="button" class="cl-btn gold" data-act="${esc(a.id)}" data-tab="fix">${KINDS[a.type]} : ${esc(a.title)}</button>`).join("")}
       <p>${acts.length ? "Pour le reste de la page" : "Vous pouvez corriger vous-même"} : cachez la réponse, puis révélez-la, ou écrivez-la au stylo.</p>
-      <div class="cl-two"><button type="button" class="cl-btn" data-tool="cache">${ICON.cache}Cache</button><button type="button" class="cl-btn" data-tool="pen">${ICON.pen}Stylo</button></div></div>`;
+      ${E.prof.method(C.lv, C.toc, C.page) ? `<p class="cl-prof"><b>Professeur Éclair</b>${esc(E.prof.method(C.lv, C.toc, C.page))}</p>` : ""}<div class="cl-two"><button type="button" class="cl-btn" data-tool="cache">${ICON.cache}Cache</button><button type="button" class="cl-btn" data-tool="pen">${ICON.pen}Stylo</button></div></div>`;
   }
   const i = C.qi = clamp(C.act.type === "exercice" ? C.item : C.qi, 0, list.length - 1), x = list[i], st = C.fix[x.key] || {};
   return `<p class="cl-step">${i + 1} sur ${list.length} · ${esc(x.ask)}</p>
     <p class="cl-q">${esc(st.open ? x.full : x.text)}</p>
     <div class="cl-choices">${x.choices.map(c => `<button type="button" data-pick="${esc(c)}" aria-pressed="${st.pick === c}" ${st.open ? "disabled" : ""} class="${st.open ? c === x.answer ? "good" : st.pick === c ? "bad" : "" : ""}">${st.open && c === x.answer ? "✓ " : st.open && st.pick === c ? "✕ " : ""}${esc(c)}</button>`).join("")}</div>
     <p class="cl-why" role="status">${st.open ? `${st.pick ? st.pick === x.answer ? "<b>Bravo la classe !</b> " : `<b>La classe a proposé « ${esc(st.pick)} ».</b> ` : ""}${esc(x.why)}` : st.pick ? `Proposition de la classe : <b>${esc(st.pick)}</b>` : "Quelle est la proposition de la classe ?"}</p>
+    ${st.open ? "" : st.hint ? `<p class="cl-prof" role="status"><b>Professeur Éclair</b>${esc(E.prof.hint(C.act, i))}</p>` : `<button type="button" class="cl-btn" id="clHint">Indice du Professeur Éclair</button>`}
     <div class="cl-two"><button type="button" class="cl-btn gold" id="clReveal">${st.open ? "Masquer" : "Révéler"}</button><button type="button" class="cl-btn" id="clNextQ" ${i === list.length - 1 ? "disabled" : ""}>Suivant ${ICON.next}</button></div>
     ${i ? '<button type="button" class="cl-link" id="clPrevQ">← Précédent</button>' : ""}`;
 }
@@ -581,7 +576,7 @@ function clicks(e){
     clPlay: playAll, clStop: stopSound, clRec: playRec, clMask: () => { C.masked = !C.masked; dock(); },
     clAgain: () => { if (P.rec){ audio.currentTime = 0; audio.play().catch(() => {}); } else play(P.items.length ? P.items : soundItems(), P.key || sceneSound(), P.items.length ? P.i : 0, false); },
     clReveal: () => { const x = fixes()[C.qi]; setFix({ open: !C.fix[x.key]?.open }); q("#clReveal")?.focus(); },
-    clNextQ: () => { moveQ(1); q("#clReveal")?.focus(); }, clPrevQ: () => moveQ(-1)
+    clHint: () => setFix({ hint: true }), clNextQ: () => { moveQ(1); q("#clReveal")?.focus(); }, clPrevQ: () => moveQ(-1)
   })[b.id]?.();
 }
 function keys(e){
@@ -619,7 +614,7 @@ async function enter(actId){
   if (!lv){ C.opening = false; return; }
   const snap = E.reader.snapshot(), from = document.activeElement;
   E.quiet();
-  const [acts, toc, read] = await Promise.all([getJSON(lv.activities).catch(() => []), getJSON(lv.toc).catch(() => null), lv.read ? getJSON(lv.read).catch(() => ({})) : {}]);
+  const [acts, toc, read] = await Promise.all([getJSON(lv.activities).catch(() => []), getJSON(lv.toc).catch(() => null), lv.read ? getJSON(lv.read).catch(() => ({})) : {}, E.prof.load()]);
   C.opening = false;
   const act = actId ? acts.find(a => a.id === actId) : null;
   Object.assign(C, { on: true, lv: lvId, acts, toc, read, act: null, page: act ? act.pdfPage : E.reader.page, item: 0, board: false, double: !act && snap?.layout === "double",
