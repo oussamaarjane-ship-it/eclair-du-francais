@@ -223,6 +223,33 @@ async function route(){
 addEventListener("hashchange", route);
 /* outils partagés avec js/defis.js (les défis de l’éclair) */
 window.eclair={$,esc,pad3,store,getJSON,show,level,frVoice:()=>frVoice(),get levels(){return LEVELS}};
+/* accès au lecteur et à la voix pour les modules (classe interactive…) */
+Object.defineProperty(window.eclair,"voiceSession",{get:()=>voiceSession});
+Object.assign(window.eclair,{
+  reduceMotion,pageSrc,thumbSrc,audio,parseVTT,
+  loadTrack:(id,src)=>loadTrack(id,src),
+  utter:(...x)=>utter(...x),castOf:(a,r)=>castOf(a,r),sentences:t=>sentences(t),
+  quiet(){stopAudio();hideMini();sayClose();stopSpeech()},
+  reader:{
+    get lv(){return R.lv},get page(){return R.page},
+    /* page, cadrage et mode de lecture : à noter avant une séance de classe, à remettre après */
+    snapshot(){
+      if(!R.lv||$("reader").hidden)return null;
+      const f=$("fp-"+R.page);
+      return {lv:R.lv,page:R.page,layout,flowZoom,flowFit,viewSize,ratio,left:flow.scrollLeft,
+        at:f?(flow.scrollTop-f.offsetTop)/Math.max(1,f.offsetHeight):0,top:port.scrollTop,side:port.scrollLeft};
+    },
+    restore(s){
+      if(!s||s.lv!==R.lv||$("reader").hidden||s.layout!==layout)return;
+      if(flowOn()){
+        const f=$("fp-"+s.page);if(!f)return;
+        flowZoom=s.flowZoom;flowFit=s.flowFit;setFlowPage(s.page);sizeFlow();
+        flowLock=Date.now()+250;
+        flow.scrollTo({top:f.offsetTop+s.at*f.offsetHeight,left:s.left,behavior:"instant"});
+      }else{viewSize=s.viewSize;ratio=s.ratio;sizePage();port.scrollTop=s.top;port.scrollLeft=s.side}
+    }
+  }
+});
 
 function renderNav(){
   $("topNav").innerHTML = LEVELS.map(l => `<a href="${esc(levelHref(l))}" data-lv="${l.id}">${esc(l.name)}</a>`).join("");
@@ -804,7 +831,7 @@ function sayZone(lvId,page,zones,i){
   if(sayHot===hot&&!sayBar.hidden){$("sPlay").click();return}
   /* une seule touche lit toute la page, de haut en bas */
   const order=zones.map((z,j)=>j).sort((x,y)=>zones[x].b[1]-zones[y].b[1]||zones[x].b[0]-zones[y].b[0]);
-  const items=order.flatMap(j=>sentences(zones[j].t).map((text,n,arr)=>({text,kind:"reader",k:0,who:"Lecture de la page",zone:`read-${lvId}-${page}-${j}`,pause:n===arr.length-1?1500:850})));
+  const items=order.flatMap(j=>sentences(zones[j].s||zones[j].t).map((text,n,arr)=>({text,kind:"reader",k:0,who:"Lecture de la page",zone:`read-${lvId}-${page}-${j}`,pause:n===arr.length-1?1500:850})));
   sayStart(items,{title:"Lecture de la page",href:"",hot,lv:lvId});
 }
 function miniToggle(a){
@@ -984,13 +1011,15 @@ function actHead(a, lv){
     <div><span class="chip">${esc(lv.name)} · Unité ${a.unit} · Page ${a.printedPage}</span>
       <h1>${esc(a.title)}</h1>${a.subtitle ? `<p>${esc(a.subtitle)}</p>` : ""}</div>
     <a class="btn btn-ghost" href="#${lv.id}-p${pad3(a.pdfPage)}">Voir la page ${a.printedPage} du manuel</a>
+    <button class="btn btn-ghost" type="button" data-classe="${esc(a.id)}">Classe interactive</button>
   </div></div>`;
   setTimeout(()=>weekTabs(a,lv),0);
   return `<div class="a-head pf-head"><div class="inner">
     <a class="backArrow" href="${esc(link)}" aria-label="${esc(label)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
     <div class="pf-title"><p class="pf-crumb">${esc(lv.name)} › Unité ${a.unit} › Page ${a.printedPage}</p>
       <h1><span class="pf-chip k-${a.type}">${KIND[a.type]}</span>${esc(a.title)}</h1></div>
-    <a class="pf-ghost" href="#${lv.id}-p${pad3(a.pdfPage)}">📖 Ouvrir la page ${a.printedPage}</a>
+    <div class="pf-links"><a class="pf-ghost" href="#${lv.id}-p${pad3(a.pdfPage)}">📖 Ouvrir la page ${a.printedPage}</a>
+      <button class="pf-ghost" type="button" data-classe="${esc(a.id)}">Classe interactive</button></div>
     <nav class="pf-tabs" id="pfTabs" aria-label="Activités de la semaine"></nav>
   </div></div>`;
 }
