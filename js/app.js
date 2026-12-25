@@ -601,7 +601,7 @@ function captionFor(n){
     return `<a class="fp-act ${a.type}" href="#${a.id}">${chant||poem?"♪":oral?"💬":"✎"} ${label}</a>`;
   }).join("");
   const oral=acts.some(a=>a.type==="oral");
-  return `<figcaption><span class="fp-n">${n}</span>${read&&!oral?`<button type="button" class="fp-act read" data-read="${n}">🔊 Écouter la page</button>`:""}${btn}</figcaption>`;
+  return `<figcaption><span class="fp-n">${n}</span>${read&&!oral?`<button type="button" class="fp-act read" data-read="${n}">🔊 Écouter la page</button>`:""}${btn}${read||acts.some(a=>a.dialogue?.length||a.lines?.length||a.lyrics?.length)?`<button type="button" class="fp-act guide" data-guide="${n}">Lecture guidée</button>`:""}</figcaption>`;
 }
 function buildFlow(lv,force){
   const key=lv.id+":"+R.acts.length;
@@ -729,6 +729,7 @@ function renderHot(){
     return `<a class="btn btn-small ${chant?"btn-gold":""}" href="#${a.id}"><svg class="r-icon" aria-hidden="true"><use href="#${icon}"/></svg>${label}</a>`;
   }).join("");
   if(hasRead&&!here.some(a=>a.type==="oral")){$("pageTools").insertAdjacentHTML("beforeend",'<button type="button" class="read-hint" id="readPage">🔊 Écouter la page</button>');$("readPage").onclick=()=>sayZone(R.lv,R.page,R.read[R.page],0);}
+  if(hasRead||here.some(a=>a.dialogue?.length||a.lines?.length||a.lyrics?.length))$("pageTools").insertAdjacentHTML("beforeend",`<button type="button" class="read-hint" data-guide="${R.page}">Lecture guidée</button>`);
   R.acts.filter(a => a.pdfPage === R.page && a.hotspot && (a.type !== "chant" || a.audio || a.lines)).forEach(a => {
     const [x, y, w, h] = a.hotspot, b = document.createElement("button");
 

@@ -10,7 +10,7 @@ async function open(browser, opts = {}){
   page.on("pageerror", e => page.errors.push(e.message));
   await page.addInitScript(code => { if (code) try { localStorage.setItem("eclair.acces", "1b9pk53"); } catch {}
     window.__said = []; window.__live = 0; window.__overlap = 0;
-    let cur = null, timer = 0;
+    let cur = null, timer = 0; window.__cur = () => cur;
     window.SpeechSynthesisUtterance = function(t){ this.text = t; };
     const fake = { getVoices: () => [{ name: "Amélie", lang: "fr-FR" }, { name: "Thomas", lang: "fr-FR" }], addEventListener(){}, removeEventListener(){},
       cancel(){ clearTimeout(timer); cur = null; window.__live = 0; },
