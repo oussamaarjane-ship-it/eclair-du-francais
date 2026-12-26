@@ -46,9 +46,9 @@ html.acces-ok #acces{display:none}html:not(.acces-ok) body>:not(#acces){visibili
 <div id="acces"><form id="accesForm" autocomplete="off"><div style="font-size:44px">🔒</div><h1>L’Éclair du français</h1><p>Le site ouvre bientôt. Entre le code d’accès.</p>
 <label class="sr" for="accesCode">Code d’accès</label><input id="accesCode" type="password" inputmode="numeric" required autofocus><button type="submit">Entrer</button><output id="accesMsg" role="alert"></output></form></div>
 <script>(()=>{const K="1b9pk53",h=s=>{let x=2166136261;for(const c of("eclair|"+s.trim().toUpperCase()))x=Math.imul(x^c.codePointAt(0),16777619)>>>0;return x.toString(36)};
-let ok=false;try{ok=localStorage.getItem("eclair.acces")===K}catch{}if(ok){document.documentElement.classList.add("acces-ok");return}
+let ok=false;try{ok=sessionStorage.getItem("eclair.acces")===K}catch{}if(ok){document.documentElement.classList.add("acces-ok");return}
 document.getElementById("accesForm").onsubmit=e=>{e.preventDefault();const v=document.getElementById("accesCode").value;
-if(h(v)===K){try{localStorage.setItem("eclair.acces",K)}catch{}document.documentElement.classList.add("acces-ok")}else{document.getElementById("accesMsg").textContent="Code incorrect, réessaie.";}}})()</script>
+if(h(v)===K){try{sessionStorage.setItem("eclair.acces",K)}catch{}document.documentElement.classList.add("acces-ok")}else{document.getElementById("accesMsg").textContent="Code incorrect, réessaie.";}}})()</script>
 <!-- /ACCES -->
 <a class="skip" href="#main">Aller au contenu</a>
 <svg class="sr" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>

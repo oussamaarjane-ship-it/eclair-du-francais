@@ -8,7 +8,7 @@ async function open(browser, opts = {}){
   const ctx = await browser.newContext({ viewport: { width: 1366, height: 768 }, ...opts, code: undefined });
   const page = await ctx.newPage(); page.setDefaultTimeout(6000); page.errors = [];
   page.on("pageerror", e => page.errors.push(e.message));
-  await page.addInitScript(code => { if (code) try { localStorage.setItem("eclair.acces", "1b9pk53"); } catch {}
+  await page.addInitScript(code => { if (code) try { sessionStorage.setItem("eclair.acces", "1b9pk53"); } catch {}
     window.__said = []; window.__live = 0; window.__overlap = 0;
     let cur = null, timer = 0; window.__cur = () => cur;
     window.SpeechSynthesisUtterance = function(t){ this.text = t; };

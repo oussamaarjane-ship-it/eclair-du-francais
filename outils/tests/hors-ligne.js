@@ -5,9 +5,9 @@ const { chromium, BASE, ok, shot, end } = require("./commun");
 const serve = () => new Promise(r => { const s = spawn("python3", ["-m", "http.server", String(PORT)], { cwd: path.resolve(__dirname, "../.."), stdio: "ignore" }); setTimeout(() => r(s), 900); });
 const wait = (p, id, k) => p.waitForFunction(([id, k]) => eclair.hors.status(id).then(s => s.k === k), [id, k], { timeout: 25000, polling: 200 });
 (async () => {
-  let srv = await serve(); const dir = fs.mkdtempSync(path.join(os.tmpdir(), "hl-")), run = () => chromium.launchPersistentContext(dir, { viewport: { width: 1366, height: 768 }, args: ["--autoplay-policy=no-user-gesture-required"] });
+  let srv = await serve(); const dir = fs.mkdtempSync(path.join(os.tmpdir(), "hl-")), run = async () => { const x = await chromium.launchPersistentContext(dir, { viewport: { width: 1366, height: 768 }, args: ["--autoplay-policy=no-user-gesture-required"] });
+    await x.addInitScript(() => { try { sessionStorage.setItem("eclair.acces", "1b9pk53"); } catch {} }); return x; };
   let c = await run(), p = await c.newPage(); const errors = []; p.on("pageerror", e => errors.push(e.message));
-  await p.addInitScript(() => localStorage.setItem("eclair.acces", "1b9pk53"));
   const books = []; c.on("request", r => { if (/\/pages\//.test(r.url())) books.push(r.url()); });
   await p.goto(BASE + "index.html"); await p.waitForFunction(() => navigator.serviceWorker.ready.then(r => r.active?.state === "activated"));
   ok(await p.evaluate(() => navigator.serviceWorker.getRegistration().then(r => r.scope)) === BASE, "service worker limité au dossier du site");
