@@ -142,5 +142,4 @@ body.in-classe{overflow:hidden}
  .cl-opts{flex-wrap:wrap;justify-content:center;width:max-content}.cl-opts span{font-size:14px;padding:2px;text-align:center}
 }
 @media(max-height:560px) and (orientation:landscape){.cl-bar button{min-height:44px}#classe .cl-bar span,#clTitle{display:none}.cl-top{padding-block:3px}}
-@media(max-width:1500px){#reader #classeBtn span{display:none}#reader #classeBtn{width:46px;padding:0}}
 @media(prefers-reduced-motion:reduce){#clLaser.ping::after{animation:none;opacity:0}#clLaser,#clToast{transition:none}}

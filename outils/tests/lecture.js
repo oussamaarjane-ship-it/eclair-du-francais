@@ -1,7 +1,7 @@
 /* Lecture guidée : zones, mots, syllabes, sons, groupes de sens, enregistrement en mémoire. */
 const { chromium, BASE, ok, open, shot, end } = require("./commun");
-const go = async (p, h) => { await p.goto("about:blank"); await p.goto(BASE + "index.html" + h); await p.waitForFunction(() => { const b = document.querySelector(`#fp-${eclair.reader.page} [data-guide]`); return b && b.offsetWidth; }); await p.waitForTimeout(250); };
-const tap = p => p.evaluate(() => document.querySelector(`#fp-${eclair.reader.page} [data-guide]`).click());
+const go = async (p, h) => { await p.goto("about:blank"); await p.goto(BASE + "index.html" + h); await p.waitForFunction(() => { const b = document.querySelector("#guideBtn"); return b && !b.hidden && +b.dataset.guide === eclair.reader.page; }); await p.waitForTimeout(250); };
+const tap = p => p.evaluate(() => document.querySelector("#guideBtn").click());
 const said = p => p.evaluate(() => window.__said.splice(0));
 (async () => {
   const b = await chromium.launch({ args: ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"] });

@@ -23,7 +23,7 @@ const { chromium, BASE, ok, open, shot, drag, end } = require("./commun");
     ok(!p.errors.length, name + " : aucune erreur", p.errors); await p.context().close();
   }
   /* double page */
-  const p = await open(b); await p.goto(BASE + "#cp-p014"); await p.waitForSelector("#fp-14"); await p.click(".r-layout [data-layout=double]"); await p.waitForTimeout(300);
+  const p = await open(b); await p.goto(BASE + "#cp-p014"); await p.waitForSelector("#fp-14"); await p.click("#moreBtn"); await p.click(".r-layout [data-layout=double]"); await p.waitForTimeout(300);
   await p.click("#classeBtn"); await p.waitForTimeout(400); ok(await p.locator(".cl-sheet").count() === 2, "double page : deux calques");
   await p.click("[data-tool=pen]"); const r = await p.locator(".cl-sheet").evaluateAll(l => l.map(x => { const b = x.getBoundingClientRect(); return [+x.dataset.i, b.x + b.width / 2, b.y + b.height / 2]; }));
   for (const [, x, y] of r) await drag(p, [[x, y], [x + 60, y + 30]]);

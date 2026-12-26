@@ -617,7 +617,7 @@ async function enter(actId){
   const [acts, toc, read] = await Promise.all([getJSON(lv.activities).catch(() => []), getJSON(lv.toc).catch(() => null), lv.read ? getJSON(lv.read).catch(() => ({})) : {}, E.prof.load()]);
   C.opening = false;
   const act = actId ? acts.find(a => a.id === actId) : null;
-  Object.assign(C, { on: true, lv: lvId, acts, toc, read, act: null, page: act ? act.pdfPage : E.reader.page, item: 0, board: false, double: !act && snap?.layout === "double",
+  Object.assign(C, { on: true, lv: lvId, acts, toc, read, act: null, page: act ? act.pdfPage : E.reader.page, item: 0, board: false, double: !act && E.store.get("layout") === "double",
     tool: "main", color: COLORS[0][0], markColor: MARKS[0][0], width: WIDTHS[1][1], cams: {}, ratios: {}, done: [], undone: [], sheets: [], dockOpen: false, tab: "audio", masked: true, qi: 0, moved: false, snap, from, over });
   recall(); build();
   document.body.classList.add("in-classe");
