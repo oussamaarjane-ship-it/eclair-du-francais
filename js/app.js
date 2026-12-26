@@ -236,11 +236,14 @@ Object.assign(window.eclair,{
   loadTrack:(id,src)=>loadTrack(id,src),
   utter:(...x)=>utter(...x),castOf:(a,r)=>castOf(a,r),sentences:t=>sentences(t),
   quiet(){stopAudio();hideMini();sayClose();stopSpeech()},
+  /* une page du manuel, pour le livre ouvert (js/livre.js) */
+  page:{get acts(){return R.acts},offer:n=>offerOf(n),readable:n=>readable(n),play:n=>{if(n!==R.page)R.page=n;return playPage(n)},
+    go(n){sayClose();try{history.replaceState(null,"","#"+R.lv+"-p"+pad3(n));route()}catch{location.hash=R.lv+"-p"+pad3(n)}}},
   reader:{
     get lv(){return R.lv},get page(){return R.page},
     /* page, cadrage et mode de lecture : à noter avant une séance de classe, à remettre après */
     snapshot(){
-      if(!R.lv||$("reader").hidden)return null;
+      if(!R.lv||$("reader").hidden||livreOn())return null;
       const f=$("fp-"+R.page);
       return {lv:R.lv,page:R.page,layout,flowZoom,flowFit,viewSize,ratio,left:flow.scrollLeft,
         at:f?(flow.scrollTop-f.offsetTop)/Math.max(1,f.offsetHeight):0,top:port.scrollTop,side:port.scrollLeft};
@@ -471,6 +474,8 @@ function presentPage(lv,page,dir){
 }
 async function openReader(lvId, page){
   const original=location.hash;
+  if(document.readyState==="loading")await new Promise(r=>addEventListener("DOMContentLoaded",r,{once:true}));   // js/livre.js se charge après
+  if(location.hash!==original)return;
   const lv=level(lvId),oldPage=R.page;
   const continuing=R.lv===lvId&&!$("reader").hidden;
   const samePage=continuing&&oldPage===page&&R.toc;
@@ -504,6 +509,17 @@ async function openReader(lvId, page){
   $("peekPage").hidden=true;
   $("prevPage").disabled=page<=1;
   $("nextPage").disabled=page>=lv.pages;
+  const livre=!!window.eclair.livre?.handles(lvId);
+  $("reader").classList.toggle("livre",livre);
+  if(livre){
+    /* le livre ouvert porte les pages : l’ancien affichage est vidé (mêmes identifiants) */
+    flow.innerHTML="";flow.dataset.key="";flow.hidden=true;$("stageWrap").hidden=true;$("stageWrap").dataset.lv="";$("thumbs").hidden=true;
+    $("stage").querySelectorAll(".hot").forEach(b=>b.remove());
+    markToc();updateDownload();markGuide(page);
+    await window.eclair.livre.render(lv,page,R.toc);
+    return;
+  }
+  if($("livre"))$("lvBook").innerHTML="";
   applyLayout();
   if(flowOn()){
     buildFlow(lv);renderHot();
@@ -525,6 +541,8 @@ async function openReader(lvId, page){
 const flow=$("flow");
 let layout=store.get("layout")||"double",flowZoom=1,flowFit="auto",flowPage=0,flowIO=null,flowVis=new Map(),flowLock=0;
 const flowOn=()=>layout!=="single";
+const livreOn=()=>$("reader").classList.contains("livre");
+const hotRoot=()=>livreOn()?$("lvBook"):$("stage");
 function realLayout(){return layout==="double"&&innerWidth<1000?"scroll":layout}
 function applyLayout(){
   const lay=flowOn()?realLayout():"single";
@@ -674,7 +692,7 @@ flow.addEventListener("click",e=>{
   pageTap(n,(e.clientX-rect.left)/rect.width,(e.clientY-rect.top)/rect.height);
 });
 flow.addEventListener("wheel",e=>{if(!e.ctrlKey||!e.deltaY)return;e.preventDefault();flowZoom=Math.min(3,Math.max(.5,flowZoom*(e.deltaY<0?1.1:1/1.1)));sizeFlow()},{passive:false});
-new ResizeObserver(()=>{if(flowOn()&&R.lv&&!$("reader").hidden){const was=flow.classList.contains("double");applyLayout();if(was!==flow.classList.contains("double"))flowTo(R.page,false);sizeFlow()}}).observe(flow.parentNode);
+new ResizeObserver(()=>{if(!livreOn()&&flowOn()&&R.lv&&!$("reader").hidden){const was=flow.classList.contains("double");applyLayout();if(was!==flow.classList.contains("double"))flowTo(R.page,false);sizeFlow()}}).observe(flow.parentNode);
 function updateDownload(){
   if(!R.lv)return;
   $("dlBtn").href=pageSrc(R.lv,R.page,true);
@@ -687,13 +705,16 @@ $("printBtn").onclick=()=>{
   w.document.write(`<!doctype html><title>${esc(level(lv).name)} – page ${pages.join("-")}</title><style>@page{margin:8mm}body{margin:0;display:flex;gap:6mm;justify-content:center}img{max-width:${two?"49%":"100%"};max-height:96vh;object-fit:contain}</style>${pages.map(p=>`<img src="${new URL(pageSrc(lv,p,true),location.href)}">`).join("")}<script>Promise.all([...document.images].map(i=>i.decode().catch(()=>0))).then(()=>{print()})<\/script>`);
   w.document.close();
 };
+function markGuide(n){
+  $("guideBtn").dataset.guide=n;
+  $("guideBtn").hidden=!(R.read?.[n]||[]).length&&!R.acts.some(a=>a.pdfPage===n&&(a.dialogue?.length||a.lines?.length||a.lyrics?.length));
+}
 function renderHot(){
   $("stage").querySelectorAll(".hot").forEach(b => b.remove());
   const offer=offerHTML(R.page),n=R.page;
   $("pageTools").hidden=!offer;$("pageTools").innerHTML=offer;
   const play=$("pageTools").querySelector("[data-play]");if(play)play.onclick=()=>playPage(n);
-  $("guideBtn").dataset.guide=n;
-  $("guideBtn").hidden=!(R.read?.[n]||[]).length&&!R.acts.some(a=>a.pdfPage===n&&(a.dialogue?.length||a.lines?.length||a.lyrics?.length));
+  markGuide(n);
   R.acts.filter(a => a.pdfPage === R.page && a.hotspot && (a.type !== "chant" || a.audio || a.lines)).forEach(a => {
     const [x, y, w, h] = a.hotspot, b = document.createElement("button");
 
@@ -744,22 +765,22 @@ sayBar.innerHTML=`<button class="btn btn-round" id="sPlay" type="button" aria-pr
     <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
     <span class="sr" id="sPlayLabel">Écouter</span></button>
   <div class="say-txt" aria-live="polite"><strong id="sWho"></strong><span id="sLine"></span></div>
-  <div class="acts"><a class="btn btn-gold" id="sOpen" href="#">Ouvrir</a>
+  <div class="acts"><button class="btn btn-gold" id="sGuide" type="button" data-guide="1" hidden>Lecture guidée</button><a class="btn btn-gold" id="sOpen" href="#">Ouvrir</a>
     <button class="rtool r-square" id="sClose" type="button" aria-label="Arrêter la lecture" title="Arrêter la lecture"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>`;
 mini.after(sayBar);
 let sayItems=[],sayI=0,sayOn=false,sayHot=null,sayLv="";
 function sayState(on){
   sayOn=on;$("sPlay").setAttribute("aria-pressed",on);$("sPlayLabel").textContent=on?"Pause":"Écouter";
-  $("stage").querySelector(`.hot[data-id="${sayHot}"]`)?.classList.toggle("on",on);
-  if(!on)$("stage").querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
+  hotRoot().querySelector(`.hot[data-id="${sayHot}"]`)?.classList.toggle("on",on);
+  if(!on)hotRoot().querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
 }
 function sayRun(i,token){
   if(token!==voiceSession)return;
   if(i>=sayItems.length){sayI=0;sayState(false);return}
   sayI=i;const it=sayItems[i];
   $("sWho").textContent=it.who;$("sLine").textContent=it.text;
-  $("stage").querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
-  if(it.zone)$("stage").querySelector(`.hot[data-id="${it.zone}"]`)?.classList.add("reading");
+  hotRoot().querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
+  if(it.zone)hotRoot().querySelector(`.hot[data-id="${it.zone}"]`)?.classList.add("reading");
   const u=utter(it.text,it.kind,it.k,sayLv);
   if(!u){$("sLine").textContent="Active une voix française sur ton appareil pour écouter.";sayState(false);return}
   u.onend=()=>{if(token===voiceSession)setTimeout(()=>sayRun(i+1,token),it.pause??280)};
@@ -768,9 +789,9 @@ function sayRun(i,token){
 }
 function sayStart(items,{title,href,hot,lv}){
   stopAudio();hideMini();stopSpeech();
-  if(sayHot)$("stage").querySelector(`.hot[data-id="${sayHot}"]`)?.classList.remove("on");
+  if(sayHot)hotRoot().querySelector(`.hot[data-id="${sayHot}"]`)?.classList.remove("on");
   sayItems=items;sayHot=hot;sayLv=lv;
-  $("sOpen").hidden=!href;if(href)$("sOpen").href=href;
+  $("sOpen").hidden=!href;$("sGuide").hidden=!livreOn()||!!href;$("sGuide").dataset.guide=R.page;if(href)$("sOpen").href=href;
   $("sWho").textContent=title;$("sLine").textContent="";
   sayBar.hidden=false;sayState(true);sayRun(0,voiceSession);
 }
@@ -782,7 +803,7 @@ $("sPlay").onclick=()=>{
   if(sayOn){stopSpeech();sayState(false);return}
   stopSpeech();sayState(true);sayRun(sayI,voiceSession);
 };
-$("sClose").onclick=()=>{const h=sayHot;sayClose();$("stage").querySelector(`.hot[data-id="${h}"]`)?.focus({preventScroll:true})};
+$("sClose").onclick=()=>{const h=sayHot;sayClose();hotRoot().querySelector(`.hot[data-id="${h}"]`)?.focus({preventScroll:true})};
 addEventListener("hashchange",sayClose);
 function sayDialogue(a){
   if(sayHot===a.id&&!sayBar.hidden){$("sPlay").click();return}
@@ -834,7 +855,7 @@ audioListeners.add(ev => {
   const on = !audio.paused;
   $("mPlay").setAttribute("aria-pressed", on);
   $("mPlayLabel").textContent = on ? "Pause" : "Écouter";
-  $("stage").querySelector(`.hot[data-id="${miniAct.id}"]`)?.classList.toggle("on", on);
+  hotRoot().querySelector(`.hot[data-id="${miniAct.id}"]`)?.classList.toggle("on", on);
   if (ev === "loadedmetadata" && isFinite(audio.duration)){ $("mSeek").max = audio.duration; $("mDur").textContent = fmt(audio.duration); }
   if (!miniSeeking) $("mSeek").value = audio.currentTime;
   $("mCur").textContent = fmt(audio.currentTime);
@@ -843,6 +864,7 @@ audioListeners.add(ev => {
 function goPage(n){
   if(!R.lv)return;
   n=Math.min(level(R.lv).pages,Math.max(1,Math.round(n)||R.page));
+  if(livreOn()){window.eclair.page.go(n);return}
   $("pageInput").value=n;
   if(flowOn()){flowTo(n,Math.abs(n-R.page)<=4);return}
   if(n!==R.page)location.hash=R.lv+"-p"+pad3(n);
@@ -874,6 +896,13 @@ document.addEventListener("keydown",e=>{
   if(!R.lv||!document.body.classList.contains("in-reader")||!$("toc").hidden||
     e.defaultPrevented||e.target.closest('input,textarea,select,[contenteditable]')||
     e.altKey||e.ctrlKey||e.metaKey)return;
+  if(livreOn()){
+    const L=window.eclair.livre;
+    if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();L.turn(e.key==="ArrowRight"?1:-1)}
+    else if(["+","-","="].includes(e.key)){e.preventDefault();L.zoom(e.key==="-"?-1:1)}
+    else if(["ArrowDown","ArrowUp","PageDown","PageUp"].includes(e.key)){e.preventDefault();L.scroll((e.key.endsWith("Up")?-1:1)*(e.key.startsWith("Page")?500:70))}
+    return;
+  }
   if(e.key==="ArrowRight"||e.key==="ArrowLeft"){
     e.preventDefault();goPage(R.page+(e.key==="ArrowRight"?1:-1)*(flowOn()&&flow.classList.contains("double")?2:1));
   }else if(["+","-","="].includes(e.key)&&flowOn()){

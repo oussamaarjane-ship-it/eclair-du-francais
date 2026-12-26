@@ -32,6 +32,7 @@
 <link rel="stylesheet" href="css/partage.css">
 <link rel="stylesheet" href="css/professeur.css">
 <link rel="stylesheet" href="css/fenetres.css">
+<link rel="stylesheet" href="css/livre.css">
 <link rel="manifest" href="manifest.webmanifest">
 </head>
 <body>
@@ -195,7 +196,7 @@ if(h(v)===K){try{sessionStorage.setItem("eclair.acces",K)}catch{}document.docume
         <div class="toc-head"><h2 id="tocTitle">Sommaire</h2><button class="btn btn-icon" id="tocClose" type="button" aria-label="Fermer le sommaire">✕</button></div>
         <nav id="bookLevels" aria-label="Manuels"></nav>
         <div class="toc-list" id="tocList"></div>
-        <div class="toc-more"><button type="button" data-parents="">Espace Parents</button><button type="button" data-hors="">Télécharger cette unité</button></div>
+        <div class="toc-more"><button type="button" data-parents="">Espace Parents</button><button type="button" data-hors="">Télécharger cette unité</button><button type="button" class="toc-qr" data-partage="">QR code de la page</button></div>
       </div>
     </div>
   </section>
@@ -227,6 +228,7 @@ if(h(v)===K){try{sessionStorage.setItem("eclair.acces",K)}catch{}document.docume
 
 <script src="js/config.js"></script>
 <script src="js/app.js"></script>
+<script src="js/livre.js"></script>
 <script src="js/defis.js"></script>
 <script src="js/voyage.js"></script>
 <script src="js/professeur.js"></script>

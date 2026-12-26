@@ -8,8 +8,8 @@ const decode = async p => {
 };
 (async () => {
   const b = await chromium.launch(); const p = await open(b, { viewport: { width: 1366, height: 768 } });
-  await p.goto(BASE + "index.html#cp-p018"); await p.waitForSelector("#moreBtn"); await p.waitForTimeout(400);
-  await p.click("#moreBtn"); await p.click("#shareBtn"); await p.waitForSelector("#partage"); await shot(p, "qr-page");
+  await p.goto(BASE + "index.html#cp-p018"); await p.waitForSelector(".lv-count"); await p.waitForTimeout(400);
+  await p.click(".lv-count"); await p.click(".toc-qr"); await p.waitForSelector("#partage"); await shot(p, "qr-page");
   const u1 = await decode(p); ok(u1 === BASE + "index.html?eleve=1#cp-p018", "QR de la page 18", u1);
   ok(/CP · Unité 1 · Page 18/.test(await p.textContent(".pa-where")) && /essai/.test(await p.textContent(".pa-qr b")), "niveau, page imprimée et mention d’essai");
   await p.click(".pa-also button"); await p.waitForTimeout(200); const u2 = await decode(p); ok(u2 === BASE + "index.html?eleve=1#cp-u01-p018-exercice", "QR de l’exercice, distinct de la page", u2);
