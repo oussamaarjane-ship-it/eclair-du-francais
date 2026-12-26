@@ -265,83 +265,42 @@ body.over .a-head .btn-ghost{display:none}
 .hot.k-read.on{box-shadow:0 0 0 2px #ffbf1f66}
 .hot.k-read.reading{box-shadow:0 0 0 3px #ffbf1f;background:#ffd84a33}
 .read-hint{cursor:pointer;display:inline-flex;align-items:center;gap:6px;font:700 14px/1.2 var(--round);color:#1b3b8f;background:#fff3c4;border:1px solid #ffd45c;border-radius:999px;padding:7px 12px;white-space:nowrap}
-/* ---------- Bibliothèque : manuels en cartes ---------- */
-#levels .band-head::after{content:"Cherche ton manuel, regarde l’aperçu, puis ouvre-le."}
-.lib-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px;margin:0 0 26px}
-.lib-search{flex:1 1 300px;max-width:460px;display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid #d5e0f5;border-radius:999px;padding:0 18px;min-height:48px;box-shadow:0 2px 6px #15397810;transition:border-color .18s,box-shadow .18s}
-.lib-search:focus-within{border-color:var(--royal);box-shadow:0 0 0 4px #2056df22}
-.lib-search svg{width:20px;height:20px;fill:none;stroke:#5a6fa3;stroke-width:2.2;stroke-linecap:round;flex:none}
-.lib-search input{flex:1;min-width:0;border:0;outline:0;background:none;font:600 16px/1.2 var(--read);color:var(--heroInk)}
-.lib-search input::placeholder{color:#8090b6}
-.lib-filter{display:flex;flex-wrap:wrap;gap:6px;background:#eaf0fc;border-radius:999px;padding:5px}
-.lib-filter button{border:0;background:none;border-radius:999px;padding:9px 15px;font:800 14.5px/1 var(--round);color:#2d4b8f;cursor:pointer;transition:background .18s,color .18s}
-.lib-filter button:hover{background:#dbe6fb}
-.lib-filter button[aria-pressed=true]{background:var(--royal);color:#fff;box-shadow:0 2px 6px #2056df40}
-#levelGrid.library{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:34px 26px;align-items:start;max-width:none;margin:0;padding:0 0 10px}
-.book-card{position:relative;display:flex;flex-direction:column;gap:14px;min-width:0}
-.book-card[hidden]{display:none}
-.bc-cover{position:relative;display:block;padding:14px 18px 0;perspective:900px;text-decoration:none}
-.bc-cover::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:12px;border-radius:3px;background:linear-gradient(#e6d3b3,#cfb48a);box-shadow:0 8px 14px -6px #6b4b1d66}
-.bc-book{position:relative;display:block;aspect-ratio:480/679;border-radius:3px 7px 7px 3px;transform-origin:left center;transform-style:preserve-3d;
- box-shadow:0 1px 0 #fff inset,6px 8px 16px -6px #0a1e5a55,1px 1px 3px #0a1e5a33;transition:transform .35s cubic-bezier(.2,.8,.25,1),box-shadow .35s}
-.bc-book img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit;background:#fff}
-.bc-spine{position:absolute;left:0;top:0;bottom:0;width:9%;border-radius:3px 0 0 3px;background:linear-gradient(90deg,#0003,#fff3 45%,#0001 70%,#0002);pointer-events:none}
-.bc-leaves{position:absolute;right:-5px;top:3px;bottom:3px;width:5px;border-radius:0 3px 3px 0;background:repeating-linear-gradient(#fff 0 1px,#e4e8f0 1px 2px);box-shadow:1px 0 2px #0002;opacity:0;transition:opacity .3s}
-.bc-badge{position:absolute;bottom:12px;left:26px;display:flex;align-items:center;gap:6px;padding:5px 9px;border-radius:8px;background:var(--c);color:#fff;font:800 11.5px/1.1 var(--round);box-shadow:0 3px 8px #0003;transition:transform .3s}
-.bc-badge b{font-size:12px;padding-right:6px;border-right:1px solid #fff8}
-.book-card:hover .bc-book,.bc-cover:focus-visible .bc-book{transform:translateY(-8px) rotateY(-14deg);box-shadow:16px 16px 22px -10px #0a1e5a66,1px 1px 3px #0a1e5a33}
-.book-card:hover .bc-leaves{opacity:1}
-.book-card:hover .bc-badge{transform:translateY(-6px)}
-.bc-body{display:flex;flex-direction:column;gap:5px;padding:6px 2px 0}
-.bc-grade{margin:0;font:800 11.5px/1.2 var(--round);letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
-.bc-body h3{margin:0;font:800 20px/1.15 var(--round);color:var(--heroInk)}
-.bc-body h3 b{color:var(--c)}
-.bc-meta{margin:0;font:600 13.5px/1.35 var(--read);color:#5a6a95}
-.bc-progress{height:6px;border-radius:9px;background:#e3e9f6;overflow:hidden;margin-top:3px}
-.bc-progress span{display:block;height:100%;background:var(--c);border-radius:inherit}
-.bc-actions{display:flex;gap:8px;margin-top:7px}
-.bc-go{flex:1;display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 14px;border-radius:12px;background:var(--c);color:#fff;font:800 15px/1 var(--round);text-decoration:none;box-shadow:0 3px 0 color-mix(in srgb,var(--c) 70%,#000);transition:filter .18s,transform .18s}
-.bc-go:hover{filter:brightness(1.08);transform:translateY(-1px)}
-.bc-peek{width:44px;min-height:42px;border-radius:12px;border:1.5px solid color-mix(in srgb,var(--c) 35%,#fff);background:#fff;color:var(--c);display:grid;place-items:center;cursor:pointer;transition:background .18s}
-.bc-peek:hover{background:color-mix(in srgb,var(--c) 10%,#fff)}
-.bc-peek svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.lib-empty{text-align:center;font:700 17px/1.4 var(--read);color:#5a6a95;padding:30px 0}
+/* ---------- Bibliothèque : six manuels, un seul geste ---------- */
+#levels .band-head::after{content:"Touche ton niveau pour ouvrir le manuel."}
+#levelGrid.library{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);max-width:none;margin:0;padding:0 0 10px}
+.lib-card{display:flex;align-items:center;gap:clamp(14px,1.8vw,26px);min-width:0;padding:clamp(14px,1.6vw,22px);border-radius:20px;background:#fff;border:1px solid #dfe7f5;color:var(--heroInk);text-decoration:none;transition:border-color .16s,box-shadow .16s}
+.lib-card:hover{border-color:var(--c);box-shadow:0 12px 26px -16px #15397880}
+.lib-card:focus-visible,.bk-unit:focus-visible,.bk-go:focus-visible{outline:3px solid #ffbf1f;outline-offset:3px}
+.lib-card img{flex:none;width:clamp(76px,7.6vw,104px);height:auto;border-radius:3px 7px 7px 3px;box-shadow:0 0 0 1px #12296814,0 8px 16px -8px #0a1e5a66}
+.lib-txt{display:flex;flex-direction:column;gap:6px;min-width:0}
+.lib-txt b{font:900 clamp(32px,3.2vw,46px)/1 var(--round);letter-spacing:-.02em;color:color-mix(in srgb,var(--c) 78%,#0a1e5a)}
+.lib-txt>span{font:600 clamp(14px,1.15vw,16px)/1.3 var(--read);color:#4f6090}
+/* « Activités » : une page à part */
+.only-work #home>:not(#workshop,.foot){display:none}
+body:not(.only-work) #workshop{display:none}
+/* ---------- Un manuel et ses six unités ---------- */
+.bk-in{width:min(92%,1200px);margin:0 auto;padding:clamp(20px,3vw,36px) 0 56px}
+.bk-head{display:flex;align-items:center;gap:clamp(16px,2.4vw,30px);margin-bottom:clamp(22px,2.6vw,34px)}
+.bk-head img{width:clamp(84px,9vw,122px);height:auto;flex:none;border-radius:3px 7px 7px 3px;box-shadow:0 0 0 1px #12296814,0 12px 22px -10px #0a1e5a66}
+.bk-head p{margin:0;font:700 16px/1.3 var(--read);color:#4f6090}
+.bk-head h1{margin:2px 0 14px;font:900 clamp(30px,3.6vw,46px)/1.08 var(--round);letter-spacing:-.02em;color:var(--heroInk)}
+.bk-go{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:14px;background:#154fd0;color:#fff;font:800 17px/1 var(--round);text-decoration:none}
+.bk-go:hover{background:#0f3fae}
+.bk-units{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,24px)}
+.bk-unit{display:flex;align-items:center;gap:clamp(14px,1.6vw,22px);min-width:0;padding:clamp(12px,1.4vw,18px);border-radius:20px;background:#fff;border:1px solid #dfe7f5;color:var(--heroInk);text-decoration:none;transition:border-color .16s,box-shadow .16s}
+.bk-unit:hover{border-color:var(--c);box-shadow:0 12px 26px -16px #15397880}
+.bk-unit img{flex:none;width:clamp(72px,7.6vw,104px);height:auto;border-radius:4px;box-shadow:0 0 0 1px #12296814,0 8px 16px -8px #0a1e5a66}
+.bk-unit span{display:flex;flex-direction:column;gap:4px;min-width:0}
+.bk-unit small{font:800 15px/1.2 var(--round);color:color-mix(in srgb,var(--c) 72%,#0a1e5a)}
+.bk-unit b{font:800 21px/1.2 var(--round)}
+.bk-unit em{font:600 14px/1.3 var(--read);font-style:normal;color:#5a6a95}
+/* les niveaux du menu servent à l’accueil et dans un manuel ; ailleurs ils font double emploi */
+body:is(.in-activity,.in-defis,.in-voyage) .top-nav{display:none}
+@media (max-width:980px){#levelGrid.library,.bk-units{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){
- #levelGrid.library{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}
- .bc-cover{padding:10px 12px 0}.bc-body h3{font-size:18px}.lib-filter{width:100%;justify-content:center}.lib-filter button{padding:8px 11px;font-size:13.5px}
+ .lib-card{flex-direction:column;align-items:flex-start;gap:12px}.lib-card img{width:64px}
+ .bk-units{grid-template-columns:minmax(0,1fr);gap:12px}
 }
-@media (prefers-reduced-motion:reduce){.bc-book,.bc-badge{transition:none}.book-card:hover .bc-book{transform:translateY(-4px)}}
-/* Aperçu rapide */
-.peek{width:min(860px,94vw);max-height:90dvh;border:0;border-radius:22px;padding:0;color:var(--heroInk);box-shadow:0 30px 80px -20px #0a1e5a88;overflow:auto}
-.peek::backdrop{background:#0b1d4f88;backdrop-filter:blur(3px)}
-.peek-head{display:flex;justify-content:space-between;align-items:start;padding:22px 26px 6px;border-top:6px solid var(--c)}
-.peek-grade{margin:0;font:800 12px/1 var(--round);letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
-.peek-head h2{margin:6px 0 0;font:800 26px/1.1 var(--round)}
-.peek-x{border:0;background:#eef3fc;border-radius:50%;width:40px;height:40px;font-size:17px;cursor:pointer;color:#2d4b8f}
-.peek-body{display:grid;grid-template-columns:170px 1fr;gap:22px;padding:14px 26px}
-.peek-cover{width:100%;border-radius:4px 8px 8px 4px;box-shadow:6px 8px 16px -6px #0a1e5a55}
-.peek-units{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-content:start}
-.peek-units a{display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;align-items:center;padding:10px 12px;border-radius:12px;background:#f4f7fd;text-decoration:none;color:inherit;font:600 14px/1.3 var(--read)}
-.peek-units a:hover{background:color-mix(in srgb,var(--c) 12%,#fff)}
-.peek-units b{color:var(--c);font-family:var(--round)}.peek-units span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.peek-units em{font-style:normal;color:#6b7aa3;font-size:13px}
-.peek-strip{display:flex;gap:12px;overflow-x:auto;padding:8px 26px 14px;scrollbar-width:thin}
-.peek-strip a{flex:none;width:96px;position:relative;text-decoration:none}
-.peek-strip img{width:100%;height:auto;border-radius:4px;box-shadow:0 2px 8px #0a1e5a33;display:block;transition:transform .2s}
-.peek-strip a:hover img{transform:translateY(-3px)}
-.peek-strip span{position:absolute;bottom:5px;right:5px;background:#fffffff0;border-radius:6px;padding:1px 6px;font:800 11px/1.4 var(--round);color:var(--heroInk)}
-.peek-foot{display:flex;justify-content:flex-end;padding:6px 26px 24px}
-.peek-go{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:13px;background:var(--c);color:#fff;font:800 16px/1 var(--round);text-decoration:none}
-@media (max-width:640px){.peek-body{grid-template-columns:1fr}.peek-cover{display:none}.peek-units{grid-template-columns:1fr}}
-.lib-sub{margin:0 0 14px;font:800 20px/1.2 var(--round);color:var(--heroInk)}
-.lib-resume{margin-bottom:30px}
-.lr-row{display:flex;gap:18px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:thin;margin-bottom:26px}
-.lr-card{flex:0 0 min(360px,86%);display:flex;gap:16px;align-items:center;padding:14px;border-radius:18px;background:#fff;border:1px solid #e1e8f6;box-shadow:0 6px 18px -10px #15397840;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
-.lr-card:hover{transform:translateY(-3px);box-shadow:0 14px 26px -12px #15397855}
-.lr-card img{width:92px;height:auto;border-radius:4px 7px 7px 4px;box-shadow:4px 6px 12px -4px #0a1e5a55;flex:none}
-.lr-txt{display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
-.lr-txt small{font:800 11px/1 var(--round);letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
-.lr-txt strong{font:800 19px/1.15 var(--round)}.lr-txt em{font:600 13.5px/1.3 var(--read);font-style:normal;color:#5a6a95}
-.lr-txt b{margin-top:6px;color:var(--c);font:800 15px/1 var(--round)}
 /* ---------- Activités : style « Plateforme » ---------- */
 body.in-activity.pf-on{background:#f4f6fb;color:var(--heroInk)}
 body.in-activity.pf-on .sky{display:none}

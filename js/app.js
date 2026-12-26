@@ -130,13 +130,15 @@ function makeZoom(box, img, opts = {}){
 }
 
 /* ---------- Routeur ---------- */
-const views = ["home", "reader", "activity", "defis", "voyage"];
+const views = ["home", "book", "reader", "activity", "defis", "voyage"];
 function show(view){
   const over = view === "activity" && !$("reader").hidden && !!R.lv;   // activité ouverte depuis la page
   views.forEach(v => $(v).hidden = v !== view && !(over && v === "reader"));
   document.querySelector(".top").inert=over;
   document.body.classList.toggle("over", over); $("reader").inert=over;
   document.body.classList.toggle("in-reader", view === "reader");
+  document.body.classList.toggle("in-book", view === "book");
+  document.body.classList.remove("only-work");
   document.body.classList.toggle("in-activity", view === "activity");
   document.body.classList.toggle("in-defis", view === "defis");
   document.body.classList.toggle("in-voyage", view === "voyage");
@@ -163,7 +165,7 @@ document.addEventListener("click",event=>{
   if(target.matches('button.k-chant'))return;
   if(!$("home").hidden||!$("reader").hidden){
     fromActivity={id,hash:location.hash,y:window.scrollY,home:!$("home").hidden,
-      filter:store.get("filter"),origin:target.closest("#songs")?"songs":target.closest("#workshop")?"workshop":target.closest("#home")?"home":"reader"};
+      filter:store.get("filter"),origin:target.closest("#workshop")?"workshop":target.closest("#home")?"home":"reader"};
   }
 },true);
 function restorePosition(previous){
@@ -199,16 +201,18 @@ async function route(){
   if (["","accueil","niveaux","chants","activites","main"].includes(h)){
     await renderHome();
     if (location.hash.slice(1)!==h) return;
+    document.body.classList.toggle("only-work",h==="activites");   // « Activités » : une page à part, sans le reste de l’accueil
+    if(h==="activites")document.querySelector('.tabs a[href="#activites"]').setAttribute("aria-current","page");
     if(previous?.home){restorePosition(previous);return}
-    const dest={niveaux:"levels",chants:"songs",activites:"workshop"}[h];
+    const dest={niveaux:"levels",chants:"levels"}[h];   // #chants : ancien lien, les chants sont dans les pages
     if(dest) $(dest).scrollIntoView({behavior:reduceMotion?"instant":"smooth"}); else scrollTo({top:0,behavior:"instant"});
     return;
   }
   if (h==="defis"||h.startsWith("defis/")) return renderDefis(h);
   if (h==="voyage"||h.startsWith("voyage/")) return renderVoyage(h);
   if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)(?:-p(\d{1,3}))?$/)) && level(m[1])){
-    const saved = store.get("pos." + m[1]);
-    await openReader(m[1], m[2] ? +m[2] : (saved || 1));
+    if(!m[2])return openBook(level(m[1]));
+    await openReader(m[1], +m[2]);
     if(previous&&!previous.home)restorePosition(previous);
     return;
   }
@@ -263,7 +267,7 @@ async function renderHome(){
   document.title = "L’Éclair du français – Manuels de français du CP au CE6";
   renderLibrary();
   document.querySelector(".hero-song").hidden = !level("cp");
-  await renderSongs();
+  await renderWork();
   const last = store.get("last");
   const lv = last && level(last.level);
   $("resume").hidden = $("resumeNote").hidden = !lv;
@@ -275,83 +279,33 @@ async function renderHome(){
   }
 }
 
-/* ---------- Bibliothèque : manuels en cartes ---------- */
-const libInfo={};
+/* ---------- Bibliothèque : six manuels, un seul geste ---------- */
 function renderLibrary(){
-  $("levelGrid").innerHTML = LEVELS.map(l => {
-    const pos = +store.get("pos." + l.id) || 0, pct = pos ? Math.max(3, Math.round(pos / l.pages * 100)) : 0;
-    const href = levelHref(l), go = pos ? `#${l.id}-p${pad3(pos)}` : href;
-    return `
-    <article class="book-card" data-lv="${l.id}" data-started="${pos?1:0}" style="--c:${esc(l.color||"#2457f0")}" aria-labelledby="bk-${l.id}">
-      <a class="bc-cover" href="${esc(go)}" tabindex="-1" aria-hidden="true">
-        <span class="bc-book"><img src="${esc(l.cover)}" alt="" width="480" height="679" loading="lazy" decoding="async"><i class="bc-spine"></i><i class="bc-leaves"></i></span>
-        <span class="bc-badge"><b>${esc(l.name)}</b>${l.pages} p.</span>
-      </a>
-      <div class="bc-body">
-        <p class="bc-grade">${esc(l.grade)}</p>
-        <h3 id="bk-${l.id}">Manuel <b>${esc(l.name)}</b></h3>
-        <p class="bc-meta" data-meta="${l.id}">6 unités · ${l.pages} pages</p>
-        ${pos ? `<div class="bc-progress" role="img" aria-label="Lu jusqu’à la page ${pos} sur ${l.pages}"><span style="width:${pct}%"></span></div>` : ""}
-        <div class="bc-actions">
-          <a class="bc-go" href="${esc(go)}">${pos ? `Continuer · p. ${pos}` : "Lire"}</a>
-          <button class="bc-peek" type="button" data-peek="${l.id}" aria-label="Aperçu du manuel ${esc(l.name)}" title="Aperçu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
-        </div>
-      </div>
-    </article>`;
-  }).join("");
-  const started=LEVELS.filter(l=>+store.get("pos."+l.id)>1).sort((a,b)=>(store.get("last")?.level===b.id)-(store.get("last")?.level===a.id));
-  $("libResume").hidden=!started.length;
-  $("libResume").innerHTML=started.length?`<h3 class="lib-sub">Ma lecture en cours</h3><div class="lr-row">${started.map(l=>{const pos=+store.get("pos."+l.id),pct=Math.max(3,Math.round(pos/l.pages*100));
-    return `<a class="lr-card" href="#${l.id}-p${pad3(pos)}" style="--c:${esc(l.color)}"><img src="${thumbSrc(l.id,pos)}" alt="" width="160" height="226" loading="lazy"><span class="lr-txt"><small>${esc(l.grade)}</small><strong>Manuel ${esc(l.name)}</strong><em data-where="${l.id}">Page ${pos} sur ${l.pages}</em><span class="bc-progress"><span style="width:${pct}%"></span></span><b>Continuer →</b></span></a>`}).join("")}</div><h3 class="lib-sub">Tous les manuels</h3>`:"";
-  LEVELS.forEach(l => Promise.all([getJSON(l.toc).catch(()=>null),getJSON(l.activities).catch(()=>[])]).then(([t,acts]) => {
-    libInfo[l.id]={toc:t,acts:acts||[]};
-    const n=(acts||[]).filter(a=>a.type!=="chant").length, c=(acts||[]).filter(a=>a.type==="chant").length;
-    const meta=document.querySelector(`[data-meta="${l.id}"]`);
-    if(meta)meta.textContent=[n&&`${n} activités`,c&&`${c} chants`].filter(Boolean).join(" · ")||`${l.pages} pages`;
-    const where=document.querySelector(`[data-where="${l.id}"]`),pos=+store.get("pos."+l.id)||0,u=t?.units?.find(u=>pos>=u.start&&pos<=u.end);
-    if(where&&u)where.textContent=`Unité ${u.n} · page ${pos} sur ${l.pages}`;
-    filterLibrary();
-  }));
-  filterLibrary();
+  $("levelGrid").innerHTML = LEVELS.map(l => `<a class="lib-card" href="${esc(levelHref(l))}" style="--c:${esc(l.color||"#2457f0")}">
+      <img src="${esc(l.cover)}" alt="" width="480" height="679" loading="lazy" decoding="async">
+      <span class="lib-txt"><b>${esc(l.name)}</b><span>${esc(l.grade)}</span></span>
+    </a>`).join("");
 }
-const fold=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-function libText(l){
-  const t=libInfo[l.id]?.toc;
-  return fold([l.name,l.grade,"manuel",...(t?t.units.flatMap(u=>[u.title||"",...u.entries.map(e=>(e.title||"")+" "+(e.label||""))]):[])].join(" "));
+/* Un manuel : reprendre sa lecture ou choisir une unité. */
+async function openBook(l){
+  const [toc,themes]=await Promise.all([getJSON(l.toc).catch(()=>null),getJSON("data/voyage.json").catch(()=>({}))]);
+  if(location.hash.slice(1)!==l.id)return;
+  show("book");
+  document.querySelector(`#topNav a[data-lv="${l.id}"]`)?.setAttribute("aria-current","page");
+  document.title="Manuel "+l.name+" · L’Éclair du français";
+  const pos=+store.get("pos."+l.id)||0,go=pos>1?pos:1;
+  $("book").style.setProperty("--c",l.color||"#2457f0");
+  $("book").innerHTML=`<div class="bk-in">
+    <header class="bk-head"><img src="${esc(l.cover)}" alt="" width="480" height="679">
+      <div><p>${esc(l.grade)}</p><h1>Manuel ${esc(l.name)}</h1>
+        <a class="bk-go" href="#${l.id}-p${pad3(go)}">${pos>1?`Continuer à la page ${pos}`:"Ouvrir le manuel"}</a></div></header>
+    <h2 class="sr">Les unités</h2>
+    <div class="bk-units">${(toc?.units||[]).map(u=>`<a class="bk-unit" href="#${l.id}-p${pad3(u.start)}">
+      <img src="${pageSrc(l.id,u.start)}" alt="" width="1001" height="1415" loading="lazy" decoding="async">
+      <span><small>Unité ${u.n}</small><b>${esc(themes[l.id]?.find(x=>x.n===u.n)?.title||"")}</b><em>Pages ${u.start} à ${u.end}</em></span></a>`).join("")}</div>
+  </div>`;
+  scrollTo({top:0,behavior:"instant"});
 }
-function filterLibrary(){
-  const q=fold($("libSearch").value.trim()),f=document.querySelector("#libFilter [aria-pressed=true]")?.dataset.f||"all";
-  let shown=0;
-  document.querySelectorAll(".book-card").forEach(card=>{
-    const l=level(card.dataset.lv);
-    const okF=f==="all"||(f==="low"&&/^(cp|ce1|ce2)$/.test(l.id))||(f==="high"&&/^(cm1|cm2|ce6)$/.test(l.id))||(f==="started"&&card.dataset.started==="1");
-    const ok=okF&&(!q||q.split(/\s+/).every(w=>libText(l).includes(w)));
-    card.hidden=!ok;if(ok)shown++;
-  });
-  $("libEmpty").hidden=!!shown;
-}
-$("libSearch").addEventListener("input",filterLibrary);
-$("libFilter").addEventListener("click",e=>{
-  const b=e.target.closest("button");if(!b)return;
-  $("libFilter").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
-  filterLibrary();
-});
-$("levelGrid").addEventListener("click",e=>{const b=e.target.closest("[data-peek]");if(b)openPeek(b.dataset.peek)});
-function openPeek(id){
-  const l=level(id),info=libInfo[id]||{},t=info.toc,pos=+store.get("pos."+id)||0;
-  $("peek").style.setProperty("--c",l.color||"#2457f0");
-  $("peekGrade").textContent=l.grade;$("peekTitle").textContent="Manuel "+l.name;
-  $("peekCover").src=l.cover;
-  $("peekUnits").innerHTML=(t?.units||[]).map(u=>`<a href="#${id}-p${pad3(u.start)}"><b>Unité ${u.n}</b><span>${esc(u.title||"")}</span><em>p. ${u.start}</em></a>`).join("")||`<p>${l.pages} pages</p>`;
-  const pages=[1,...(t?.units||[]).map(u=>u.start)];
-  for(let n=2;pages.length<12&&n<l.pages;n+=Math.ceil(l.pages/14))if(!pages.includes(n))pages.push(n);
-  $("peekStrip").innerHTML=[...new Set(pages)].sort((a,b)=>a-b).slice(0,12).map(n=>`<a href="#${id}-p${pad3(n)}" title="Page ${n}"><img src="${thumbSrc(id,n)}" alt="Page ${n}" loading="lazy" width="160" height="226"><span>${n}</span></a>`).join("");
-  $("peekGo").href=pos?`#${id}-p${pad3(pos)}`:levelHref(l);
-  $("peekGo").textContent=pos?`Continuer à la page ${pos}`:"Ouvrir le manuel";
-  $("peek").showModal();
-}
-$("peekClose").onclick=()=>$("peek").close();
-$("peek").addEventListener("click",e=>{if(e.target===$("peek")||e.target.closest("a"))$("peek").close()});
 let work=[];
 function updateWork(){
  const lv=$("pickLevel").value,u=+$("pickUnit").value,k=$("pickKind").value;
@@ -360,7 +314,7 @@ function updateWork(){
  store.set('filter',[lv,u,k]);
 }
 for(const id of ['pickLevel','pickUnit','pickKind']) $(id).onchange=updateWork;
-async function renderSongs(){
+async function renderWork(){
   const local = LEVELS.filter(l => !l.url);
   const lists = await Promise.all(local.map(l => getJSON(l.activities).catch(() => [])));
   work=lists.flat().filter(a=>a.type!=="chant");
@@ -368,13 +322,6 @@ async function renderSongs(){
   $("pickLevel").innerHTML=LEVELS.map(l=>`<option value="${l.id}">${l.name}</option>`).join("");
   $("pickUnit").innerHTML=[1,2,3,4,5,6].map(n=>`<option value="${n}">Unité ${n}</option>`).join("");
   $("pickLevel").value=lv;$("pickUnit").value=unit;$("pickKind").value=kind;updateWork();
-  const songs = lists.flat().filter(a => a.type === "chant" && a.audio);
-  $("songs").hidden = !songs.length;
-  $("songGrid").innerHTML = songs.map(a => `
-    <a class="listenCard" href="#${esc(a.id)}">
-      <img src="${esc(a.art.small || a.art.src)}" alt="" loading="lazy">
-      <div><strong>${esc(a.title)}</strong><span>${esc(level(a.level).name)} · Unité ${a.unit} · p. ${a.printedPage}</span></div><svg class="ico"><use href="#musicI"/></svg>
-    </a>`).join("");
 }
 $("openBook").addEventListener("click", () => {
   $("levels").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
@@ -545,7 +492,8 @@ async function openReader(lvId, page){
   if(location.hash.slice(1)!==want){try{history.replaceState(null,"","#"+want)}catch{location.replace("#"+want)}}
   document.title=lv.name+", page "+page+" · L’Éclair du français";
   const sec=sectionOf(page);
-  $("readerLevel").textContent=lv.name+(sec?.unit?" · U"+sec.unit.n:"");
+  $("readerLevel").textContent=lv.name+(sec?.unit?" · Unité "+sec.unit.n:"");
+  $("readerBack").href="#"+lvId;$("readerBack").setAttribute("aria-label","Revenir au manuel "+lv.name);
   $("readerLevel").setAttribute("aria-label",lv.name+(sec?.unit?" · Unité "+sec.unit.n:""));
   $("readerTitle").textContent=sec?.entry?.title||sec?.entry?.label||"Manuel de français";
   $("readerTitle").title=$("readerTitle").textContent;
@@ -575,7 +523,7 @@ async function openReader(lvId, page){
 
 /* ---------- Défilement continu, double page et miniatures ---------- */
 const flow=$("flow");
-let layout=store.get("layout")||"scroll",flowZoom=1,flowFit="width",flowPage=0,flowIO=null,flowVis=new Map(),flowLock=0;
+let layout=store.get("layout")||"double",flowZoom=1,flowFit="auto",flowPage=0,flowIO=null,flowVis=new Map(),flowLock=0;
 const flowOn=()=>layout!=="single";
 function realLayout(){return layout==="double"&&innerWidth<1000?"scroll":layout}
 function applyLayout(){
@@ -583,34 +531,56 @@ function applyLayout(){
   $("reader").dataset.layout=lay;
   flow.hidden=!flowOn();$("stageWrap").hidden=flowOn();
   flow.classList.toggle("double",lay==="double");
-  document.querySelectorAll(".r-layout [data-layout]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.layout===layout));
+  document.querySelectorAll(".r-layout [data-layout]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.layout===lay));
   document.querySelector('.r-layout [data-layout="double"]').disabled=innerWidth<1000;
-  if(thumbsOpen===null)setThumbs(innerWidth>=1180&&flowOn(),false);
+  if(thumbsOpen===null)setThumbs(false,false);
 }
 document.querySelectorAll(".r-layout [data-layout]").forEach(b=>b.onclick=()=>{
+  store.set("layout",b.dataset.layout);
   if(layout===b.dataset.layout)return;
-  const page=R.page;layout=b.dataset.layout;store.set("layout",layout);flowZoom=1;
+  const page=R.page;layout=b.dataset.layout;flowZoom=1;
   applyLayout();
   if(flowOn()){buildFlow(level(R.lv),true);flowTo(page,false)}
   else{$("stageWrap").dataset.lv="";openReader(R.lv,page)}
   updateDownload();
 });
-function captionFor(n){
-  const acts=R.acts.filter(a=>a.pdfPage===n),read=(R.read?.[n]||[]).length;
-  const btn=acts.map(a=>{
-    const chant=a.type==="chant",oral=a.type==="oral",poem=a.type==="poesie";
-    const label=chant?"Chant":oral?"Dialogue":poem?"Poésie":"Je m’entraîne";
-    return `<a class="fp-act ${a.type}" href="#${a.id}">${chant||poem?"♪":oral?"💬":"✎"} ${label}</a>`;
-  }).join("");
-  const oral=acts.some(a=>a.type==="oral");
-  return `<figcaption><span class="fp-n">${n}</span>${read&&!oral?`<button type="button" class="fp-act read" data-read="${n}">🔊 Écouter la page</button>`:""}${btn}${read||acts.some(a=>a.dialogue?.length||a.lines?.length||a.lyrics?.length)?`<button type="button" class="fp-act guide" data-guide="${n}">Lecture guidée</button>`:""}</figcaption>`;
+/* Ce que propose une page : un seul bouton, choisi d’après son contenu. Une page de chant ne propose que son chant. */
+const OFFER={chant:["musicI","Écouter le chant"],poesie:["musicI","Écouter la poésie"],oral:["bookI","Écouter le dialogue"],quiz:["quizzI","Faire l’exercice"],exercice:["quizzI","Faire l’exercice"]};
+function readable(n){   // textes de la page que la voix peut lire
+  if(!sectionOf(n)?.unit||R.acts.some(a=>a.pdfPage===n&&/^(chant|poesie|oral)$/.test(a.type)))return[];
+  const z=pageTexts(R.read?.[n]||[]);
+  return z.reduce((s,x)=>s+x.t.length,0)>=40?z:[];
 }
+function offerOf(n){
+  const a=R.acts.find(a=>a.pdfPage===n);
+  if(a)return{icon:OFFER[a.type][0],label:OFFER[a.type][1],act:a};
+  if(!readable(n).length)return null;
+  const kind=sectionOf(n)?.entry?.kind;
+  return{icon:"soundI",label:kind==="lecture"?"Écouter le texte":/^(langue|grammaire|conjugaison|orthographe|vocabulaire)$/.test(kind)?"Écouter la leçon":"Écouter la page",guide:kind==="lecture"};
+}
+function offerHTML(n){
+  const o=offerOf(n);if(!o)return"";
+  const main=`<svg class="r-icon" aria-hidden="true"><use href="#${o.icon}"/></svg>${o.label}`;
+  return (o.act&&/^(quiz|exercice)$/.test(o.act.type)?`<a class="fp-act" href="#${o.act.id}">${main}</a>`:`<button type="button" class="fp-act" data-play="${n}">${main}</button>`)
+    +(o.guide?`<button type="button" class="fp-act guide" data-guide="${n}">Lecture guidée</button>`:"");
+}
+function playPage(n){
+  const o=offerOf(n);if(!o)return false;
+  const a=o.act;
+  if(!a||/^(quiz|exercice)$/.test(a.type)){const z=readable(n);if(!z.length)return false;sayZone(R.lv,n,z);return true}
+  if(a.type==="chant"&&a.audio)miniToggle(a);
+  else if(a.type==="oral"&&a.dialogue?.length)sayDialogue(a);
+  else if(a.lines?.length)sayPoem(a);
+  else location.hash=a.id;
+  return true;
+}
+function captionFor(n){return `<figcaption><span class="fp-n">${n}</span>${offerHTML(n)}</figcaption>`}
 function buildFlow(lv,force){
   const key=lv.id+":"+R.acts.length;
   if(!force&&flow.dataset.key===key){sizeFlow();return}
   flow.dataset.key=key;flowPage=0;flowVis.clear();
   let h="";
-  for(let n=1;n<=lv.pages;n++)h+=`<figure class="fp" data-p="${n}" id="fp-${n}"><div class="fp-paper"${(R.read?.[n]||[]).length||R.acts.some(a=>a.pdfPage===n&&a.type==="oral")?' data-canread="1"':''}><img alt="Page ${n}" loading="lazy" decoding="async" src="${pageSrc(lv.id,n)}" width="1001" height="1415" draggable="false"></div>${captionFor(n)}</figure>`;
+  for(let n=1;n<=lv.pages;n++)h+=`<figure class="fp" data-p="${n}" id="fp-${n}"><div class="fp-paper"${offerOf(n)?' data-canread="1"':''}><img alt="Page ${n}" loading="lazy" decoding="async" src="${pageSrc(lv.id,n)}" width="1001" height="1415" draggable="false"></div>${captionFor(n)}</figure>`;
   flow.innerHTML=h;
   flowIO?.disconnect();
   flowIO=new IntersectionObserver(es=>{
@@ -625,17 +595,19 @@ function buildFlow(lv,force){
 }
 function sizeFlow(){
   if(!flowOn()||!flow.clientWidth||!R.lv)return;
-  const cs=getComputedStyle(flow),W=flow.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),H=flow.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-34;
-  const dbl=flow.classList.contains("double"),cap=dbl?Math.min((W-18)/2,600):Math.min(W,680);
-  const base=flowFit==="page"?Math.min(cap,H*2001/2830):cap;
+  const cs=getComputedStyle(flow),W=flow.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),H=flow.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-50;
+  const dbl=flow.classList.contains("double"),cap=dbl?Math.min((W-18)/2,760):Math.min(W,680);
+  /* par défaut, le livre ouvert tient dans l’écran, sauf si le texte y devient trop petit */
+  const whole=Math.min(cap,H*2001/2830),fit=flowFit==="auto"?(dbl&&whole>=430?"page":"width"):flowFit;
+  const base=fit==="page"?whole:dbl?Math.min(cap,600):cap;
   const w=Math.max(120,Math.floor(base*flowZoom));
   const keep=R.page;
   flow.style.setProperty("--fw",w+"px");
   const hd=w*devicePixelRatio>1700;
   if(flow.dataset.hd!==String(hd)){flow.dataset.hd=hd;flow.querySelectorAll(".fp img").forEach((im,i)=>{im.src=pageSrc(R.lv,i+1,hd)})}
-  $("zoomLabel").textContent=Math.round(w/cap*100)+" %";
-  $("readMode").setAttribute("aria-pressed",flowFit==="width"&&flowZoom===1);
-  $("fitMode").setAttribute("aria-pressed",flowFit==="page"&&flowZoom===1);
+  $("zoomLabel").textContent=Math.round(flowZoom*100)+" %";
+  $("readMode").setAttribute("aria-pressed",fit==="width"&&flowZoom===1);
+  $("fitMode").setAttribute("aria-pressed",fit==="page"&&flowZoom===1);
   $("zoomOut").disabled=flowZoom<=.5;$("zoomIn").disabled=flowZoom>=3;
   if(keep)flowTo(keep,false);
 }
@@ -653,7 +625,7 @@ function setFlowPage(n){
   if(location.hash.slice(1)!==want){try{history.replaceState(null,"","#"+want)}catch{}}
   document.title=lv.name+", page "+n+" · L’Éclair du français";
   const sec=sectionOf(n);
-  $("readerLevel").textContent=lv.name+(sec?.unit?" · U"+sec.unit.n:"");
+  $("readerLevel").textContent=lv.name+(sec?.unit?" · Unité "+sec.unit.n:"");
   $("readerTitle").textContent=sec?.entry?.title||sec?.entry?.label||"Manuel de français";
   $("pageInput").value=n;$("bookSeek").value=n;
   $("prevPage").disabled=n<=1;$("nextPage").disabled=n>=lv.pages;
@@ -687,20 +659,15 @@ $("thumbs").addEventListener("click",e=>{
   e.preventDefault();goPage(+a.dataset.p);
   if(innerWidth<760)setThumbs(false);
 });
-/* Toucher une page : la zone touchée décide (chant, poésie, exercice) ; sinon une page de dialogue raconte
-   le dialogue et toute autre page est lue en entier, de haut en bas. */
+/* Toucher une page : l’exercice encadré s’ouvre ; ailleurs, la page fait ce que propose son bouton. */
 function pageTap(n,x,y){
-  const here=R.acts.filter(a=>a.pdfPage===n);
-  const a=here.find(a=>a.hotspot&&a.type!=="oral"&&x>=a.hotspot[0]&&x<=a.hotspot[0]+a.hotspot[2]&&y>=a.hotspot[1]&&y<=a.hotspot[1]+a.hotspot[3]&&(a.type!=="chant"||a.audio||a.lines));
-  if(a){a.type==="chant"&&a.audio?miniToggle(a):(location.hash=a.id);return true}
-  const oral=here.find(a=>a.type==="oral"&&a.dialogue?.length);
-  if(oral){sayDialogue(oral);return true}
-  const zones=R.read?.[n];if(zones?.length){sayZone(R.lv,n,zones,0);return true}
-  return false;
+  const a=R.acts.find(a=>a.pdfPage===n&&/^(quiz|exercice)$/.test(a.type)&&a.hotspot&&x>=a.hotspot[0]&&x<=a.hotspot[0]+a.hotspot[2]&&y>=a.hotspot[1]&&y<=a.hotspot[1]+a.hotspot[3]);
+  if(a){location.hash=a.id;return true}
+  return playPage(n);
 }
 flow.addEventListener("click",e=>{
-  const r=e.target.closest("[data-read]");
-  if(r){const n=+r.dataset.read;sayZone(R.lv,n,R.read[n],0);return}
+  const r=e.target.closest("[data-play]");
+  if(r){playPage(+r.dataset.play);return}
   const paper=e.target.closest(".fp-paper");if(!paper)return;
   const n=+paper.parentNode.dataset.p,rect=paper.getBoundingClientRect();
   if(n!==R.page)setFlowPage(n);
@@ -722,16 +689,11 @@ $("printBtn").onclick=()=>{
 };
 function renderHot(){
   $("stage").querySelectorAll(".hot").forEach(b => b.remove());
-  const here=R.acts.filter(a=>a.pdfPage===R.page),hasRead=!!(R.read?.[R.page]||[]).length;
-  $("pageTools").hidden=!here.length&&!hasRead;
-  $("pageTools").innerHTML=here.map(a=>{
-    const chant=a.type==="chant",oral=a.type==="oral",poem=a.type==="poesie";
-    const label=chant?(a.audio?"Chant et paroles":"Lire le chant"):oral?"Dialogue":poem?"Écouter la poésie":"Je m’entraîne";
-    const icon=chant||poem?"musicI":oral?"bookI":"quizzI";
-    return `<a class="btn btn-small ${chant?"btn-gold":""}" href="#${a.id}"><svg class="r-icon" aria-hidden="true"><use href="#${icon}"/></svg>${label}</a>`;
-  }).join("");
-  if(hasRead&&!here.some(a=>a.type==="oral")){$("pageTools").insertAdjacentHTML("beforeend",'<button type="button" class="read-hint" id="readPage">🔊 Écouter la page</button>');$("readPage").onclick=()=>sayZone(R.lv,R.page,R.read[R.page],0);}
-  if(hasRead||here.some(a=>a.dialogue?.length||a.lines?.length||a.lyrics?.length))$("pageTools").insertAdjacentHTML("beforeend",`<button type="button" class="read-hint" data-guide="${R.page}">Lecture guidée</button>`);
+  const offer=offerHTML(R.page),n=R.page;
+  $("pageTools").hidden=!offer;$("pageTools").innerHTML=offer;
+  const play=$("pageTools").querySelector("[data-play]");if(play)play.onclick=()=>playPage(n);
+  $("guideBtn").dataset.guide=n;
+  $("guideBtn").hidden=!(R.read?.[n]||[]).length&&!R.acts.some(a=>a.pdfPage===n&&(a.dialogue?.length||a.lines?.length||a.lyrics?.length));
   R.acts.filter(a => a.pdfPage === R.page && a.hotspot && (a.type !== "chant" || a.audio || a.lines)).forEach(a => {
     const [x, y, w, h] = a.hotspot, b = document.createElement("button");
 
@@ -741,17 +703,17 @@ function renderHot(){
     b.classList.add("k-" + a.type);
     b.setAttribute("aria-label", chant ? `Écouter le chant « ${a.title} »` : a.type === "oral" ? `Écouter le dialogue : ${a.title}` : `${a.action} : ${a.title}`);
     b.title=b.getAttribute("aria-label");
-    b.addEventListener("click", () => { if (Date.now() - (R.swiped || 0) < 180) return; chant && a.audio ? miniToggle(a) : a.type === "oral" && a.dialogue?.length ? sayDialogue(a) : (location.hash = a.id); });
+    b.addEventListener("click", () => { if (Date.now() - (R.swiped || 0) < 180) return; chant && a.audio ? miniToggle(a) : a.type === "oral" && a.dialogue?.length ? sayDialogue(a) : a.type === "poesie" ? sayPoem(a) : (location.hash = a.id); });
     $("stage").append(b);
   });
   /* zones de lecture : toucher le texte le lit à voix haute */
-  const zones=here.some(a=>a.type==="oral")?[]:R.read?.[R.page]||[];
+  const zones=readable(R.page);
   zones.forEach((z,i)=>{
     const [x,y,w,h]=z.b,b=document.createElement("button");
     b.type="button";b.className="hot k-read";b.dataset.id=`read-${R.lv}-${R.page}-${i}`;
     b.style.cssText=`left:${x*100}%;top:${y*100}%;width:${w*100}%;height:${h*100}%`;
-    b.setAttribute("aria-label","Écouter toute la page");b.title="Touche pour écouter la page";
-    b.addEventListener("click",()=>{if(Date.now()-(R.swiped||0)<180)return;sayZone(R.lv,R.page,zones,i)});
+    b.setAttribute("aria-label","Écouter la page");
+    b.addEventListener("click",()=>{if(Date.now()-(R.swiped||0)<180)return;sayZone(R.lv,R.page,zones)});
     $("stage").append(b);
   });
 }
@@ -829,7 +791,17 @@ function sayDialogue(a){
 }
 /* Texte d’une zone de lecture, découpé en phrases. */
 function sentences(t){t=t.replace(/\s+[-–/]\s+/g,", ").replace(/^[-–•]\s*/,"");return(t.match(/[^.!?…]+(?:[.!?…]+[»"”)]*|$)/g)||[t]).map(x=>x.trim()).filter(Boolean)}
-function sayZone(lvId,page,zones,i){
+/* Ce qui mérite d’être lu : ni en-têtes, ni adresses internet, ni passages mal reconnus. */
+function pageTexts(zones){
+  return zones.filter(z=>!z.d&&!/^(Unité\s*\d+|Semaines?\s*\d.*|Activité (de lecture|orale)|\d+)$/i.test(z.t.trim()))
+    .map(z=>({...z,t:z.t.replace(/https?:\/\/\S*|\bwww\.\S+/g,"").replace(/\[\s*(…|\.{3})\s*\]/g,"").replace(/[*•|_]/g," ").replace(/\s+/g," ").trim()})).filter((z,i,l)=>/[A-Za-zÀ-ÿ]/.test(z.t)&&l.findIndex(o=>o.t===z.t&&Math.abs(o.b[1]-z.b[1])<.01&&Math.abs(o.b[0]-z.b[0])<.01)===i);   // un titre ombré est reconnu deux fois
+}
+function sayPoem(a){
+  if(sayHot===a.id&&!sayBar.hidden){$("sPlay").click();return}
+  const items=a.lines.map((text,i)=>({text,kind:"reader",k:0,who:a.title,pause:a.lines[i+1]===""?1100:520})).filter(x=>x.text);
+  sayStart(items,{title:a.title,href:"#"+a.id,hot:a.id,lv:a.level});
+}
+function sayZone(lvId,page,zones){
   const hot=`read-${lvId}-${page}`;
   if(sayHot===hot&&!sayBar.hidden){$("sPlay").click();return}
   /* une seule touche lit toute la page, de haut en bas */
@@ -877,6 +849,14 @@ function goPage(n){
 }
 $("prevPage").onclick=()=>goPage(R.page-1);
 $("nextPage").onclick=()=>goPage(R.page+1);
+document.querySelectorAll(".r-step").forEach(b=>b.onclick=()=>goPage(R.page+b.dataset.step*(flowOn()&&flow.classList.contains("double")?2:1)));
+/* menu « Autres options » */
+function setMore(on,focus){$("moreMenu").hidden=!on;$("moreBtn").setAttribute("aria-expanded",on);if(!on&&focus)$("moreBtn").focus()}
+$("moreBtn").onclick=()=>setMore($("moreMenu").hidden);
+$("moreMenu").addEventListener("click",e=>{if(e.target.closest(".r-item"))setMore(false)});
+document.addEventListener("pointerdown",e=>{if(!$("moreMenu").hidden&&!e.target.closest("#moreMenu,#moreBtn"))setMore(false)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("moreMenu").hidden){e.preventDefault();e.stopImmediatePropagation();setMore(false,true)}},true);
+addEventListener("hashchange",()=>setMore(false));
 $("gotoForm").onsubmit=e=>{
   e.preventDefault();goPage(Number($("pageInput").value));$("pageInput").blur();
 };
@@ -970,7 +950,7 @@ if (document.fullscreenEnabled || document.webkitFullscreenEnabled){
     if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
     else (el.requestFullscreen || el.webkitRequestFullscreen)?.call(el)?.catch?.(() => {});
   });
-  document.addEventListener("fullscreenchange", () => { $("fsBtn").setAttribute("aria-label", document.fullscreenElement ? "Quitter le plein écran" : "Plein écran"); $("fsBtn").title=$("fsBtn").getAttribute("aria-label");resizeReading(); });
+  document.addEventListener("fullscreenchange", () => { $("fsBtn").textContent = document.fullscreenElement ? "Quitter le plein écran" : "Plein écran";resizeReading(); });
 }
 
 function renderToc(){
@@ -1008,22 +988,15 @@ const TAB={oral:"J’écoute",quiz:"Je m’entraîne",exercice:"Je m’entraîne
 function actHead(a, lv){
   const back=fromActivity?.id===a.id?fromActivity:null;
   const link=back?(back.hash||"#"):"#"+lv.id+"-p"+pad3(a.pdfPage);
-  const label=back?.home?({songs:"Revenir aux chants",workshop:"Revenir aux activités",home:"Revenir à l’accueil"}[back.origin]):"Revenir à la page "+a.printedPage;
-  if(!PF.has(a.type))return `<div class="a-head"><div class="inner">
-    <a class="backArrow" href="${esc(link)}" aria-label="${esc(label)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
-    <div><span class="chip">${esc(lv.name)} · Unité ${a.unit} · Page ${a.printedPage}</span>
-      <h1>${esc(a.title)}</h1>${a.subtitle ? `<p>${esc(a.subtitle)}</p>` : ""}</div>
-    <a class="btn btn-ghost" href="#${lv.id}-p${pad3(a.pdfPage)}">Voir la page ${a.printedPage} du manuel</a>
-    <button class="btn btn-ghost" type="button" data-classe="${esc(a.id)}">Classe interactive</button><button type="button" class="btn btn-ghost" data-partage="${esc(a.id)}">Partager</button>
-  </div></div>`;
-  setTimeout(()=>weekTabs(a,lv),0);
+  const label=back?.home?({workshop:"Revenir aux activités",home:"Revenir à l’accueil"}[back.origin]):"Revenir à la page "+a.printedPage;
+  if(PF.has(a.type))setTimeout(()=>weekTabs(a,lv),0);
   return `<div class="a-head pf-head"><div class="inner">
     <a class="backArrow" href="${esc(link)}" aria-label="${esc(label)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
     <div class="pf-title"><p class="pf-crumb">${esc(lv.name)} › Unité ${a.unit} › Page ${a.printedPage}</p>
       <h1><span class="pf-chip k-${a.type}">${KIND[a.type]}</span>${esc(a.title)}</h1></div>
     <div class="pf-links"><a class="pf-ghost" href="#${lv.id}-p${pad3(a.pdfPage)}">📖 Ouvrir la page ${a.printedPage}</a>
       <button class="pf-ghost" type="button" data-classe="${esc(a.id)}">Classe interactive</button><button type="button" class="pf-ghost" data-partage="${esc(a.id)}">Partager</button></div>
-    <nav class="pf-tabs" id="pfTabs" aria-label="Activités de la semaine"></nav>
+    ${PF.has(a.type)?`<nav class="pf-tabs" id="pfTabs" aria-label="Activités de la semaine"></nav>`:""}
   </div></div>`;
 }
 const PF=new Set(["oral","quiz","exercice"]);
@@ -1056,8 +1029,7 @@ function openActivity(a){
   document.title = `${a.title} · ${lv.name} · L’Éclair du français`;
   store.set("last", { level: lv.id, page: a.pdfPage });
   const el = $("activity");
-  el.classList.toggle("pf",PF.has(a.type));
-  document.body.classList.toggle("pf-on",PF.has(a.type));
+  el.classList.add("pf");document.body.classList.add("pf-on");
   const book=store.get("pos."+lv.id);
   if (book!==a.pdfPage) store.set("pos."+lv.id,a.pdfPage);
   if(a.type!=="chant" && !(fromActivity?.id===a.id && fromActivity?.origin==="workshop")) store.set("filter",[lv.id,a.unit,"all"]);
@@ -1494,7 +1466,7 @@ function renderExercise(a, lv, el){
 /* Rotation de l'écran : la piste continue, la mise en page s'adapte. */
 addEventListener("orientationchange",resizeReading);
 
-document.querySelectorAll('.tabs a').forEach((a,i)=>a.addEventListener('click',()=>{if(location.hash===a.hash)$(["levels","songs","workshop"][i]).scrollIntoView()}));
+document.querySelector('.tabs a[href="#niveaux"]').addEventListener("click",()=>{if(location.hash==="#niveaux")$("levels").scrollIntoView()});
 addEventListener('keydown',e=>{if(e.key==="Escape"&&!$("activity").hidden&&$("lightbox").hidden&&!e.defaultPrevented&&document.activeElement!==$("lbClose")){const a=$("activity").querySelector(".backArrow");if(a)a.click()}});
 if(location.protocol==="file:"){
   const file=document.createElement("script");file.src="js/offline.js";file.onload=route;
