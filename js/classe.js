@@ -609,7 +609,7 @@ function wheel(e){
 async function enter(actId){
   if (C.on || C.opening) return;
   C.opening = true;
-  const m = location.hash.slice(1).match(/^(cp|ce1|ce2|cm1|cm2|ce6)(?:-p(\d+))?/), over = document.body.classList.contains("over");
+  const m = location.hash.slice(1).match(/^(ps|ms|gs|cp|ce1|ce2|cm1|cm2|ce6)(?:-p(\d+))?/), over = document.body.classList.contains("over");
   const lvId = actId ? actId.split("-")[0] : E.reader.lv || m?.[1], lv = level(lvId);
   if (!lv){ C.opening = false; return; }
   const snap = E.reader.snapshot(), from = document.activeElement;

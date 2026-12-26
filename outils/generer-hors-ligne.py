@@ -32,7 +32,8 @@ for lv in levels:
         # leçons interactives (data/<niveau>-lecons.json) : toutes les images du dossier de la leçon
         lessons = ROOT / f"data/{i}-lecons.json"
         for key, l in (json.loads(lessons.read_text()) if lessons.is_file() else {}).items():
-            if l["unit"] == u["n"]: files += glob(f"media/{i}/lecon-{key}/*")
+            if l["unit"] == u["n"]: files += glob(f"media/{i}/lecon-{key}/*") + sorted(media(l))
+        if (ROOT / f"data/{i}-imagier.json").is_file() and k == 0: files += sorted(media(json.loads((ROOT / f"data/{i}-imagier.json").read_text())))
         files = common + list(dict.fromkeys(files))
         missing = [f for f in files if not (ROOT / f).is_file()]
         if missing: print(f"ATTENTION {i} unité {u['n']} : absents {missing[:5]}")

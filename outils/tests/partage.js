@@ -14,7 +14,7 @@ const decode = async p => {
   ok(/CP · Unité 1 · Page 18/.test(await p.textContent(".pa-where")) && /essai/.test(await p.textContent(".pa-qr b")), "niveau, page imprimée et mention d’essai");
   await p.click(".pa-also button"); await p.waitForTimeout(200); const u2 = await decode(p); ok(u2 === BASE + "index.html?eleve=1#cp-u01-p018-exercice", "QR de l’exercice, distinct de la page", u2);
   await p.keyboard.press("Escape"); ok(!await p.$("#partage"), "Échap ferme");
-  await p.goto(BASE + "index.html#cm2-p088"); await p.waitForTimeout(500); await p.click("#moreBtn"); await p.click("#shareBtn"); await p.waitForSelector("#partage"); ok(/Page 86/.test(await p.textContent(".pa-where")) && /cm2-p088$/.test(await decode(p)), "CM2 : page imprimée 86, fichier 88"); await p.keyboard.press("Escape");
+  await p.goto(BASE + "index.html#cm2-p088"); await p.waitForTimeout(500); await p.click(".lv-count"); await p.click(".toc-qr"); await p.waitForSelector("#partage"); ok(/Page 86/.test(await p.textContent(".pa-where")) && /cm2-p088$/.test(await decode(p)), "CM2 : page imprimée 86, fichier 88"); await p.keyboard.press("Escape");
   // depuis la classe, avec annotations et réponse révélée
   await p.goto(BASE + "index.html#cp-u01-p018-exercice"); await p.click("#activity [data-classe]"); await p.waitForSelector("#classe"); await p.click("[data-pick]"); await p.click("#clReveal");
   await p.click("#clShare"); await p.waitForSelector("#classe #partage"); await shot(p, "qr-classe"); const u3 = await decode(p); ok(u3 === u2, "lien depuis la classe : aucune trace de la séance", u3);

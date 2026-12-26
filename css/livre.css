@@ -150,3 +150,20 @@ body.cp-ui #activity .pf-body{padding-top:clamp(14px,2.4vh,26px)}
 body.cp-ui #activity .pf-card{border-radius:22px;border-color:#d5e4f8;box-shadow:0 10px 26px -18px #0b2f7a59}
 body.cp-ui #activity :is(.pf-cta,.choices .btn:not(.ok,.no)){background:#024fd9;border-radius:99px;box-shadow:none}
 @media(max-width:760px){.lx-row{grid-template-columns:1fr auto;gap:8px}.lx-act .lx-row>span{display:none}.lx-tools .lx-see:not(:last-child){display:none}.lx-see{min-height:44px}.lx-crumb i,.lx-crumb span{display:none}}
+/* maternelle : plus d’étapes par semaine, images du livre qui parlent, imagier sur l’étagère */
+.lv-steps.dense{gap:2px;padding-block:8px}.lv-steps.dense a{min-height:clamp(46px,6.3vh,66px);gap:14px}.lv-steps.dense svg{width:clamp(27px,2.2vw,34px)}.lv-steps.dense b{font-size:clamp(16.5px,1.3vw,20px)}.lv-steps.dense small{font-size:clamp(13.5px,.98vw,15.5px)}
+.lv-steps span{min-width:0}.lv-steps small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lv-side.petits .lv-unit h1{font-size:clamp(21px,1.75vw,28px)}.lv-side.petits .lv-weeks{flex-wrap:wrap}.lv-side.petits .lv-back{padding-block:2px}.lv-side.petits .lv-unit{padding-top:clamp(6px,1.6vh,18px)}
+.lv .lv-mot{position:absolute;z-index:2;border:0;padding:0;background:none;border-radius:16px;box-shadow:none}.lv .lv-mot:hover{box-shadow:0 0 0 3px #0f6af0a6}
+.lv .lv-mot.on{box-shadow:0 0 0 4px #ffbc0e;background:#ffce241f}.lv-mot.on::after{content:attr(data-mot);position:absolute;left:50%;bottom:100%;transform:translate(-50%,-6px);padding:8px 16px;border-radius:99px;background:#0a2a78;color:#fff;font:800 clamp(17px,1.5vw,23px)/1.1 var(--round);white-space:nowrap;z-index:5;box-shadow:0 6px 16px #0b2f7a66;pointer-events:none}
+.bb-acts{display:flex;gap:12px}.bb-go.bb-im{background:#fff;color:#0a2a78!important;box-shadow:inset 0 0 0 2.5px #1a4fc9}.bb-go.bb-im:hover{background:#eef5fe}.bb-go.bb-im svg{fill:none;stroke:#f2a100;stroke-width:2.4}
+.bb-imagier .bb-art{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:4%;padding:20% 6% 6%;box-sizing:border-box;background:linear-gradient(#ffe9a8,#ffd15c)}.bb-imagier .bb-art img{object-fit:contain;background:#fff;border-radius:14px;padding:4%;box-sizing:border-box;min-height:0}
+.bb-n svg{width:62%;height:62%;stroke-width:2.4!important}
+@media(max-width:960px) and (orientation:portrait),(max-width:760px){
+ .lv-steps.dense{overflow-x:auto;scrollbar-width:none;gap:2px;padding-block:5px}.lv-steps.dense a{flex:0 0 clamp(78px,21.5vw,120px);min-height:60px;gap:2px}.lv-steps.dense b{font-size:13px}
+ .lv-side.petits .lv-weeks{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;justify-self:start;max-width:calc(100% - 52px)}.lv-side.petits .lv-back{padding:0}.lv-side.petits .lv-unit{padding-top:7px}.lv-side.petits .lv-unit h1{font-size:19px}
+ .bb-acts .bb-im{font-size:0;padding:0 13px;gap:0}
+}
+.lv-top .lv-badge[data-n="3"]{font-size:clamp(14px,1.25vw,19px);letter-spacing:-.02em}
+/* sommaire : neuf niveaux sur deux rangées */
+#toc #bookLevels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;overflow:visible}#toc #bookLevels>*{width:auto;min-width:0;margin:0;padding-inline:4px;text-align:center;justify-content:center}

@@ -13,6 +13,7 @@ const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const cache = {};
 const getJSON = url => cache[url] ||= window.eclairLocal ? Promise.resolve(eclairLocal[url]) : fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); });
 let LEVELS = [];
+const PRIMAIRE = () => LEVELS.filter(l => !l.stage);   // les niveaux qui ont dialogues, défis et voyage
 const level = id => LEVELS.find(l => l.id === id && !l.url);   // niveaux de cet aperçu
 const levelHref = l => l.url || `#${l.id}`;                        // un niveau peut vivre dans un autre aperçu
 const pageSrc = (lv, n, hd) => `pages/${lv}/${hd ? "hd" : "std"}/p${pad3(n)}.webp`;
@@ -184,7 +185,7 @@ async function route(){
   scrollBack=null;
   if(previous?.home&&previous.filter)store.set("filter",previous.filter);
   $("audioStatus").hidden=true;
-  if(document.fullscreenElement===$("reader")&&!/^(cp|ce1|ce2|cm1|cm2|ce6)(-p[0-9]{1,3})?$/.test(h)) document.exitFullscreen().catch(()=>{});
+  if(document.fullscreenElement===$("reader")&&!/^(ps|ms|gs|cp|ce1|ce2|cm1|cm2|ce6)(-p[0-9]{1,3})?$/.test(h)) document.exitFullscreen().catch(()=>{});
 
   stopAudio();
   stopSpeech();
@@ -212,13 +213,14 @@ async function route(){
   }
   if (h==="defis"||h.startsWith("defis/")) return renderDefis(h);
   if (h==="voyage"||h.startsWith("voyage/")) return renderVoyage(h);
-  if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)(?:-p(\d{1,3}))?$/)) && level(m[1])){
+  if ((m = h.match(/^(ps|ms|gs|cp|ce1|ce2|cm1|cm2|ce6)(?:-p(\d{1,3}))?$/)) && level(m[1])){
     if(!m[2])return openBook(level(m[1]));
     await openReader(m[1], +m[2]);
     if(previous&&!previous.home)restorePosition(previous);
     return;
   }
-  if ((m = h.match(/^(cp)-lecon-([a-z]+)(?:-([1-3]))?$/)) && level(m[1]) && window.eclair.lecon) return window.eclair.lecon(level(m[1]), m[2], +m[3] || 1);
+  if ((m = h.match(/^(ps|ms|gs)-imagier(?:-([1-3])(-jeu)?)?$/)) && level(m[1]) && window.eclair.imagier) return window.eclair.imagier(level(m[1]), +m[2] || 1, !!m[3]);
+  if ((m = h.match(/^(gs|cp)-lecon-([a-z]+)(?:-([1-3]))?$/)) && level(m[1]) && window.eclair.lecon) return window.eclair.lecon(level(m[1]), m[2], +m[3] || 1);
   if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)-u\d{2}-p\d{3}-[a-z]+$/)) && level(m[1])){
     const acts = await getJSON(level(m[1]).activities);
     const a = acts.find(x => x.id === h);
@@ -229,12 +231,12 @@ async function route(){
 }
 addEventListener("hashchange", route);
 /* outils partagés avec js/defis.js (les défis de l’éclair) */
-window.eclair={$,esc,pad3,store,getJSON,show,level,frVoice:()=>frVoice(),get levels(){return LEVELS}};
+window.eclair={$,esc,pad3,store,getJSON,show,level,frVoice:()=>frVoice(),get levels(){return PRIMAIRE()},get allLevels(){return LEVELS}};
 /* accès au lecteur et à la voix pour les modules (classe interactive…) */
 Object.defineProperty(window.eclair,"voiceSession",{get:()=>voiceSession});
 Object.assign(window.eclair,{
   /* numéro imprimé d’une page du fichier (CM2 : les pages 82 et 83 sont imprimées deux fois) */
-  printedOf:(toc,n)=>n-(toc?.printedOffset||0)+(toc?.printedShift&&n>=toc.printedShift.from?toc.printedShift.by:0),
+  printedOf:(toc,n)=>toc?.books?n-(toc.books.find(b=>n>=b.start&&n<=b.end)?.start||1)+1:n-(toc?.printedOffset||0)+(toc?.printedShift&&n>=toc.printedShift.from?toc.printedShift.by:0),
   reduceMotion,pageSrc,thumbSrc,audio,parseVTT,
   loadTrack:(id,src)=>loadTrack(id,src),
   utter:(...x)=>utter(...x),castOf:(a,r)=>castOf(a,r),sentences:t=>sentences(t),
@@ -264,7 +266,7 @@ Object.assign(window.eclair,{
 });
 
 function renderNav(){
-  $("topNav").innerHTML = LEVELS.map(l => `<a href="${esc(levelHref(l))}" data-lv="${l.id}">${esc(l.name)}</a>`).join("");
+  $("topNav").innerHTML = PRIMAIRE().map(l => `<a href="${esc(levelHref(l))}" data-lv="${l.id}">${esc(l.name)}</a>`).join("");
 }
 
 /* ---------- Accueil ---------- */
@@ -322,11 +324,11 @@ function updateWork(){
 }
 for(const id of ['pickLevel','pickUnit','pickKind']) $(id).onchange=updateWork;
 async function renderWork(){
-  const local = LEVELS.filter(l => !l.url);
+  const local = PRIMAIRE().filter(l => !l.url);
   const lists = await Promise.all(local.map(l => getJSON(l.activities).catch(() => [])));
   work=lists.flat().filter(a=>a.type!=="chant");
   const [lv,unit,kind]=store.get('filter')||["cp",1,"all"];
-  $("pickLevel").innerHTML=LEVELS.map(l=>`<option value="${l.id}">${l.name}</option>`).join("");
+  $("pickLevel").innerHTML=PRIMAIRE().map(l=>`<option value="${l.id}">${l.name}</option>`).join("");
   $("pickUnit").innerHTML=[1,2,3,4,5,6].map(n=>`<option value="${n}">Unité ${n}</option>`).join("");
   $("pickLevel").value=lv;$("pickUnit").value=unit;$("pickKind").value=kind;updateWork();
 }
@@ -569,7 +571,7 @@ const OFFER={chant:["musicI","Écouter le chant"],poesie:["musicI","Écouter la 
 function readable(n){   // textes de la page que la voix peut lire
   if(!sectionOf(n)?.unit||R.acts.some(a=>a.pdfPage===n&&/^(chant|poesie|oral)$/.test(a.type)))return[];
   const z=pageTexts(R.read?.[n]||[]);
-  return z.reduce((s,x)=>s+x.t.length,0)>=40?z:[];
+  return z.reduce((s,x)=>s+x.t.length,0)>=(level(R.lv)?.stage?6:40)?z:[];
 }
 function offerOf(n){
   const a=R.acts.find(a=>a.pdfPage===n);
@@ -988,10 +990,10 @@ function renderToc(){
   const t = R.toc;
   if (!t){ $("tocList").innerHTML = ""; $("tocBtn").hidden = true; return; }
   $("tocBtn").hidden = false;
-  const row = e => `<a href="#${R.lv}-p${pad3(e.page)}" data-p="${e.page}"><span>${e.label && e.title ? `<span class="k">${esc(e.label)}</span>` : ""}${esc(e.title || e.label)}</span><span class="p">p. ${e.page}</span></a>`;
+  const row = e => `<a href="#${R.lv}-p${pad3(e.page)}" data-p="${e.page}"><span>${e.label && e.title ? `<span class="k">${esc(e.label)}</span>` : ""}${esc(e.title || e.label)}</span><span class="p">p. ${window.eclair.printedOf(t,e.page)}</span></a>`;
   $("tocList").innerHTML =
     t.front.map(row).join("") +
-    t.units.map(u => `<h3>Unité ${u.n}</h3>` + u.entries.map(row).join("")).join("") +
+    t.units.map(u => `<h3>${t.books ? `${esc(t.books[u.book-1].title)}${t.units.filter(x=>x.book===u.book).length>1?` · Projet ${u.project}`:""}` : `Unité ${u.n}`}</h3>` + u.entries.map(row).join("")).join("") +
     (t.back || []).map(row).join("");
 }
 function markToc(){

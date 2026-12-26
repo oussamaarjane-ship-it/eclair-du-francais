@@ -62,18 +62,20 @@ function key(e){
 }
 async function draw(){
   const [r, last] = await Promise.all([report(), lastOne()]); if (!box) return;
+  const small = level(lv).stage === "maternelle", wins = [1, 2, 3].filter(k => store.get(`imagier.${lv}-${k}`)), won = wins.length, todo = [1, 2, 3].find(k => !wins.includes(k)) || 1;
   const L = level(lv), go = a => `<a class="ec-btn gold" href="#${esc(a.id)}">Ouvrir</a>`, n = together(), page = r.pos ? E.printedOf(r.toc, r.pos) : 0;
   $("epBody").innerHTML = `<section class="ep-last"><h3>Dernière activité</h3>${last ? `<div><p><b>${esc(last.text)}</b><br>${esc(last.sub)}${when(last.at) ? " · " + when(last.at) : ""}</p><a class="ec-btn" href="${esc(last.href)}">Revoir</a></div>` : "<p>Pas encore de résultat.</p>"}</section>
-    <div class="ec-tabs" role="group" aria-label="Niveau">${E.levels.map(l => `<button type="button" data-lv="${l.id}" aria-pressed="${l.id === lv}">${esc(l.name)}</button>`).join("")}</div>
-    <dl class="ep-rows">
+    <div class="ec-tabs" role="group" aria-label="Niveau">${E.allLevels.map(l => `<button type="button" data-lv="${l.id}" aria-pressed="${l.id === lv}">${esc(l.name)}</button>`).join("")}</div>
+    <dl class="ep-rows">${small ? `
+      <div><dt>Imagiers gagnés</dt><dd><b>${won}</b> sur 3<progress max="3" value="${won}" aria-label="Imagiers gagnés"></progress></dd></div>` : `
       <div><dt>Activités terminées</dt><dd><b>${r.mine.length}</b> sur ${r.pool.length}<progress max="${r.pool.length}" value="${r.mine.length}" aria-label="Activités terminées"></progress></dd></div>
       <div><dt>Réussies du premier coup</dt><dd>${r.scored.length ? `<b>${r.good}</b> ${r.good > 1 ? "réponses" : "réponse"} sur ${r.total}, dans ${s(r.scored.length, "activité")}` : "Pas encore de résultat"}${r.mine.length > r.scored.length ? `<small>${s(r.mine.length - r.scored.length, "activité")} sans score, ${r.mine.length - r.scored.length > 1 ? "terminées" : "terminée"} avant ce suivi.</small>` : ""}</dd></div>
       <div><dt>Défis</dt><dd>${r.games ? `<b>${r.stars}</b> ${r.stars > 1 ? "étoiles" : "étoile"} dans ${s(r.games, "défi")}` : "Pas encore de résultat"}</dd></div>
-      <div><dt>Voyage</dt><dd>${r.stickers ? `<b>${r.stickers}</b> ${r.stickers > 1 ? "mots écrits" : "mot écrit"} sur 60${r.gold ? `, dont ${r.gold} sans erreur` : ""}` : "Pas encore de résultat"}</dd></div>
+      <div><dt>Voyage</dt><dd>${r.stickers ? `<b>${r.stickers}</b> ${r.stickers > 1 ? "mots écrits" : "mot écrit"} sur 60${r.gold ? `, dont ${r.gold} sans erreur` : ""}` : "Pas encore de résultat"}</dd></div>`}
       <div><dt>Livre</dt><dd>${page ? `Ouvert à la page ${page}<small>Une page ouverte ne compte pas comme une réussite.</small>` : "Pas encore ouvert"}</dd></div>
       ${n ? `<div><dt>En classe</dt><dd>${s(n, "réponse")} de la classe ${n > 1 ? "gardées" : "gardée"}<small>Travail collectif, non compté ici.</small></dd></div>` : ""}
     </dl>
-    <section class="ep-next"><h3>À revoir</h3>${r.weak ? `<div><p><b>${esc(r.weak.title)}</b><br>${esc(L.name)}, page ${r.weak.printedPage} · ${r.tries[r.weak.id].last} sur ${r.tries[r.weak.id].total} la dernière fois</p>${go(r.weak)}</div>`
+    <section class="ep-next"><h3>${small ? "À écouter ensemble" : "À revoir"}</h3>${small ? `<div><p><b>Mon imagier ${todo}</b><br>${esc(L.name)} · les images du livre disent leur nom</p><a class="ec-btn gold" href="#${lv}-imagier-${todo}">Ouvrir</a></div>` : r.weak ? `<div><p><b>${esc(r.weak.title)}</b><br>${esc(L.name)}, page ${r.weak.printedPage} · ${r.tries[r.weak.id].last} sur ${r.tries[r.weak.id].total} la dernière fois</p>${go(r.weak)}</div>`
       : r.next ? `<div><p><b>${esc(r.next.title)}</b><br>${esc(L.name)}, page ${r.next.printedPage} · pas encore ${r.next.type === "oral" ? "terminé" : "fait"}</p>${go(r.next)}</div>`
       : r.mine.length === r.pool.length ? "<p>Tout est terminé pour ce niveau. Bravo !</p>" : "<p>Pas encore de résultat pour ce niveau.</p>"}</section>`;
 }

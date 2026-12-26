@@ -16,7 +16,7 @@ function svg(url){
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n + 2 * m} ${n + 2 * m}" shape-rendering="crispEdges" role="img" aria-label="QR code du lien"><path fill="#fff" d="M0 0h${n + 2 * m}v${n + 2 * m}H0z"/><path fill="#000" d="${d}"/></svg>`;
 }
 async function open(target){
-  const m = target.match(/^(cp|ce1|ce2|cm1|cm2|ce6)-(?:p(\d+)$|u\d)/); if (!m) return;
+  const m = target.match(/^(ps|ms|gs|cp|ce1|ce2|cm1|cm2|ce6)-(?:p(\d+)$|u\d)/); if (!m) return;
   close(); from = document.activeElement;
   const lv = level(m[1]), [toc, acts] = await Promise.all([getJSON(lv.toc), getJSON(lv.activities).catch(() => [])]);
   const a = m[2] ? null : acts.find(x => x.id === target); if (!m[2] && !a) return;

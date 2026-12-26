@@ -2,6 +2,7 @@
 const { chromium, BASE, ok, open, shot, end } = require("./commun");
 const errors = [], bad = [];
 const go = async (p, h) => { await p.goto("about:blank"); await p.goto(BASE + "index.html#" + h); await p.waitForTimeout(500); };
+const go2 = async (p, h, s) => { await p.evaluate(h => { location.hash = h; }, h); await p.waitForFunction(([h, s]) => location.hash === "#" + h && document.querySelector(s), [h, s]); await p.waitForTimeout(60); };
 const said = p => p.evaluate(() => __said.splice(0)), fits = p => p.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
 const loaded = (p, s) => p.evaluate(async s => { const l = [...document.querySelectorAll(s + " img")]; await Promise.all(l.map(i => i.decode().catch(() => 0))); return l.length > 0 && l.every(i => i.naturalWidth > 0); }, s);
 /* bouton visible et non recouvert, au besoin après défilement */
@@ -26,9 +27,18 @@ const covered = (p, s) => p.evaluate(s => [...document.querySelectorAll(s)].filt
   await p.goBack(); await p.waitForSelector(".find"); await p.click(".lc-prev"); await p.waitForSelector(".lc-scene"); await p.click(".lx-see"); await p.waitForSelector("#fp-14"); ok(true, "retour, puis « Voir le manuel »");
   await go(p, "cp-lecon-zz"); ok(await p.isVisible(".bb"), "leçon inconnue → unités");
   await go(p, "cp-lecon-a-2"); await p.evaluate(() => { SpeechSynthesisUtterance = undefined; eclair.utter = () => null; }); await p.click(".lc-big"); ok(/voix française/.test(await p.textContent("#lcNote")), "sans voix française : message clair");
+  /* toutes les leçons, GS et CP : images présentes, son dans le mot, étape 3 réussie */
+  await go(p, "cp"); for (const lv of ["cp", "gs"]){ const L = await p.evaluate(lv => fetch(`data/${lv}-lecons.json`).then(r => r.json()), lv), out = [];
+    for (const [k, d] of Object.entries(L)){ if (k === "a" && lv === "cp") continue;
+      for (const st of [1, 2]){ await go2(p, `${lv}-lecon-${k}${st > 1 ? "-" + st : ""}`, st > 1 ? ".lc-scene" : ".lc-card"); if (!await loaded(p, st > 1 ? ".lc-scene" : ".lc-cards")) out.push(k + " image " + st); if (!await fits(p)) out.push(k + " déborde"); }
+      await said(p); await p.click(".lc-big"); if (!(await said(p)).length) out.push(k + " muet");
+      await go2(p, `${lv}-lecon-${k}-3`, ".find"); const F = await p.evaluate(([lv, k]) => fetch(`data/${lv}-lecons.json`).then(r => r.json()).then(L => { const s = L[k].steps?.[2] || L[k]; return (s.find || s.cards || []).map(x => x[2]); }), [lv, k]);
+      for (let i = 0; i < F.length; i++) if (F[i] === 1) await p.locator(".lc-card").nth(i).click(); if (!await p.isVisible("#lcNext")) out.push(k + " étape 3"); }
+    ok(!out.length, `${lv.toUpperCase()} : ${Object.keys(L).length} leçons complètes`, out); }
   /* activités */
   for (const [h, k] of [["cp-u01-p012-oral", "Dialogue"], ["cp-u01-p018-exercice", "Exercice"], ["cp-u01-p008-chant", "Chant"], ["cp-u01-p009-poesie", "Poésie"]]){ await go(p, h); ok(await p.isVisible(".lx-act .lv-top") && (await p.textContent(".lx-crumb")).includes("L’école/" + k) && !await p.isVisible("header.top"), k + " : même bandeau"); await shot(p, "act-" + k); await p.click(".lx-back"); await p.waitForSelector(".lv-page"); }
-  await go(p, "ce1"); ok(await p.isVisible(".bk-units") && await p.isVisible("header.top"), "CE1 : inchangé"); await go(p, ""); ok(await p.isVisible(".landscape") && await p.isVisible("header.top") && !await p.evaluate(() => document.body.classList.contains("cp-ui")), "accueil intact");
+  for (const [lv, n] of [["ps", 6], ["ms", 6], ["gs", 6], ["ce1", 6], ["ce2", 6], ["cm1", 6], ["cm2", 6], ["ce6", 6]]){ await go(p, lv); ok(await p.locator(".bb-book").count() === n && await loaded(p, ".bb-shelves") && !await p.isVisible("header.top") && await fits(p), lv + " : étagère de six livres"); }
+  await go(p, ""); ok(await p.isVisible(".landscape") && await p.isVisible("header.top") && !await p.evaluate(() => document.body.classList.contains("cp-ui")), "accueil intact");
   errors.push(...p.errors);
   for (const [n, o] of [["ordinateur", { viewport: { width: 1366, height: 768 } }], ["bas", { viewport: { width: 1280, height: 600 } }], ["tablette", { viewport: { width: 1180, height: 820 }, hasTouch: true }], ["tablette debout", { viewport: { width: 820, height: 1180 }, hasTouch: true }], ["téléphone", { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true }], ["petit téléphone", { viewport: { width: 360, height: 640 }, hasTouch: true, isMobile: true }]]){
     const m = await open(b, o), out = []; await m.addInitScript(() => { try { localStorage.setItem("eclair.pos.cp", "14"); } catch (e) {} });
