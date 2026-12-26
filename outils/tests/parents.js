@@ -6,7 +6,7 @@ const row = (p, t) => p.locator(".ep-rows > div", { hasText: t }).locator("dd").
   const b = await chromium.launch(), p = await open(b, { acceptDownloads: true });
   await go(p, "#niveaux"); await p.click(".foot [data-parents]"); await p.waitForSelector(".ep-rows");
   ok((await p.innerText("#epBody")).match(/Pas encore de résultat/g).length >= 5, "vide : « Pas encore de résultat »"); await shot(p, "parents-vide");
-  await go(p, "#cp-p014"); await p.click("#tocBtn"); await p.click(".toc-more [data-parents]"); await p.waitForSelector(".ep-rows");
+  await go(p, "#cp-p014"); await p.click(":is(#tocBtn, .lv-count):visible"); await p.click(".toc-more [data-parents]"); await p.waitForSelector(".ep-rows");
   ok(/page 14/.test(await row(p, "Livre")) && /^0 sur 36/.test(await row(p, "Activités terminées")), "page ouverte : pas une réussite");
   // ancien résultat sans score
   await p.evaluate(() => localStorage.setItem("eclair.done.cp-u01-p026-quiz", "true"));
@@ -32,6 +32,6 @@ const row = (p, t) => p.locator(".ep-rows > div", { hasText: t }).locator("dd").
   ok(/^2 sur 36/.test(await row(p, "Activités terminées")), "sauvegarde reprise"); await p.click('[data-ep="undo"]'); await p.waitForTimeout(200); ok(/^0 sur 36/.test(await row(p, "Activités terminées")), "remplacement annulable");
   ok(!p.errors.length, "aucune erreur", p.errors);
   const m = await open(b, { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }); await go(m, "#niveaux"); await m.click(".foot [data-parents]"); await m.waitForSelector(".ep-rows"); await shot(m, "parents-tel"); ok(await m.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "téléphone : pas de débordement");
-  await m.keyboard.press("Escape"); await m.click(".foot [data-hors]"); await m.waitForSelector(".hl-list li"); await shot(m, "hors-tel"); await go(m, "#cp-p014"); await m.click("#tocBtn"); await m.waitForTimeout(300); await shot(m, "toc-tel");
+  await m.keyboard.press("Escape"); await m.click(".foot [data-hors]"); await m.waitForSelector(".hl-list li"); await shot(m, "hors-tel"); await go(m, "#cp-p014"); await m.click(":is(#tocBtn, .lv-count):visible"); await m.waitForTimeout(300); await shot(m, "toc-tel");
   await end(b);
 })().catch(e => { console.error("✗", e.message.slice(0, 500)); process.exit(1); });

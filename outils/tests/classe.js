@@ -9,7 +9,7 @@ const { chromium, BASE, ok, open, shot, drag, end } = require("./commun");
   await p.evaluate(() => { document.getElementById("flow").scrollTop += 180; localStorage.setItem("eclair.defis", '{"cp-1-mot":2}'); });
   await p.waitForTimeout(300);
   const before = await p.evaluate(() => ({ h: location.hash, top: document.getElementById("flow").scrollTop, lay: localStorage.getItem("eclair.layout") })), prog0 = await progress();
-  await p.click("#classeBtn"); await p.waitForSelector("#classe .cl-sheet:not(.wait)");
+  await p.click(":is(#classeBtn, .lv-class):visible"); await p.waitForSelector("#classe .cl-sheet:not(.wait)");
   ok(/CP.*Unité 1.*Page 12/.test(await p.textContent("#clWhere")), "niveau, unité et page affichés");
   await shot(p, "1-page-12");
 
@@ -92,7 +92,7 @@ const { chromium, BASE, ok, open, shot, drag, end } = require("./commun");
   ok(after.h === before.h && Math.abs(after.top - before.top) < 3 && after.lay === before.lay, "page, cadrage et mode de départ retrouvés", { before, after });
   ok(await progress() === prog0, "aucune étoile ni réussite attribuée à un élève", await progress());
   ok(await p.evaluate(() => __live === 0 && !document.getElementById("classe") && !document.querySelector("body > [inert]")), "son arrêté, écran nettoyé");
-  await p.reload(); await p.waitForSelector("#fp-12"); await p.waitForTimeout(400); await p.click("#classeBtn"); await p.fill("#clPage", "14"); await p.press("#clPage", "Enter"); await p.waitForTimeout(300);
+  await p.reload(); await p.waitForSelector("#fp-12"); await p.waitForTimeout(400); await p.click(":is(#classeBtn, .lv-class):visible"); await p.fill("#clPage", "14"); await p.press("#clPage", "Enter"); await p.waitForTimeout(300);
   ok(await p.locator(".cl-ink path").count() === 1, "séance conservée après rechargement");
   await p.evaluate(() => { document.getElementById("classe").requestFullscreen = () => Promise.reject(new Error("refus")); }); await p.click("#clFull"); await p.waitForTimeout(100);
   ok(/indisponible/.test(await p.textContent("#clToast")), "plein écran refusé : la projection continue");

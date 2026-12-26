@@ -1,5 +1,41 @@
 [
  {
+  "id": "ps",
+  "name": "PS",
+  "grade": "Petite section · 3‑4 ans",
+  "pages": 192,
+  "toc": "data/ps-toc.json",
+  "activities": "data/ps-activities.json",
+  "cover": "media/covers/ps.webp",
+  "color": "#f2a100",
+  "read": "data/ps-read.json",
+  "stage": "maternelle"
+ },
+ {
+  "id": "ms",
+  "name": "MS",
+  "grade": "Moyenne section · 4‑5 ans",
+  "pages": 368,
+  "toc": "data/ms-toc.json",
+  "activities": "data/ms-activities.json",
+  "cover": "media/covers/ms.webp",
+  "color": "#e8609a",
+  "read": "data/ms-read.json",
+  "stage": "maternelle"
+ },
+ {
+  "id": "gs",
+  "name": "GS",
+  "grade": "Grande section · 5‑6 ans",
+  "pages": 544,
+  "toc": "data/gs-toc.json",
+  "activities": "data/gs-activities.json",
+  "cover": "media/covers/gs.webp",
+  "color": "#3b82f6",
+  "read": "data/gs-read.json",
+  "stage": "maternelle"
+ },
+ {
   "id": "cp",
   "name": "CP",
   "grade": "1re année du primaire",

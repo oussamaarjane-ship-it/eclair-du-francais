@@ -19,7 +19,7 @@ def media(o):
 
 levels = json.loads((ROOT / "data/levels.json").read_text())
 own = {f for lv in levels for f in glob(f"data/{lv['id']}-*.json")}
-app = [f for f in glob("index.html", "manifest.webmanifest", "favicon.*", "apple-touch-icon.png", "css/*.css", "js/*.js", "js/vendor/*.js", "fonts/*.woff*", "data/*.json", "media/ui/*.webp", "media/ui/*.svg", "media/ui/icone-*.png", "media/covers/*")
+app = [f for f in glob("index.html", "manifest.webmanifest", "favicon.*", "apple-touch-icon.png", "css/*.css", "js/*.js", "js/vendor/*.js", "fonts/*.woff*", "data/*.json", "media/ui/*.webp", "media/ui/*.svg", "media/ui/icone-*.png", "media/covers/*", "media/*/unites/*")
        if f not in own and f not in ("js/offline.js", "data/hors-ligne.json")]
 units = {}
 for lv in levels:
@@ -29,6 +29,11 @@ for lv in levels:
         first = 1 if k == 0 else u["start"]; last = lv["pages"] if k == len(toc["units"]) - 1 else toc["units"][k + 1]["start"] - 1
         files = [f"pages/{i}/{q}/p{n:03d}.webp" for n in range(first, last + 1) for q in ("std", "thumb")]
         files += sorted(media([a for a in acts if a["unit"] == u["n"]]))
+        # leçons interactives (data/<niveau>-lecons.json) : toutes les images du dossier de la leçon
+        lessons = ROOT / f"data/{i}-lecons.json"
+        for key, l in (json.loads(lessons.read_text()) if lessons.is_file() else {}).items():
+            if l["unit"] == u["n"]: files += glob(f"media/{i}/lecon-{key}/*") + sorted(media(l))
+        if (ROOT / f"data/{i}-imagier.json").is_file() and k == 0: files += sorted(media(json.loads((ROOT / f"data/{i}-imagier.json").read_text())))
         files = common + list(dict.fromkeys(files))
         missing = [f for f in files if not (ROOT / f).is_file()]
         if missing: print(f"ATTENTION {i} unité {u['n']} : absents {missing[:5]}")

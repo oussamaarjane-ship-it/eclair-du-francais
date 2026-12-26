@@ -3,7 +3,7 @@ const { spawn } = require("child_process"), fs = require("fs"), os = require("os
 const PORT = 8790 + Math.floor(process.pid % 100); process.env.BASE = `http://localhost:${PORT}/`;
 const { chromium, BASE, ok, shot, end } = require("./commun");
 const serve = () => new Promise(r => { const s = spawn("python3", ["-m", "http.server", String(PORT)], { cwd: path.resolve(__dirname, "../.."), stdio: "ignore" }); setTimeout(() => r(s), 900); });
-const wait = (p, id, k) => p.waitForFunction(([id, k]) => eclair.hors.status(id).then(s => s.k === k), [id, k], { timeout: 25000, polling: 200 });
+const wait = async (p, id, k) => { for (let i = 0; i < 125; i++){ if (await p.evaluate(id => eclair.hors.status(id).then(s => s.k), id) === k) return; await p.waitForTimeout(200); } throw new Error(`${id} : jamais « ${k} »`); };
 (async () => {
   let srv = await serve(); const dir = fs.mkdtempSync(path.join(os.tmpdir(), "hl-")), run = async () => { const x = await chromium.launchPersistentContext(dir, { viewport: { width: 1366, height: 768 }, args: ["--autoplay-policy=no-user-gesture-required"] });
     await x.addInitScript(() => { try { sessionStorage.setItem("eclair.acces", "1b9pk53"); } catch {} }); return x; };

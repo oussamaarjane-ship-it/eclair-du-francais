@@ -101,11 +101,11 @@ async function draw(){
   const st = Object.fromEntries(all), used = all.reduce((t, [, s]) => t + (s.got || 0), 0), voice = E.frVoice(), focus = document.activeElement?.dataset?.hl && document.activeElement.closest("[data-unit]")?.dataset.unit;
   body.innerHTML = `<p>Télécharge une unité avec internet, puis ouvre-la partout sans internet : pages, chants, poésies, exercices et classe interactive.</p>
     ${installer ? '<button type="button" class="ec-btn gold" data-hl="install">Installer L’Éclair sur cet appareil</button>' : ""}
-    <div class="ec-tabs" role="group" aria-label="Niveau">${E.levels.map(l => `<button type="button" data-lv="${l.id}" aria-pressed="${l.id === lv}">${esc(l.name)}</button>`).join("")}</div>
+    <div class="ec-tabs" role="group" aria-label="Niveau">${E.allLevels.map(l => `<button type="button" data-lv="${l.id}" aria-pressed="${l.id === lv}">${esc(l.name)}</button>`).join("")}</div>
     <ul class="hl-list">${toc.units.map(u => {
       const id = `${lv}-${u.n}`, s = st[id], j = jobs[id], title = u.title || u.entries.find(e => e.kind === "chant")?.title || "";
       const b = (k, t, c = "") => `<button type="button" class="ec-btn ${c}" data-hl="${k}">${t}</button>`;
-      return `<li data-unit="${id}"><div class="hl-n"><b>Unité ${u.n}</b><span>${esc(title)}</span></div>
+      return `<li data-unit="${id}"><div class="hl-n"><b>${toc.books ? esc(toc.books[u.book - 1].title) : "Unité " + u.n}</b><span>${esc(title)}</span></div>
         <span class="hl-size">${j ? `${mo(j.got)} sur ${mo(j.total)}` : s.k === "full" ? `Prête · ${mo(s.total)}` : s.k === "none" ? `Environ ${mo(s.total)}` : s.k === "old" ? `Mise à jour · ${mo(s.total - s.got)}` : `${mo(s.got)} sur ${mo(s.total)}`}</span>
         <div class="hl-do">${j ? b("cancel", "Annuler") : s.k === "none" ? b("get", "Télécharger cette unité", "gold") : (s.k === "full" ? "" : b("get", s.k === "old" ? "Mettre à jour" : "Reprendre", "gold")) + b("del", "Supprimer")}</div>
         ${j ? `<progress max="1" value="${j.got / j.total}" aria-label="Téléchargement de l’unité ${u.n}"></progress>` : ""}${notes[id] ? `<p role="status">${esc(notes[id])}</p>` : ""}</li>`; }).join("")}</ul>

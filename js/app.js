@@ -13,6 +13,7 @@ const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const cache = {};
 const getJSON = url => cache[url] ||= window.eclairLocal ? Promise.resolve(eclairLocal[url]) : fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); });
 let LEVELS = [];
+const PRIMAIRE = () => LEVELS.filter(l => !l.stage);   // les niveaux qui ont dialogues, défis et voyage
 const level = id => LEVELS.find(l => l.id === id && !l.url);   // niveaux de cet aperçu
 const levelHref = l => l.url || `#${l.id}`;                        // un niveau peut vivre dans un autre aperçu
 const pageSrc = (lv, n, hd) => `pages/${lv}/${hd ? "hd" : "std"}/p${pad3(n)}.webp`;
@@ -130,7 +131,7 @@ function makeZoom(box, img, opts = {}){
 }
 
 /* ---------- Routeur ---------- */
-const views = ["home", "book", "reader", "activity", "defis", "voyage"];
+const views = ["home", "book", "reader", "activity", "defis", "voyage", "lecon"];
 function show(view){
   const over = view === "activity" && !$("reader").hidden && !!R.lv;   // activité ouverte depuis la page
   views.forEach(v => $(v).hidden = v !== view && !(over && v === "reader"));
@@ -138,6 +139,7 @@ function show(view){
   document.body.classList.toggle("over", over); $("reader").inert=over;
   document.body.classList.toggle("in-reader", view === "reader");
   document.body.classList.toggle("in-book", view === "book");
+  document.body.classList.remove("cp-ui");   // pages du CP habillées d’après les maquettes : js/livre.js
   document.body.classList.remove("only-work");
   document.body.classList.toggle("in-activity", view === "activity");
   document.body.classList.toggle("in-defis", view === "defis");
@@ -183,7 +185,7 @@ async function route(){
   scrollBack=null;
   if(previous?.home&&previous.filter)store.set("filter",previous.filter);
   $("audioStatus").hidden=true;
-  if(document.fullscreenElement===$("reader")&&!/^(cp|ce1|ce2|cm1|cm2|ce6)(-p[0-9]{1,3})?$/.test(h)) document.exitFullscreen().catch(()=>{});
+  if(document.fullscreenElement===$("reader")&&!/^(ps|ms|gs|cp|ce1|ce2|cm1|cm2|ce6)(-p[0-9]{1,3})?$/.test(h)) document.exitFullscreen().catch(()=>{});
 
   stopAudio();
   stopSpeech();
@@ -197,6 +199,7 @@ async function route(){
   $("toc").hidden = true;$("tocBtn").setAttribute("aria-expanded","false");
   if (!LEVELS.length) LEVELS = (await getJSON("data/levels.json")).filter(l => l.enabled !== false);   // un niveau apparaît dès que ses pages sont en ligne
   renderNav();
+  if(document.readyState==="loading"){await new Promise(r=>addEventListener("DOMContentLoaded",r,{once:true}));if(location.hash.slice(1)!==h)return}   // js/livre.js et js/lecon.js se chargent après
   let m;
   if (["","accueil","niveaux","chants","activites","main"].includes(h)){
     await renderHome();
@@ -210,12 +213,14 @@ async function route(){
   }
   if (h==="defis"||h.startsWith("defis/")) return renderDefis(h);
   if (h==="voyage"||h.startsWith("voyage/")) return renderVoyage(h);
-  if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)(?:-p(\d{1,3}))?$/)) && level(m[1])){
+  if ((m = h.match(/^(ps|ms|gs|cp|ce1|ce2|cm1|cm2|ce6)(?:-p(\d{1,3}))?$/)) && level(m[1])){
     if(!m[2])return openBook(level(m[1]));
     await openReader(m[1], +m[2]);
     if(previous&&!previous.home)restorePosition(previous);
     return;
   }
+  if ((m = h.match(/^(ps|ms|gs)-imagier(?:-([1-3])(-jeu)?)?$/)) && level(m[1]) && window.eclair.imagier) return window.eclair.imagier(level(m[1]), +m[2] || 1, !!m[3]);
+  if ((m = h.match(/^(gs|cp)-lecon-([a-z]+)(?:-([1-3]))?$/)) && level(m[1]) && window.eclair.lecon) return window.eclair.lecon(level(m[1]), m[2], +m[3] || 1);
   if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)-u\d{2}-p\d{3}-[a-z]+$/)) && level(m[1])){
     const acts = await getJSON(level(m[1]).activities);
     const a = acts.find(x => x.id === h);
@@ -226,21 +231,24 @@ async function route(){
 }
 addEventListener("hashchange", route);
 /* outils partagés avec js/defis.js (les défis de l’éclair) */
-window.eclair={$,esc,pad3,store,getJSON,show,level,frVoice:()=>frVoice(),get levels(){return LEVELS}};
+window.eclair={$,esc,pad3,store,getJSON,show,level,frVoice:()=>frVoice(),get levels(){return PRIMAIRE()},get allLevels(){return LEVELS}};
 /* accès au lecteur et à la voix pour les modules (classe interactive…) */
 Object.defineProperty(window.eclair,"voiceSession",{get:()=>voiceSession});
 Object.assign(window.eclair,{
   /* numéro imprimé d’une page du fichier (CM2 : les pages 82 et 83 sont imprimées deux fois) */
-  printedOf:(toc,n)=>n-(toc?.printedOffset||0)+(toc?.printedShift&&n>=toc.printedShift.from?toc.printedShift.by:0),
+  printedOf:(toc,n)=>toc?.books?n-(toc.books.find(b=>n>=b.start&&n<=b.end)?.start||1)+1:n-(toc?.printedOffset||0)+(toc?.printedShift&&n>=toc.printedShift.from?toc.printedShift.by:0),
   reduceMotion,pageSrc,thumbSrc,audio,parseVTT,
   loadTrack:(id,src)=>loadTrack(id,src),
   utter:(...x)=>utter(...x),castOf:(a,r)=>castOf(a,r),sentences:t=>sentences(t),
   quiet(){stopAudio();hideMini();sayClose();stopSpeech()},
+  /* une page du manuel, pour le livre ouvert (js/livre.js) */
+  page:{get acts(){return R.acts},offer:n=>offerOf(n),readable:n=>readable(n),play:n=>{if(n!==R.page)R.page=n;return playPage(n)},
+    go(n){sayClose();try{history.replaceState(null,"","#"+R.lv+"-p"+pad3(n));route()}catch{location.hash=R.lv+"-p"+pad3(n)}}},
   reader:{
     get lv(){return R.lv},get page(){return R.page},
     /* page, cadrage et mode de lecture : à noter avant une séance de classe, à remettre après */
     snapshot(){
-      if(!R.lv||$("reader").hidden)return null;
+      if(!R.lv||$("reader").hidden||livreOn())return null;
       const f=$("fp-"+R.page);
       return {lv:R.lv,page:R.page,layout,flowZoom,flowFit,viewSize,ratio,left:flow.scrollLeft,
         at:f?(flow.scrollTop-f.offsetTop)/Math.max(1,f.offsetHeight):0,top:port.scrollTop,side:port.scrollLeft};
@@ -258,7 +266,7 @@ Object.assign(window.eclair,{
 });
 
 function renderNav(){
-  $("topNav").innerHTML = LEVELS.map(l => `<a href="${esc(levelHref(l))}" data-lv="${l.id}">${esc(l.name)}</a>`).join("");
+  $("topNav").innerHTML = PRIMAIRE().map(l => `<a href="${esc(levelHref(l))}" data-lv="${l.id}">${esc(l.name)}</a>`).join("");
 }
 
 /* ---------- Accueil ---------- */
@@ -293,6 +301,7 @@ async function openBook(l){
   show("book");
   document.querySelector(`#topNav a[data-lv="${l.id}"]`)?.setAttribute("aria-current","page");
   document.title="Manuel "+l.name+" · L’Éclair du français";
+  if(window.eclair.livre?.handles(l.id)){window.eclair.livre.units(l,toc,themes[l.id]||[],+store.get("pos."+l.id)||0);return}
   const pos=+store.get("pos."+l.id)||0,go=pos>1?pos:1;
   $("book").style.setProperty("--c",l.color||"#2457f0");
   $("book").innerHTML=`<div class="bk-in">
@@ -315,11 +324,11 @@ function updateWork(){
 }
 for(const id of ['pickLevel','pickUnit','pickKind']) $(id).onchange=updateWork;
 async function renderWork(){
-  const local = LEVELS.filter(l => !l.url);
+  const local = PRIMAIRE().filter(l => !l.url);
   const lists = await Promise.all(local.map(l => getJSON(l.activities).catch(() => [])));
   work=lists.flat().filter(a=>a.type!=="chant");
   const [lv,unit,kind]=store.get('filter')||["cp",1,"all"];
-  $("pickLevel").innerHTML=LEVELS.map(l=>`<option value="${l.id}">${l.name}</option>`).join("");
+  $("pickLevel").innerHTML=PRIMAIRE().map(l=>`<option value="${l.id}">${l.name}</option>`).join("");
   $("pickUnit").innerHTML=[1,2,3,4,5,6].map(n=>`<option value="${n}">Unité ${n}</option>`).join("");
   $("pickLevel").value=lv;$("pickUnit").value=unit;$("pickKind").value=kind;updateWork();
 }
@@ -504,6 +513,17 @@ async function openReader(lvId, page){
   $("peekPage").hidden=true;
   $("prevPage").disabled=page<=1;
   $("nextPage").disabled=page>=lv.pages;
+  const livre=!!window.eclair.livre?.handles(lvId);
+  $("reader").classList.toggle("livre",livre);
+  if(livre){
+    /* le livre ouvert porte les pages : l’ancien affichage est vidé (mêmes identifiants) */
+    flow.innerHTML="";flow.dataset.key="";flow.hidden=true;$("stageWrap").hidden=true;$("stageWrap").dataset.lv="";$("thumbs").hidden=true;
+    $("stage").querySelectorAll(".hot").forEach(b=>b.remove());
+    markToc();updateDownload();markGuide(page);
+    await window.eclair.livre.render(lv,page,R.toc);
+    return;
+  }
+  if($("livre"))$("lvBook").innerHTML="";
   applyLayout();
   if(flowOn()){
     buildFlow(lv);renderHot();
@@ -525,6 +545,8 @@ async function openReader(lvId, page){
 const flow=$("flow");
 let layout=store.get("layout")||"double",flowZoom=1,flowFit="auto",flowPage=0,flowIO=null,flowVis=new Map(),flowLock=0;
 const flowOn=()=>layout!=="single";
+const livreOn=()=>$("reader").classList.contains("livre");
+const hotRoot=()=>livreOn()?$("lvBook"):$("stage");
 function realLayout(){return layout==="double"&&innerWidth<1000?"scroll":layout}
 function applyLayout(){
   const lay=flowOn()?realLayout():"single";
@@ -549,7 +571,7 @@ const OFFER={chant:["musicI","Écouter le chant"],poesie:["musicI","Écouter la 
 function readable(n){   // textes de la page que la voix peut lire
   if(!sectionOf(n)?.unit||R.acts.some(a=>a.pdfPage===n&&/^(chant|poesie|oral)$/.test(a.type)))return[];
   const z=pageTexts(R.read?.[n]||[]);
-  return z.reduce((s,x)=>s+x.t.length,0)>=40?z:[];
+  return z.reduce((s,x)=>s+x.t.length,0)>=(level(R.lv)?.stage?6:40)?z:[];
 }
 function offerOf(n){
   const a=R.acts.find(a=>a.pdfPage===n);
@@ -674,7 +696,7 @@ flow.addEventListener("click",e=>{
   pageTap(n,(e.clientX-rect.left)/rect.width,(e.clientY-rect.top)/rect.height);
 });
 flow.addEventListener("wheel",e=>{if(!e.ctrlKey||!e.deltaY)return;e.preventDefault();flowZoom=Math.min(3,Math.max(.5,flowZoom*(e.deltaY<0?1.1:1/1.1)));sizeFlow()},{passive:false});
-new ResizeObserver(()=>{if(flowOn()&&R.lv&&!$("reader").hidden){const was=flow.classList.contains("double");applyLayout();if(was!==flow.classList.contains("double"))flowTo(R.page,false);sizeFlow()}}).observe(flow.parentNode);
+new ResizeObserver(()=>{if(!livreOn()&&flowOn()&&R.lv&&!$("reader").hidden){const was=flow.classList.contains("double");applyLayout();if(was!==flow.classList.contains("double"))flowTo(R.page,false);sizeFlow()}}).observe(flow.parentNode);
 function updateDownload(){
   if(!R.lv)return;
   $("dlBtn").href=pageSrc(R.lv,R.page,true);
@@ -687,13 +709,16 @@ $("printBtn").onclick=()=>{
   w.document.write(`<!doctype html><title>${esc(level(lv).name)} – page ${pages.join("-")}</title><style>@page{margin:8mm}body{margin:0;display:flex;gap:6mm;justify-content:center}img{max-width:${two?"49%":"100%"};max-height:96vh;object-fit:contain}</style>${pages.map(p=>`<img src="${new URL(pageSrc(lv,p,true),location.href)}">`).join("")}<script>Promise.all([...document.images].map(i=>i.decode().catch(()=>0))).then(()=>{print()})<\/script>`);
   w.document.close();
 };
+function markGuide(n){
+  $("guideBtn").dataset.guide=n;
+  $("guideBtn").hidden=!(R.read?.[n]||[]).length&&!R.acts.some(a=>a.pdfPage===n&&(a.dialogue?.length||a.lines?.length||a.lyrics?.length));
+}
 function renderHot(){
   $("stage").querySelectorAll(".hot").forEach(b => b.remove());
   const offer=offerHTML(R.page),n=R.page;
   $("pageTools").hidden=!offer;$("pageTools").innerHTML=offer;
   const play=$("pageTools").querySelector("[data-play]");if(play)play.onclick=()=>playPage(n);
-  $("guideBtn").dataset.guide=n;
-  $("guideBtn").hidden=!(R.read?.[n]||[]).length&&!R.acts.some(a=>a.pdfPage===n&&(a.dialogue?.length||a.lines?.length||a.lyrics?.length));
+  markGuide(n);
   R.acts.filter(a => a.pdfPage === R.page && a.hotspot && (a.type !== "chant" || a.audio || a.lines)).forEach(a => {
     const [x, y, w, h] = a.hotspot, b = document.createElement("button");
 
@@ -744,22 +769,22 @@ sayBar.innerHTML=`<button class="btn btn-round" id="sPlay" type="button" aria-pr
     <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
     <span class="sr" id="sPlayLabel">Écouter</span></button>
   <div class="say-txt" aria-live="polite"><strong id="sWho"></strong><span id="sLine"></span></div>
-  <div class="acts"><a class="btn btn-gold" id="sOpen" href="#">Ouvrir</a>
+  <div class="acts"><button class="btn btn-gold" id="sGuide" type="button" data-guide="1" hidden>Lecture guidée</button><a class="btn btn-gold" id="sOpen" href="#">Ouvrir</a>
     <button class="rtool r-square" id="sClose" type="button" aria-label="Arrêter la lecture" title="Arrêter la lecture"><svg viewBox="0 0 24 24" class="r-icon" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>`;
 mini.after(sayBar);
 let sayItems=[],sayI=0,sayOn=false,sayHot=null,sayLv="";
 function sayState(on){
   sayOn=on;$("sPlay").setAttribute("aria-pressed",on);$("sPlayLabel").textContent=on?"Pause":"Écouter";
-  $("stage").querySelector(`.hot[data-id="${sayHot}"]`)?.classList.toggle("on",on);
-  if(!on)$("stage").querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
+  hotRoot().querySelector(`.hot[data-id="${sayHot}"]`)?.classList.toggle("on",on);
+  if(!on)hotRoot().querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
 }
 function sayRun(i,token){
   if(token!==voiceSession)return;
   if(i>=sayItems.length){sayI=0;sayState(false);return}
   sayI=i;const it=sayItems[i];
   $("sWho").textContent=it.who;$("sLine").textContent=it.text;
-  $("stage").querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
-  if(it.zone)$("stage").querySelector(`.hot[data-id="${it.zone}"]`)?.classList.add("reading");
+  hotRoot().querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
+  if(it.zone)hotRoot().querySelector(`.hot[data-id="${it.zone}"]`)?.classList.add("reading");
   const u=utter(it.text,it.kind,it.k,sayLv);
   if(!u){$("sLine").textContent="Active une voix française sur ton appareil pour écouter.";sayState(false);return}
   u.onend=()=>{if(token===voiceSession)setTimeout(()=>sayRun(i+1,token),it.pause??280)};
@@ -768,9 +793,9 @@ function sayRun(i,token){
 }
 function sayStart(items,{title,href,hot,lv}){
   stopAudio();hideMini();stopSpeech();
-  if(sayHot)$("stage").querySelector(`.hot[data-id="${sayHot}"]`)?.classList.remove("on");
+  if(sayHot)hotRoot().querySelector(`.hot[data-id="${sayHot}"]`)?.classList.remove("on");
   sayItems=items;sayHot=hot;sayLv=lv;
-  $("sOpen").hidden=!href;if(href)$("sOpen").href=href;
+  $("sOpen").hidden=!href;$("sGuide").hidden=!livreOn()||!!href;$("sGuide").dataset.guide=R.page;if(href)$("sOpen").href=href;
   $("sWho").textContent=title;$("sLine").textContent="";
   sayBar.hidden=false;sayState(true);sayRun(0,voiceSession);
 }
@@ -782,7 +807,7 @@ $("sPlay").onclick=()=>{
   if(sayOn){stopSpeech();sayState(false);return}
   stopSpeech();sayState(true);sayRun(sayI,voiceSession);
 };
-$("sClose").onclick=()=>{const h=sayHot;sayClose();$("stage").querySelector(`.hot[data-id="${h}"]`)?.focus({preventScroll:true})};
+$("sClose").onclick=()=>{const h=sayHot;sayClose();hotRoot().querySelector(`.hot[data-id="${h}"]`)?.focus({preventScroll:true})};
 addEventListener("hashchange",sayClose);
 function sayDialogue(a){
   if(sayHot===a.id&&!sayBar.hidden){$("sPlay").click();return}
@@ -834,7 +859,7 @@ audioListeners.add(ev => {
   const on = !audio.paused;
   $("mPlay").setAttribute("aria-pressed", on);
   $("mPlayLabel").textContent = on ? "Pause" : "Écouter";
-  $("stage").querySelector(`.hot[data-id="${miniAct.id}"]`)?.classList.toggle("on", on);
+  hotRoot().querySelector(`.hot[data-id="${miniAct.id}"]`)?.classList.toggle("on", on);
   if (ev === "loadedmetadata" && isFinite(audio.duration)){ $("mSeek").max = audio.duration; $("mDur").textContent = fmt(audio.duration); }
   if (!miniSeeking) $("mSeek").value = audio.currentTime;
   $("mCur").textContent = fmt(audio.currentTime);
@@ -843,6 +868,7 @@ audioListeners.add(ev => {
 function goPage(n){
   if(!R.lv)return;
   n=Math.min(level(R.lv).pages,Math.max(1,Math.round(n)||R.page));
+  if(livreOn()){window.eclair.page.go(n);return}
   $("pageInput").value=n;
   if(flowOn()){flowTo(n,Math.abs(n-R.page)<=4);return}
   if(n!==R.page)location.hash=R.lv+"-p"+pad3(n);
@@ -874,6 +900,13 @@ document.addEventListener("keydown",e=>{
   if(!R.lv||!document.body.classList.contains("in-reader")||!$("toc").hidden||
     e.defaultPrevented||e.target.closest('input,textarea,select,[contenteditable]')||
     e.altKey||e.ctrlKey||e.metaKey)return;
+  if(livreOn()){
+    const L=window.eclair.livre;
+    if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();L.turn(e.key==="ArrowRight"?1:-1)}
+    else if(["+","-","="].includes(e.key)){e.preventDefault();L.zoom(e.key==="-"?-1:1)}
+    else if(["ArrowDown","ArrowUp","PageDown","PageUp"].includes(e.key)){e.preventDefault();L.scroll((e.key.endsWith("Up")?-1:1)*(e.key.startsWith("Page")?500:70))}
+    return;
+  }
   if(e.key==="ArrowRight"||e.key==="ArrowLeft"){
     e.preventDefault();goPage(R.page+(e.key==="ArrowRight"?1:-1)*(flowOn()&&flow.classList.contains("double")?2:1));
   }else if(["+","-","="].includes(e.key)&&flowOn()){
@@ -957,10 +990,10 @@ function renderToc(){
   const t = R.toc;
   if (!t){ $("tocList").innerHTML = ""; $("tocBtn").hidden = true; return; }
   $("tocBtn").hidden = false;
-  const row = e => `<a href="#${R.lv}-p${pad3(e.page)}" data-p="${e.page}"><span>${e.label && e.title ? `<span class="k">${esc(e.label)}</span>` : ""}${esc(e.title || e.label)}</span><span class="p">p. ${e.page}</span></a>`;
+  const row = e => `<a href="#${R.lv}-p${pad3(e.page)}" data-p="${e.page}"><span>${e.label && e.title ? `<span class="k">${esc(e.label)}</span>` : ""}${esc(e.title || e.label)}</span><span class="p">p. ${window.eclair.printedOf(t,e.page)}</span></a>`;
   $("tocList").innerHTML =
     t.front.map(row).join("") +
-    t.units.map(u => `<h3>Unité ${u.n}</h3>` + u.entries.map(row).join("")).join("") +
+    t.units.map(u => `<h3>${t.books ? `${esc(t.books[u.book-1].title)}${t.units.filter(x=>x.book===u.book).length>1?` · Projet ${u.project}`:""}` : `Unité ${u.n}`}</h3>` + u.entries.map(row).join("")).join("") +
     (t.back || []).map(row).join("");
 }
 function markToc(){
@@ -988,6 +1021,7 @@ const TAB={oral:"J’écoute",quiz:"Je m’entraîne",exercice:"Je m’entraîne
 function actHead(a, lv){
   const back=fromActivity?.id===a.id?fromActivity:null;
   const link=back?(back.hash||"#"):"#"+lv.id+"-p"+pad3(a.pdfPage);
+  if(window.eclair.livre?.handles(lv.id))return window.eclair.livre.head(a,lv,link);
   const label=back?.home?({workshop:"Revenir aux activités",home:"Revenir à l’accueil"}[back.origin]):"Revenir à la page "+a.printedPage;
   if(PF.has(a.type))setTimeout(()=>weekTabs(a,lv),0);
   return `<div class="a-head pf-head"><div class="inner">
