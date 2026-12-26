@@ -6,7 +6,7 @@ const serve = () => new Promise(r => { const s = spawn("python3", ["-m", "http.s
 const wait = async (p, id, k) => { for (let i = 0; i < 125; i++){ if (await p.evaluate(id => eclair.hors.status(id).then(s => s.k), id) === k) return; await p.waitForTimeout(200); } throw new Error(`${id} : jamais « ${k} »`); };
 (async () => {
   let srv = await serve(); const dir = fs.mkdtempSync(path.join(os.tmpdir(), "hl-")), run = async () => { const x = await chromium.launchPersistentContext(dir, { viewport: { width: 1366, height: 768 }, args: ["--autoplay-policy=no-user-gesture-required"] });
-    await x.addInitScript(() => { try { sessionStorage.setItem("eclair.acces", "1b9pk53"); } catch {} }); return x; };
+    await x.addInitScript(() => { try { sessionStorage.setItem("eclair.acces", "1azpyg4"); } catch {} }); return x; };
   let c = await run(), p = await c.newPage(); const errors = []; p.on("pageerror", e => errors.push(e.message));
   const books = []; c.on("request", r => { if (/\/pages\//.test(r.url())) books.push(r.url()); });
   await p.goto(BASE + "index.html"); await p.waitForFunction(() => navigator.serviceWorker.ready.then(r => r.active?.state === "activated"));
