@@ -21,16 +21,21 @@ const I = {
   plein: '<path d="M8.5 3.5h-5v5M15.5 3.5h5v5M8.5 20.5h-5v-5M15.5 20.5h5v-5"/>',
 };
 const svg = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg>`;
+/* bandeau commun aux écrans du CP */
+const topBar = lv => `<header class="lv-top"><a class="lv-brand" href="#" aria-label="L’Éclair du français, accueil">${document.querySelector(".top .brand svg").outerHTML}<span>L’Éclair du <em>français</em></span></a>
+    <nav aria-label="Navigation"><a class="lv-home" href="#" aria-label="Accueil" title="Accueil">${svg("home")}</a><i></i><a class="lv-badge" href="#niveaux" aria-label="${esc(lv.name)}, changer de niveau" title="Changer de niveau">${esc(lv.name)}</a></nav></header>`;
+const crumb = (href, parts) => `<nav class="lx-crumb" aria-label="Fil d’Ariane"><a class="backArrow-cp" href="${esc(href)}">${svg("back")}${esc(parts[0])}</a>${parts.slice(1).map(x => `<i>/</i><span>${esc(x)}</span>`).join("")}</nav>`;
+const see = (lv, page) => `<a class="lx-see" href="#${lv.id}-p${pad3(page)}">${svg("lire")}Voir le manuel</a>`;
+const COLORS = ["#7450b8", "#e87a2e", "#5b9440", "#0a9fd3", "#ef5ba0", "#1673e0"];
+const KINDS = { oral: "Dialogue", quiz: "Exercice", exercice: "Exercice", chant: "Chant", poesie: "Poésie" };
 const reader = $("reader"), S = { lv: null, toc: null, themes: null, page: 0, zoom: 1, two: null, ratio: 2001 / 2830 };
 let box, scroller, book, turning = 0;
 
 function build(){
   if (box) return;
-  const logo = document.querySelector(".top .brand svg").outerHTML + "<span>L’Éclair du <em>français</em></span>";
   box = document.createElement("div"); box.className = "lv"; box.id = "livre";
   box.innerHTML = `
-  <header class="lv-top"><a class="lv-brand" href="#" aria-label="L’Éclair du français, accueil">${logo}</a>
-    <nav aria-label="Navigation du livre"><a class="lv-home" href="#" aria-label="Accueil" title="Accueil">${svg("home")}</a><i></i><a class="lv-badge" href="#niveaux" title="Changer de niveau"></a></nav></header>
+  ${topBar({ name: "" })}
   <aside class="lv-side"><a class="lv-back">${svg("back")}Mes unités</a>
     <div class="lv-unit"><small></small><h1></h1></div>
     <div class="lv-weeks" role="group" aria-label="Semaine"></div>
@@ -98,7 +103,9 @@ function paper(n){
   const spots = E.page.acts.filter(a => a.pdfPage === n && a.hotspot && /^(quiz|exercice)$/.test(a.type)).map(a => { const [x, y, w, h] = a.hotspot; return `<a class="hot" href="#${a.id}" data-id="${a.id}" style="left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${h * 100}%" aria-label="Faire l’exercice : ${esc(a.title)}"></a>`; }).join("");
   const zones = E.page.readable(n).map((z, i) => { const [x, y, w, h] = z.b; return `<i class="hot k-read" data-id="read-${S.lv.id}-${n}-${i}" style="left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${h * 100}%"></i>`; }).join("");
   const badge = !o ? "" : act ? `<a class="lv-play" href="#${act.id}" data-id="${act.id}" aria-label="${o.label}" title="${o.label}">${svg("crayon")}</a>` : `<button class="lv-play" type="button" data-play="${n}" aria-label="${o.label}" title="${o.label}">${svg("son")}</button>`;
-  return `<div class="lv-page" id="fp-${n}" data-p="${n}"><div class="fp-paper"${o ? ' data-canread="1"' : ""}><img src="${E.pageSrc(S.lv.id, n)}" alt="Page ${n} du manuel ${esc(S.lv.name)}" width="1001" height="1415" draggable="false" decoding="async">${zones}${spots}</div>${badge}</div>`;
+  const lesson = Object.entries(S.lessons || {}).find(([, l]) => l.page === n);
+  const son = lesson ? `<a class="lv-play lv-lesson" href="#${S.lv.id}-lecon-${lesson[0]}" aria-label="Leçon interactive : ${esc(lesson[1].title)}" title="Leçon interactive : ${esc(lesson[1].title)}">[${lesson[0]}]</a>` : "";
+  return `<div class="lv-page" id="fp-${n}" data-p="${n}"><div class="fp-paper"${o ? ' data-canread="1"' : ""}><img src="${E.pageSrc(S.lv.id, n)}" alt="Page ${n} du manuel ${esc(S.lv.name)}" width="1001" height="1415" draggable="false" decoding="async">${zones}${spots}</div>${badge}${son}</div>`;
 }
 function draw(){
   S.two = isTwo(); const p = spread(S.page);
@@ -166,10 +173,29 @@ function gestures(){
 }
 
 E.livre = {
+  svg, topBar, crumb, see, lessons: () => S.lessons,
+  /* les six unités, en livres posés sur deux étagères */
+  units(lv, toc, themes, pos){
+    document.body.classList.add("cp-ui"); const el = $("book");
+    el.innerHTML = `<div class="bb lv-ui">${topBar(lv)}<div class="bb-in">
+      <div class="bb-head"><a class="bb-back" href="#niveaux">${svg("back")}Mes manuels</a><h1>Mes unités</h1>
+        <a class="bb-go" href="#${lv.id}-p${pad3(pos > 1 ? pos : 1)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>${pos > 1 ? `Reprendre p. ${pos}` : "Ouvrir le manuel"}</a></div>
+      <div class="bb-shelves">${(toc?.units || []).map((u, i) => { const t = themes.find(x => x.n === u.n)?.title || "Unité " + u.n; return `<div class="bb-cell"><a class="bb-book" style="--c:${COLORS[i % 6]}" href="#${lv.id}-p${pad3(u.start)}" aria-label="Unité ${u.n} : ${esc(t)}"><span class="bb-art"><img src="media/${lv.id}/unites/u${u.n}.webp" alt="" width="512" height="512"></span><span class="bb-n" aria-hidden="true">${u.n}</span><b class="bb-t" aria-hidden="true">${esc(t)}</b></a></div>`; }).join("")}</div>
+    </div></div>`;
+    scrollTo({ top: 0, behavior: "instant" });
+  },
+  /* en-tête des dialogues, exercices, chants et poésies */
+  head(a, lv, link){
+    document.body.classList.add("cp-ui");
+    const id = "lxUnit"; E.getJSON("data/voyage.json").then(t => { const e = $(id); if (e) e.lastChild.textContent = t[lv.id]?.find(x => x.n === a.unit)?.title || "Unité " + a.unit; }).catch(() => {});
+    return `<div class="lx-act lv-ui">${topBar(lv)}<div class="lx-row"><nav class="lx-crumb" aria-label="Fil d’Ariane"><a class="backArrow lx-back" id="${id}" href="${esc(link)}" aria-label="Retour">${svg("back")}Unité ${a.unit}</a><i>/</i><span>${KINDS[a.type]}</span><i>/</i><span>p. ${a.printedPage}</span></nav><span></span>
+      <div class="lx-tools"><button class="lx-see" type="button" data-classe="${esc(a.id)}" aria-label="Classe interactive" title="Classe interactive">${svg("tableau")}</button>${see(lv, a.pdfPage)}</div></div>
+      <h1>${esc(a.title)}</h1></div>`;
+  },
   handles: id => LEVELS.includes(id), turn, zoom: d => zoom(S.zoom + .25 * d),
   scroll: (dy) => scroller.scrollBy({ top: dy, behavior: E.reduceMotion ? "instant" : "smooth" }),
   async render(lv, page, toc){
-    build(); S.themes ||= await E.getJSON("data/voyage.json").catch(() => ({}));
+    build(); S.themes ||= await E.getJSON("data/voyage.json").catch(() => ({})); S.lessons ||= await E.getJSON(`data/${lv.id}-lecons.json`).catch(() => ({}));
     if (E.reader.lv !== lv.id || E.reader.page !== page || reader.hidden) return;
     const known = S.lv === lv && book.childElementCount, old = S.page, oldShown = known ? spread(old).join() : "", before = known && S.two ? [0, 1].map(i => { const x = spread(old)[i]; return x ? $("fp-" + x)?.querySelector("img").src : ""; }) : null;
     Object.assign(S, { lv, page, toc }); if (!known) S.zoom = 1;

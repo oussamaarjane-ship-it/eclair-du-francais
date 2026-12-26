@@ -26,6 +26,6 @@ const decode = async p => {
     ok(!await s.locator(".ok:visible,.good:visible,.right:visible").count() && await s.evaluate(() => !localStorage.getItem("eclair.classe") && !sessionStorage.getItem("eclair.classe")), "aucune réponse révélée, aucune séance");
     await shot(s, "eleve-" + sel.slice(1)); ok(!s.errors.length, "aucune erreur", s.errors); await s.context().close();
   }
-  const m = await open(b, { viewport: { width: 390, height: 844 } }); await m.goto(BASE + "index.html#cp-u01-p018-exercice"); await m.click("#activity [data-partage]"); await m.waitForSelector("#partage"); await shot(m, "qr-tel"); ok(await m.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "téléphone : pas de débordement");
+  const m = await open(b, { viewport: { width: 390, height: 844 } }); await m.goto(BASE + "index.html#cp-p018"); await m.click(".lv-count"); await m.click(".toc-qr"); await m.waitForSelector("#partage"); await shot(m, "qr-tel"); ok(await m.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "téléphone : pas de débordement");
   await end(b);
 })();

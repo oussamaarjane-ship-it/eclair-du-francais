@@ -21,6 +21,8 @@ python3 outils/generer-offline.py && python3 outils/generer-hors-ligne.py
 ## Tests (Playwright, voix simulée)
 ```
 python3 -m http.server 8766 &
+node outils/tests/livre.js         # lecteur du CP
+node outils/tests/lecon.js         # unités du CP, leçon du son [a], bandeau des activités
 node outils/tests/classe.js        # séance témoin CP, annotations, cadrages
 node outils/tests/tactile.js       # tablette, téléphone, deux pages
 node outils/tests/lecture.js       # lecture guidée, micro

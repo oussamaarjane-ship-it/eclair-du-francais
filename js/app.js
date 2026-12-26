@@ -130,7 +130,7 @@ function makeZoom(box, img, opts = {}){
 }
 
 /* ---------- Routeur ---------- */
-const views = ["home", "book", "reader", "activity", "defis", "voyage"];
+const views = ["home", "book", "reader", "activity", "defis", "voyage", "lecon"];
 function show(view){
   const over = view === "activity" && !$("reader").hidden && !!R.lv;   // activité ouverte depuis la page
   views.forEach(v => $(v).hidden = v !== view && !(over && v === "reader"));
@@ -138,6 +138,7 @@ function show(view){
   document.body.classList.toggle("over", over); $("reader").inert=over;
   document.body.classList.toggle("in-reader", view === "reader");
   document.body.classList.toggle("in-book", view === "book");
+  document.body.classList.remove("cp-ui");   // pages du CP habillées d’après les maquettes : js/livre.js
   document.body.classList.remove("only-work");
   document.body.classList.toggle("in-activity", view === "activity");
   document.body.classList.toggle("in-defis", view === "defis");
@@ -197,6 +198,7 @@ async function route(){
   $("toc").hidden = true;$("tocBtn").setAttribute("aria-expanded","false");
   if (!LEVELS.length) LEVELS = (await getJSON("data/levels.json")).filter(l => l.enabled !== false);   // un niveau apparaît dès que ses pages sont en ligne
   renderNav();
+  if(document.readyState==="loading"){await new Promise(r=>addEventListener("DOMContentLoaded",r,{once:true}));if(location.hash.slice(1)!==h)return}   // js/livre.js et js/lecon.js se chargent après
   let m;
   if (["","accueil","niveaux","chants","activites","main"].includes(h)){
     await renderHome();
@@ -216,6 +218,7 @@ async function route(){
     if(previous&&!previous.home)restorePosition(previous);
     return;
   }
+  if ((m = h.match(/^(cp)-lecon-([a-z]+)(?:-([1-3]))?$/)) && level(m[1]) && window.eclair.lecon) return window.eclair.lecon(level(m[1]), m[2], +m[3] || 1);
   if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)-u\d{2}-p\d{3}-[a-z]+$/)) && level(m[1])){
     const acts = await getJSON(level(m[1]).activities);
     const a = acts.find(x => x.id === h);
@@ -296,6 +299,7 @@ async function openBook(l){
   show("book");
   document.querySelector(`#topNav a[data-lv="${l.id}"]`)?.setAttribute("aria-current","page");
   document.title="Manuel "+l.name+" · L’Éclair du français";
+  if(window.eclair.livre?.handles(l.id)){window.eclair.livre.units(l,toc,themes[l.id]||[],+store.get("pos."+l.id)||0);return}
   const pos=+store.get("pos."+l.id)||0,go=pos>1?pos:1;
   $("book").style.setProperty("--c",l.color||"#2457f0");
   $("book").innerHTML=`<div class="bk-in">
@@ -474,8 +478,6 @@ function presentPage(lv,page,dir){
 }
 async function openReader(lvId, page){
   const original=location.hash;
-  if(document.readyState==="loading")await new Promise(r=>addEventListener("DOMContentLoaded",r,{once:true}));   // js/livre.js se charge après
-  if(location.hash!==original)return;
   const lv=level(lvId),oldPage=R.page;
   const continuing=R.lv===lvId&&!$("reader").hidden;
   const samePage=continuing&&oldPage===page&&R.toc;
@@ -1017,6 +1019,7 @@ const TAB={oral:"J’écoute",quiz:"Je m’entraîne",exercice:"Je m’entraîne
 function actHead(a, lv){
   const back=fromActivity?.id===a.id?fromActivity:null;
   const link=back?(back.hash||"#"):"#"+lv.id+"-p"+pad3(a.pdfPage);
+  if(window.eclair.livre?.handles(lv.id))return window.eclair.livre.head(a,lv,link);
   const label=back?.home?({workshop:"Revenir aux activités",home:"Revenir à l’accueil"}[back.origin]):"Revenir à la page "+a.printedPage;
   if(PF.has(a.type))setTimeout(()=>weekTabs(a,lv),0);
   return `<div class="a-head pf-head"><div class="inner">

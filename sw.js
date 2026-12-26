@@ -3,7 +3,7 @@
    - Les unités téléchargées par l’utilisateur (js/hors-ligne.js) : copie locale d’abord.
    - Le reste (autres livres) n’est jamais mis en cache tout seul.
    VERSION est inscrite par outils/generer-hors-ligne.py. */
-const VERSION = "f2532bcee5";
+const VERSION = "b36ecb7a93";
 const BASE = new URL("./", self.location).href, P = "eclair|" + new URL(BASE).pathname + "|", APP = P + "app";
 const rel = url => url.startsWith(BASE) ? decodeURI(url.slice(BASE.length).replace(/[?#].*$/, "")) : null;
 
