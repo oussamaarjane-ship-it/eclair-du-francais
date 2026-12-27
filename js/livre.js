@@ -298,7 +298,7 @@ E.livre = {
     document.body.classList.add("cp-ui"); const el = $("book");
     el.innerHTML = `<div class="bb lv-ui">${topBar(lv)}<div class="bb-in">
       <div class="bb-head"><a class="bb-back" href="#niveaux">${svg("back")}Mes manuels</a><h1>Mes unités</h1>
-        <a class="bb-go" href="#${lv.id}-p${pad3(pos > 1 ? pos : 1)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>${pos > 1 ? `Reprendre p. ${pos}` : "Ouvrir le manuel"}</a></div>
+        <div class="bb-acts">${lv.cahier ? `<a class="bb-go bb-im bb-cahier" href="cahier/?n=${lv.id}">${svg("crayon")}Mon cahier d’activités</a>` : ""}<a class="bb-go" href="#${lv.id}-p${pad3(pos > 1 ? pos : 1)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>${pos > 1 ? `Reprendre p. ${pos}` : "Ouvrir le manuel"}</a></div></div>
       <div class="bb-shelves">${(toc?.units || []).map((u, i) => { const t = themes.find(x => x.n === u.n)?.title || "Unité " + u.n; return `<div class="bb-cell"><a class="bb-book" style="--c:${COLORS[i % 6]}" href="#${lv.id}-p${pad3(u.start)}" aria-label="Unité ${u.n} : ${esc(t)}"><span class="bb-art"><img src="media/${lv.id}/unites/u${u.n}.webp" alt="" width="512" height="512"></span><span class="bb-n" aria-hidden="true">${u.n}</span><b class="bb-t" aria-hidden="true">${esc(t)}</b></a></div>`; }).join("")}</div>
     </div></div>`;
     scrollTo({ top: 0, behavior: "instant" });

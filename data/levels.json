@@ -44,7 +44,8 @@
   "activities": "data/cp-activities.json",
   "cover": "media/covers/cp.webp",
   "color": "#2fb36b",
-  "read": "data/cp-read.json"
+  "read": "data/cp-read.json",
+  "cahier": true
  },
  {
   "id": "ce1",

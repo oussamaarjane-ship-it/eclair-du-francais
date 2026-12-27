@@ -179,7 +179,7 @@ body.cp-ui #activity :is(.pf-cta,.choices .btn:not(.ok,.no)){background:#024fd9;
 @media(max-width:960px) and (orientation:portrait),(max-width:760px){
  .lv-steps.dense{overflow-x:auto;scrollbar-width:none;gap:2px;padding-block:5px}.lv-steps.dense a{flex:0 0 clamp(78px,21.5vw,120px);min-height:60px;gap:2px}.lv-steps.dense b{font-size:13px}
  .lv-side.petits .lv-weeks{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;justify-self:start;max-width:calc(100% - 52px)}.lv-side.petits .lv-back{padding:0}.lv-side.petits .lv-unit{padding-top:7px}.lv-side.petits .lv-unit h1{font-size:19px}
- .bb-acts .bb-im{font-size:0;padding:0 13px;gap:0}
+ .bb-acts:has(.bb-cahier){display:contents}.bb-acts .bb-cahier{grid-column:1/-1;order:3;justify-content:center;margin-bottom:8px}.bb-acts .bb-im:not(.bb-cahier){font-size:0;padding:0 13px;gap:0}
 }
 .lv-top .lv-badge[data-n="3"]{font-size:clamp(14px,1.25vw,19px);letter-spacing:-.02em}
 /* sommaire : neuf niveaux sur deux rangées */
