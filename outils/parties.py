@@ -10,7 +10,7 @@ Lit outils/parties/unite*.txt (la transcription, relue page par page) et outils/
     10 | J'entends | 13=un stylo; …   titre (numéros de cadres) | nom | éléments
     <12 | Mots outils | …             bouton à gauche du titre au lieu de la droite
     ~ | La lettre i | …               pas de titre : le bouton suit le dernier élément de la première ligne
-Éléments : 3=mot, 3,5,7=a/b/c (un chacun), 3,5=/i/ (le même son pour tous), 3+4=phrase (cadres réunis),
+Éléments : 3=mot, 3,5,7=a/b/c (un chacun), 3,5=/i/ (le même son pour tous), 3=ez~é (écrit, dit), 3=début > (la phrase continue à la ligne), 3+4=phrase (cadres réunis),
 [x1 y1 x2 y2]=… (à la main, repère des planches de relecture : 760 px par page).
 """
 import json, re, sys, glob, os
@@ -44,13 +44,14 @@ def groupes(ids, bo, ou):
 def dire(t):
     m = re.fullmatch(r"/([a-zéèœ]+)/", t.strip())
     if m: return m[1], SONS.get(m[1], m[1])
-    t = t.strip(); return t, {"à": "a", "y": "i"}.get(t)   # la voix lirait « a accent grave »
+    if "~" in t: return tuple(t.strip().split("~"))
+    t = t.strip(); return t, "ne plus" if t == "ne… plus" else {"à": "a", "y": "i"}.get(t)   # la voix lirait « a accent grave »
 
 def fr(b): return [round(b[0] / W, 4), round(b[1] / H, 4), round(b[2] / W, 4), round(b[3] / H, 4)]
 
 def gros(p, els):
     """Le bouton (6 % de la largeur sur un téléphone) cache-t-il un élément ?"""
-    return any(e["b"][0] < p[0] + .062 and e["b"][0] + e["b"][2] > p[0] and abs(e["b"][1] + e["b"][3] / 2 - p[1]) < .02 + e["b"][3] / 2 for e in els)
+    return any(e["b"][0] < p[0] + .07 and e["b"][0] + e["b"][2] > p[0] and abs(e["b"][1] + e["b"][3] / 2 - p[1]) < .02 + e["b"][3] / 2 for e in els)
 
 def lire(txt, boites):
     pages, page = {}, None
@@ -71,13 +72,17 @@ def lire(txt, boites):
             if len(says) == 1: says *= len(bs)
             if len(says) != len(bs): raise SystemExit(f"{ou} : {len(bs)} cadres pour {len(says)} mots : {e}")
             for b, t in zip(bs, says):
-                mot, voix = dire(t); o = dict(b=fr(b), t=mot)
+                suite = t.rstrip().endswith(" >"); mot, voix = dire(t.rstrip().removesuffix(" >")); o = dict(b=fr(b), t=mot)
+                if suite: o["c"] = 1
                 if voix and voix != mot: o["s"] = voix
                 els.append(o)
         gauche = titre[0] == "<"; titre = titre.lstrip("<>")
         if titre == "~":
             b0 = els[0]["b"]; l1 = [e["b"] for e in els if abs(e["b"][1] + e["b"][3] / 2 - b0[1] - b0[3] / 2) < .02]
-            T = union(l1); bt = [round(T[0] + T[2] + .012, 4), round(T[1] + T[3] / 2, 4)]; T = None
+            T = union(l1); bt = [round(T[0] + T[2] + .012, 4), round(T[1] + T[3] / 2, 4)]
+            if b0[0] > .6:                       # bilan : deux rangées dans le coin, le bouton suit la seconde, un peu plus bas
+                T = union([e["b"] for e in els if e["b"][1] > b0[1] + .02] or l1); bt = [round(T[0] + T[2] + .02, 4), round(T[1] + T[3] / 2 + .018, 4)]
+            T = None
         else:
             b = union([cadre(i, bo, ou) for p in titre.split("+") for i in etendre(p)])
             cy = b[1] + b[3] / 2

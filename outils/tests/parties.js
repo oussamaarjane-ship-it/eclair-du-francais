@@ -19,8 +19,8 @@ const go = async (p, n) => { await p.goto("about:blank"); await p.goto(`${BASE}i
         const parts = [...g.querySelectorAll(".lv-part")].map(x => x.getBoundingClientRect());
         return { parts: parts.length, dits: g.querySelectorAll(".lv-dit").length, out: parts.filter(x => x.left < W.left || x.right > W.right + 1).length, near: parts.some((a, i) => parts.some((c, j) => j > i && Math.hypot(a.x - c.x, a.y - c.y) < a.width)) }; }, n);
       const E = D[n].reduce((s, q) => s + q.e.length, 0); if (r.parts !== D[n].length || r.dits !== E || r.out || r.near) bad.push([n, r]);
-      /* le milieu de chaque mot est atteignable */
-      const c = await p.evaluate(n => [...document.querySelectorAll(`#fp-${n} .lv-dit`)].filter(x => { x.scrollIntoView({ block: "nearest" }); const r = x.getBoundingClientRect(), pts = [[.5, .5], [.2, .5], [.8, .5], [.5, .85], [.15, .85]]; return !pts.some(([a, b]) => document.elementFromPoint(r.x + r.width * a, r.y + r.height * b)?.closest(".lv-dit") === x); }).map(x => x.dataset.t), n);
+      /* le milieu de chaque mot est atteignable (sauf sous la pastille du coin, sur un téléphone : le bouton de la partie le lit) */
+      const c = await p.evaluate(n => [...document.querySelectorAll(`#fp-${n} .lv-dit`)].filter(x => { x.scrollIntoView({ block: "nearest" }); const r = x.getBoundingClientRect(), pts = [[.5, .5], [.2, .5], [.8, .5], [.5, .85], [.15, .85]]; return !pts.some(([a, b]) => { const e = document.elementFromPoint(r.x + r.width * a, r.y + r.height * b); return e?.closest(".lv-dit") === x || e?.closest(".lv-play"); }); }).map(x => x.dataset.t), n);
       if (c.length) covered.push([n, c]);
     }
     ok(!bad.length, `${name} : ${pages.length} pages, boutons et mots en place`, bad); ok(!covered.length, `${name} : tous les mots sont touchables`, covered);

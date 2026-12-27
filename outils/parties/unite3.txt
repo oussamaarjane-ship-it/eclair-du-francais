@@ -1,0 +1,113 @@
+@74
+1+2 | Projet | 1+2=Réaliser un dossier sur les animaux.
+4 | Je découvre mon projet | 5=les animaux de compagnie; [151 241 264 357]=le chien; [330 241 442 357]=le chat; [514 241 627 360]=le lapin; 15=l'âne; [262 381 367 490]=le cheval; 17+21=la mule; 18+22=le poisson; 23+27=le perroquet; 24+28=l'oiseau; 25+29=la tortue; 26+30=le canard
+[175 669 384 691] | Je réalise mon projet | [73 714 376 733]=Réalise un dossier sur les animaux.; 33=Choisis des photos d'animaux de compagnie.; 35-38=Trouve le nom du mâle et de la femelle.; 40=Choisis des photos d'animaux sauvages.; 43-46=Trouve le nom du mâle et de la femelle.; 48+49=Choisis des photos de leurs petits.; 51+52=Choisis des photos de leurs milieux de vie.; 54+55=Fais des recherches sur leurs modes de nourriture.; 57+58=Colle chaque photo à sa place.; 60=Prépare des phrases que tu vas dire oralement.; 62=Prépare-toi à une présentation.
+@75
+0 | J'améliore mon projet | [841 83 948 101]=Je vérifie si :; [861 106 1312 123]=les photos sont bien celles des animaux de compagnie.; [861 127 1276 144]=les photos sont bien celles des animaux sauvages.; [861 147 1218 164]=les photos sont bien celles de leurs petits.; [861 167 1281 183]=les photos sont bien celles de leurs milieux de vie.; [841 187 920 203]=J'ai bien :; [861 208 1051 224]=organisé mon dossier.; [861 228 1362 245]=fait des recherches sur le mode de nourriture des animaux.; [861 249 1080 265]=préparé ce que j'ai à dire.; [861 269 1017 286]=accompli ma tâche.
+22 | Les animaux sauvages | [870 317 958 405]=un ours; [990 317 1077 405]=un chameau; [1107 317 1195 405]=un crocodile; [1223 317 1311 405]=un éléphant; [1341 317 1429 405]=une girafe; [870 407 958 494]=un gorille; [980 407 1087 494]=un hippopotame; [1107 407 1195 494]=un iguane; [1223 407 1311 494]=un kangourou; [1341 407 1429 494]=un léopard; [870 497 958 584]=un lion; [990 497 1077 584]=un singe; [1107 497 1195 584]=un panda; [1223 497 1311 584]=un loup; [1341 497 1431 584]=un rhinocéros; [870 584 960 677]=un sanglier; [990 584 1077 677]=un serpent; [1107 584 1195 677]=un tigre; [1223 584 1311 677]=une panthère; [1341 584 1429 677]=un zèbre
+53 | Je partage mon projet | 57+58=Je prends la parole.; 61=Je présente mon travail.; 64=Je parle des animaux.; 67=J'articule bien.; 69+72=Je regarde mes camarades quand je parle.; 59+62=Je réponds aux questions de mes camarades.; 65+68+70=J'écoute attentivement les présentations des autres élèves.; 73=Je pose des questions.
+@77
+2 | Je produis | 3+7+8=une vache; 6=un cheval; 5=un mouton; 9+13=un canard; 10=un lapin; 11=un dindon; 14=un chat; 15=une poule; 16=une poule et ses poussins; 17=un lapin; 19=une chèvre; 20=un coq; 21=un chien
+@78
+~ | Le son è | 2-5=/è/; 10=ai~è; 11=ei~è; 12=/è/
+9 | J'entends | 14=une reine; 15=une chèvre; 16=des crêpes; 17=des fraises
+23 | J'entends, je vois | 21,19,22,20=/è/; 24=des fraises; 25=des pêches; 26=une reine; 27=une mère; 28-30=fraise/pêche/reine; [1358 557 1421 578]=mère; [815 587 961 674]=fraise; 31-33=pêche/reine/mère
+35 | Je combine | 38=/b/; 39=/è/; 40=bè; 51=/b/; [917 796 942 815]=ei~è; 52=bei~bè; 66=/m/; [919 833 941 855]=ai~è; [1001 833 1042 855]=mai; 70=/n/; 71=/è/; 72=nè; 74=/r/; [919 911 941 932]=ai~è; 75=rai; 78=/l/; [919 948 941 968]=ai~è; 79=lai~lè
+36 | Je lis | 41-49=lè/pè/nè/mè/rè/lai/lei/pai/pei; 53-64=paire/têtu/laine/aime/mère/air/reine/lait/père/mère/aimer/laid; 67+68+73=Comment la mère prépare-t-elle le lait de Lili ?; 76=Mila a mal à la tête.; 80=Amir est têtu.
+@79
+1 | Je comprends | 2=la mère; 5=la cuisine; 7=La mère prépare une tarte aux prunes.; 8=Imam n'a plus mal. Son nez paraît normal.; 9-11=Maintenant, il est prêt pour aller avec son père et sa mère chez sa mamy. Mila aussi car elle aime beaucoup les tartelettes aux prunes.
+13 | Je retiens | 16-21=reine/mère/lait/tête/préparer/têtu; 25-29=laine/père/paire/laid/paraître
+<14+15 | Mots outils | 23,24,30,31=pour/car/beaucoup/comment
+@80
+~ | La lettre b | 2-5=/b/
+6 | J'entends | [828 240 988 306]=une baleine; 10=un bras; [1211 204 1254 323]=un biberon; [1330 201 1430 327]=une poubelle
+15 | J'entends, je vois | 16,17,18,14=/b/; 20=un bureau; 21=une table; [1335 437 1422 542]=un bébé; 23-25=bureau/table/bébé; [815 588 998 675]=bureau; 26=table; [1283 588 1465 675]=bébé
+28 | Je combine | 32=/b/; 33=/a/; 34=ba; [842 796 857 815]=/b/; 46=/o/; 47=bo; 52=/b/; 53=/u/; [1008 836 1036 855]=bu; [842 874 857 893]=/b/; [919 874 941 893]=ai~è; [1005 874 1040 893]=bai~bè; [842 911 857 931]=/b/; [923 911 937 931]=/é/; [1008 911 1036 931]=bé; [842 948 857 968]=/b/; [924 948 935 968]=/i/; 66=bi
+30 | Je lis | 35-44=babu/bibi/bubu/bobo/babi/bébé/babo/babu/bamabomo/bimibeme; 48-50=bumubèmè/bémébimi/beaubo; 54-60=bureau/tableau/bleu/table/balle/baleine/bébé; 62=Quelle belle reine !; 64=La baleine est sous le bateau.; 67=La table est en marbre.
+@81
+0 | Je comprends | 1,3=une baleine/baleine; [57 92 706 476]=le salon; 6=Imam et ses amis sont à table.; 7=Bilal : Est-ce que tu as encore mal au nez ?; 8=Imam : Non, je n'ai plus mal au nez.; 9=Imam est heureux, il porte de beaux habits. Les amis sont étonnés.; 10+11=Ils ne parlent plus de lui. Sur la table, il y a un album avec un petit mot : « Pour Imam ».
+13 | Je retiens | 15-19=tableau/mère/aimer/père/reine; 25-30=lait/tête/têtu/laine/baleine/bébé; 32-36=laid/album/bleu/beau/table
+<14 | Mots outils | 20,21=quelle/ses; 23,24=lui/est-ce que; 31=encore
+@82
+2 | Je m'entraîne | [869 142 1186 163]=Imam porte de beaux habits.; 4=Le père répare la moto de Bilal.; 5+6=Sur la table, il y a une pelote de laine.; 7+8=Quelle belle reine !; 9+10=Sous le bateau, il y a une baleine.; 11=Le bébé a bu du lait.
+13 | Je construis | 14-16=père/table/bateau; 24,25=Imam/pelote; 35-38=moto/reine/baleine/porte; 17-23=il y a/de/sur/avec/sous/quelle/et; 26-34=sont/du/elle/a/au-dessus/le/une/la/un
+40 | J'apprends | 41=Le bébé a bu du lait.; 42=Est-ce que le bébé a bu du lait ?; 43=La baleine est sous le bateau.; 44=Est-ce que la baleine est sous le bateau ?
+@83
+1 | Je dis | 2=une chèvre; 5=une poubelle; 3=des crêpes; 4=le père; 7=la tête; 8=du lait; [324 272 448 443]=un balai; 6=des fraises; 9=une table; 10=un bateau; 11=une reine; 12=la mère; 13=une baleine; 14+17+18+19=un bras; 15+20=un bébé; 16=un biberon
+21 | Je lis des mots | 22-38=tête/père/mère/lait/baleine/table/beau/belle/aime/tableau/bleu/bébé/habits/bateau/balai/bras/balle
+39 | Je lis des mots outils | 40-44=toi/son/tout/au/chez; 45+46=ne… plus; 47-52=tu/sa/lui/beaucoup/partout/car; 53+54+55=est-ce que… ?~est-ce que; 56-58=quelle/comment/encore
+@85
+2 | Je produis | 3=une girafe; 5=un tigre; 4=un éléphant; 8=un zèbre; 9=un singe; 10=un kangourou; 12=un serpent; 13=un crocodile; 15=un hippopotame; 16=une gazelle; 17=un lion
+@86
+~ | Le son ou | 2-5=/ou/
+7 | J'entends | [88 193 178 322]=une poule; [203 209 357 312]=un loup; 9=un kangourou; 10+11=douze
+13 | J'entends, je vois | 14-17=/ou/; 18=une poule; 19=une roue; 20=un loup; 21-23=poule/roue/loup; [55 578 238 664]=poule; [288 578 471 664]=roue; 24=loup
+26 | Je combine | 29=/m/; [158 746 183 764]=/ou/; [240 746 285 764]=mou; [82 791 97 812]=/p/; [158 791 183 809]=/ou/; [243 791 280 812]=pou; 46=/n/; [158 830 183 848]=/ou/; 47=nou; 54=/l/; [158 870 183 888]=/ou/; [244 870 280 888]=lou; 62=/b/; [158 908 183 926]=/ou/; [243 906 281 926]=bou; 65=/r/; [158 944 183 962]=/ou/; 66=rou
+27 | Je lis | 30-40=lou/pou/mou/nou/rou/bou/tou/louloula/poupoupi/moumouno/nounouli; 42-44=toboulunou/muborou/poulutou; 48-53=moule/poupée/tout/toute/loup/boule; 55-57=poule/pour/loupe; 59+60=Imam répare la roue de sa moto.; 63=Mouna a une petite poupée.; 67=La poule est sur le mur.
+@87
+1 | Je comprends | 2=une toupie; [813 104 1466 488]=les enfants jouent; 6=Imam et ses amis sont très heureux.; 7=Mila a une poupée.; 8=Imam a une toupie.; 9=Mouna a une boule.; 10=Amir a une roue.; 11-13=Tout paraît normal. Soudain, ils entendent « Hou ! Hou ! ».; 14=C'est quoi ? Est-ce un loup ou un hibou ?; 15=Non, c'est seulement Loubna.
+17 | Je retiens | 23,24,20,25,26=poupée/toupie/moule/roue/loup; 29-33=tout/boule/poule/pour/Mouna; 35-37=Loubna/hibou/loupe
+<18+19 | Mots outils | 21,22=très/quoi; 28=est-ce… ?~est-ce; 34,38=soudain/seulement
+@88
+~ | La lettre s | 2-7=/s/
+8 | J'entends | 10=du sucre; [239 208 357 312]=un ascenseur; 11=un salon; 12=une tasse
+14 | J'entends, je vois | 15,16,17,18=/s/; 23=une soupe; 24=un pouce; [387 431 536 532]=un reçu; 25=six; [91 545 163 563]=soupe; 26-28=pouce/reçu/six; [54 570 199 657]=soupe; 30=pouce; [388 570 533 657]=reçu; [557 570 703 657]=six
+31 | Je combine | 34=/s/; [163 733 173 751]=/i/; [254 733 271 751]=si; 45=/s/; [162 772 175 789]=/u/; 46=su; 56=/s/; 57=/a/; 58=sa; 69=/s/; [161 846 174 864]=/é/; [252 846 273 864]=sé; 72=/s/; [161 885 174 901]=/o/; 73=so; 78=/s/; [158 919 183 937]=/ou/; 79=sou; 81=/s/; [159 953 180 971]=ai~è; [248 953 276 971]=sai~sè
+33 | Je lis | 38-43=sa/si/se/su/so/sou; 35-37=sé/sè/sitissutu; 47-49=soutoubou/setebéssi/sitibissumutu; 50-54=saucisse/morceau/salle/sur/se; 61,62,63,59,60=passer/pouce/reçu/ici/placer; 64-68=seau/masse/soupe/sourire/sur; 70,71=place/six; 74+75+77=Samira a mis le bol de soupe sur la table.; 80=Il est blessé au pouce.; 82=Qu'est-ce qui se passe ici ?
+@89
+1 | Je comprends | 2,3=six; 5=Mila et Imam mettent la table.; 6+7=Mila : Imam, peux-tu mettre en place les tables ?; 8=Imam : Oui, bien sûr !; 9-11=Mila : Mets d'abord les nappes bleues, ensuite, apporte les tasses, les sous-tasses et les plats.; 12=Imam : J'apporte aussi les bols pour la soupe ?; 13=Mila : Oui, ils sont dans l'autre salle.
+15 | Je retiens | 19-24=tasse/sous/masse/soupe/place/salle; 26-31=morceau/sourire/soupe/six/seau/ici
+<16 | Mots outils | 18,25,32=d'abord/ensuite/autre
+@90
+2 | Je m'entraîne | 3=Est-ce un hibou ou un loup ?; 4+5=Apporte six tasses et six sous-tasses.; 6=Le bol de soupe a laissé des traces sur la nappe.; 7+8=Peux-tu mettre en place la table ?; 9=Samira et Mina sont dans la salle.; 10=Samir a mal au pouce.; 11=Les amis d'Imam sont dans la petite place.; 12=Samira a mis le bol de soupe sur la table.
+14 | Je construis | 15-17=bol/mal/laissé; 21=traces; 24=tasse; 32,33=apporte/bleues; 39-42=pouce/table/soupe/nappe; 44=met; 18-20=il y a/de/sur; 22,23=avec/sous; 25-30=quelle/et/sont/du/elle/a; 34-38=au-dessus/le/une/la/un
+46 | J'apprends | 47=Tu peux mettre en place la table ?; 48=Peux-tu mettre en place la table ?; 49=Tu as encore mal au pouce ?; 50=As-tu encore mal au pouce ?; 51=Il est étonné ?; 52=Est-il étonné ?
+@91
+1 | Je dis | 2=une poule; 3=un loup; 4=un kangourou; 5+6=douze; 7=un hibou; 8=un ascenseur; 9=une roue; 10=du sucre; 11=un citron; 15=une tasse; [1161 456 1309 556]=un reçu; 17=une soupe; 18=un seau; 19=un pouce
+20 | Je lis des mots | 21-31=trace/place/poule/roue/poupée/loup/soupe/seau/pouce/reçu/salle; 32+33=sous-tasse; 34=six
+35 | Je lis des mots outils | 36-39=d'abord/ensuite/autre/soudain; 40+41+42=est-ce que… ?~est-ce que; 43-50=quoi/très/beaucoup/comment/car/encore/seulement/quelle
+@92
+3 | Je lis des syllabes et des pseudo-mots | 4-25=sa/so/si/su/se/sé/sè/so/sou/sai/sei/ba/bo/bi/bu/be/bé/bè/bo/bou/bai/bei
+26 | Je lis des mots | 27-58=trace/place/poule/roue/poupée/loup/seau/pouce/reçu/salle/sous-tasse/tasse/soupe/laisser/morceau/sourire/six/ici/tableau/mère/aimer/père/reine/lait/tête/têtu/laine/baleine/bébé/bleu/beau/table
+59 | Je lis des mots outils | 60-65=beaucoup/soudain/au/son/sont/comment; 66+67=ne… pas~ne pas; 68-74=tu/toi/par/quoi/pour/d'abord/ensuite; 75+76=est-ce… ?~est-ce; 77-84=bien/autre/seulement/je/toi/non/alors/partout
+85 | Je lis des phrases | 86-93=Imam met les sous-tasses et les tasses sur la table./Samira n'a plus mal au pouce./Le bateau est dans la mer./Samir et sa sœur sourient./Le bol de soupe n'a pas laissé de traces./Il balaie toute la salle./La mère prépare une soupe au poulet./La pelote de laine est sur la table.
+@93
+1 | Je construis | 2,5,4,9,10=laissé/nappe/mettre/peux-tu/loup; 21=hibou; 23=salle; 36,37=tasses/traces; 46,47=bol/table; 49=place; 51=Samir; 16-19=de/des/sur/avec; [1045 394 1080 412]=son; [1099 394 1143 412]=voici; [1163 394 1206 412]=dans; [1228 396 1253 412]=au; 24-26=à/c'est/un; 28,29=est/sont; 31-35=et/il/ce/a/en; 39-43=ou/le/la/une/les
+@95
+2 | Je produis | 4=un chien; 5=un garçon court; 3=une dame; 7=un nageur en danger; 8=un pompier
+@96
+~ | Le son an | 2-5=/an/; 7=am~an; 8=en~an; 9=em~an
+6 | J'entends | 11=des oranges; [985 222 1140 298]=une tente; 12=un champignon; [1337 201 1434 321]=un pantalon
+14 | J'entends, je vois | 15-18=/an/; 19=une tempête; 20=un tambour; 21=une tente; 22=un banc; [838 541 935 563]=tempête; 23-25=tambour/tente/banc; [815 570 959 656]=tempête; 27=tambour; [1148 570 1292 656]=tente; 28=banc
+29 | Je combine | 32=/l/; [914 732 936 749]=/an/; [1008 732 1036 749]=lan; 43=/m/; [914 770 936 788]=en~an; [1005 768 1042 788]=men~man; 52=/n/; [914 808 936 826]=/an/; 53=nan; [846 849 860 870]=/p/; [911 846 939 864]=em~an; [1002 844 1043 866]=pem~pan; 64=/s/; [914 884 936 902]=/an/; 65=san; 70=/b/; [914 920 936 938]=en~an; [1005 918 1040 938]=ben~ban; 72=/r/; [914 956 936 972]=/an/; 73=ran
+30 | Je lis | 33,34,35,36,40,37,41,38,39=lan/len~lan/tan/ten~tan/san/ban/sen~san/ben~ban/ran; 44-50=ren~ran/man/men~man/panpopu/mamoman/tantutan/ranrori; 54-62=rang/plante/pente/rentrée/tente/embrasse/sang/maman/tempête; 63=Mila s'assied sur le banc.; 66+67=Hier, la tente était ici, sur le sable.; 69=La maman embrasse son bébé.; 71=Maintenant, papa attend son tour, il se met sur le banc.
+@97
+2 | Je comprends | 1,3=un tambour/tambour; 4=Mila attend son papa; 6-9=Mila attend son papa, elle s'assied sur le banc.; 10+11=Pourquoi est-il >; 12+13=en retard ?; 14-16=Papa rentre avec sa moto.; 17-23=Mais voilà un âne sur le bord de la >; 24=route.; 25-28=Il passe devant la moto.; 29+30=« Pan ! » La moto est par terre et papa a mal au bras.; 31-33=Il ne peut pas se tenir sur la moto. Il essaie l'auto-stop, voilà un >; 34=automobiliste qui le ramène chez lui.; 35=Mila embrasse son papa.
+37 | Je retiens | 39-42=attend/rentre/banc/embrasse; 46-49=tempête/tente/tambour/plante
+<38 | Mots outils | 44,45=hier/maintenant; 50,51=pourquoi/devant
+@98
+~ | Le son ch | 2,4,5,7=/ch/
+8 | J'entends | [825 200 962 313]=une chèvre; [994 202 1120 309]=un champignon; [1152 204 1272 306]=un chou; [1320 202 1434 307]=un cheval
+11 | J'entends, je vois | 12-15=/ch/; 16=une cheminée; 17=des chaussures; 18=un chou; 19-21=cheminée/chaussures/chou; [815 553 998 639]=cheminée; 22=chaussures; [1283 553 1465 639]=chou
+24 | Je combine | [842 719 867 739]=/ch/; [908 719 928 739]=/a/; [988 719 1028 739]=cha; [842 750 867 770]=/ch/; [908 750 928 770]=/u/; [988 750 1028 770]=chu; [842 778 867 798]=/ch/; [908 778 928 798]=/i/; [988 778 1028 798]=chi; [842 809 867 829]=/ch/; [908 809 928 829]=/o/; [988 809 1028 829]=cho; [842 839 867 859]=/ch/; [908 839 928 859]=/e/; [988 839 1028 859]=che; [842 868 867 888]=/ch/; [908 868 928 888]=/ou/; [988 868 1028 888]=chou; [842 897 867 917]=/ch/; [908 897 928 917]=ai~è; [988 897 1028 917]=chai; [842 926 867 946]=/ch/; [908 926 928 946]=/an/; [988 926 1028 946]=chan; [842 955 867 975]=/ch/; [908 955 928 975]=/é/; [988 955 1028 975]=ché
+25 | Je lis | 28-53=cha/chu/chi/cho/che/chou/chan/chai/ché/chacholu/lichucho/chiruchena/cherichonu/bouche/sachet/chante/branche/mouche/bûche/chat/chapeau/chameau/artichaut/rocher/lâcher/s'approcher; 55+56=Il met son chapeau et tire le chameau jusqu'au chalet.; 57=Quand la chatte se met-elle sur la cheminée ?; 58=Il chante sur la branche.
+@99
+1 | Je comprends | 2,4=un chat/chat; [55 113 706 477]=Mila a peur de la souris; 6-8=Imam et Mila sont près de la cheminée.; 9+10=Le chat rentre de >; 11=la chasse.; 12=Il apporte une souris dans sa bouche et la lâche >; 13=près de la cheminée. Mila a très peur. Elle saute sur la table >; 14=puis se met derrière Imam.; 15-17=Imam s'approche du chat et le chasse.; 18-20=Le chat sort par la >; 21=porte.; 22-25=Il emporte la souris.; 26=Mila est rassurée.
+28 | Je retiens | 31-34=tante/maman/banc/tente; 36-39=tambour/tempête/sachet/chat; 42-45=chant/rocher/cheminée/bouche
+<29 | Mots outils | 35=quand; 40,41=jusqu'au/puis; 46,47=derrière/par
+@100
+2 | Je m'entraîne | [852 145 1083 164]=Le chat chasse les souris.; 3-6=La chatte est près de la cheminée./Mila s'assied sur le banc, elle chante./Chama aime ses chaussures blanches./Maman plie son châle blanc.
+8 | Je construis | 9=chaussures; 11,12=blanches/Imam; 16=se met; 19=s'assied; 24=Chama; 30=aime; 34=plie; 41-45=chasse/maman/banc/chat/châle; [1086 551 1118 567]=son; [1135 551 1163 567]=ses; [1189 551 1218 567]=sur; [1050 591 1126 608]=derrière; [1146 591 1162 608]=le; [1181 591 1198 608]=la; 28=les; 35-38=un/des/une/elle
+47 | J'apprends | 48=Il saute de peur.; 49=Ils sautent de peur.; 50=Elle embrasse le bébé.; 51=Elles embrassent le bébé.
+@101
+1 | Je dis | 2=des oranges; 3=un kangourou; 4=un champignon; [452 165 547 283]=un pantalon; [553 205 691 308]=un banc; 6=une tente; 7=un tambour; 8=une tempête; 9=maman; 10=un chou; 11=des chaussures; 12=un chapeau; 13=un chameau; 14=une cheminée
+15+16 | Je lis des mots | 17-29=tante/banc/tente/tambour/tempête/maman/mouche/chat/chaussures/chatte/bouche/rocher/cheminée
+30 | Je lis des mots outils | 31-53=chez/lui/derrière/près/très/quand/jusqu'au/puis/seulement/bien/maintenant/d'abord/beaucoup/soudain/autre/il y a/hier/puis/par/sur/sous/avec/pourquoi ?
+@102
+~ | Les sons | 0-3=/è/,/b/,/ou/,/s/; 6,7=/an/,/ch/
+8 | Je lis des syllabes et des pseudo-mots | 12-25=chen~chan/san/sou/bai/chou/ban/ben~ban/chei/sai/chè/chansouché/choubensai/benbaibou/bouchanbai
+26 | Je lis des mots | 30-67=bouche/sachet/chante/branche/mouche/bûche/chat/reçu/tasse/sous-tasse/place/salle/morceau/sourire/soupe/six/seau/ici/tableau/mère/aimer/père/reine/lait/tête/têtu/laine/baleine/bébé/bleu/beau/table/chapeau/chameau/artichaut/rocher/lâcher/s'approcher
+68 | Je lis des mots outils | 72-101=son/sont/aussi/de/des/sur/avec/voici/dans/au/à/c'est/un/sont/une/et/ce/a/en/ou/sous/elle/il/est/d'abord/ensuite/jusqu'au/maintenant/hier/derrière
+102 | Je lis des phrases | 107,109,111,113,115,117,119,121,123,125=Chama plie son châle blanc./Maman aime ses chaussures blanches./Imam met d'abord les nappes bleues./Ensuite, il met les sous-tasses et les tasses./Mila attend son papa, elle s'assied sur le banc./L'âne passe devant la moto./Le chat chasse une souris./Imam s'approche du chat et le chasse./Maman prépare une soupe au poulet./Mamy prépare une tarte aux prunes.
+@103
+1 | Je construis | 6,4,7,10,12=passe/met/plie/aime/blanches; 23=châle; 32=se met; 37=moto; 48=Mila; 55,56=prépare/maman; 58=fraises; 60-62=mamy/âne/chaussures; 14-22=son/aussi/de/ses/avec/voici/dans/au/à; [264 399 289 416]=est; [306 399 349 416]=sont; [376 399 393 416]=et; [410 399 424 416]=il; [440 401 462 416]=ce; [485 401 497 416]=a; 27-29=en/ou/pourquoi ?; 34=sur; [338 480 369 499]=elle; [384 480 398 499]=il; [420 480 484 503]=quand; 40=c'est; [337 520 423 538]=d'abord; [440 520 504 538]=ensuite; 42-46=jusqu'au/maintenant/hier/derrière/devant; 50-53=le/la/un/une
