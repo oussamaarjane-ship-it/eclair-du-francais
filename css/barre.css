@@ -1,0 +1,19 @@
+/* Barre du haut : le logo et, de l’autre côté, les neuf niveaux en cercles (couleur --c, levels.json) ; dessous, la bande jaune des six rubriques */
+.top{--m:max(2.4vw,(100vw - 1290px)/2);display:grid;grid-template-columns:auto 1fr;align-items:center;gap:0;min-height:0;padding:0}
+.brand{white-space:nowrap;font-size:23px;padding:10px 0 10px var(--m)}
+.top-nav{grid-area:1/2;justify-self:end;gap:9px;margin-right:var(--m);padding:0;background:none}
+.top-nav a{--n:color-mix(in srgb,var(--c) 80%,#122968);flex:none;display:grid;place-items:center;width:50px;height:50px;padding:0;box-sizing:border-box;border-radius:50%;border:3px solid var(--n);background:#fff;color:var(--n);font-size:16px;font-weight:800;transition:transform .15s}
+.top-nav a:is(:hover,[aria-current=page]){background:var(--n);color:#fff}.top-nav a:hover{transform:translateY(-2px)}
+.tabs{grid-area:2/1/auto/-1;justify-content:center;gap:6px;padding:6px 12px;background:#ffc53d}
+.tabs a{justify-content:center;gap:9px;min-height:48px;padding:0 20px;box-sizing:border-box;border-radius:13px;color:#07123a;font-size:18px;font-weight:800;white-space:nowrap}
+.tabs a:hover{color:#07123a;background:#ffdd85}
+.tabs a[aria-current],.tabs:not(:has([aria-current])) a[href="#niveaux"]{background:#fff;color:#07123a}   /* sans rubrique ouverte, on est dans les manuels */
+.tabs .ico{display:block;flex:none;width:21px;height:21px;color:inherit}.tab-court{display:none}
+.band{scroll-margin-top:112px}body:is(.in-voyage,.in-defis),body:is(.in-voyage,.in-defis) *{overflow-anchor:none}   /* la barre change de hauteur pendant le chargement */
+@media(max-width:1100px){.tabs a{padding:0 13px;font-size:16px;gap:7px}.top-nav{gap:7px}.top-nav a{width:46px;height:46px;font-size:15px}}
+@media(max-width:900px){.brand{font-size:18px}.brand em{display:block;font-size:14px}.tabs .ico,.tabs .tab-defis .ico{display:none}}
+@media(max-width:740px){.band{scroll-margin-top:0}.top{position:relative;grid-template-columns:1fr}.brand{font-size:19px;padding:7px 12px}.brand em{display:inline;font-size:inherit}
+ .top-nav{grid-area:2/1;justify-self:stretch;justify-content:space-between;gap:2px;margin:0 12px 9px}.top-nav a{width:clamp(31px,9.7vw,46px);height:clamp(31px,9.7vw,46px);border-width:2.5px;font-size:clamp(11.5px,3.35vw,15px)}
+ .tabs{grid-area:3/1;order:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;padding:5px 8px}.tabs a{min-height:44px;padding:0 3px;gap:6px;font-size:clamp(12.5px,3.85vw,16px)}.tabs .ico,.tabs .tab-defis .ico{display:block;width:clamp(15px,4.8vw,20px);height:clamp(15px,4.8vw,20px)}
+ .tab-long{display:none}.tab-court{display:inline}}
+@media(prefers-reduced-motion:reduce){.top-nav a{transition:none}}

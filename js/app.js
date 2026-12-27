@@ -269,7 +269,7 @@ Object.assign(window.eclair,{
 });
 
 function renderNav(){
-  $("topNav").innerHTML = LEVELS.map(l => `<a href="${esc(levelHref(l))}" data-lv="${l.id}">${esc(l.name)}</a>`).join("");
+  $("topNav").innerHTML = LEVELS.map(l => `<a href="${esc(levelHref(l))}" data-lv="${l.id}" style="--c:${esc(l.color)}">${esc(l.name)}</a>`).join("");
 }
 
 /* ---------- Accueil ---------- */

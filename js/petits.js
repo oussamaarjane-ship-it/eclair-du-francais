@@ -1,4 +1,4 @@
-/* Maternelle (PS, MS, GS) : la liste « Mes activités », les jeux des Défis et les autocollants du Voyage.
+/* Maternelle (PS, MS, GS) : la liste « Je m’entraîne », les jeux des Défis et les autocollants du Voyage.
    Tout vient des livres : images de data/<niveau>-imagier.json, sommaires, leçons des sons (GS). Les consignes se disent à voix haute. */
 "use strict";
 (() => {
@@ -92,7 +92,7 @@ async function voyage(id){
   return Object.entries(all).map(([k, p]) => ({ n: +k, title: p.title, icon: ICONS[id][k - 1], words: Array.from({ length: 10 }, (_, i) => { const w = p.words[Math.floor(i * p.words.length / 10)]; return { w: w.w, a: "", src: w.src, g: w.g }; }) }));
 }
 
-/* ---------- « Mes activités » ---------- */
+/* ---------- « Je m’entraîne » ---------- */
 const PAGES = [["comptines", "Comptines et chants", ["comptine", "chant"]], ["trace", "Je trace", ["trace"]], ["ecris", "J’écris", ["ecris"]], ["maths", "Je compte", ["maths"]], ["decouvre", "Je découvre", ["decouvre"]], ["cree", "Je crée", ["cree"]]];
 let data = null;
 async function choices(lv, unit, kind){
