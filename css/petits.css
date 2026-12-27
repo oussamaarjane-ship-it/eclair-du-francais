@@ -1,0 +1,38 @@
+/* Barre des neuf niveaux : toujours tous visibles, sans défilement */
+.top-nav a{padding:12px 10px;font-size:15px;text-align:center}
+@media(min-width:981px) and (max-width:1300px){.tabs .ico{display:none!important}.tabs{gap:16px}.tabs a{font-size:15px}.top{padding-inline:2.4%}.top-nav a{padding:11px 7px;font-size:14px}}
+@media(max-width:980px){.top{flex-wrap:wrap;row-gap:4px}.top-nav{order:2;flex:1 0 100%;gap:0;margin-block:2px}.top-nav a{flex:1 1 0;min-width:0;min-height:40px;display:grid;place-items:center;padding:4px 0;font-size:clamp(12.5px,3.5vw,16px)}.tabs{order:1}}
+@media(max-width:740px){.top-nav{order:1}.tabs{order:3}}
+/* « Mes activités » : le nom d’un projet est long */
+.filters select{max-width:min(72vw,320px);text-overflow:ellipsis}
+
+/* Défis de la maternelle : grandes images, consignes à écouter */
+.pt-pairs,.pt-pick,.vy-choice{display:grid;justify-content:center;gap:clamp(10px,1.6vw,20px);margin:18px auto 0}
+.pt-pairs{grid-template-columns:repeat(var(--c,4),minmax(0,min(170px,21vh)))}.pt-pairs.n3{--c:3}.pt-pairs.n6{--c:6}
+.pt-card,.pt-pick button,.vy-choice button{position:relative;aspect-ratio:1;padding:8%;border:0;border-radius:22px;background:#fff;box-shadow:0 8px 20px -10px #0009;cursor:pointer;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.pt-card{background:linear-gradient(145deg,#3f63f2,#7a3fe0);box-shadow:inset 0 0 0 5px #ffffff30,0 8px 20px -10px #0009}.pt-card.up{background:#fff}
+.pt-back{font-size:clamp(34px,6vw,64px)}
+.pt-card img,.pt-pick img,.vy-choice img,.pt-wagon img,.pt-pic img{width:100%;height:100%;object-fit:contain;display:block}
+:is(.pt-card,.pt-pick button,.vy-choice button):hover:enabled{transform:translateY(-3px)}
+.pt-card.ok,.vy-choice .ok{box-shadow:0 0 0 6px #23a55a}.vy-choice .ko{opacity:.45;box-shadow:0 0 0 4px #d9480f}
+.pt-ear,.vy-ear{display:grid;place-items:center;width:clamp(64px,10vh,92px);aspect-ratio:1;padding:0;border:0;border-radius:50%;background:#ffc53d;font-size:clamp(28px,4.6vh,42px);line-height:1;box-shadow:0 5px 0 #e99a00;cursor:pointer;flex:none}
+.pt-q{font:800 clamp(21px,2.6vw,32px)/1.25 var(--round);text-align:center;margin:12px 0;color:#fff}.pt-count{margin:0;text-align:center;font-weight:800;color:#ffc53d}
+.pt-ask{display:grid;grid-template-columns:minmax(0,min(420px,52vh)) minmax(260px,420px);justify-content:center;align-items:center;gap:clamp(18px,4vw,56px);margin-top:20px}
+.pt-pic{aspect-ratio:1;background:#fff;border-radius:30px;padding:6%;box-shadow:0 14px 34px -14px #000b;min-width:0}
+.pt-side{display:flex;flex-direction:column;align-items:center}.pt-side .pt-ear{margin-top:12px}.pt-side .pt-q{min-height:2.5em;display:grid;place-items:center}
+.pt-yn{display:grid;grid-template-columns:1fr 1fr;gap:16px;width:100%}.pt-yn button{display:grid;gap:4px;justify-items:center;padding:14px 8px;border:0;border-radius:24px;color:#fff;font:800 24px/1 var(--round);cursor:pointer}.pt-yn span{font-size:44px;line-height:1}
+.pt-yn .yes{background:#1f8f4d}.pt-yn .no{background:#c93b34}.pt-yn .good{box-shadow:0 0 0 6px #ffc53d}.pt-yn .bad{opacity:.5}
+.pt-rail{display:flex;align-items:center;justify-content:center;gap:clamp(6px,1vw,14px);margin-top:16px}.pt-rail.go{transform:translateX(-14px);transition:transform 1.2s ease-in}
+.pt-rail .pt-ear{margin-right:clamp(4px,2vw,26px)}.pt-loco{font-size:clamp(44px,8vw,86px);line-height:1}
+.pt-wagon{width:clamp(50px,12vw,118px);aspect-ratio:1;display:grid;place-items:center;border-radius:14px;border:4px dashed #ffffff70;padding:5px;min-width:0}.pt-wagon i{font:800 26px/1 var(--round);opacity:.7}.pt-wagon.ok{background:#fff;border:4px solid #ffc53d}
+.pt-pick{grid-template-columns:repeat(var(--c),minmax(0,min(190px,27vh)))}.pt-pick.n3{--c:3}.pt-pick.n4{--c:4}.pt-pick.n5{--c:5}.pt-pick.n2{--c:2}.pt-pick button:disabled{opacity:.25}
+.pt-pick .shake{animation:pt-shake .4s;box-shadow:0 0 0 5px #d9480f}@keyframes pt-shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+
+/* Voyage de la maternelle : images des livres en autocollants */
+.vy-stage.vy-pics{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:16px}.vy-order{margin:0;font:800 clamp(20px,2.4vw,30px)/1.2 var(--round);text-align:center}
+.vy-choice{grid-template-columns:repeat(var(--c,4),minmax(0,min(230px,34vh)));margin-top:4px;width:100%}.vy-choice.n3{--c:3}
+.vy-stage.vy-pics:has(.vy-end){display:block}
+.vy-sk em img{width:1.9em;height:1.9em;object-fit:contain;display:block;margin:auto;background:#fff;border-radius:12px}.vy-sk.e em img{filter:brightness(0) opacity(.28);background:none;mix-blend-mode:multiply}
+.vy-dip .vy-row span img{width:1.7em;height:1.7em;object-fit:contain;display:block;background:#fff;border-radius:8px}
+@media(max-width:700px){.pt-ask{grid-template-columns:minmax(0,min(300px,38vh));gap:8px}.pt-pairs{--c:3}.pt-pairs.n4{--c:2;grid-template-columns:repeat(2,minmax(0,min(150px,18vh)))}.pt-pairs.n6{--c:3}.pt-pick.n4,.pt-pick.n5{--c:3}.vy-choice.n4{--c:2;grid-template-columns:repeat(2,minmax(0,min(190px,24vh)))}.vy-choice.n3{--c:2}}
+@media(prefers-reduced-motion:reduce){.pt-rail.go,.pt-pick .shake{transition:none;animation:none}}
