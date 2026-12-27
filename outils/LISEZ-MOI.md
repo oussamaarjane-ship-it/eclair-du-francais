@@ -29,6 +29,8 @@ node outils/tests/classe.js        # séance témoin CP, annotations, cadrages
 node outils/tests/tactile.js       # tablette, téléphone, deux pages
 node outils/tests/lecture.js       # lecture guidée, micro
 JSQR=/chemin/jsQR.js node outils/tests/partage.js
+node outils/tests/voix.js          # dialogues enregistrés, CP à CE6
+node outils/tests/oral.js          # activité orale : chaque image et chaque question lues, CP à CE6
 node outils/tests/professeur.js
 node outils/tests/hors-ligne.js    # lance et coupe son propre serveur
 node outils/tests/chansons.js   # chansons de la maternelle
@@ -43,3 +45,15 @@ NIVEAU=ps node outils/tests/petits.js     # ps, ms, gs
 ## À fournir ou à valider
 - `lecture-a-valider.csv` liste les passages de CP, CE1 et CE2 dont la reconnaissance automatique est douteuse. La lecture guidée les montre sans les lire à voix haute.
 - L’image de la gomme (`media/cp/cp-u01-p018-gomme.webp`) est petite : elle est floue en grand écran.
+
+## Voix des dialogues
+Du CP au CE6, chaque réplique de `data/<niveau>-activities.json` a son fichier (`audio`, dans `media/<niveau>/voix/`). Sans fichier, la voix de l’appareil lit la réplique.
+- Voix de synthèse faites avec Supertonic 3 (modèle sous licence OpenRAIL-M : usage commercial permis, obligation d’indiquer que la voix est artificielle). La mention « Voix de synthèse » sous le dialogue doit donc rester.
+- Si le texte d’une réplique change, son fichier doit être refait.
+
+## Activité orale : quelle réplique montre quelle image
+
+`data/<niveau>-oral.json` : une entrée par page. `l` donne, pour chaque réplique du dialogue, les numéros des images
+montrées (liste vide = la scène entière), `i` les cadres des images, `s` le cadre de la scène, `q` les cadres de questions
+imprimées. Les cadres sont `[x, y, largeur, hauteur]` en fraction de la page. Si l’on ajoute ou retire une réplique dans
+`data/<niveau>-activities.json`, corriger `l` : il faut une entrée par réplique (`oral.js` le vérifie).

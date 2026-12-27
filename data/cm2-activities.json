@@ -132,47 +132,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "De retour à la maison, Ilyas raconte à ses parents le voyage scolaire qu’il a fait à Rabat. Il a l’air très heureux. Sa petite sœur joue sur le tapis."
+    "text": "De retour à la maison, Ilyas raconte à ses parents le voyage scolaire qu’il a fait à Rabat. Il a l’air très heureux. Sa petite sœur joue sur le tapis.",
+    "audio": "media/cm2/voix/cm2-u01-p012-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Alors, Ilyas, comment s’est passé ton voyage à Rabat ?"
+    "text": "Alors, Ilyas, comment s’est passé ton voyage à Rabat ?",
+    "audio": "media/cm2/voix/cm2-u01-p012-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "C’était génial, papa ! D’abord, nous sommes arrivés à l’hôtel à dix heures du matin. Nous avons déposé nos sacs dans les chambres."
+    "text": "C’était génial, papa ! D’abord, nous sommes arrivés à l’hôtel à dix heures du matin. Nous avons déposé nos sacs dans les chambres.",
+    "audio": "media/cm2/voix/cm2-u01-p012-oral-02.mp3"
    },
    {
     "role": 2,
-    "text": "Et qu’est-ce qu’on vous a servi au déjeuner ?"
+    "text": "Et qu’est-ce qu’on vous a servi au déjeuner ?",
+    "audio": "media/cm2/voix/cm2-u01-p012-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Comme entrée, une salade marocaine. Ensuite, le plat principal : un tajine de poulet aux olives. Et comme dessert, des oranges à la cannelle !"
+    "text": "Comme entrée, une salade marocaine. Ensuite, le plat principal : un tajine de poulet aux olives. Et comme dessert, des oranges à la cannelle !",
+    "audio": "media/cm2/voix/cm2-u01-p012-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Autour de la grande image, de petites photos montrent la tour Hassan, la Corniche du Bouregreg, la kasbah des Oudayas et la médina de Rabat."
+    "text": "Autour de la grande image, de petites photos montrent la tour Hassan, la Corniche du Bouregreg, la kasbah des Oudayas et la médina de Rabat.",
+    "audio": "media/cm2/voix/cm2-u01-p012-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "En début d’après-midi, nous avons visité la tour Hassan et le mausolée Mohammed V. Puis nous nous sommes promenés sur la corniche du Bouregreg."
+    "text": "En début d’après-midi, nous avons visité la tour Hassan et le mausolée Mohammed V. Puis nous nous sommes promenés sur la corniche du Bouregreg.",
+    "audio": "media/cm2/voix/cm2-u01-p012-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Et le lendemain ?"
+    "text": "Et le lendemain ?",
+    "audio": "media/cm2/voix/cm2-u01-p012-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Le lendemain, nous avons visité la kasbah des Oudayas, avec ses ruelles blanches et bleues. Enfin, nous avons fait des achats dans la médina."
+    "text": "Le lendemain, nous avons visité la kasbah des Oudayas, avec ses ruelles blanches et bleues. Enfin, nous avons fait des achats dans la médina.",
+    "audio": "media/cm2/voix/cm2-u01-p012-oral-08.mp3"
    },
    {
     "role": 2,
-    "text": "Tu as donc beaucoup aimé ce séjour !"
+    "text": "Tu as donc beaucoup aimé ce séjour !",
+    "audio": "media/cm2/voix/cm2-u01-p012-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Oh oui, maman ! C’était le plus beau voyage de ma vie. Rabat est une ville magnifique."
+    "text": "Oh oui, maman ! C’était le plus beau voyage de ma vie. Rabat est une ville magnifique.",
+    "audio": "media/cm2/voix/cm2-u01-p012-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -363,51 +374,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Ce document est une narration. Il raconte comment les familles de Marrakech célèbrent la fête de l’Achoura."
+    "text": "Ce document est une narration. Il raconte comment les familles de Marrakech célèbrent la fête de l’Achoura.",
+    "audio": "media/cm2/voix/cm2-u01-p026-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "À Marrakech, l’Achoura est une grande fête que les familles et surtout les enfants attendent avec impatience. Elle est célébrée le dixième jour du mois de Moharram."
+    "text": "À Marrakech, l’Achoura est une grande fête que les familles et surtout les enfants attendent avec impatience. Elle est célébrée le dixième jour du mois de Moharram.",
+    "audio": "media/cm2/voix/cm2-u01-p026-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième petite image, une maman et une grand-mère préparent des gâteaux dans la cuisine."
+    "text": "Sur la deuxième petite image, une maman et une grand-mère préparent des gâteaux dans la cuisine.",
+    "audio": "media/cm2/voix/cm2-u01-p026-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Les préparatifs durent une dizaine de jours. Les femmes préparent des gâteaux, des fruits secs et des friandises, qu’elles présentent sur de grands plateaux."
+    "text": "Les préparatifs durent une dizaine de jours. Les femmes préparent des gâteaux, des fruits secs et des friandises, qu’elles présentent sur de grands plateaux.",
+    "audio": "media/cm2/voix/cm2-u01-p026-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Venez, les enfants, goûter les gâteaux aux amandes ! Mais gardez-en pour les voisins !"
+    "text": "Venez, les enfants, goûter les gâteaux aux amandes ! Mais gardez-en pour les voisins !",
+    "audio": "media/cm2/voix/cm2-u01-p026-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la première petite image, des enfants jouent de petits tambours dans la ruelle."
+    "text": "Sur la première petite image, des enfants jouent de petits tambours dans la ruelle.",
+    "audio": "media/cm2/voix/cm2-u01-p026-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Toute la semaine, les enfants jouent de la taarija, un petit tambour fait en terre cuite. Ils demandent aux passants : « Haq Baba Achour ! »"
+    "text": "Toute la semaine, les enfants jouent de la taarija, un petit tambour fait en terre cuite. Ils demandent aux passants : « Haq Baba Achour ! »",
+    "audio": "media/cm2/voix/cm2-u01-p026-oral-06.mp3"
    },
    {
     "role": 2,
-    "text": "Regarde, grand-mère ! J’ai reçu une nouvelle taarija et des jouets pour l’Achoura !"
+    "text": "Regarde, grand-mère ! J’ai reçu une nouvelle taarija et des jouets pour l’Achoura !",
+    "audio": "media/cm2/voix/cm2-u01-p026-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la troisième petite image, la famille est réunie autour d’un grand couscous."
+    "text": "Sur la troisième petite image, la famille est réunie autour d’un grand couscous.",
+    "audio": "media/cm2/voix/cm2-u01-p026-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "La veille de l’Achoura, les enfants reçoivent des jouets et des cadeaux. Le soir, toute la famille se réunit autour du plat préféré : le couscous à la viande séchée, la guedida."
+    "text": "La veille de l’Achoura, les enfants reçoivent des jouets et des cadeaux. Le soir, toute la famille se réunit autour du plat préféré : le couscous à la viande séchée, la guedida.",
+    "audio": "media/cm2/voix/cm2-u01-p026-oral-09.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la grande image, la nuit, des enfants dansent autour d’un feu, sur une place pleine de monde, pendant que des musiciens chantent."
+    "text": "Sur la grande image, la nuit, des enfants dansent autour d’un feu, sur une place pleine de monde, pendant que des musiciens chantent.",
+    "audio": "media/cm2/voix/cm2-u01-p026-oral-10.mp3"
    },
    {
     "role": 0,
-    "text": "Après le dîner, les garçons sautent au-dessus des petits feux de joie. Ils expriment ainsi leur joie et leur courage. Le matin de l’Achoura, les adultes partagent avec les pauvres, pour faire le bien."
+    "text": "Après le dîner, les garçons sautent au-dessus des petits feux de joie. Ils expriment ainsi leur joie et leur courage. Le matin de l’Achoura, les adultes partagent avec les pauvres, pour faire le bien.",
+    "audio": "media/cm2/voix/cm2-u01-p026-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -463,47 +486,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Toute la famille est assise sur le canapé devant la télévision. Sur les petites images, on voit une chambre bien rangée, des moutons au souk et des épices."
+    "text": "Toute la famille est assise sur le canapé devant la télévision. Sur les petites images, on voit une chambre bien rangée, des moutons au souk et des épices.",
+    "audio": "media/cm2/voix/cm2-u01-p030-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Vous savez, il ne reste plus que dix jours avant l’Aïd al-Adha, la fête du sacrifice. Il faut commencer les préparatifs !"
+    "text": "Vous savez, il ne reste plus que dix jours avant l’Aïd al-Adha, la fête du sacrifice. Il faut commencer les préparatifs !",
+    "audio": "media/cm2/voix/cm2-u01-p030-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Tu as raison. Je pense acheter le mouton samedi prochain, au souk."
+    "text": "Tu as raison. Je pense acheter le mouton samedi prochain, au souk.",
+    "audio": "media/cm2/voix/cm2-u01-p030-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Je voudrais que tu achètes aussi les épices pour la viande : du cumin, du paprika et du ras el hanout."
+    "text": "Je voudrais que tu achètes aussi les épices pour la viande : du cumin, du paprika et du ras el hanout.",
+    "audio": "media/cm2/voix/cm2-u01-p030-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "Papa, est-ce que je peux t’accompagner au souk ? Je veux choisir le mouton avec toi !"
+    "text": "Papa, est-ce que je peux t’accompagner au souk ? Je veux choisir le mouton avec toi !",
+    "audio": "media/cm2/voix/cm2-u01-p030-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "D’accord, Nabil. Tu es grand maintenant, tu vas m’aider."
+    "text": "D’accord, Nabil. Tu es grand maintenant, tu vas m’aider.",
+    "audio": "media/cm2/voix/cm2-u01-p030-oral-05.mp3"
    },
    {
     "role": 3,
-    "text": "Et moi, maman, qu’est-ce que je fais ?"
+    "text": "Et moi, maman, qu’est-ce que je fais ?",
+    "audio": "media/cm2/voix/cm2-u01-p030-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Salma, toi, tu m’aideras à ranger ta chambre et celle de Nabil. Nabil, toi, tu sortiras les poubelles et tu laveras le balcon."
+    "text": "Salma, toi, tu m’aideras à ranger ta chambre et celle de Nabil. Nabil, toi, tu sortiras les poubelles et tu laveras le balcon.",
+    "audio": "media/cm2/voix/cm2-u01-p030-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Tous les préparatifs devraient être terminés avant jeudi soir."
+    "text": "Tous les préparatifs devraient être terminés avant jeudi soir.",
+    "audio": "media/cm2/voix/cm2-u01-p030-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Et cette année, nous célébrerons la fête chez grand-père, à Fès. Toute la famille sera réunie !"
+    "text": "Et cette année, nous célébrerons la fête chez grand-père, à Fès. Toute la famille sera réunie !",
+    "audio": "media/cm2/voix/cm2-u01-p030-oral-09.mp3"
    },
    {
     "role": 3,
-    "text": "Super ! J’ai hâte !"
+    "text": "Super ! J’ai hâte !",
+    "audio": "media/cm2/voix/cm2-u01-p030-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -694,43 +728,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Ce document est une description. Sur la grande photo, des cavaliers en blanc sont alignés sur leurs chevaux, fusils levés. Sur les petites photos, on voit une grande porte, un bassin et des ruines romaines."
+    "text": "Ce document est une description. Sur la grande photo, des cavaliers en blanc sont alignés sur leurs chevaux, fusils levés. Sur les petites photos, on voit une grande porte, un bassin et des ruines romaines.",
+    "audio": "media/cm2/voix/cm2-u01-p042-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bienvenue à Meknès, l’une des quatre villes impériales du Maroc, avec Fès, Marrakech et Rabat."
+    "text": "Bienvenue à Meknès, l’une des quatre villes impériales du Maroc, avec Fès, Marrakech et Rabat.",
+    "audio": "media/cm2/voix/cm2-u01-p042-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Et cette grande porte, sur la première petite photo ?"
+    "text": "Et cette grande porte, sur la première petite photo ?",
+    "audio": "media/cm2/voix/cm2-u01-p042-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "C’est Bab Mansour, la plus belle porte de Meknès. Plus loin, voici le bassin de l’Agdal, et près de la ville, les ruines romaines de Volubilis."
+    "text": "C’est Bab Mansour, la plus belle porte de Meknès. Plus loin, voici le bassin de l’Agdal, et près de la ville, les ruines romaines de Volubilis.",
+    "audio": "media/cm2/voix/cm2-u01-p042-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Chaque année, à l’occasion de la fête d’Al Mouloud, Meknès organise de grandes festivités. La veille de la fête, la ville s’anime : on joue du tambour, de la ghaïta et du bendir dans les rues et sur les places."
+    "text": "Chaque année, à l’occasion de la fête d’Al Mouloud, Meknès organise de grandes festivités. La veille de la fête, la ville s’anime : on joue du tambour, de la ghaïta et du bendir dans les rues et sur les places.",
+    "audio": "media/cm2/voix/cm2-u01-p042-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la grande photo, les cavaliers attendent le signal pour lancer leurs chevaux au galop."
+    "text": "Sur la grande photo, les cavaliers attendent le signal pour lancer leurs chevaux au galop.",
+    "audio": "media/cm2/voix/cm2-u01-p042-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "La fantasia se rapporte à une ancienne tradition guerrière. Les cavaliers galopent ensemble, puis tirent au même moment avec leurs fusils."
+    "text": "La fantasia se rapporte à une ancienne tradition guerrière. Les cavaliers galopent ensemble, puis tirent au même moment avec leurs fusils.",
+    "audio": "media/cm2/voix/cm2-u01-p042-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Quels chevaux utilise-t-on ?"
+    "text": "Quels chevaux utilise-t-on ?",
+    "audio": "media/cm2/voix/cm2-u01-p042-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "On utilise le cheval barbe, ou arabe-barbe. Il est rapide, résistant et très courageux."
+    "text": "On utilise le cheval barbe, ou arabe-barbe. Il est rapide, résistant et très courageux.",
+    "audio": "media/cm2/voix/cm2-u01-p042-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Le mot « fantasia » vient de l’espagnol et signifie « spectacle ». Ici, on l’appelle aussi « tbourida », à cause de la poudre des fusils."
+    "text": "Le mot « fantasia » vient de l’espagnol et signifie « spectacle ». Ici, on l’appelle aussi « tbourida », à cause de la poudre des fusils.",
+    "audio": "media/cm2/voix/cm2-u01-p042-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -937,47 +981,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur la photo, de longues rangées de salades poussent dans un grand champ. Une journaliste interviewe Louisa, une agricultrice."
+    "text": "Sur la photo, de longues rangées de salades poussent dans un grand champ. Une journaliste interviewe Louisa, une agricultrice.",
+    "audio": "media/cm2/voix/cm2-u02-p050-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, madame. Pouvez-vous vous présenter ?"
+    "text": "Bonjour, madame. Pouvez-vous vous présenter ?",
+    "audio": "media/cm2/voix/cm2-u02-p050-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Bonjour ! Je m’appelle Louisa, je suis agricultrice. Je cultive des légumes : des salades, des tomates et des carottes."
+    "text": "Bonjour ! Je m’appelle Louisa, je suis agricultrice. Je cultive des légumes : des salades, des tomates et des carottes.",
+    "audio": "media/cm2/voix/cm2-u02-p050-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Qu’est-ce qui vous a poussée à devenir agricultrice ?"
+    "text": "Qu’est-ce qui vous a poussée à devenir agricultrice ?",
+    "audio": "media/cm2/voix/cm2-u02-p050-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Par amour de la nature et de la terre ! Et ce n’est pas un métier réservé aux hommes : beaucoup de femmes travaillent la terre."
+    "text": "Par amour de la nature et de la terre ! Et ce n’est pas un métier réservé aux hommes : beaucoup de femmes travaillent la terre.",
+    "audio": "media/cm2/voix/cm2-u02-p050-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Faut-il faire des études pour exercer ce métier ?"
+    "text": "Faut-il faire des études pour exercer ce métier ?",
+    "audio": "media/cm2/voix/cm2-u02-p050-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, j’ai suivi une formation agricole de deux ans. C’est très utile pour connaître les sols, les plantes et les machines."
+    "text": "Oui, j’ai suivi une formation agricole de deux ans. C’est très utile pour connaître les sols, les plantes et les machines.",
+    "audio": "media/cm2/voix/cm2-u02-p050-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Quelles sont les qualités d’une bonne agricultrice ?"
+    "text": "Quelles sont les qualités d’une bonne agricultrice ?",
+    "audio": "media/cm2/voix/cm2-u02-p050-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Il faut être patiente, courageuse et curieuse. L’avantage, c’est qu’on travaille en plein air et qu’on nourrit les gens. Le grand inconvénient, c’est la météo : la sécheresse peut tout détruire."
+    "text": "Il faut être patiente, courageuse et curieuse. L’avantage, c’est qu’on travaille en plein air et qu’on nourrit les gens. Le grand inconvénient, c’est la météo : la sécheresse peut tout détruire.",
+    "audio": "media/cm2/voix/cm2-u02-p050-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Quel conseil donnez-vous à un jeune qui veut se lancer ?"
+    "text": "Quel conseil donnez-vous à un jeune qui veut se lancer ?",
+    "audio": "media/cm2/voix/cm2-u02-p050-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Aujourd’hui, les gens veulent manger des produits bio. Je lui conseille de se renseigner à la Chambre d’agriculture. Ce n’est pas un métier facile, mais c’est un beau métier !"
+    "text": "Aujourd’hui, les gens veulent manger des produits bio. Je lui conseille de se renseigner à la Chambre d’agriculture. Ce n’est pas un métier facile, mais c’est un beau métier !",
+    "audio": "media/cm2/voix/cm2-u02-p050-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -1166,47 +1221,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur les photos, un homme écrit du code sur plusieurs écrans. Autour d’un visage, on lit des mots comme PHP, Java ou HTML5. Plus loin, une équipe travaille sur des ordinateurs."
+    "text": "Sur les photos, un homme écrit du code sur plusieurs écrans. Autour d’un visage, on lit des mots comme PHP, Java ou HTML5. Plus loin, une équipe travaille sur des ordinateurs.",
+    "audio": "media/cm2/voix/cm2-u02-p064-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Adil, quel est votre métier ?"
+    "text": "Adil, quel est votre métier ?",
+    "audio": "media/cm2/voix/cm2-u02-p064-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Je suis informaticien développeur. J’écris des programmes et je crée des sites internet et des applications."
+    "text": "Je suis informaticien développeur. J’écris des programmes et je crée des sites internet et des applications.",
+    "audio": "media/cm2/voix/cm2-u02-p064-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Vous avez choisi ce métier par passion ?"
+    "text": "Vous avez choisi ce métier par passion ?",
+    "audio": "media/cm2/voix/cm2-u02-p064-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, par passion ! Depuis tout petit, j’aime comprendre comment marchent les ordinateurs."
+    "text": "Oui, par passion ! Depuis tout petit, j’aime comprendre comment marchent les ordinateurs.",
+    "audio": "media/cm2/voix/cm2-u02-p064-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Et ce langage bizarre, sur l’écran ?"
+    "text": "Et ce langage bizarre, sur l’écran ?",
+    "audio": "media/cm2/voix/cm2-u02-p064-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "C’est du code, en JavaScript. C’est la langue que comprennent les ordinateurs. PHP, Java ou HTML sont d’autres langages de programmation."
+    "text": "C’est du code, en JavaScript. C’est la langue que comprennent les ordinateurs. PHP, Java ou HTML sont d’autres langages de programmation.",
+    "audio": "media/cm2/voix/cm2-u02-p064-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Quelles qualités faut-il pour faire votre métier ?"
+    "text": "Quelles qualités faut-il pour faire votre métier ?",
+    "audio": "media/cm2/voix/cm2-u02-p064-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Il faut être logique, patient et rigoureux. Par exemple, quand un programme ne marche pas, je cherche l’erreur ligne par ligne."
+    "text": "Il faut être logique, patient et rigoureux. Par exemple, quand un programme ne marche pas, je cherche l’erreur ligne par ligne.",
+    "audio": "media/cm2/voix/cm2-u02-p064-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Vous préférez travailler seul ou en groupe ?"
+    "text": "Vous préférez travailler seul ou en groupe ?",
+    "audio": "media/cm2/voix/cm2-u02-p064-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "En groupe ! Nous partageons nos idées et nous avançons plus vite. Et l’avantage, c’est qu’on trouve facilement du travail dans ce domaine."
+    "text": "En groupe ! Nous partageons nos idées et nous avançons plus vite. Et l’avantage, c’est qu’on trouve facilement du travail dans ce domaine.",
+    "audio": "media/cm2/voix/cm2-u02-p064-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -1259,47 +1325,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Dans son cabinet, un médecin accueille un patient avec un grand sourire. Le patient marche difficilement."
+    "text": "Dans son cabinet, un médecin accueille un patient avec un grand sourire. Le patient marche difficilement.",
+    "audio": "media/cm2/voix/cm2-u02-p068-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, monsieur Kabbaj. Asseyez-vous. Je remarque que vous boitez. Qu’est-ce qui ne va pas ?"
+    "text": "Bonjour, monsieur Kabbaj. Asseyez-vous. Je remarque que vous boitez. Qu’est-ce qui ne va pas ?",
+    "audio": "media/cm2/voix/cm2-u02-p068-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Bonjour, docteur. J’ai très mal à la cheville droite depuis hier soir."
+    "text": "Bonjour, docteur. J’ai très mal à la cheville droite depuis hier soir.",
+    "audio": "media/cm2/voix/cm2-u02-p068-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Que vous est-il arrivé, exactement ?"
+    "text": "Que vous est-il arrivé, exactement ?",
+    "audio": "media/cm2/voix/cm2-u02-p068-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Je jouais au football avec mon fils. J’ai sauté pour attraper le ballon et je suis mal retombé sur le pied."
+    "text": "Je jouais au football avec mon fils. J’ai sauté pour attraper le ballon et je suis mal retombé sur le pied.",
+    "audio": "media/cm2/voix/cm2-u02-p068-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Sur les photos, le médecin ausculte un patient allongé, prend la tension d’un autre, puis rédige une ordonnance."
+    "text": "Sur les photos, le médecin ausculte un patient allongé, prend la tension d’un autre, puis rédige une ordonnance.",
+    "audio": "media/cm2/voix/cm2-u02-p068-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Je vais vous examiner avant de vous prescrire quoi que ce soit. Allongez-vous, s’il vous plaît. Je vais appuyer doucement… Ça fait mal ici ?"
+    "text": "Je vais vous examiner avant de vous prescrire quoi que ce soit. Allongez-vous, s’il vous plaît. Je vais appuyer doucement… Ça fait mal ici ?",
+    "audio": "media/cm2/voix/cm2-u02-p068-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Aïe ! Oui, docteur, juste là !"
+    "text": "Aïe ! Oui, docteur, juste là !",
+    "audio": "media/cm2/voix/cm2-u02-p068-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Rassurez-vous : ce n’est pas une fracture. Vous avez une entorse, c’est-à-dire que les ligaments de la cheville sont étirés."
+    "text": "Rassurez-vous : ce n’est pas une fracture. Vous avez une entorse, c’est-à-dire que les ligaments de la cheville sont étirés.",
+    "audio": "media/cm2/voix/cm2-u02-p068-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Ouf ! J’avais peur que ce soit cassé."
+    "text": "Ouf ! J’avais peur que ce soit cassé.",
+    "audio": "media/cm2/voix/cm2-u02-p068-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Moi aussi, je craignais une fracture. Vous allez mettre de la glace, garder la jambe au repos une semaine, et prendre ce médicament contre la douleur."
+    "text": "Moi aussi, je craignais une fracture. Vous allez mettre de la glace, garder la jambe au repos une semaine, et prendre ce médicament contre la douleur.",
+    "audio": "media/cm2/voix/cm2-u02-p068-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -1487,31 +1564,38 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Ce texte présente un métier scientifique. Sur la grande photo, des chercheurs en blouse blanche travaillent dans un laboratoire, devant des microscopes."
+    "text": "Ce texte présente un métier scientifique. Sur la grande photo, des chercheurs en blouse blanche travaillent dans un laboratoire, devant des microscopes.",
+    "audio": "media/cm2/voix/cm2-u02-p080-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Le biologiste est un scientifique qui étudie les êtres vivants : les plantes, les animaux et les êtres humains."
+    "text": "Le biologiste est un scientifique qui étudie les êtres vivants : les plantes, les animaux et les êtres humains.",
+    "audio": "media/cm2/voix/cm2-u02-p080-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Grâce au microscope, il décortique les phénomènes vivants. Il isole des cellules, des microbes ou des molécules et il les étudie."
+    "text": "Grâce au microscope, il décortique les phénomènes vivants. Il isole des cellules, des microbes ou des molécules et il les étudie.",
+    "audio": "media/cm2/voix/cm2-u02-p080-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Sur les petites photos, on voit des cellules agrandies au microscope : les unes sont bleues, les autres sont vertes, comme celles d’une feuille."
+    "text": "Sur les petites photos, on voit des cellules agrandies au microscope : les unes sont bleues, les autres sont vertes, comme celles d’une feuille.",
+    "audio": "media/cm2/voix/cm2-u02-p080-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Le biologiste peut se spécialiser dans la santé. Il analyse alors des microbes et des virus pour mettre au point de nouveaux médicaments."
+    "text": "Le biologiste peut se spécialiser dans la santé. Il analyse alors des microbes et des virus pour mettre au point de nouveaux médicaments.",
+    "audio": "media/cm2/voix/cm2-u02-p080-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Il peut aussi travailler dans l’agroalimentaire : un mot formé de « agriculture » et « alimentation ». Là, il contrôle la qualité de ce que nous mangeons."
+    "text": "Il peut aussi travailler dans l’agroalimentaire : un mot formé de « agriculture » et « alimentation ». Là, il contrôle la qualité de ce que nous mangeons.",
+    "audio": "media/cm2/voix/cm2-u02-p080-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Enfin, le biologiste diffuse ses résultats dans des revues scientifiques et lors de congrès, pour que tout le monde en profite."
+    "text": "Enfin, le biologiste diffuse ses résultats dans des revues scientifiques et lors de congrès, pour que tout le monde en profite.",
+    "audio": "media/cm2/voix/cm2-u02-p080-oral-06.mp3"
    }
   ],
   "adaptation": true,
@@ -1746,39 +1830,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est le matin, devant l’entrée du bureau. Amine arrive en souriant, son téléphone à la main. Son collègue Youssef a les yeux rouges et l’air grincheux."
+    "text": "C’est le matin, devant l’entrée du bureau. Amine arrive en souriant, son téléphone à la main. Son collègue Youssef a les yeux rouges et l’air grincheux.",
+    "audio": "media/cm2/voix/cm2-u03-p088-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, Youssef ! Oh là là, tu as une mine affreuse ce matin. Tu es malade ?"
+    "text": "Bonjour, Youssef ! Oh là là, tu as une mine affreuse ce matin. Tu es malade ?",
+    "audio": "media/cm2/voix/cm2-u03-p088-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Non… Je suis juste épuisé. Hier soir, j’ai regardé des séries jusqu’à trois heures du matin."
+    "text": "Non… Je suis juste épuisé. Hier soir, j’ai regardé des séries jusqu’à trois heures du matin.",
+    "audio": "media/cm2/voix/cm2-u03-p088-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Jusqu’à trois heures ! Si j’étais à ta place, je me coucherais beaucoup plus tôt."
+    "text": "Jusqu’à trois heures ! Si j’étais à ta place, je me coucherais beaucoup plus tôt.",
+    "audio": "media/cm2/voix/cm2-u03-p088-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Ne t’inquiète pas : cet après-midi, je ferai une longue sieste pour récupérer."
+    "text": "Ne t’inquiète pas : cet après-midi, je ferai une longue sieste pour récupérer.",
+    "audio": "media/cm2/voix/cm2-u03-p088-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Le sommeil du jour ne remplace pas le sommeil de la nuit, tu sais. Il vaut mieux dormir la nuit."
+    "text": "Le sommeil du jour ne remplace pas le sommeil de la nuit, tu sais. Il vaut mieux dormir la nuit.",
+    "audio": "media/cm2/voix/cm2-u03-p088-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Mais j’ai l’habitude ! La nuit, je joue en ligne ou je regarde la télévision. Et le jour, je bois beaucoup de café pour tenir le coup."
+    "text": "Mais j’ai l’habitude ! La nuit, je joue en ligne ou je regarde la télévision. Et le jour, je bois beaucoup de café pour tenir le coup.",
+    "audio": "media/cm2/voix/cm2-u03-p088-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Je ne te donne pas raison du tout. Tu devrais penser à ton bien-être ! Un bon sommeil te rendra plus calme, plus efficace au travail et plus patient avec ta famille."
+    "text": "Je ne te donne pas raison du tout. Tu devrais penser à ton bien-être ! Un bon sommeil te rendra plus calme, plus efficace au travail et plus patient avec ta famille.",
+    "audio": "media/cm2/voix/cm2-u03-p088-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Tu as peut-être raison… Ce soir, j’essaie de me coucher à dix heures."
+    "text": "Tu as peut-être raison… Ce soir, j’essaie de me coucher à dix heures.",
+    "audio": "media/cm2/voix/cm2-u03-p088-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -1966,31 +2059,38 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur les photos, des personnes s’endorment sur leur bureau. Une jeune femme a un énorme rocher sur la tête. Un homme dort, épuisé, sur un canapé jaune."
+    "text": "Sur les photos, des personnes s’endorment sur leur bureau. Une jeune femme a un énorme rocher sur la tête. Un homme dort, épuisé, sur un canapé jaune.",
+    "audio": "media/cm2/voix/cm2-u03-p102-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Beaucoup de personnes se plaignent d’être fatiguées en permanence. Quand cette fatigue dure plus de six mois, on parle de fatigue chronique. Elle touche les jeunes comme les adultes."
+    "text": "Beaucoup de personnes se plaignent d’être fatiguées en permanence. Quand cette fatigue dure plus de six mois, on parle de fatigue chronique. Elle touche les jeunes comme les adultes.",
+    "audio": "media/cm2/voix/cm2-u03-p102-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Ces personnes se sentent faibles, elles ont du mal à se concentrer et elles s’endorment n’importe où. Souvent, elles prennent des fortifiants, sans connaître l’origine du mal."
+    "text": "Ces personnes se sentent faibles, elles ont du mal à se concentrer et elles s’endorment n’importe où. Souvent, elles prennent des fortifiants, sans connaître l’origine du mal.",
+    "audio": "media/cm2/voix/cm2-u03-p102-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la photo du rocher, la tête de la jeune femme est écrasée contre son ordinateur : c’est le poids de la fatigue."
+    "text": "Sur la photo du rocher, la tête de la jeune femme est écrasée contre son ordinateur : c’est le poids de la fatigue.",
+    "audio": "media/cm2/voix/cm2-u03-p102-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Le plus souvent, cette fatigue est liée à notre mode de vie. Sauter le petit-déjeuner, grignoter des sucreries ou manger trop gras fatigue le corps."
+    "text": "Le plus souvent, cette fatigue est liée à notre mode de vie. Sauter le petit-déjeuner, grignoter des sucreries ou manger trop gras fatigue le corps.",
+    "audio": "media/cm2/voix/cm2-u03-p102-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Se coucher tard et dormir trop peu dérègle notre rythme. Le stress et les disputes avec nos proches augmentent aussi le risque."
+    "text": "Se coucher tard et dormir trop peu dérègle notre rythme. Le stress et les disputes avec nos proches augmentent aussi le risque.",
+    "audio": "media/cm2/voix/cm2-u03-p102-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Il n’existe pas de médicament miracle. Pour retrouver le bien-être, il faut manger équilibré, dormir huit heures par nuit, faire du sport et prendre le temps de se détendre."
+    "text": "Il n’existe pas de médicament miracle. Pour retrouver le bien-être, il faut manger équilibré, dormir huit heures par nuit, faire du sport et prendre le temps de se détendre.",
+    "audio": "media/cm2/voix/cm2-u03-p102-oral-06.mp3"
    }
   ],
   "adaptation": true,
@@ -2043,43 +2143,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur la première photo, une jeune fille se tient le ventre, pliée en deux. Sur la deuxième, elle est assise avec sa maman devant une femme médecin, dans son cabinet."
+    "text": "Sur la première photo, une jeune fille se tient le ventre, pliée en deux. Sur la deuxième, elle est assise avec sa maman devant une femme médecin, dans son cabinet.",
+    "audio": "media/cm2/voix/cm2-u03-p106-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, mademoiselle. Comment t’appelles-tu, et qu’est-ce qui ne va pas ?"
+    "text": "Bonjour, mademoiselle. Comment t’appelles-tu, et qu’est-ce qui ne va pas ?",
+    "audio": "media/cm2/voix/cm2-u03-p106-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Je m’appelle Houda. J’ai très mal au ventre et j’ai envie de vomir depuis hier soir."
+    "text": "Je m’appelle Houda. J’ai très mal au ventre et j’ai envie de vomir depuis hier soir.",
+    "audio": "media/cm2/voix/cm2-u03-p106-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Qu’as-tu mangé hier ?"
+    "text": "Qu’as-tu mangé hier ?",
+    "audio": "media/cm2/voix/cm2-u03-p106-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "À midi, j’ai acheté un sandwich chez un marchand ambulant, près de l’école. Il était au thon et à la mayonnaise."
+    "text": "À midi, j’ai acheté un sandwich chez un marchand ambulant, près de l’école. Il était au thon et à la mayonnaise.",
+    "audio": "media/cm2/voix/cm2-u03-p106-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Et il faisait très chaud, docteur. Le sandwich n’était pas conservé au frais."
+    "text": "Et il faisait très chaud, docteur. Le sandwich n’était pas conservé au frais.",
+    "audio": "media/cm2/voix/cm2-u03-p106-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Je vois. C’était un repas toxique : la mayonnaise et le thon se gâtent vite à la chaleur. Houda, tu as une intoxication alimentaire."
+    "text": "Je vois. C’était un repas toxique : la mayonnaise et le thon se gâtent vite à la chaleur. Houda, tu as une intoxication alimentaire.",
+    "audio": "media/cm2/voix/cm2-u03-p106-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Je te donne tout de suite un médicament contre les nausées. Tu dois prendre ce traitement pendant cinq jours, et il faut boire beaucoup d’eau."
+    "text": "Je te donne tout de suite un médicament contre les nausées. Tu dois prendre ce traitement pendant cinq jours, et il faut boire beaucoup d’eau.",
+    "audio": "media/cm2/voix/cm2-u03-p106-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Je ne mangerai plus n’importe quoi, c’est promis !"
+    "text": "Je ne mangerai plus n’importe quoi, c’est promis !",
+    "audio": "media/cm2/voix/cm2-u03-p106-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Très bien. Il est obligatoire de vérifier que les aliments sont frais et bien conservés. Un repas sain doit être propre, frais et équilibré."
+    "text": "Très bien. Il est obligatoire de vérifier que les aliments sont frais et bien conservés. Un repas sain doit être propre, frais et équilibré.",
+    "audio": "media/cm2/voix/cm2-u03-p106-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -2234,35 +2344,43 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur les photos, une fille en fauteuil roulant joue au ballon, une élève écrit au tableau, des lettres en points en relief et une main qui lit du bout des doigts. À droite, un livre : « Louis Braille, l’enfant de la nuit »."
+    "text": "Sur les photos, une fille en fauteuil roulant joue au ballon, une élève écrit au tableau, des lettres en points en relief et une main qui lit du bout des doigts. À droite, un livre : « Louis Braille, l’enfant de la nuit ».",
+    "audio": "media/cm2/voix/cm2-u03-p118-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Louis Braille est né en France, en 1809. À l’âge de trois ans, en jouant dans l’atelier de son père, il se blesse à l’œil avec un outil. Peu après, il devient aveugle."
+    "text": "Louis Braille est né en France, en 1809. À l’âge de trois ans, en jouant dans l’atelier de son père, il se blesse à l’œil avec un outil. Peu après, il devient aveugle.",
+    "audio": "media/cm2/voix/cm2-u03-p118-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Ses parents décident de l’envoyer à l’école du village, puis à l’Institution royale des jeunes aveugles de Paris."
+    "text": "Ses parents décident de l’envoyer à l’école du village, puis à l’Institution royale des jeunes aveugles de Paris.",
+    "audio": "media/cm2/voix/cm2-u03-p118-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Là-bas, les élèves apprennent à lire avec de grosses lettres en relief. Mais ce système n’est pas efficace : les livres sont lourds et la lecture est très lente."
+    "text": "Là-bas, les élèves apprennent à lire avec de grosses lettres en relief. Mais ce système n’est pas efficace : les livres sont lourds et la lecture est très lente.",
+    "audio": "media/cm2/voix/cm2-u03-p118-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la photo des lettres en relief, chaque lettre de l’alphabet est formée de petits points."
+    "text": "Sur la photo des lettres en relief, chaque lettre de l’alphabet est formée de petits points.",
+    "audio": "media/cm2/voix/cm2-u03-p118-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Les élèves essaient ensuite le code de Charles Barbier, fait de points. Mais il est trop compliqué et il ne permet pas d’écrire la ponctuation."
+    "text": "Les élèves essaient ensuite le code de Charles Barbier, fait de points. Mais il est trop compliqué et il ne permet pas d’écrire la ponctuation.",
+    "audio": "media/cm2/voix/cm2-u03-p118-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Alors, à quinze ans, Louis Braille invente son propre alphabet : six points en relief suffisent pour former toutes les lettres. Les aveugles peuvent enfin lire et écrire seuls, et rapidement."
+    "text": "Alors, à quinze ans, Louis Braille invente son propre alphabet : six points en relief suffisent pour former toutes les lettres. Les aveugles peuvent enfin lire et écrire seuls, et rapidement.",
+    "audio": "media/cm2/voix/cm2-u03-p118-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Aujourd’hui, le braille est utilisé dans le monde entier. C’est la preuve qu’on peut surmonter un handicap grâce au courage et à l’intelligence."
+    "text": "Aujourd’hui, le braille est utilisé dans le monde entier. C’est la preuve qu’on peut surmonter un handicap grâce au courage et à l’intelligence.",
+    "audio": "media/cm2/voix/cm2-u03-p118-oral-07.mp3"
    }
   ],
   "adaptation": true,
@@ -2490,39 +2608,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur les photos, un garagiste parle avec un client devant le capot ouvert. On voit aussi un disque de frein, de l’huile qu’on verse dans le moteur et une machine qui contrôle les roues."
+    "text": "Sur les photos, un garagiste parle avec un client devant le capot ouvert. On voit aussi un disque de frein, de l’huile qu’on verse dans le moteur et une machine qui contrôle les roues.",
+    "audio": "media/cm2/voix/cm2-u04-p126-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Bonjour ! Alors, ma voiture est prête ? Je peux la récupérer tout de suite ?"
+    "text": "Bonjour ! Alors, ma voiture est prête ? Je peux la récupérer tout de suite ?",
+    "audio": "media/cm2/voix/cm2-u04-p126-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Pas encore, monsieur Tazi. Vous m’avez dit que vous entendiez un grincement étrange quand vous freiniez ?"
+    "text": "Pas encore, monsieur Tazi. Vous m’avez dit que vous entendiez un grincement étrange quand vous freiniez ?",
+    "audio": "media/cm2/voix/cm2-u04-p126-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, c’est pour ça que je l’ai déposée ici. J’avais un peu peur."
+    "text": "Oui, c’est pour ça que je l’ai déposée ici. J’avais un peu peur.",
+    "audio": "media/cm2/voix/cm2-u04-p126-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "J’ai fait un diagnostic complet. D’abord, vos plaquettes de frein sont usées. C’est ce qui provoquait le grincement."
+    "text": "J’ai fait un diagnostic complet. D’abord, vos plaquettes de frein sont usées. C’est ce qui provoquait le grincement.",
+    "audio": "media/cm2/voix/cm2-u04-p126-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Usées ? Mais elles sont presque neuves !"
+    "text": "Usées ? Mais elles sont presque neuves !",
+    "audio": "media/cm2/voix/cm2-u04-p126-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Quand on freine trop brusquement et trop souvent, les freins s’usent vite. Ensuite, je dois faire la vidange : l’huile du moteur est noire."
+    "text": "Quand on freine trop brusquement et trop souvent, les freins s’usent vite. Ensuite, je dois faire la vidange : l’huile du moteur est noire.",
+    "audio": "media/cm2/voix/cm2-u04-p126-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Il y a aussi un problème de parallélisme : vos roues ne sont pas bien alignées. La voiture risque de perdre sa trajectoire. Ce n’est pas un problème anodin !"
+    "text": "Il y a aussi un problème de parallélisme : vos roues ne sont pas bien alignées. La voiture risque de perdre sa trajectoire. Ce n’est pas un problème anodin !",
+    "audio": "media/cm2/voix/cm2-u04-p126-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Je comprends. Je reviendrai demain. Désormais, je ferai l’entretien de ma voiture régulièrement : c’est une question de sécurité."
+    "text": "Je comprends. Je reviendrai demain. Désormais, je ferai l’entretien de ma voiture régulièrement : c’est une question de sécurité.",
+    "audio": "media/cm2/voix/cm2-u04-p126-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -2710,35 +2837,43 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur la première photo, un motard roule au milieu des voitures et des bus, en ville. Sur la deuxième, un autre motard se faufile entre deux files de voitures."
+    "text": "Sur la première photo, un motard roule au milieu des voitures et des bus, en ville. Sur la deuxième, un autre motard se faufile entre deux files de voitures.",
+    "audio": "media/cm2/voix/cm2-u04-p140-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Utilisateurs de motos, ce message est pour vous ! Évitez les angles morts des camions et des bus : le conducteur ne peut pas vous voir."
+    "text": "Utilisateurs de motos, ce message est pour vous ! Évitez les angles morts des camions et des bus : le conducteur ne peut pas vous voir.",
+    "audio": "media/cm2/voix/cm2-u04-p140-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "À l’arrêt, au feu rouge, restez bien visibles. Vous risquez d’être heurtés par une voiture qui ne vous a pas remarqués."
+    "text": "À l’arrêt, au feu rouge, restez bien visibles. Vous risquez d’être heurtés par une voiture qui ne vous a pas remarqués.",
+    "audio": "media/cm2/voix/cm2-u04-p140-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Respectez les piétons : ralentissez près des passages piétons et des écoles."
+    "text": "Respectez les piétons : ralentissez près des passages piétons et des écoles.",
+    "audio": "media/cm2/voix/cm2-u04-p140-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième photo, le motard passe très près des voitures. C’est dangereux et interdit."
+    "text": "Sur la deuxième photo, le motard passe très près des voitures. C’est dangereux et interdit.",
+    "audio": "media/cm2/voix/cm2-u04-p140-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Une moto accélère plus vite qu’une voiture. Quand vous accélérez, gardez vos distances et adaptez votre allure aux autres usagers de la route."
+    "text": "Une moto accélère plus vite qu’une voiture. Quand vous accélérez, gardez vos distances et adaptez votre allure aux autres usagers de la route.",
+    "audio": "media/cm2/voix/cm2-u04-p140-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Quand il pleut, la route devient glissante : roulez doucement et évitez de freiner brusquement. Dans le brouillard, allumez vos feux pour être vus."
+    "text": "Quand il pleut, la route devient glissante : roulez doucement et évitez de freiner brusquement. Dans le brouillard, allumez vos feux pour être vus.",
+    "audio": "media/cm2/voix/cm2-u04-p140-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Et surtout, portez toujours un casque et des gants. Soyez vigilants !"
+    "text": "Et surtout, portez toujours un casque et des gants. Soyez vigilants !",
+    "audio": "media/cm2/voix/cm2-u04-p140-oral-07.mp3"
    }
   ],
   "adaptation": true,
@@ -2790,43 +2925,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur la photo, des voitures roulent vite sur une route. Au bord, un panneau indique soixante kilomètres à l’heure. Omar conduit ; son ami Yassine est assis à côté de lui."
+    "text": "Sur la photo, des voitures roulent vite sur une route. Au bord, un panneau indique soixante kilomètres à l’heure. Omar conduit ; son ami Yassine est assis à côté de lui.",
+    "audio": "media/cm2/voix/cm2-u04-p144-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Omar, ralentis ! Tu roules beaucoup trop vite !"
+    "text": "Omar, ralentis ! Tu roules beaucoup trop vite !",
+    "audio": "media/cm2/voix/cm2-u04-p144-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Nous allons au stade et le match commence dans dix minutes. Je ne veux pas être en retard !"
+    "text": "Nous allons au stade et le match commence dans dix minutes. Je ne veux pas être en retard !",
+    "audio": "media/cm2/voix/cm2-u04-p144-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Je comprends, mais regarde le panneau : la vitesse est limitée à soixante. Tu n’as pas le droit de dépasser cette vitesse."
+    "text": "Je comprends, mais regarde le panneau : la vitesse est limitée à soixante. Tu n’as pas le droit de dépasser cette vitesse.",
+    "audio": "media/cm2/voix/cm2-u04-p144-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Mais la route est presque vide, et les autres voitures roulent vite aussi !"
+    "text": "Mais la route est presque vide, et les autres voitures roulent vite aussi !",
+    "audio": "media/cm2/voix/cm2-u04-p144-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Ce que tu dis est vrai, mais ce n’est pas une raison. Si un enfant traverse, tu ne pourras pas t’arrêter."
+    "text": "Ce que tu dis est vrai, mais ce n’est pas une raison. Si un enfant traverse, tu ne pourras pas t’arrêter.",
+    "audio": "media/cm2/voix/cm2-u04-p144-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "De toute façon, le code de la route est fait pour nous punir avec des amendes."
+    "text": "De toute façon, le code de la route est fait pour nous punir avec des amendes.",
+    "audio": "media/cm2/voix/cm2-u04-p144-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Je ne suis pas du tout d’accord ! La loi n’est pas d’abord faite pour punir : le code de la route sert à protéger la vie de tout le monde."
+    "text": "Je ne suis pas du tout d’accord ! La loi n’est pas d’abord faite pour punir : le code de la route sert à protéger la vie de tout le monde.",
+    "audio": "media/cm2/voix/cm2-u04-p144-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "S’il te plaît, ralentis et attache ta ceinture. Je préfère arriver en retard que ne jamais arriver !"
+    "text": "S’il te plaît, ralentis et attache ta ceinture. Je préfère arriver en retard que ne jamais arriver !",
+    "audio": "media/cm2/voix/cm2-u04-p144-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Bon… Tu as raison, Yassine. Je ralentis."
+    "text": "Bon… Tu as raison, Yassine. Je ralentis.",
+    "audio": "media/cm2/voix/cm2-u04-p144-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -2980,31 +3125,38 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur les photos, on voit un grand passage piéton, des gens qui traversent n’importe où, un père et son enfant sur le passage, et une jeune fille avec un casque audio sur les oreilles."
+    "text": "Sur les photos, on voit un grand passage piéton, des gens qui traversent n’importe où, un père et son enfant sur le passage, et une jeune fille avec un casque audio sur les oreilles.",
+    "audio": "media/cm2/voix/cm2-u04-p156-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "La route appartient à tous ses usagers : les automobilistes, les motards, les cyclistes et les piétons. Le code de la route est donc aussi fait pour vous, les piétons !"
+    "text": "La route appartient à tous ses usagers : les automobilistes, les motards, les cyclistes et les piétons. Le code de la route est donc aussi fait pour vous, les piétons !",
+    "audio": "media/cm2/voix/cm2-u04-p156-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Le piéton doit marcher sur le trottoir. Les enfants, les personnes âgées ou celles qui marchent avec une canne ou un fauteuil roulant doivent être particulièrement prudents."
+    "text": "Le piéton doit marcher sur le trottoir. Les enfants, les personnes âgées ou celles qui marchent avec une canne ou un fauteuil roulant doivent être particulièrement prudents.",
+    "audio": "media/cm2/voix/cm2-u04-p156-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Sur la chaussée, le piéton est prioritaire sur le passage piéton. Mais il ne peut pas traverser n’importe quand : il doit attendre que le feu des piétons soit vert."
+    "text": "Sur la chaussée, le piéton est prioritaire sur le passage piéton. Mais il ne peut pas traverser n’importe quand : il doit attendre que le feu des piétons soit vert.",
+    "audio": "media/cm2/voix/cm2-u04-p156-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième photo, des gens traversent au milieu de la rue, loin du passage piéton. C’est dangereux."
+    "text": "Sur la deuxième photo, des gens traversent au milieu de la rue, loin du passage piéton. C’est dangereux.",
+    "audio": "media/cm2/voix/cm2-u04-p156-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Il ne faut pas traverser n’importe où : il faut emprunter le passage piéton. Et jamais en courant, ni avec un casque sur les oreilles, car on n’entend pas les voitures arriver."
+    "text": "Il ne faut pas traverser n’importe où : il faut emprunter le passage piéton. Et jamais en courant, ni avec un casque sur les oreilles, car on n’entend pas les voitures arriver.",
+    "audio": "media/cm2/voix/cm2-u04-p156-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Chaque année, beaucoup de piétons sont victimes d’accidents. Souvent, c’est parce qu’ils n’ont pas respecté ces règles simples."
+    "text": "Chaque année, beaucoup de piétons sont victimes d’accidents. Souvent, c’est parce qu’ils n’ont pas respecté ces règles simples.",
+    "audio": "media/cm2/voix/cm2-u04-p156-oral-06.mp3"
    }
   ],
   "adaptation": true,
@@ -3223,43 +3375,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur la première photo, des clients font la queue avec leurs chariots devant un magasin. Sur la deuxième, des élèves lèvent la main pour prendre la parole en classe."
+    "text": "Sur la première photo, des clients font la queue avec leurs chariots devant un magasin. Sur la deuxième, des élèves lèvent la main pour prendre la parole en classe.",
+    "audio": "media/cm2/voix/cm2-u05-p164-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, madame Bennani. Vous êtes psychologue pour enfants. Aujourd’hui, nous parlons du tour de rôle. Est-ce un apprentissage essentiel ?"
+    "text": "Bonjour, madame Bennani. Vous êtes psychologue pour enfants. Aujourd’hui, nous parlons du tour de rôle. Est-ce un apprentissage essentiel ?",
+    "audio": "media/cm2/voix/cm2-u05-p164-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, il est essentiel ! Attendre son tour permet de vivre ensemble dans le respect, à l’école, au magasin ou dans le bus."
+    "text": "Oui, il est essentiel ! Attendre son tour permet de vivre ensemble dans le respect, à l’école, au magasin ou dans le bus.",
+    "audio": "media/cm2/voix/cm2-u05-p164-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Un enfant est-il patient naturellement ?"
+    "text": "Un enfant est-il patient naturellement ?",
+    "audio": "media/cm2/voix/cm2-u05-p164-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Non, un petit enfant veut tout, tout de suite. Mais il est capable de le devenir. Devant un enfant impulsif, l’adulte doit rester calme et lui expliquer qu’il faut attendre."
+    "text": "Non, un petit enfant veut tout, tout de suite. Mais il est capable de le devenir. Devant un enfant impulsif, l’adulte doit rester calme et lui expliquer qu’il faut attendre.",
+    "audio": "media/cm2/voix/cm2-u05-p164-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "À quel âge un enfant peut-il se retenir ?"
+    "text": "À quel âge un enfant peut-il se retenir ?",
+    "audio": "media/cm2/voix/cm2-u05-p164-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Vers trois ans. À cet âge, il comprend les règles d’un jeu, et c’est le jeu qui l’aide à attendre son tour."
+    "text": "Vers trois ans. À cet âge, il comprend les règles d’un jeu, et c’est le jeu qui l’aide à attendre son tour.",
+    "audio": "media/cm2/voix/cm2-u05-p164-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Avez-vous des astuces pour les parents ?"
+    "text": "Avez-vous des astuces pour les parents ?",
+    "audio": "media/cm2/voix/cm2-u05-p164-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Avec un tout petit, on fait rouler un ballon : « à moi, à toi ». Dans une aire de jeux, on lui montre les autres enfants qui attendent devant le toboggan."
+    "text": "Avec un tout petit, on fait rouler un ballon : « à moi, à toi ». Dans une aire de jeux, on lui montre les autres enfants qui attendent devant le toboggan.",
+    "audio": "media/cm2/voix/cm2-u05-p164-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Enfin, on le fait réfléchir : « Et si tout le monde passait devant toi, serais-tu content ? »"
+    "text": "Enfin, on le fait réfléchir : « Et si tout le monde passait devant toi, serais-tu content ? »",
+    "audio": "media/cm2/voix/cm2-u05-p164-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -3447,31 +3609,38 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur les photos, d’énormes tas de fruits, de légumes, de pain et d’emballages sont jetés. Une banderole dit : « Gaspillage alimentaire »."
+    "text": "Sur les photos, d’énormes tas de fruits, de légumes, de pain et d’emballages sont jetés. Une banderole dit : « Gaspillage alimentaire ».",
+    "audio": "media/cm2/voix/cm2-u05-p178-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Le gaspillage alimentaire est un véritable scandale. Dans le monde, environ un tiers de la nourriture produite finit à la poubelle."
+    "text": "Le gaspillage alimentaire est un véritable scandale. Dans le monde, environ un tiers de la nourriture produite finit à la poubelle.",
+    "audio": "media/cm2/voix/cm2-u05-p178-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Pourtant, tous les humains n’ont pas accès à la nourriture : plus de huit cents millions de personnes souffrent encore de la faim."
+    "text": "Pourtant, tous les humains n’ont pas accès à la nourriture : plus de huit cents millions de personnes souffrent encore de la faim.",
+    "audio": "media/cm2/voix/cm2-u05-p178-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième photo, des salades, des légumes et des produits encore emballés sont entassés."
+    "text": "Sur la deuxième photo, des salades, des légumes et des produits encore emballés sont entassés.",
+    "audio": "media/cm2/voix/cm2-u05-p178-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Pour répondre aux besoins croissants, les producteurs coupent des forêts pour cultiver plus. Cette déforestation massive fait disparaître des animaux et des plantes."
+    "text": "Pour répondre aux besoins croissants, les producteurs coupent des forêts pour cultiver plus. Cette déforestation massive fait disparaître des animaux et des plantes.",
+    "audio": "media/cm2/voix/cm2-u05-p178-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Ils utilisent aussi des engrais chimiques et des pesticides pour augmenter les récoltes. Cette agriculture intensive détruit les sols et pollue l’eau."
+    "text": "Ils utilisent aussi des engrais chimiques et des pesticides pour augmenter les récoltes. Cette agriculture intensive détruit les sols et pollue l’eau.",
+    "audio": "media/cm2/voix/cm2-u05-p178-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "De la production à notre assiette, chacun peut agir : acheter seulement ce dont on a besoin, bien conserver les aliments et cuisiner les restes."
+    "text": "De la production à notre assiette, chacun peut agir : acheter seulement ce dont on a besoin, bien conserver les aliments et cuisiner les restes.",
+    "audio": "media/cm2/voix/cm2-u05-p178-oral-06.mp3"
    }
   ],
   "adaptation": true,
@@ -3523,51 +3692,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur la photo, un garçon lève un seau vide au-dessus de sa tête. Derrière lui, des femmes et des enfants attendent avec des seaux et des bidons pour avoir de l’eau."
+    "text": "Sur la photo, un garçon lève un seau vide au-dessus de sa tête. Derrière lui, des femmes et des enfants attendent avec des seaux et des bidons pour avoir de l’eau.",
+    "audio": "media/cm2/voix/cm2-u05-p182-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Monsieur Abdou Diouf, vous êtes expert des questions de l’eau. Quel est ce fléau qui menace le monde ?"
+    "text": "Monsieur Abdou Diouf, vous êtes expert des questions de l’eau. Quel est ce fléau qui menace le monde ?",
+    "audio": "media/cm2/voix/cm2-u05-p182-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "C’est la pénurie d’eau douce. Aujourd’hui, des millions de personnes n’ont pas accès à l’eau potable."
+    "text": "C’est la pénurie d’eau douce. Aujourd’hui, des millions de personnes n’ont pas accès à l’eau potable.",
+    "audio": "media/cm2/voix/cm2-u05-p182-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Quelles régions sont les plus menacées ?"
+    "text": "Quelles régions sont les plus menacées ?",
+    "audio": "media/cm2/voix/cm2-u05-p182-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "L’Afrique, le Moyen-Orient et une partie de l’Asie. Et dans les années à venir, la situation risque de s’aggraver."
+    "text": "L’Afrique, le Moyen-Orient et une partie de l’Asie. Et dans les années à venir, la situation risque de s’aggraver.",
+    "audio": "media/cm2/voix/cm2-u05-p182-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Quels sont les effets de cette pénurie ?"
+    "text": "Quels sont les effets de cette pénurie ?",
+    "audio": "media/cm2/voix/cm2-u05-p182-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Des maladies, des récoltes perdues, des animaux qui meurent, et des enfants qui passent des heures à chercher de l’eau au lieu d’aller à l’école."
+    "text": "Des maladies, des récoltes perdues, des animaux qui meurent, et des enfants qui passent des heures à chercher de l’eau au lieu d’aller à l’école.",
+    "audio": "media/cm2/voix/cm2-u05-p182-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Le climat est-il le seul responsable ?"
+    "text": "Le climat est-il le seul responsable ?",
+    "audio": "media/cm2/voix/cm2-u05-p182-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Non. Il y a aussi le gaspillage, la pollution des rivières et l’augmentation de la population."
+    "text": "Non. Il y a aussi le gaspillage, la pollution des rivières et l’augmentation de la population.",
+    "audio": "media/cm2/voix/cm2-u05-p182-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Il faut agir à deux niveaux : à grande échelle, construire des barrages et dessaler l’eau de mer ; à petite échelle, fermer le robinet et réparer les fuites."
+    "text": "Il faut agir à deux niveaux : à grande échelle, construire des barrages et dessaler l’eau de mer ; à petite échelle, fermer le robinet et réparer les fuites.",
+    "audio": "media/cm2/voix/cm2-u05-p182-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Ce n’est donc pas un problème facile à régler…"
+    "text": "Ce n’est donc pas un problème facile à régler…",
+    "audio": "media/cm2/voix/cm2-u05-p182-oral-10.mp3"
    },
    {
     "role": 1,
-    "text": "Non, mais si chacun fait un geste, nous pouvons y arriver."
+    "text": "Non, mais si chacun fait un geste, nous pouvons y arriver.",
+    "audio": "media/cm2/voix/cm2-u05-p182-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -3721,31 +3902,38 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur la photo, un banc public est couvert de graffitis. Par terre, autour du banc, traînent des bouteilles en plastique, des papiers et des canettes."
+    "text": "Sur la photo, un banc public est couvert de graffitis. Par terre, autour du banc, traînent des bouteilles en plastique, des papiers et des canettes.",
+    "audio": "media/cm2/voix/cm2-u05-p194-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "L’espace public appartient à tous les citoyens. On le considère comme un patrimoine commun, qu’il faut protéger et transmettre."
+    "text": "L’espace public appartient à tous les citoyens. On le considère comme un patrimoine commun, qu’il faut protéger et transmettre.",
+    "audio": "media/cm2/voix/cm2-u05-p194-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Aujourd’hui, plus de la moitié de la population mondiale vit en ville. Mais ces espaces urbains se dégradent."
+    "text": "Aujourd’hui, plus de la moitié de la population mondiale vit en ville. Mais ces espaces urbains se dégradent.",
+    "audio": "media/cm2/voix/cm2-u05-p194-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Il existe trois types de dégradations : celles du climat, comme la pluie qui abîme les murs ; celles de l’usure, comme les bancs qui vieillissent ; et celles des citoyens, comme les graffitis et les déchets."
+    "text": "Il existe trois types de dégradations : celles du climat, comme la pluie qui abîme les murs ; celles de l’usure, comme les bancs qui vieillissent ; et celles des citoyens, comme les graffitis et les déchets.",
+    "audio": "media/cm2/voix/cm2-u05-p194-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Sur le dos du banc, quelqu’un a écrit des graffitis. Personne ne peut plus s’y asseoir pour se reposer."
+    "text": "Sur le dos du banc, quelqu’un a écrit des graffitis. Personne ne peut plus s’y asseoir pour se reposer.",
+    "audio": "media/cm2/voix/cm2-u05-p194-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Certaines personnes détériorent l’espace public par négligence ou par manque de respect. Quand un jardin se dégrade, plus personne ne veut y venir."
+    "text": "Certaines personnes détériorent l’espace public par négligence ou par manque de respect. Quand un jardin se dégrade, plus personne ne veut y venir.",
+    "audio": "media/cm2/voix/cm2-u05-p194-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Les espaces publics doivent rester propres et accueillants. C’est la responsabilité de chacun d’entre nous, et c’est nous tous qui en profitons."
+    "text": "Les espaces publics doivent rester propres et accueillants. C’est la responsabilité de chacun d’entre nous, et c’est nous tous qui en profitons.",
+    "audio": "media/cm2/voix/cm2-u05-p194-oral-06.mp3"
    }
   ],
   "adaptation": true,
@@ -3980,47 +4168,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur les images, on voit un clap de cinéma, une bobine de film et une statuette dorée, l’Oscar. Aïcha veut aller au cinéma demain soir et cherche quelqu’un pour l’accompagner. Elle appelle ses amies au téléphone."
+    "text": "Sur les images, on voit un clap de cinéma, une bobine de film et une statuette dorée, l’Oscar. Aïcha veut aller au cinéma demain soir et cherche quelqu’un pour l’accompagner. Elle appelle ses amies au téléphone.",
+    "audio": "media/cm2/voix/cm2-u06-p202-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Allô, Sania ? Demain soir, il y a un très bon film au cinéma Rif. Je te propose de venir avec moi !"
+    "text": "Allô, Sania ? Demain soir, il y a un très bon film au cinéma Rif. Je te propose de venir avec moi !",
+    "audio": "media/cm2/voix/cm2-u06-p202-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Oh, j’aimerais bien, mais je suis vraiment désolée : demain, c’est l’anniversaire de ma mère. Excuse-moi !"
+    "text": "Oh, j’aimerais bien, mais je suis vraiment désolée : demain, c’est l’anniversaire de ma mère. Excuse-moi !",
+    "audio": "media/cm2/voix/cm2-u06-p202-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Aïcha raccroche, un peu déçue, et appelle une autre amie."
+    "text": "Aïcha raccroche, un peu déçue, et appelle une autre amie.",
+    "audio": "media/cm2/voix/cm2-u06-p202-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Allô, Nadia ? Ça te dirait de venir au cinéma demain soir ?"
+    "text": "Allô, Nadia ? Ça te dirait de venir au cinéma demain soir ?",
+    "audio": "media/cm2/voix/cm2-u06-p202-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Euh… Je ne sais pas… J’ai un examen lundi. Non, il vaut mieux que je reste réviser. Pardon, Aïcha !"
+    "text": "Euh… Je ne sais pas… J’ai un examen lundi. Non, il vaut mieux que je reste réviser. Pardon, Aïcha !",
+    "audio": "media/cm2/voix/cm2-u06-p202-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Enfin, Aïcha appelle Fatima, une amie mariée."
+    "text": "Enfin, Aïcha appelle Fatima, une amie mariée.",
+    "audio": "media/cm2/voix/cm2-u06-p202-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Allô, Fatima ? Que dirais-tu d’une soirée au cinéma demain, avec ton mari ?"
+    "text": "Allô, Fatima ? Que dirais-tu d’une soirée au cinéma demain, avec ton mari ?",
+    "audio": "media/cm2/voix/cm2-u06-p202-oral-07.mp3"
    },
    {
     "role": 3,
-    "text": "Attends, je lui demande… Il est d’accord ! C’est une excellente idée, nous acceptons avec plaisir !"
+    "text": "Attends, je lui demande… Il est d’accord ! C’est une excellente idée, nous acceptons avec plaisir !",
+    "audio": "media/cm2/voix/cm2-u06-p202-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Super ! Rendez-vous devant le cinéma à huit heures."
+    "text": "Super ! Rendez-vous devant le cinéma à huit heures.",
+    "audio": "media/cm2/voix/cm2-u06-p202-oral-09.mp3"
    },
    {
     "role": 3,
-    "text": "Parfait ! À demain, Aïcha !"
+    "text": "Parfait ! À demain, Aïcha !",
+    "audio": "media/cm2/voix/cm2-u06-p202-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -4210,31 +4409,38 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur la photo, une jeune femme debout dans un véhicule tout-terrain regarde un troupeau d’éléphants dans la savane."
+    "text": "Sur la photo, une jeune femme debout dans un véhicule tout-terrain regarde un troupeau d’éléphants dans la savane.",
+    "audio": "media/cm2/voix/cm2-u06-p216-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Le voyage permet de découvrir le monde, ses paysages et ses peuples. Partons vers une destination fabuleuse : l’Afrique de l’Est."
+    "text": "Le voyage permet de découvrir le monde, ses paysages et ses peuples. Partons vers une destination fabuleuse : l’Afrique de l’Est.",
+    "audio": "media/cm2/voix/cm2-u06-p216-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Ce qui caractérise cette région, ce sont ses immenses savanes, où vivent en liberté des éléphants, des lions, des girafes et des zèbres."
+    "text": "Ce qui caractérise cette région, ce sont ses immenses savanes, où vivent en liberté des éléphants, des lions, des girafes et des zèbres.",
+    "audio": "media/cm2/voix/cm2-u06-p216-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Un voyage au cœur des savanes africaines s’appelle un safari. Dans ces territoires vivent aussi des peuples, comme les Masaï, qui élèvent des troupeaux."
+    "text": "Un voyage au cœur des savanes africaines s’appelle un safari. Dans ces territoires vivent aussi des peuples, comme les Masaï, qui élèvent des troupeaux.",
+    "audio": "media/cm2/voix/cm2-u06-p216-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Les éléphants ne semblent pas avoir peur du véhicule : ils sont habitués à voir des visiteurs."
+    "text": "Les éléphants ne semblent pas avoir peur du véhicule : ils sont habitués à voir des visiteurs.",
+    "audio": "media/cm2/voix/cm2-u06-p216-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Autrefois, pendant un safari, on chassait les animaux. Aujourd’hui, c’est interdit, car il faut protéger ces espèces menacées."
+    "text": "Autrefois, pendant un safari, on chassait les animaux. Aujourd’hui, c’est interdit, car il faut protéger ces espèces menacées.",
+    "audio": "media/cm2/voix/cm2-u06-p216-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Les voyageurs partent maintenant pour observer et photographier les animaux. Ils se déplacent dans des véhicules tout-terrain, qui les protègent des animaux sauvages."
+    "text": "Les voyageurs partent maintenant pour observer et photographier les animaux. Ils se déplacent dans des véhicules tout-terrain, qui les protègent des animaux sauvages.",
+    "audio": "media/cm2/voix/cm2-u06-p216-oral-06.mp3"
    }
   ],
   "adaptation": true,
@@ -4286,39 +4492,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur les images, on voit des femmes en kimonos colorés avec des ombrelles, des sushis, un temple rouge et le drapeau du Japon. Mehdi et Ahmed parlent de voyages."
+    "text": "Sur les images, on voit des femmes en kimonos colorés avec des ombrelles, des sushis, un temple rouge et le drapeau du Japon. Mehdi et Ahmed parlent de voyages.",
+    "audio": "media/cm2/voix/cm2-u06-p220-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Ahmed, tu sais de quoi je rêve ? De visiter le Japon ! C’est mon pays préféré."
+    "text": "Ahmed, tu sais de quoi je rêve ? De visiter le Japon ! C’est mon pays préféré.",
+    "audio": "media/cm2/voix/cm2-u06-p220-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Pourquoi le Japon ?"
+    "text": "Pourquoi le Japon ?",
+    "audio": "media/cm2/voix/cm2-u06-p220-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "J’adore les mangas, les kimonos et les sushis. Et c’est un pays à la fois très ancien et très moderne."
+    "text": "J’adore les mangas, les kimonos et les sushis. Et c’est un pays à la fois très ancien et très moderne.",
+    "audio": "media/cm2/voix/cm2-u06-p220-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Moi, je connais un peu le Japon, grâce à mon père. Il est allé à Tokyo l’année dernière pour son travail."
+    "text": "Moi, je connais un peu le Japon, grâce à mon père. Il est allé à Tokyo l’année dernière pour son travail.",
+    "audio": "media/cm2/voix/cm2-u06-p220-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "C’est vrai ? Et qu’est-ce qu’il en a pensé ?"
+    "text": "C’est vrai ? Et qu’est-ce qu’il en a pensé ?",
+    "audio": "media/cm2/voix/cm2-u06-p220-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Il était fasciné ! Il m’a dit : « C’est extraordinaire ! » Les gratte-ciel de Tokyo sont immenses, et pourtant on trouve de vieux temples au milieu de la ville."
+    "text": "Il était fasciné ! Il m’a dit : « C’est extraordinaire ! » Les gratte-ciel de Tokyo sont immenses, et pourtant on trouve de vieux temples au milieu de la ville.",
+    "audio": "media/cm2/voix/cm2-u06-p220-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Sous la ville, il y a un énorme métro. Les passagers japonais sont très silencieux : ils lisent ou dorment sans déranger personne."
+    "text": "Sous la ville, il y a un énorme métro. Les passagers japonais sont très silencieux : ils lisent ou dorment sans déranger personne.",
+    "audio": "media/cm2/voix/cm2-u06-p220-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Incroyable ! Les Japonais sont vraiment respectueux et disciplinés. Un jour, j’irai là-bas, c’est sûr !"
+    "text": "Incroyable ! Les Japonais sont vraiment respectueux et disciplinés. Un jour, j’irai là-bas, c’est sûr !",
+    "audio": "media/cm2/voix/cm2-u06-p220-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -4472,31 +4687,38 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur la photo, à la campagne, un tracteur tire une remorque chargée de bottes de foin. Des enfants marchent dans l’herbe."
+    "text": "Sur la photo, à la campagne, un tracteur tire une remorque chargée de bottes de foin. Des enfants marchent dans l’herbe.",
+    "audio": "media/cm2/voix/cm2-u06-p232-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "De temps en temps, beaucoup de citadins préfèrent partir à la campagne. Ils veulent fuir le bruit et la pollution de la ville."
+    "text": "De temps en temps, beaucoup de citadins préfèrent partir à la campagne. Ils veulent fuir le bruit et la pollution de la ville.",
+    "audio": "media/cm2/voix/cm2-u06-p232-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "À la campagne, vous pourriez visiter une ferme, des champs et des vergers. Vous y trouveriez des vaches dans l’étable, des moutons et des poules dans la basse-cour."
+    "text": "À la campagne, vous pourriez visiter une ferme, des champs et des vergers. Vous y trouveriez des vaches dans l’étable, des moutons et des poules dans la basse-cour.",
+    "audio": "media/cm2/voix/cm2-u06-p232-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "En observant les animaux, vous découvririez leur vie. Vous apprendriez aussi à traire une vache ou à ramasser les œufs."
+    "text": "En observant les animaux, vous découvririez leur vie. Vous apprendriez aussi à traire une vache ou à ramasser les œufs.",
+    "audio": "media/cm2/voix/cm2-u06-p232-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la photo, le tracteur transporte le foin qui nourrira les animaux pendant l’hiver."
+    "text": "Sur la photo, le tracteur transporte le foin qui nourrira les animaux pendant l’hiver.",
+    "audio": "media/cm2/voix/cm2-u06-p232-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Vous pourriez faire des randonnées à travers les champs, du vélo ou de l’équitation, et admirer les couchers de soleil. Si vous avez une canne, vous pourriez même pêcher dans la rivière."
+    "text": "Vous pourriez faire des randonnées à travers les champs, du vélo ou de l’équitation, et admirer les couchers de soleil. Si vous avez une canne, vous pourriez même pêcher dans la rivière.",
+    "audio": "media/cm2/voix/cm2-u06-p232-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Vous pourriez cueillir des fruits et récolter des légumes, tout en profitant de l’air pur. Un séjour à la campagne, c’est un vrai bain de nature et de calme !"
+    "text": "Vous pourriez cueillir des fruits et récolter des légumes, tout en profitant de l’air pur. Un séjour à la campagne, c’est un vrai bain de nature et de calme !",
+    "audio": "media/cm2/voix/cm2-u06-p232-oral-06.mp3"
    }
   ],
   "adaptation": true,

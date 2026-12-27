@@ -358,17 +358,17 @@ function run(i, chain, token){
   P.i = i; P.on = true;
   const it = P.items[i];
   if (it.panel != null && C.act?.panels?.length > 1 && it.panel !== C.item && !G && !C.board) { C.item = it.panel; show(); }
-  const u = E.utter(it.text, it.kind, it.k, C.lv);
+  const u = E.utter(it.text, it.kind, it.k, C.lv, it.rec);
   if (!u){ P.on = false; say("La voix n’est pas disponible sur cet appareil. Lisez le texte à voix haute."); lit(); return; }
   u.onend = () => { if (token !== E.voiceSession) return; if (chain) setTimeout(() => run(i + 1, true, token), it.pause || 320); else { P.on = false; lit(); } };
   u.onerror = () => { if (token === E.voiceSession){ P.on = false; say("La voix est indisponible. Vérifiez le son de l’appareil."); lit(); } };
-  speechSynthesis.speak(u); lit();
+  E.speak(u); lit();
 }
 function play(items, key, i = 0, chain = true){ E.quiet(); P.rec = null; P.items = items; P.key = key; say(""); run(i, chain, E.voiceSession); }
 /* les phrases à écouter du support courant */
 function soundItems(){
   const a = C.act;
-  if (a?.type === "oral") { let pan = 0; return a.dialogue.map(d => { const [kind, k] = E.castOf(a, d.role); if (d.panel != null) pan = d.panel; return { text: d.text, kind, k, who: d.role < 0 ? "Le conteur" : a.roles[d.role], panel: pan }; }); }
+  if (a?.type === "oral") { let pan = 0; return a.dialogue.map(d => { const [kind, k] = E.castOf(a, d.role); if (d.panel != null) pan = d.panel; return { text: d.text, rec: d.audio, kind, k, who: d.role < 0 ? "Le conteur" : a.roles[d.role], panel: pan }; }); }
   if (a?.type === "poesie" || a?.type === "chant") return (a.lines || a.lyrics || []).filter(Boolean).map(text => ({ text, kind: "reader", k: 0, pause: 520 }));
   if (a?.type === "exercice") return a.items.map(it => ({ text: it.noun, kind: "reader", k: 0 }));
   if (a?.questions) return a.questions.map(x => ({ text: x.text.replace(/…|\.{3}/g, " "), kind: "reader", k: 0 }));
