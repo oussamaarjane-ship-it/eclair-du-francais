@@ -1,4 +1,4 @@
-/* Dialogues enregistrés du CP : chaque réplique a son fichier, une seule voix à la fois, relais par la voix de l’appareil. */
+/* Dialogues enregistrés, du CP au CE6 : chaque réplique a son fichier, une seule voix à la fois, relais par la voix de l’appareil. */
 const { chromium, BASE, ok, open, shot, end } = require("./commun");
 (async () => {
   const b = await chromium.launch({ args: ["--autoplay-policy=no-user-gesture-required"] }), p = await open(b, { voix: true });
@@ -8,9 +8,13 @@ const { chromium, BASE, ok, open, shot, end } = require("./commun");
       for (const e of ["pause", "ended"]) a.addEventListener(e, () => __playing.delete(a)); return a; }; });
   const clips = () => p.evaluate(() => __clips.map(c => c.f)), go = h => p.evaluate(h => location.hash = h, h);
   await p.goto(BASE + "#cp-u01-p012-oral"); await p.waitForSelector(".bubble");
-  const missing = await p.evaluate(async () => { const acts = (await (await fetch("data/cp-activities.json")).json()).filter(a => a.type === "oral"), out = []; let n = 0;
-    for (const a of acts) for (const d of a.dialogue){ n++; if (!d.audio || !(await fetch(d.audio, { method: "HEAD" })).ok) out.push([a.id, d.text]); } return { n, dialogues: acts.length, out }; });
-  ok(missing.dialogues === 18 && missing.n === 195 && !missing.out.length, "18 dialogues, 195 répliques, tous les fichiers présents", missing);
+  const COUNT = { cp: [18, 195], ce1: [24, 241], ce2: [24, 259], cm1: [24, 242], cm2: [24, 222], ce6: [24, 228] };
+  for (const lv in COUNT){
+    const m = await p.evaluate(async lv => { const acts = (await (await fetch(`data/${lv}-activities.json`)).json()).filter(a => a.type === "oral" && a.dialogue?.length), lines = acts.flatMap(a => a.dialogue);
+      const bad = []; await Promise.all(lines.map(async d => { if (!d.audio || !(await fetch(d.audio, { method: "HEAD" })).ok) bad.push(d.text); }));
+      return { dialogues: acts.length, lines: lines.length, files: new Set(lines.map(d => d.audio)).size, bad }; }, lv);
+    ok(m.dialogues === COUNT[lv][0] && m.lines === COUNT[lv][1] && m.files === m.lines && !m.bad.length, `${lv} : ${COUNT[lv]} dialogues et répliques, tous les fichiers présents`, m);
+  }
 
   await p.locator(".bubble").nth(1).click(); await p.waitForFunction(() => __clips.length === 1);
   ok((await clips())[0] === "cp-u01-p012-oral-01.mp3", "une réplique : son propre fichier", await clips());
@@ -40,8 +44,12 @@ const { chromium, BASE, ok, open, shot, end } = require("./commun");
   await p.locator(".bubble").nth(1).click(); await p.waitForFunction(() => __said.length === 1);
   ok(await p.evaluate(() => __said.length) === 1, "fichier inaccessible : la voix de l’appareil lit la réplique");
   await p.context().unroute("**/cp/voix/**");
-  await go("ce1"); const ce1 = await p.evaluate(async () => (await (await fetch("data/ce1-activities.json")).json()).find(a => a.type === "oral").id); await p.evaluate(() => { __said.length = __clips.length = 0; }); await go(ce1); await p.waitForFunction(id => location.hash === "#" + id && document.querySelector(".bubble"), ce1); await p.waitForTimeout(400);
-  await p.locator(".bubble").first().click(); await p.waitForTimeout(200); ok(await p.evaluate(() => __said.length === 1 && !__clips.length), "autres niveaux : inchangés");
+  for (const lv of ["ce1", "ce2", "cm1", "cm2", "ce6"]){
+    const id = await p.evaluate(async lv => (await (await fetch(`data/${lv}-activities.json`)).json()).find(a => a.type === "oral").id, lv);
+    await go(id); await p.waitForFunction(id => location.hash === "#" + id && document.querySelector(".bubble"), id); await p.waitForTimeout(500); await p.evaluate(() => { __said.length = __clips.length = 0; });
+    await p.locator(".bubble").nth(1).click(); await p.waitForFunction(() => __clips.length === 1);
+    ok((await clips())[0] === id + "-01.mp3" && await p.evaluate(() => !__said.length), lv + " : la voix enregistrée joue", await clips());
+  }
   ok(!p.errors.length, "aucune erreur", p.errors);
   await end(b);
 })();

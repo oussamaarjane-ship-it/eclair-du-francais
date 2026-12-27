@@ -1265,7 +1265,7 @@ function castOf(a,role){
   return[kind,c.slice(0,role).filter(x=>x===kind).length];
 }
 const BASE={reader:[1,.72],girl:[1.9,1.13],boy:[1.32,.97],woman:[.95,.92],oldwoman:[.75,.82],man:[.5,.9],oldman:[.42,.82]};
-/* rec : fichier de la réplique enregistrée (dialogues du CP) ; sans lui, c’est la voix de l’appareil qui lit. */
+/* rec : fichier de la réplique enregistrée (dialogues) ; sans lui, c’est la voix de l’appareil qui lit. */
 function utter(text,kind,k,lvId,rec){
   const tts=deviceUtter(text,kind,k,lvId);
   return rec?{text,rec,tts,rate:1}:tts;

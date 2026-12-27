@@ -27,7 +27,7 @@ node outils/tests/classe.js        # séance témoin CP, annotations, cadrages
 node outils/tests/tactile.js       # tablette, téléphone, deux pages
 node outils/tests/lecture.js       # lecture guidée, micro
 JSQR=/chemin/jsQR.js node outils/tests/partage.js
-node outils/tests/voix.js          # dialogues enregistrés du CP
+node outils/tests/voix.js          # dialogues enregistrés, CP à CE6
 node outils/tests/professeur.js
 node outils/tests/hors-ligne.js    # lance et coupe son propre serveur
 node outils/tests/parents.js
@@ -41,7 +41,7 @@ NIVEAU=ps node outils/tests/petits.js     # ps, ms, gs
 - `lecture-a-valider.csv` liste les passages de CP, CE1 et CE2 dont la reconnaissance automatique est douteuse. La lecture guidée les montre sans les lire à voix haute.
 - L’image de la gomme (`media/cp/cp-u01-p018-gomme.webp`) est petite : elle est floue en grand écran.
 
-## Voix des dialogues du CP
-Chaque réplique de `data/cp-activities.json` a son fichier (`audio`, dans `media/cp/voix/`). Sans fichier, la voix de l’appareil lit la réplique.
+## Voix des dialogues
+Du CP au CE6, chaque réplique de `data/<niveau>-activities.json` a son fichier (`audio`, dans `media/<niveau>/voix/`). Sans fichier, la voix de l’appareil lit la réplique.
 - Voix de synthèse faites avec Supertonic 3 (modèle sous licence OpenRAIL-M : usage commercial permis, obligation d’indiquer que la voix est artificielle). La mention « Voix de synthèse » sous le dialogue doit donc rester.
 - Si le texte d’une réplique change, son fichier doit être refait.
