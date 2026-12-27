@@ -45,7 +45,7 @@ const said = p => p.evaluate(() => window.__said.splice(0));
   // tous niveaux + dialogue + téléphone
   p = await open(b, { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
   for (const h of ["#cp-p012", "#ce1-p020", "#ce2-p014", "#cm2-p014", "#ce6-p014"]){
-    await go(p, h); await tap(p); await p.waitForSelector("#guide"); await p.waitForTimeout(300); await said(p); await p.click('[data-do="play"]:enabled').catch(() => {});
+    await go(p, h); await tap(p); await p.waitForSelector("#guide"); await p.waitForTimeout(300); await said(p); await p.click('[data-do="play"]:enabled').catch(() => {}); await p.waitForFunction(() => __said.length).catch(() => {});   // réplique enregistrée : la voix simulée prend le relais un instant après
     ok((await said(p)).length === 1 && await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "téléphone " + h); await shot(p, "guide-tel" + h.replace("#", "-"));
     await p.keyboard.press("Escape"); ok(!await p.$("#guide"), "Échap ferme");
   }
