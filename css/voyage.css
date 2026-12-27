@@ -1,6 +1,6 @@
 /* L’Éclair du français — « Le voyage du cartable volant » */
 #voyage{--vn:#122968;--vb:#2056df;--vg:#ffc53d;--vg2:#e99a00;--vok:#2fb36b;--vko:#e0482a;--vm:#41557f;
- font-family:var(--round);color:var(--vn);min-height:calc(100dvh - 125px)}
+ font-family:var(--round);color:var(--vn);min-height:calc(100dvh - 72px)}
 .vy-wrap{max-width:1240px;margin:0 auto;padding:18px clamp(14px,3vw,40px) 40px;position:relative}
 #voyage a{text-decoration:none}
 .vy-go,.vy-ghost,.vy-wa{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border:0;border-radius:14px;font:800 17px/1 var(--round);cursor:pointer;transition:transform .12s}
@@ -24,7 +24,7 @@
 @keyframes vyFloat{50%{transform:translateY(-8px)}}
 
 /* carte */
-.vy-sky{background:linear-gradient(180deg,#bfe3ff 0%,#e8f6ff 45%,#dff3d8 100%);min-height:calc(100dvh - 125px)}
+.vy-sky{background:linear-gradient(180deg,#bfe3ff 0%,#e8f6ff 45%,#dff3d8 100%);min-height:calc(100dvh - 72px)}
 .vy-hd{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .vy-kick{margin:0;font-weight:800;color:#c47b10}
 .vy-hd h1{font:900 clamp(24px,3vw,34px)/1.1 var(--round);margin:2px 0 0}
@@ -65,7 +65,7 @@
 .vy-teach input{width:18px;height:18px}
 
 /* jeu Lettres magiques */
-.vy-game{background:radial-gradient(circle at 50% 0,#4b3fd6 0,#1d2a8f 55%,#0f1b5e 100%);color:#fff;min-height:calc(100dvh - 125px)}
+.vy-game{background:radial-gradient(circle at 50% 0,#4b3fd6 0,#1d2a8f 55%,#0f1b5e 100%);color:#fff;min-height:calc(100dvh - 72px)}
 .vy-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .vy-back{width:46px;height:46px;flex:none;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;font-size:22px;color:inherit!important}
 .vy-bar.light .vy-back{background:#fff;color:var(--vn)!important;box-shadow:0 3px 0 #c9d6ee}
@@ -113,7 +113,7 @@
 .vy-end .vy-st i{color:rgba(255,255,255,.25)}
 
 /* autocollants et album */
-.vy-paper{background:#f5f8ff;min-height:calc(100dvh - 125px)}
+.vy-paper{background:#f5f8ff;min-height:calc(100dvh - 72px)}
 .vy-bar.light .vy-stats{margin-left:auto}
 .vy-paper .vy-lvs{margin:14px 0}
 .vy-album{position:relative;background:#fffaf0;border-radius:22px;padding:22px 26px 26px;box-shadow:0 10px 30px -18px rgba(107,75,29,.55);border:2px solid #f1e2c4}

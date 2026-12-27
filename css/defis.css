@@ -2,7 +2,7 @@
 .tabs .tab-defis .ico{font-size:17px;line-height:1;width:auto;height:auto;display:inline}
 .tabs a[aria-current]{color:#145be6}
 #defis{--dfn:#07123a;--dfn2:#0f2366;--dfg:#ffc53d;--dfg2:#e99a00;--dfv:#7a3fe0;--dfr:#2457f0;--dfok:#1f9d55;--dfko:#d9480f;
- font-family:var(--round);color:#fff;min-height:calc(100dvh - 125px);
+ font-family:var(--round);color:#fff;min-height:calc(100dvh - 72px);
  background:radial-gradient(1200px 600px at 85% -10%,#2a3fae 0,transparent 60%),linear-gradient(180deg,var(--dfn2),var(--dfn))}
 .df-wrap{max-width:1240px;margin:0 auto;padding:22px clamp(14px,3vw,40px) 48px}
 #defis .btn{font-family:var(--round)}

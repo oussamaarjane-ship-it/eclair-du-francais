@@ -1,19 +1,22 @@
-/* Barre du haut : le logo et, de l’autre côté, les neuf niveaux en cercles (couleur --c, levels.json) ; dessous, la bande jaune des six rubriques */
-.top{--m:max(2.4vw,(100vw - 1290px)/2);display:grid;grid-template-columns:auto 1fr;align-items:center;gap:0;min-height:0;padding:0}
-.brand{white-space:nowrap;font-size:23px;padding:10px 0 10px var(--m)}
-.top-nav{grid-area:1/2;justify-self:end;gap:9px;margin-right:var(--m);padding:0;background:none}
-.top-nav a{--n:color-mix(in srgb,var(--c) 80%,#122968);flex:none;display:grid;place-items:center;width:50px;height:50px;padding:0;box-sizing:border-box;border-radius:50%;border:3px solid var(--n);background:#fff;color:var(--n);font-size:16px;font-weight:800;transition:transform .15s}
-.top-nav a:is(:hover,[aria-current=page]){background:var(--n);color:#fff}.top-nav a:hover{transform:translateY(-2px)}
-.tabs{grid-area:2/1/auto/-1;justify-content:center;gap:6px;padding:6px 12px;background:#ffc53d}
-.tabs a{justify-content:center;gap:9px;min-height:48px;padding:0 20px;box-sizing:border-box;border-radius:13px;color:#07123a;font-size:18px;font-weight:800;white-space:nowrap}
+/* Barre du haut, sur une seule ligne : le logo, la bande jaune des six rubriques, puis les neuf niveaux en cercles (couleur --c, levels.json).
+   Tablette : les niveaux passent dessous. Téléphone : logo, rubriques, niveaux. */
+.top{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:0 clamp(12px,1.4vw,26px);min-height:0;padding:9px max(1.8%,(100% - 1640px)/2)}
+.brand{white-space:nowrap;font-size:23px;padding:0}
+.tabs{gap:2px;padding:5px;border-radius:17px;background:#ffc53d}
+.tabs a{justify-content:center;gap:8px;min-height:44px;padding:0 clamp(10px,.95vw,17px);box-sizing:border-box;border-radius:12px;color:#07123a;font-size:clamp(15px,1.2vw,18px);font-weight:800;white-space:nowrap}
 .tabs a:hover{color:#07123a;background:#ffdd85}
 .tabs a[aria-current],.tabs:not(:has([aria-current])) a[href="#niveaux"]{background:#fff;color:#07123a}   /* sans rubrique ouverte, on est dans les manuels */
-.tabs .ico{display:block;flex:none;width:21px;height:21px;color:inherit}.tab-court{display:none}
-.band{scroll-margin-top:112px}body:is(.in-voyage,.in-defis),body:is(.in-voyage,.in-defis) *{overflow-anchor:none}   /* la barre change de hauteur pendant le chargement */
-@media(max-width:1100px){.tabs a{padding:0 13px;font-size:16px;gap:7px}.top-nav{gap:7px}.top-nav a{width:46px;height:46px;font-size:15px}}
-@media(max-width:900px){.brand{font-size:18px}.brand em{display:block;font-size:14px}.tabs .ico,.tabs .tab-defis .ico{display:none}}
-@media(max-width:740px){.band{scroll-margin-top:0}.top{position:relative;grid-template-columns:1fr}.brand{font-size:19px;padding:7px 12px}.brand em{display:inline;font-size:inherit}
- .top-nav{grid-area:2/1;justify-self:stretch;justify-content:space-between;gap:2px;margin:0 12px 9px}.top-nav a{width:clamp(31px,9.7vw,46px);height:clamp(31px,9.7vw,46px);border-width:2.5px;font-size:clamp(11.5px,3.35vw,15px)}
- .tabs{grid-area:3/1;order:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;padding:5px 8px}.tabs a{min-height:44px;padding:0 3px;gap:6px;font-size:clamp(12.5px,3.85vw,16px)}.tabs .ico,.tabs .tab-defis .ico{display:block;width:clamp(15px,4.8vw,20px);height:clamp(15px,4.8vw,20px)}
- .tab-long{display:none}.tab-court{display:inline}}
+.tabs .ico{display:block;flex:none;width:20px;height:20px;color:inherit}.tab-court{display:none}
+.top-nav{justify-self:end;gap:clamp(3px,.4vw,8px);padding:0;background:none}
+.top-nav a{--n:color-mix(in srgb,var(--c) 80%,#122968);flex:none;display:grid;place-items:center;width:clamp(37px,2.95vw,46px);height:clamp(37px,2.95vw,46px);padding:0;box-sizing:border-box;border-radius:50%;border:2.5px solid var(--n);background:#fff;color:var(--n);font-size:clamp(13px,1vw,15.5px);font-weight:800;transition:transform .15s}
+.top-nav a:is(:hover,[aria-current=page]){background:var(--n);color:#fff}.top-nav a:hover{transform:translateY(-2px)}
+body:is(.in-voyage,.in-defis),body:is(.in-voyage,.in-defis) *{overflow-anchor:none}   /* la barre change de hauteur pendant le chargement */
+@media(max-width:1750px){.tabs .ico,.tabs .tab-defis .ico{display:none}}
+@media(max-width:1300px){.brand{font-size:19px}.brand em{display:block;font-size:15px}}
+@media(max-width:1130px){.tab-long{display:none}.tab-court{display:inline}}
+@media(max-width:1020px){.top{grid-template-columns:auto 1fr;row-gap:9px}.tabs{justify-self:end}.tab-long{display:inline}.tab-court{display:none}.top-nav{grid-column:1/-1;justify-self:stretch;justify-content:center;gap:clamp(8px,2vw,18px)}.top-nav a{width:44px;height:44px;font-size:15px}.band{scroll-margin-top:110px}}
+@media(max-width:820px){.tab-long{display:none}.tab-court{display:inline}}
+@media(max-width:740px){.band{scroll-margin-top:0}.top{position:relative;grid-template-columns:1fr;gap:8px;padding:7px 10px 10px}.brand em{display:inline;font-size:inherit}
+ .tabs{order:0;justify-self:stretch;display:grid;grid-template-columns:repeat(3,1fr)}.tabs a{min-height:42px;padding:0 3px;gap:6px;font-size:clamp(12.5px,3.85vw,16px)}.tabs .ico,.tabs .tab-defis .ico{display:block;width:clamp(15px,4.8vw,20px);height:clamp(15px,4.8vw,20px)}
+ .top-nav{order:0;justify-content:space-between;gap:2px}.top-nav a{width:clamp(31px,9.7vw,46px);height:clamp(31px,9.7vw,46px);font-size:clamp(11.5px,3.35vw,15px)}}
 @media(prefers-reduced-motion:reduce){.top-nav a{transition:none}}
