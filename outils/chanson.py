@@ -12,17 +12,24 @@ ROOT = Path(__file__).resolve().parent.parent
 HORS_LIVRE = {"ps-u01-p004-chant", "ps-u02-p068-chant", "ps-u03-p132-chant", "ms-u01-p008-chant"}
 # place du bouton « Je chante » (x, y en % de la page) quand il gênerait en haut au milieu
 PLACE = {"ms-u01-p008-chant": [77, 11.5], "ms-u05-p187-chant": [70, 9.5], "ms-u06-p235-chant": [70, 9.5],
-         "gs-u01-p011-chant": [57, 37], "gs-u02-p047-chant": [70, 51]}
+         "gs-u01-p011-chant": [57, 37], "gs-u02-p047-chant": [70, 51],
+         "gs-u03-p137-comptine": [41, 45], "gs-u03-p137-comptine-2": [82, 43]}
 AUTEUR = {"gs-u02-p047-chant": "Maria Louis"}   # signé dans le livre
-# lettres écrites comme elles se prononcent pour l’outil de musique : à remettre comme dans le livre avant l’ajout
-PHONETIQUE = {"gs-u02-p083-comptine", "gs-u02-p085-comptine", "gs-u03-p119-comptine"}
+# lettres écrites comme elles se prononcent pour l’outil de musique : on remet ici ce que dit le livre
+LIVRE = {
+    "gs-u02-p083-comptine": [("pour faire ou.", "pour faire OU."), ("« o »", "O"), ("« u »", "U")],
+    "gs-u02-p085-comptine": [("le èffe", "le F"), ("deux èffes.\n« C’est moi", "FF.\n« C’est MOI"), ("petit èffe.\n« C’est moi votre chef", "petit F.\n« C’EST MOI VOTRE CHEF"), ("pé-hache", "PH")],
+    "gs-u03-p119-comptine": [("pauvre vé.", "pauvre « V ».")],
+}
 
 name, mp3, liste = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3]).read_text()
-if name in PHONETIQUE:
-    sys.exit(f"{name} : remettre d’abord les lettres comme dans le livre.")
 part = next((p for p in re.split(r"(?m)^## ", liste) if f"`{name}.mp3`" in p), None) or sys.exit(f"{name} n’est pas dans la liste.")
 title = re.match(r"\d+\. (.+)", part)[1].strip()
 text = re.search(r"\*\*Paroles :\*\*\n```\n(.*?)\n```", part, re.S)[1]
+for son, livre in LIVRE.get(name, []):
+    if son not in text:
+        sys.exit(f"{name} : « {son} » n’est pas dans la liste.")
+    text = text.replace(son, livre)
 blocks, seen, lines = re.findall(r"(?m)^\[([^\]]*)\]\n?([^\[]*)", text), set(), []
 for tag, b in ((t, b.strip()) for t, b in blocks):
     if not b:
@@ -47,7 +54,7 @@ seconds = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "form
 act = {"id": name, "level": lv, "unit": int(unit), "printedPage": page - book["start"] + 1, "pdfPage": page, "type": "chant", "title": title, "action": "Écouter le chant", "skill": "Chant",
        "lines": lines, "lyrics": lines, "audio": sound, "duration": round(seconds, 2),
        "art": {"src": f"media/{lv}/unites/u{book['n']}.webp", "w": 512, "h": 512, "alt": ""}}
-if name in HORS_LIVRE:
+if name in HORS_LIVRE or "-comptine" in name:   # une page de comptine a aussi des mots à lire
     act["extra"] = True
 if name in AUTEUR:
     act["author"] = act["credit"] = AUTEUR[name]
