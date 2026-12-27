@@ -127,14 +127,14 @@ function side(){
 function paper(n){
   if (!n) return '<div class="lv-page blank" aria-hidden="true"></div>';
   const o = E.page.offer(n), act = o?.act && /^(quiz|exercice)$/.test(o.act.type) ? o.act : null;
-  const spots = E.page.acts.filter(a => a.pdfPage === n && a.hotspot && /^(quiz|exercice)$/.test(a.type)).map(a => { const [x, y, w, h] = a.hotspot; return `<a class="hot" href="#${a.id}" data-id="${a.id}" style="left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${h * 100}%" aria-label="Faire l’exercice : ${esc(a.title)}"></a>`; }).join("");
-  const zones = E.page.readable(n).map((z, i) => { const [x, y, w, h] = z.b; return `<i class="hot k-read" data-id="read-${S.lv.id}-${n}-${i}" style="left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${h * 100}%"></i>`; }).join("");
-  const badge = !o || S.toc?.books && o.act?.type === "chant" ? "" : act ? `<a class="lv-play" href="#${act.id}" data-id="${act.id}" aria-label="${o.label}" title="${o.label}">${svg("crayon")}</a>` : `<button class="lv-play" type="button" data-play="${n}" aria-label="${o.label}" title="${o.label}">${svg("son")}</button>`;
+  const parts = S.parts?.[n], spots = parts ? "" : E.page.acts.filter(a => a.pdfPage === n && a.hotspot && /^(quiz|exercice)$/.test(a.type)).map(a => { const [x, y, w, h] = a.hotspot; return `<a class="hot" href="#${a.id}" data-id="${a.id}" style="left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${h * 100}%" aria-label="Faire l’exercice : ${esc(a.title)}"></a>`; }).join("");
+  const zones = parts ? spoken(n, parts) : E.page.readable(n).map((z, i) => { const [x, y, w, h] = z.b; return `<i class="hot k-read" data-id="read-${S.lv.id}-${n}-${i}" style="left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${h * 100}%"></i>`; }).join("");
+  const badge = parts && !act ? parts.length < 2 ? "" : `<button class="lv-play" type="button" data-play="${n}" aria-label="Écouter la page" title="Écouter la page">${svg("son")}</button>` : !o || S.toc?.books && o.act?.type === "chant" ? "" : act ? `<a class="lv-play" href="#${act.id}" data-id="${act.id}" aria-label="${o.label}" title="${o.label}">${svg("crayon")}</a>` : `<button class="lv-play" type="button" data-play="${n}" aria-label="${o.label}" title="${o.label}">${svg("son")}</button>`;
   const mots = S.toc?.books ? Object.values(S.imagier || {}).flatMap(p => p.words).filter(w => w.p === n).map(w => { const [x, y, a, b] = w.b; return `<button class="lv-mot" type="button" data-mot="${esc(w.w)}" style="left:${x * 100}%;top:${y * 100}%;width:${a * 100}%;height:${b * 100}%" aria-label="Écouter : ${esc(w.w)}"></button>`; }).join("") : "";
   const lesson = Object.entries(S.lessons || {}).find(([, l]) => l.page === n);
   const son = lesson ? `<a class="lv-play lv-lesson" href="#${S.lv.id}-lecon-${lesson[0]}" aria-label="Leçon interactive : ${esc(lesson[1].title)}" title="Leçon interactive : ${esc(lesson[1].title)}">[${esc(lesson[1].sound)}]</a>` : "";
   const songs = E.page.acts.filter(a => a.pdfPage === n && a.type === "chant" && S.toc?.books).map(a => `<button class="lv-song${/-comptine/.test(a.id) ? " lv-comptine" : ""}" type="button" data-song="${a.id}"${a.at ? ` style="left:${a.at[0]}%;top:${a.at[1]}%"` : ""} aria-label="Écouter la chanson : ${esc(a.title)}">${svg("chant")}Je chante</button>`).join("");
-  return `<div class="lv-page" id="fp-${n}" data-p="${n}"><div class="fp-paper"${o ? ' data-canread="1"' : ""}><img src="${E.pageSrc(S.lv.id, n)}" alt="Page ${num(n)} du ${S.book ? "livre" : "manuel"} ${esc(S.lv.name)}" width="1001" height="1415" draggable="false" decoding="async">${zones}${spots}${mots}</div>${badge}${son}${songs}</div>`;
+  return `<div class="lv-page" id="fp-${n}" data-p="${n}"><div class="fp-paper"${o && !parts ? ' data-canread="1"' : ""}><img src="${E.pageSrc(S.lv.id, n)}" alt="Page ${num(n)} du ${S.book ? "livre" : "manuel"} ${esc(S.lv.name)}" width="1001" height="1415" draggable="false" decoding="async">${zones}${spots}${mots}</div>${badge}${son}${songs}</div>`;
 }
 function draw(){
   S.two = isTwo(); const p = spread(S.page);
@@ -185,9 +185,41 @@ function tap(e){
   if (Date.now() - (S.moved || 0) < 250){ e.preventDefault(); return; }
   if (e.target.closest("a")) return;
   const w = e.target.closest("[data-mot]"); if (w){ word(w); return; }
+  const m = e.target.closest(".lv-dit"); if (m){ one(m); return; }
+  const q = e.target.closest("[data-part]"); if (q){ const [n, i] = q.dataset.part.split("-"); part(+n, [+i], q); return; }
   const c = e.target.closest("[data-song]"); if (c){ E.page.song(c.dataset.song); return; }
-  const b = e.target.closest("[data-play]"); if (b){ E.page.play(+b.dataset.play); return; }
-  const p = e.target.closest(".fp-paper"); if (p) E.page.play(+p.parentNode.dataset.p);
+  const b = e.target.closest("[data-play]"); if (b){ const n = +b.dataset.play; if (S.parts?.[n]) part(n, S.parts[n].map((x, i) => i), b); else E.page.play(n); return; }
+  const p = e.target.closest(".fp-paper"); if (p && !S.parts?.[p.parentNode.dataset.p]) E.page.play(+p.parentNode.dataset.p);
+}
+/* CP : chaque partie de la page a son bouton, chaque mot et chaque dessin parle (data/cp-parties.json, écrit par outils/parties.py) */
+const at = b => `left:${b[0] * 100}%;top:${b[1] * 100}%;width:${b[2] * 100}%;height:${b[3] * 100}%`;
+function spoken(n, parts){
+  /* les petits passent devant les grands : Mila dans son école reste touchable */
+  const all = parts.flatMap((p, i) => p.e.map((e, j) => ({ e, id: `dit-${n}-${i}-${j}` }))).sort((a, b) => b.e.b[2] * b.e.b[3] - a.e.b[2] * a.e.b[3]);
+  return parts.map((p, i) => p.z ? `<i class="lv-titre" data-part="${n}-${i}" style="${at(p.z)}"></i>` : "").join("")
+    + all.map(({ e, id }) => `<button class="hot lv-dit" type="button" tabindex="-1" data-id="${id}" data-t="${esc(e.t)}" data-s="${esc(e.s || e.t)}" style="${at(e.b)}" aria-label="Écouter : ${esc(e.t)}"></button>`).join("")
+    + parts.map((p, i) => `<button class="lv-part" type="button" data-part="${n}-${i}" style="left:${p.p[0] * 100}%;top:${p.p[1] * 100}%" aria-label="Écouter : ${esc(p.n)}" title="Écouter : ${esc(p.n)}">${svg("son")}</button>`).join("");
+}
+/* le trait de crayon qui entoure ce qui est dit, dessiné à la taille exacte du mot ou du dessin */
+function circle(b){
+  const w = b.offsetWidth, h = b.offsetHeight, text = h < book.clientWidth / (S.two ? 2 : 1) * .06 || /[.!?»]$/.test(b.dataset.t), big = w * h > (b.offsetParent?.offsetWidth || 1) ** 2 * .25;
+  const px = big ? -4 : text ? 7 : w * .13 + 4, py = big ? -4 : text ? 5 : h * .13 + 4, W = w + 2 * px, H = h + 2 * py, f = v => v.toFixed(1);
+  const line = big || text ? `<rect x="2" y="2" width="${f(W - 4)}" height="${f(H - 4)}" rx="${big ? 16 : f(Math.min(W, H) / 2 - 2)}" pathLength="100"/>`
+    : `<path pathLength="100" d="M${f(W * .62)} ${f(H * .03)}C${f(W * .2)} ${f(-H * .02)} ${f(W * .01)} ${f(H * .25)} ${f(W * .02)} ${f(H * .52)}S${f(W * .22)} ${f(H * .99)} ${f(W * .52)} ${f(H * .98)}S${f(W * .99)} ${f(H * .78)} ${f(W * .98)} ${f(H * .48)}S${f(W * .78)} ${f(H * .01)} ${f(W * .44)} ${f(H * .05)}"/>`;
+  b.classList.toggle("nomme", !text && !big);
+  b.innerHTML = `<svg viewBox="0 0 ${f(W)} ${f(H)}" style="left:${f(-px / w * 100)}%;top:${f(-py / h * 100)}%;width:${f(W / w * 100)}%;height:${f(H / h * 100)}%" aria-hidden="true">${line}</svg>`;
+}
+function part(n, which, b){
+  const items = which.flatMap(i => { const p = S.parts[n][i]; return p.e.map((e, j) => ({ text: e.s || e.t, kind: "reader", k: 0, who: p.n, zone: `dit-${n}-${i}-${j}`, mark: circle, pause: j === p.e.length - 1 ? 1300 : /[.!?»]$/.test(e.t) ? 900 : 550 })); });
+  book.querySelectorAll(".lv-dit.on").forEach(x => x.classList.remove("on"));
+  E.page.say(items, { title: which.length > 1 ? "Lecture de la page" : S.parts[n][which[0]].n, href: "", hot: `part-${n}-${which.length > 1 ? "tout" : which[0]}`, lv: S.lv.id });
+}
+let ditOff = 0;
+function one(b){
+  E.quiet(); clearTimeout(ditOff); book.querySelectorAll(".lv-dit.on").forEach(x => x.classList.remove("on")); circle(b); b.classList.add("on");
+  const off = () => { ditOff = setTimeout(() => b.classList.remove("on"), 1400); }, u = E.utter(b.dataset.s, "reader", 0, S.lv.id);
+  if (!u){ off(); return; }
+  u.onend = off; u.onerror = off; speechSynthesis.speak(u);
 }
 /* maternelle : toucher une image du livre dit son nom */
 function word(b){
@@ -250,8 +282,8 @@ E.livre = {
   scroll: (dy) => scroller.scrollBy({ top: dy, behavior: E.reduceMotion ? "instant" : "smooth" }),
   async render(lv, page, toc){
     build(); S.themes ||= await E.getJSON("data/voyage.json").catch(() => ({})); if (S.lessonsOf !== lv.id){
-      const [lessons, imagier] = await Promise.all([/^(gs|cp)$/.test(lv.id) ? E.getJSON(`data/${lv.id}-lecons.json`).catch(() => ({})) : {}, lv.stage ? E.getJSON(`data/${lv.id}-imagier.json`).catch(() => ({})) : {}]);
-      Object.assign(S, { lessons, imagier, lessonsOf: lv.id });
+      const [lessons, imagier, parts] = await Promise.all([/^(gs|cp)$/.test(lv.id) ? E.getJSON(`data/${lv.id}-lecons.json`).catch(() => ({})) : {}, lv.stage ? E.getJSON(`data/${lv.id}-imagier.json`).catch(() => ({})) : {}, lv.id === "cp" ? E.getJSON("data/cp-parties.json").catch(() => null) : null]);
+      Object.assign(S, { lessons, imagier, parts, lessonsOf: lv.id });
     }
     if (E.reader.lv !== lv.id || E.reader.page !== page || reader.hidden) return;
     const shelf = toc?.books?.find(b => page >= b.start && page <= b.end) || toc?.books?.findLast(b => b.start <= page) || null;

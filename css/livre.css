@@ -66,6 +66,17 @@
 .lv-comptine{top:2.2%;transform:translate(-50%,-50%)}.lv-comptine[style]{transform:translateY(-50%);padding:0 10px;gap:0;font-size:0}
 .lv-book:not(.one) .lv-page:nth-last-child(2) .lv-play{right:auto;left:calc(var(--e)*-.7)}
 .lv a.lv-lesson{top:calc(3% + clamp(48px,3.7vw,56px));background:#024fd9;color:#fff!important;font-weight:800;font-size:clamp(17px,1.35vw,21px);line-height:1}.lv a.lv-lesson:hover{background:#0340b0}
+/* CP : un bouton de son à côté de chaque partie, un trait de crayon autour de ce qui est dit */
+.lv .lv-part{position:absolute;z-index:3;width:clamp(20px,calc(var(--w)*.045),40px);aspect-ratio:1;box-sizing:border-box;padding:0;transform:translateY(-50%);display:grid;place-items:center;border:0;border-radius:50%;background:#0f6af0;color:#fff;box-shadow:0 0 0 2px #fff,0 2px 6px #0b2f7a59}
+.lv-part::before{content:"";position:absolute;inset:-8px -8px -8px -2px}.lv-part svg{width:64%;height:64%;stroke-width:2.4}.lv .lv-part:hover{background:#0340b0}
+.lv-titre{position:absolute;cursor:pointer}
+.lv .hot.lv-dit{padding:0;z-index:1;cursor:pointer;box-shadow:none;background:none}.lv-dit::before{content:"";position:absolute;inset:-5px}
+.lv .lv-dit:hover{background:#0f6af014}.lv .hot.lv-dit:is(.on,.reading){z-index:4;background:none;box-shadow:none}
+.lv .lv-dit svg{position:absolute;display:none;overflow:visible;pointer-events:none;stroke:#e8112d;stroke-width:clamp(2.5px,calc(var(--w)*.006),5px)}
+.lv .lv-dit:is(.on,.reading) svg{display:block}.lv-dit svg *{stroke-dasharray:101;animation:lv-trait .55s ease-out both}
+@keyframes lv-trait{from{stroke-dashoffset:101}to{stroke-dashoffset:0}}
+.lv-dit.nomme:is(.on,.reading)::after{content:attr(data-t);position:absolute;left:50%;top:100%;transform:translate(-50%,4px);padding:5px 12px;border-radius:99px;background:#0a2a78;color:#fff;font:800 clamp(14px,calc(var(--w)*.032),24px)/1.1 var(--round);white-space:nowrap;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.lv-dit svg *{animation:none}}
 /* feuille qui tourne */
 .lv-leaf,.lv-under{position:absolute;top:4px;width:var(--w);aspect-ratio:2001/2830;pointer-events:none}
 .lv-under{z-index:2;background:#fff}.lv-leaf{z-index:4;transform-style:preserve-3d}
@@ -104,7 +115,7 @@
  .lv-steps a{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:2px;min-height:60px;padding:4px 2px;text-align:center}
  .lv-steps svg{width:27px;stroke-width:1.8}.lv-steps b{font-size:clamp(12.5px,3.5vw,17px);line-height:1.1}.lv-steps small{display:none}
  .lv-steps [aria-current]::before{inset:0 0 auto;width:auto;height:4px}
- .lv-play{right:6px;top:6px}.lv-song{top:3px;min-height:40px;padding:0 14px;font-size:16px}.lv-comptine{top:1.8%}.lv-comptine[style]{padding:0 8px}.lv a.lv-lesson{top:54px}
+ .lv-play{right:-5px;top:-6px}.lv-song{top:3px;min-height:40px;padding:0 14px;font-size:16px}.lv-comptine{top:1.8%}.lv-comptine[style]{padding:0 8px}.lv a.lv-lesson{top:39px}
  #reader.livre .mini{bottom:62px}
 }
 @media(max-width:430px){.lv-full,.lv-pill i:has(+.lv-full){display:none}.lv-brand{font-size:21px}.lv-brand svg{width:38px}}
