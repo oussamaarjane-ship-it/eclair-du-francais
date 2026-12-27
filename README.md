@@ -1,6 +1,6 @@
 # L’Éclair du français
 
-Site statique (CP, CE1, CE2, CM1, CM2, CE6). Pas de build : le contenu de ce dépôt est servi tel quel par GitHub Pages.
+Site statique (PS, MS, GS, CP, CE1, CE2, CM1, CM2, CE6). Pas de build : le contenu de ce dépôt est servi tel quel par GitHub Pages.
 
 - `index.html` : application (routes en `#`)
 - `data/` : activités et sommaires (JSON)
