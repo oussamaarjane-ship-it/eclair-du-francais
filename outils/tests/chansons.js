@@ -1,12 +1,14 @@
-/* Chansons de la maternelle : le bouton « Je chante » sur la page, le lecteur, les paroles. node outils/tests/chansons.js */
+/* Chansons de la maternelle : le bouton « Je chante » sur la page, le lecteur, les paroles. node outils/tests/chansons.js
+   En parallèle : PART=0/4, 1/4, 2/4, 3/4. */
 const { chromium, BASE, ok, open, shot, end } = require("./commun");
 const SIZES = { ordinateur: { viewport: { width: 1366, height: 768 } }, telephone: { viewport: { width: 360, height: 740 }, hasTouch: true, isMobile: true } };
+const [PART, OF] = (process.env.PART || "0/1").split("/").map(Number); let k = 0;
 (async () => {
   const b = await chromium.launch();
   for (const [n, o] of Object.entries(SIZES)) for (const lv of ["ps", "ms", "gs"]){
     const p = await open(b, { ...o, deviceScaleFactor: 2 }); await p.goto(BASE + "index.html");
     const acts = await p.evaluate(l => fetch(`data/${l}-activities.json`).then(r => r.json()), lv);
-    for (const a of acts){
+    for (const a of acts){ if (k++ % OF !== PART) continue;
       const T = s => `${a.id} · ${n} · ${s}`, page = "#" + lv + "-p" + String(a.pdfPage).padStart(3, "0");
       await p.goto("about:blank"); await p.goto(BASE + "index.html" + page);
       const go = p.locator(`[data-song="${a.id}"]`); await go.waitFor();
