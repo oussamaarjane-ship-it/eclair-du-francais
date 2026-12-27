@@ -71,7 +71,8 @@
 .lv-part::before{content:"";position:absolute;inset:-6px -8px -3px -2px}.lv-part svg{width:64%;height:64%;stroke-width:2.4}.lv .lv-part:hover{background:#0340b0}
 .lv-titre{position:absolute;cursor:pointer}
 .lv .hot.lv-dit{padding:0;z-index:1;cursor:pointer;box-shadow:none;background:none}.lv-dit::before{content:"";position:absolute;inset:calc(var(--w)*-.006)}
-.lv .lv-dit:hover{background:#0f6af014}.lv .hot.lv-dit:is(.on,.reading){z-index:4;background:none;box-shadow:none}
+.lv .lv-dit[data-r]{pointer-events:none}.lv-dit:is(.fin,[data-r])::before{content:none}.lv-dit i{position:absolute;pointer-events:auto}
+.lv .lv-dit:not([data-r]):hover,.lv .lv-dit:hover i{background:#0f6af014}.lv .lv-dit[data-r]:hover{background:none}.lv .hot.lv-dit:is(.on,.reading){z-index:4;background:none;box-shadow:none}
 .lv .lv-dit svg{position:absolute;display:none;overflow:visible;pointer-events:none;stroke:#e8112d;stroke-width:clamp(2.5px,calc(var(--w)*.006),5px)}
 .lv .lv-dit:is(.on,.reading) svg{display:block}.lv-dit svg *{stroke-dasharray:101;animation:lv-trait .55s ease-out both}
 @keyframes lv-trait{from{stroke-dashoffset:101}to{stroke-dashoffset:0}}
