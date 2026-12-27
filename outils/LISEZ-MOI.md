@@ -11,6 +11,7 @@ Rien ici n’est nécessaire pour faire marcher le site.
 | `generer-hors-ligne.py` | `data/hors-ligne.json` et la version de `sw.js`, **toujours en dernier** |
 | `qr/exporter.js` | QR en SVG et index CSV, relus automatiquement |
 | `code-enseignants.js` | empreinte du code de l’Espace enseignants, à mettre dans `js/config.js` |
+| `chanson.py` | ajoute une chanson de maternelle (son, paroles, page) |
 | `professeur-dessin.py` | les trois images du Professeur Éclair |
 | `preparer-lancement.py`, `LANCEMENT.md` | changement d’adresse, sur une copie |
 
@@ -30,6 +31,7 @@ node outils/tests/lecture.js       # lecture guidée, micro
 JSQR=/chemin/jsQR.js node outils/tests/partage.js
 node outils/tests/professeur.js
 node outils/tests/hors-ligne.js    # lance et coupe son propre serveur
+node outils/tests/chansons.js   # chansons de la maternelle
 node outils/tests/parents.js
 node outils/tests/code-profs.js # code de l’Espace enseignants
 node outils/tests/espaces.js   # bilan, fiches et corrigés, espace enseignants, collection

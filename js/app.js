@@ -163,7 +163,7 @@ document.addEventListener("click",event=>{
     return;
   }
   const id=target.hash?.slice(1)||target.dataset.id||"";
-  if(!/^(cp|ce1|ce2|cm1|cm2|ce6)-u[0-9]{2}-p[0-9]{3}-(oral|quiz|exercice|chant|poesie)$/.test(id))return;
+  if(!/^(ps|ms|gs|cp|ce1|ce2|cm1|cm2|ce6)-u[0-9]{2}-p[0-9]{3}-(oral|quiz|exercice|chant|poesie|comptine)(-2)?$/.test(id))return;
   if(target.matches('button.k-chant'))return;
   if(!$("home").hidden||!$("reader").hidden){
     fromActivity={id,hash:location.hash,y:window.scrollY,home:!$("home").hidden,
@@ -222,7 +222,7 @@ async function route(){
   }
   if ((m = h.match(/^(ps|ms|gs)-imagier(?:-([1-3])(-jeu)?)?$/)) && level(m[1]) && window.eclair.imagier) return window.eclair.imagier(level(m[1]), +m[2] || 1, !!m[3]);
   if ((m = h.match(/^(gs|cp)-lecon-([a-z]+)(?:-([1-3]))?$/)) && level(m[1]) && window.eclair.lecon) return window.eclair.lecon(level(m[1]), m[2], +m[3] || 1);
-  if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)-u\d{2}-p\d{3}-[a-z]+$/)) && level(m[1])){
+  if ((m = h.match(/^(ps|ms|gs|cp|ce1|ce2|cm1|cm2|ce6)-u\d{2}-p\d{3}-[a-z]+(-2)?$/)) && level(m[1])){
     const acts = await getJSON(level(m[1]).activities);
     const a = acts.find(x => x.id === h);
     if(location.hash.slice(1)!==h)return;
@@ -243,7 +243,7 @@ Object.assign(window.eclair,{
   utter:(...x)=>utter(...x),castOf:(a,r)=>castOf(a,r),sentences:t=>sentences(t),
   quiet(){stopAudio();hideMini();sayClose();stopSpeech()},
   /* une page du manuel, pour le livre ouvert (js/livre.js) */
-  page:{get acts(){return R.acts},offer:n=>offerOf(n),readable:n=>readable(n),play:n=>{if(n!==R.page)R.page=n;return playPage(n)},
+  page:{get acts(){return R.acts},offer:n=>offerOf(n),readable:n=>readable(n),play:n=>{if(n!==R.page)R.page=n;return playPage(n)},song:id=>{const a=R.acts.find(a=>a.id===id);if(a)miniToggle(a)},
     go(n){sayClose();try{history.replaceState(null,"","#"+R.lv+"-p"+pad3(n));route()}catch{location.hash=R.lv+"-p"+pad3(n)}}},
   reader:{
     get lv(){return R.lv},get page(){return R.page},
@@ -583,12 +583,13 @@ document.querySelectorAll(".r-layout [data-layout]").forEach(b=>b.onclick=()=>{
 /* Ce que propose une page : un seul bouton, choisi d’après son contenu. Une page de chant ne propose que son chant. */
 const OFFER={chant:["musicI","Écouter le chant"],poesie:["musicI","Écouter la poésie"],oral:["bookI","Écouter le dialogue"],quiz:["quizzI","Faire l’exercice"],exercice:["quizzI","Faire l’exercice"]};
 function readable(n){   // textes de la page que la voix peut lire
-  if(!sectionOf(n)?.unit||R.acts.some(a=>a.pdfPage===n&&/^(chant|poesie|oral)$/.test(a.type)))return[];
+  if(!sectionOf(n)?.unit||R.acts.some(a=>a.pdfPage===n&&!a.extra&&/^(chant|poesie|oral)$/.test(a.type)))return[];
   const z=pageTexts(R.read?.[n]||[]);
   return z.reduce((s,x)=>s+x.t.length,0)>=(level(R.lv)?.stage?6:40)?z:[];
 }
+/* chanson ajoutée à une page du livre (« extra ») : elle a son bouton à elle, la page garde sa lecture */
 function offerOf(n){
-  const a=R.acts.find(a=>a.pdfPage===n);
+  const a=R.acts.find(a=>a.pdfPage===n&&!a.extra);
   if(a)return{icon:OFFER[a.type][0],label:OFFER[a.type][1],act:a};
   if(!readable(n).length)return null;
   const kind=sectionOf(n)?.entry?.kind;
