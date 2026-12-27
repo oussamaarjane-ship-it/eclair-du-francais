@@ -9,7 +9,7 @@ const LV = (new URLSearchParams(location.search).get("n") || "cp").replace(/[^\w
 let D; try { const r = await fetch(`../data/cahiers/${LV}.json`); if (!r.ok) throw 0; D = await r.json(); } catch { $("msg").textContent = "Le cahier ne s’ouvre pas. Vérifie la connexion, puis recharge la page."; return; }
 const PAGES = D.pages, img = n => `${MED}p${String(n).padStart(3, "0")}.webp`, unitOf = p => D.unites.find(u => p.n >= u.de && p.n <= u.a), stickers = p => D.autocollants[unitOf(p).n - 1] || [], VOIX = D.dv ? "../media/" + D.dv : MED + "voix/";
 $("brand").href = "../index.html#" + NIV; $("niv").textContent = D.nom; document.title = `Mon cahier d’activités ${D.nom} – L’Éclair du français`;
-PAGES.forEach(p => p.ex.forEach(e => { if (e.kind === "find") e.rowsTxt.forEach((r, y) => [...r].forEach((l, x) => e.items.push({ k: "cell", h: [e.R[0] + x * e.R[2] / 8, e.R[1] + y * e.R[3] / e.rowsTxt.length, e.R[2] / 8, e.R[3] / e.rowsTxt.length], name: l, x, y }))); }));
+PAGES.forEach(p => p.ex.forEach(e => { if (e.kind === "find") e.rowsTxt.forEach((r, y) => [...r].forEach((l, x) => e.items.push({ k: "cell", h: [e.R[0] + x * e.R[2] / e.cols, e.R[1] + y * e.R[3] / e.rowsTxt.length, e.R[2] / e.cols, e.R[3] / e.rowsTxt.length], name: l, x, y }))); }));
 
 /* ---------- mémoire : une entrée par page, sur l’appareil seulement ---------- */
 const KEY = `eclair.cahier.${LV}.`, fresh = p => ({ log: [], ex: p.ex.map(e => ({ a: /draw|find/.test(e.kind) ? [] : {}, done: false, tries: 0 })) });
@@ -49,11 +49,11 @@ function frame(pi, R, { eis, film, letters, tall = 1, zone, free, only } = {}) {
   const pc = (r, Q) => `left:${(r[0] - Q[0]) / Q[2] * 100}%;top:${(r[1] - Q[1]) / Q[3] * 100}%;width:${r[2] / Q[2] * 100}%;height:${r[3] / Q[3] * 100}%`;
   f.els = [];
   p.ex.forEach((e, ei) => { if (eis && !eis.includes(ei)) return;
-    e.items.forEach((it, i) => { if (only ? it !== only : !inside(it.h, R)) return;
+    e.items.forEach((it, i) => { if (it.k === "no" || (only ? it !== only : !inside(it.h, R))) return;
       const b = document.createElement(film ? "span" : "button"); if (!film) { b.type = "button"; b.setAttribute("aria-label", it.s || it.name || ""); }
       b.className = "it k-" + it.k + (/^(A|B|cell)$/.test(it.k) ? " drag" : ""); b.style.cssText = only ? "inset:0;width:100%;height:100%" : pc(it.h, R);
       if (it.k === "tap") b.innerHTML = `<svg class="${e.kind === "color" ? "col" : ""}" viewBox="0 0 100 100" preserveAspectRatio="none" style="${only && e.words ? "left:4%;top:4%;width:92%;height:92%" : pc(it.m, only ? R : it.h)};--c:${it.c || ""}">${mark(e)}</svg>`;
-      if (it.k === "tap" && e.kind === "mix") { b.className += " mx"; b.innerHTML = modes(e, it).flatMap((m, c) => (it.r || [it.m]).map(q => `<svg class="v${c + 1}${m === "color" ? " col" : ""}" viewBox="0 0 100 100" preserveAspectRatio="none" style="${pc(q, it.h)};--c:${TEINTES[c]}">${MK[m]}</svg>`)).join(""); }
+      if (it.k === "tap" && e.kind === "mix") { b.className += " mx"; b.innerHTML = modes(e, it).flatMap((m, c) => (it.r || [it.m]).map(q => `<svg class="v${c + 1}${m === "color" ? " col" : ""}" viewBox="0 0 100 100" preserveAspectRatio="none" style="${pc(q, it.h)};--c:${(e.tc || TEINTES)[c]}">${MK[m]}</svg>`)).join(""); }
       if (letters) b.textContent = it.name;
       Object.assign(b, { ei, i, it }); f.append(b); f.els.push(b); }); });
   const ov = document.createElementNS(NS, "svg"); ov.setAttribute("class", "ov"); ov.setAttribute("viewBox", R.join(" ")); ov.setAttribute("preserveAspectRatio", "none"); f.append(ov); f.ov = ov;
@@ -91,12 +91,12 @@ function arrow(a, b, cls, lit) {
   let z = ""; if (lit) { const n = Math.max(4, Math.round(L / 16)); let d = `M${a}`; for (let i = 1; i < n; i++) { const k = (i % 2 ? 1 : -1) * (4 + i % 3 * 2); d += `L${a[0] + dx * i / n - v * k} ${a[1] + dy * i / n + u * k}`; } z = `<path class="arc" d="${d}L${e}"/>`; }
   return `<path class="ln ${cls}" d="M${a}L${q}"/><path class="hd ${cls}" d="M${e}L${q[0] - v * 7} ${q[1] + u * 7}L${q[0] + v * 7} ${q[1] - u * 7}Z"/>${z}`;
 }
-const pillAt = (e, x, y, n, c) => { const w = e.R[2] / 8, h = e.R[3] / e.rowsTxt.length; return `<rect class="wd ${c}" x="${e.R[0] + x * w + 5}" y="${e.R[1] + y * h + 3}" width="${n * w - 10}" height="${h - 6}" rx="11"/>`; };
+const pillAt = (e, x, y, n, c) => { const w = e.R[2] / e.cols, h = e.R[3] / e.rowsTxt.length; return `<rect class="wd ${c}" x="${e.R[0] + x * w + 5}" y="${e.R[1] + y * h + 3}" width="${n * w - 10}" height="${h - 6}" rx="11"/>`; };
 const pill = (e, [w, x, y], c) => pillAt(e, x, y, w.length, c);
 /* la réponse écrite, posée sur les lignes imprimées */
 const CW = 8.4;
 function written(q, t, bad) {
-  const L = q.l; if (L.length < 2 && L[0][2] - L[0][0] < Math.min(60, t.length * CW + 8)) return `<text class="hw${bad ? " bad" : ""}" text-anchor="middle" x="${(L[0][0] + L[0][2]) / 2}" y="${L[0][1] - 3}">${esc(t)}</text>`;
+  const L = q.l; if (!L.length) return ""; if (L.length < 2 && L[0][2] - L[0][0] < Math.min(60, t.length * CW + 8)) return `<text class="hw${bad ? " bad" : ""}" text-anchor="middle" x="${(L[0][0] + L[0][2]) / 2}" y="${L[0][1] - 3}">${esc(t)}</text>`;
   const out = L.map(() => ""); let k = 0;
   for (const w of t.trim().split(/\s+/)) { while (k < L.length - 1 && out[k] && (out[k] + " " + w).length * CW > L[k][2] - L[k][0]) k++; out[k] += (out[k] ? " " : "") + w; }
   return out.map((s, i) => s && `<text class="hw${bad ? " bad" : ""}" x="${L[i][0] + 4}" y="${L[i][1] - 3}"${s.length * CW > L[i][2] - L[i][0] - 8 ? ` textLength="${L[i][2] - L[i][0] - 8}" lengthAdjust="spacingAndGlyphs"` : ""}>${esc(s)}</text>`).join("");
@@ -134,6 +134,7 @@ function show() {
   if (e.qs) { if (e.pic) add("pic", [one(e.pic)]); e.qs.forEach(([q, l]) => add("qs", [...(q ? [one(q)] : []), put("opts", l.map(R => { const f = one(R); if (e.kind !== "cross" && f.els[0]?.it.s) ecrit(f, f.els[0].it.s); return f; }))])); }
   if (e.B) texte(e, one, add);
   if (e.kind === "sort") sortBoard(e, one);
+  if (e.kind === "read" && e.pic) add("pic", [one(e.pic)]);
   if (e.kind === "read") add("lines", e.items.map((it, i) => { const b = node("button", "line", `<i>${spk}</i><span>${nb(it.s)}</span>`); b.type = "button"; b.dataset.i = i; return b; }));
   if (e.kind === "write") e.items.forEach((q, i) => { const d = node("div", "ask", `<button type="button" class="qq" data-ask="${i}"><i>${spk}</i><span>${nb(q.s)}</span></button><label>${q.st ? `<b>${esc(q.st)}</b>` : ""}<textarea rows="${Math.min(3, Math.max(q.l.length, small.matches ? 2 : 1))}" maxlength="${Math.round(q.l.reduce((a, l) => a + l[2] - l[0], 0) / CW * 1.25)}" aria-label="${esc(q.s)}" spellcheck="false" autocomplete="off"></textarea></label>`), t = d.querySelector("textarea"); t.value = es().a[i] || ""; t.disabled = es().done;
     t.oninput = () => { const x = es(); if (t.value.trim()) x.a[i] = t.value; else delete x.a[i]; delete x.miss; st().date ||= today(); paint(); }; t.onchange = () => { log(i); save(); }; body.append(d); });
@@ -147,8 +148,8 @@ function show() {
 /* cahiers CE1 à CE6 : le texte de l’exercice réécrit en grand, avec ses champs et ses mots à toucher */
 function texte(e, one, add) {
   const wrap = add("tx", []), W = i => { const L = e.items[i].l; return L.reduce((a, l) => a + l[2] - l[0], 0); }, vals = l => l.map(x => typeof x === "string" ? x : e.items[x].k === "in" ? es().a[x] || "…" : e.items[x].s).join("").replace(/\s+/g, " ").replace(/^[•►\s-]+/, "");
-  const el = i => { const it = e.items[i];
-    if (it.k === "in") { const w = W(i), long = Math.max(0, ...(it.ok || []).map(o => o.length)), big = it.l.length > 1 || w > 330 || long > 26, f = node(big ? "textarea" : "input", "fld" + (big ? " big" : "")); if (big) f.rows = Math.min(10, Math.max(it.l.length, small.matches && w > 330 ? 2 : 1)); else { f.type = "text"; f.style.setProperty("--w", Math.min(26, Math.max(3, Math.round(w / 9), long + 1)) + "ch"); }
+  const el = i => { const it = e.items[i]; if (it.k === "no") return node("span", "", "…");
+    if (it.k === "in") { const w = it.l.length ? W(i) : 700, long = Math.max(0, ...(it.ok || []).map(o => o.length)), big = it.l.length > 1 || w > 330 || long > 26, f = node(big ? "textarea" : "input", "fld" + (big ? " big" : "")); if (big) f.rows = Math.min(10, Math.max(it.l.length || 2, small.matches && w > 330 ? 2 : 1)); else { f.type = "text"; f.style.setProperty("--w", Math.min(26, Math.max(3, Math.round(w / 9), long + 1)) + "ch"); }
       f.maxLength = Math.max(8, long + 12, Math.round(w / CW * 1.3)); f.spellcheck = false; f.autocomplete = "off"; f.setAttribute("autocapitalize", "off"); f.setAttribute("aria-label", it.s ? "Réponse : " + it.s : "Réponse"); f.dataset.f = i; f.value = es().a[i] || "";
       f.oninput = () => { const x = es(); if (f.value.trim()) x.a[i] = f.value; else delete x.a[i]; if (x.bad) x.bad = x.bad.filter(b => b !== i); delete x.miss; f.classList.remove("bad", "miss"); st().date ||= today(); paint(); }; f.onchange = () => { log(i); save(); };
       f.onkeydown = ev => { if (ev.key === "Enter" && !big) { ev.preventDefault(); const l = [...wrap.querySelectorAll(".fld")]; (l[l.indexOf(f) + 1] || $("go")).focus(); } }; return f; }
@@ -168,13 +169,13 @@ function texte(e, one, add) {
     return node("div"); };
   e.B.forEach(b => wrap.append(bloc(b)));
   wrap.onclick = ev => { const b = ev.target.closest("[data-k]"); if (b) touche(+b.dataset.k, b); };
-  $("body").sync = () => { const x = es(); wrap.querySelectorAll("[data-k]").forEach(b => { const i = +b.dataset.k, v = x.a[i] || 0; b.dataset.m = v ? modes(e, e.items[i])[v - 1] : ""; b.dataset.v = v || ""; b.setAttribute("aria-pressed", !!v); b.classList.toggle("bad", !!x.bad?.includes(i)); b.classList.toggle("miss", !!x.miss?.includes(i)); b.classList.toggle("good", x.done && !!v); });
+  $("body").sync = () => { const x = es(); wrap.querySelectorAll("[data-k]").forEach(b => { const i = +b.dataset.k, v = x.a[i] || 0; b.dataset.m = v ? modes(e, e.items[i])[v - 1] : ""; b.dataset.v = v || ""; b.style.background = b.dataset.m === "color" ? (e.tc || TEINTES)[v - 1] + (e.tc ? "" : "99") : ""; b.setAttribute("aria-pressed", !!v); b.classList.toggle("bad", !!x.bad?.includes(i)); b.classList.toggle("miss", !!x.miss?.includes(i)); b.classList.toggle("good", x.done && !!v); });
     wrap.querySelectorAll("[data-f]").forEach(f => { const i = +f.dataset.f, it = e.items[i]; if (f !== document.activeElement || x.done) f.value = x.a[i] || ""; f.disabled = x.done; f.classList.toggle("bad", !!x.bad?.includes(i)); f.classList.toggle("miss", !!x.miss?.includes(i)); f.classList.toggle("good", x.done && !!it.ok);
       if (x.done && it.e && !f.parentNode.querySelector(`[data-e="${i}"]`)) { const m = node("div", "ex", `<b>Exemple :</b> ${nb(it.e)}`); m.dataset.e = i; f.after(m); } }); };
 }
 function touche(i, b) { const e = ex(), it = e.items[i], x = es(), n = modes(e, it).length; if (it.s) say(it.s, b); if (x.done || x.bad) return; const v = ((x.a[i] || 0) + 1) % (n + 1); if (v) x.a[i] = v; else delete x.a[i]; changed(i); }
 /* réponse tapée : majuscules, espaces et ponctuation finale ne comptent pas, les accents oui */
-const net = t => t.toLowerCase().replace(/[’‘`´]/g, "'").replace(/œ/g, "oe").replace(/\s*([.,;:!?()«»"“”-])\s*/g, "$1").replace(/[.;:,]+$/, "").replace(/\s+/g, " ").trim();
+const net = t => (/[a-zà-ÿœ0-9]/i.test(t) ? t.replace(/[.,;:«»"“”]/g, " ") : t).toLowerCase().replace(/[’‘`´]/g, "'").replace(/œ/g, "oe").replace(/\s*([.,;:!?()«»"“”-])\s*/g, "$1").replace(/[.;:,]+$/, "").replace(/\s+/g, " ").trim();
 const juste = (e, x, i) => { const it = e.items[i], v = net(x.a[i] || ""); return it.ok.some(o => net(o) === v || o === (x.a[i] || "").trim()) && !(it.u && e.items.some((o, j) => j < i && o.u && String(o.ok) === String(it.ok) && net(x.a[j] || "") === v)); };
 function montre() { const e = ex(), x = es(); delete x.bad; delete x.miss; clearTimeout(timer); x.a = {}; e.items.forEach((it, i) => { if (it.k === "in") { if (it.ok) { const p = it.u ? e.items.filter((o, j) => j < i && o.u && String(o.ok) === String(it.ok)).length : 0; x.a[i] = it.ok[p] || it.ok[0]; } } else if (it.k === "tap") { if (it.v > 0) x.a[i] = it.v; } else if (it.to?.length) x.a[i] = it.to[0]; });
   x.done = true; x.vu = 1; log(-1, "oui"); refresh(); save(); note("Voici les réponses. Lis-les bien, puis recommence tout seul."); }
@@ -268,9 +269,9 @@ document.addEventListener("pointermove", ev => {
   if (!drag || ev.pointerId !== drag.id) return; if (Math.hypot(ev.clientX - drag.x, ev.clientY - drag.y) > 7) drag.moved = true; if (!drag.moved) return;
   const { b, f } = drag, q = pt(f, ev); if (b.it.k === "cell") { const c = cellAt(q), s = c && line(b.it, c); f.paint(st(), s ? pillAt(ex(), ...s, "try") : ""); } else f.paint(st(), arrow(f.anchor(b), q, ""));
 });
-const cellAt = q => { const R = ex().R, n = ex().rowsTxt.length, x = Math.floor((q[0] - R[0]) / R[2] * 8), y = Math.floor((q[1] - R[1]) / R[3] * n); return x >= 0 && x < 8 && y >= -1 && y <= n ? { x, y } : null; };
+const cellAt = q => { const R = ex().R, n = ex().rowsTxt.length, x = Math.floor((q[0] - R[0]) / R[2] * ex().cols), y = Math.floor((q[1] - R[1]) / R[3] * n); return x >= 0 && x < ex().cols && y >= -1 && y <= n ? { x, y } : null; };
 const line = (a, c) => [Math.min(a.x, c.x), a.y, Math.abs(a.x - c.x) + 1];
-function found(a, c) { const [x, y, n] = line(a, c), e = ex(), w = e.rowsTxt[y].slice(x, x + n).toLowerCase(), hit = e.find.find(f => f.toLowerCase() === w), s = es(); if (hit && !s.a.some(f => f[0] === hit)) { s.a.push([hit, x, y]); changed(a.y * 8 + a.x); if (s.a.length === e.find.length) { s.tries++; win(); } else { say(hit.toLowerCase()); note("Bien vu !", "bravo"); } return; } paint(); if (n > 1 && !hit) { note("Ce mot n’est pas dans la liste."); zap(false); } }
+function found(a, c) { const [x, y, n] = line(a, c), e = ex(), w = e.rowsTxt[y].slice(x, x + n).toLowerCase(), hit = e.find.find(f => f.toLowerCase() === w), s = es(); if (hit && !s.a.some(f => f[0] === hit)) { s.a.push([hit, x, y]); changed(a.y * e.cols + a.x); if (s.a.length === e.find.length) { s.tries++; win(); } else { say(hit.toLowerCase()); note("Bien vu !", "bravo"); } return; } paint(); if (n > 1 && !hit) { note("Ce mot n’est pas dans la liste."); zap(false); } }
 document.addEventListener("pointerup", ev => {
   if (!drag || ev.pointerId !== drag.id) return; const { b, f, moved } = drag; drag = null; const q = pt(f, ev);
   if (b.it.k === "cell") { if (moved) { const c = cellAt(q); setSel(null); c ? found(b.it, c) : paint(); } else if (sel?.it.k === "cell" && sel !== b && sel.it.y === b.it.y) { const s = sel; setSel(null); found(s.it, b.it); } else setSel(b); return; }
@@ -303,16 +304,16 @@ let ftimer = 0;
 function film() {
   clearInterval(ftimer); const s = st(), p = pg(), F = frame(S.pi, P, { film: 1, zone: 1 }); $("fpage").replaceChildren(F); $("film").hidden = false; $("fx").focus();
   let steps = []; const blank = fresh(p); blank.date = s.date;
-  if (p.ex[0].kind === "draw") steps = s.ex[0].a.map((o, i) => { const c = pick(blank); c.ex[0].a = s.ex[0].a.slice(0, i + 1); return { c, at: o.k === "s" ? o.p.slice(-2) : [o.x, o.y] }; });
-  else { let c = pick(blank); s.log.forEach(l => { c = pick(c); const x = c.ex[l.e]; x.a = pick(l.a); x.done = l.v === "oui"; delete x.bad; const e = p.ex[l.e], it = e.items[l.i], T = e.T?.[x.a[l.i]];
+  if (p.ex.length < 2 && p.ex[0].kind === "draw") steps = s.ex[0].a.map((o, i) => { const c = pick(blank); c.ex[0].a = s.ex[0].a.slice(0, i + 1); return { c, at: o.k === "s" ? o.p.slice(-2) : [o.x, o.y] }; });
+  else { let c = pick(blank); s.log.forEach(l => { c = pick(c); const x = c.ex[l.e]; x.a = pick(l.a || s.ex[l.e].a); x.done = l.v === "oui"; delete x.bad; const e = p.ex[l.e], it = e.items[l.i], T = e.T?.[x.a[l.i]];
       if (l.v === "non" && e.kind !== "find") x.bad = Object.keys(x.a).map(Number).filter(i => ups(e, x, i));
-      const m = it && (it.l ? [it.l[0][0], it.l[0][1] - 10, 60, 10] : T || it.m || it.h); steps.push({ c, at: !it ? null : it.k === "A" && l.i in x.a ? end2(it, e.items[x.a[l.i]]) : it.k === "cell" ? [it.h[0] + 30, it.h[1] + 14] : [m[0] + m[2] / 2, m[1] + m[3] / 2] }); }); }
+      const m = it && (it.l?.length ? [it.l[0][0], it.l[0][1] - 10, 60, 10] : T || it.m || it.h); steps.push({ c, at: !it ? null : it.k === "A" && l.i in x.a ? end2(it, e.items[x.a[l.i]]) : it.k === "cell" ? [it.h[0] + 30, it.h[1] + 14] : [m[0] + m[2] / 2, m[1] + m[3] / 2] }); }); }
   const last = pick(s); last.ex.forEach(x => { delete x.bad; delete x.miss; }); steps.push({ c: last });
   const dt = Math.max(160, Math.min(750, 24000 / steps.length)); let n = 0, at = [400, 940];
   const hand = document.createElementNS(NS, "svg"); hand.setAttribute("class", "ov"); hand.setAttribute("viewBox", P.join(" ")); hand.innerHTML = '<g class="hand"><path d="M0 0l8 34 9-9 16 22 9-7-16-21 13-3z" fill="#ffb71b" stroke="#0f2366" stroke-width="3.5" stroke-linejoin="round"/></g>'; F.append(hand); const hg = hand.firstChild;
   F.paint(blank); hg.style.transform = `translate(${at[0]}px,${at[1]}px)`;
   let ms = 0; s.log.forEach((l, i) => { if (i) ms += Math.min(45000, l.t - s.log[i - 1].t); }); const ses = Math.max(1, Math.round(ms / 1000)), tr = s.ex.reduce((a, x) => a + x.tries, 0), dn = s.ex.filter(x => x.done).length;
-  $("fsum").textContent = p.ex[0].kind === "draw" ? `${s.ex[0].a.length} gestes, ${ses < 60 ? ses + " s" : Math.round(ses / 60) + " min"}` : `${dn} exercice${dn > 1 ? "s" : ""} réussi${dn > 1 ? "s" : ""}, ${tr} essai${tr > 1 ? "s" : ""}, ${ses < 60 ? ses + " s" : Math.round(ses / 60) + " min"}`; $("fbar").style.width = 0;
+  $("fsum").textContent = p.ex.length < 2 && p.ex[0].kind === "draw" ? `${s.ex[0].a.length} gestes, ${ses < 60 ? ses + " s" : Math.round(ses / 60) + " min"}` : `${dn} exercice${dn > 1 ? "s" : ""} réussi${dn > 1 ? "s" : ""}, ${tr} essai${tr > 1 ? "s" : ""}, ${ses < 60 ? ses + " s" : Math.round(ses / 60) + " min"}`; $("fbar").style.width = 0;
   ftimer = setInterval(() => { const k = steps[n++]; if (!k) { clearInterval(ftimer); hg.style.opacity = 0; return; } if (k.at) { at = k.at; hg.style.transform = `translate(${at[0]}px,${at[1]}px)`; } F.paint(k.c); $("fbar").style.width = n / steps.length * 100 + "%"; }, dt);
 }
 const shut = () => { clearInterval(ftimer); $("film").hidden = $("toc").hidden = true; run++; au.pause(); $("go").focus(); };

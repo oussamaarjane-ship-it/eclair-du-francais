@@ -10,6 +10,7 @@ def uniq(L, d=2.5):
     for b in L:
         if not any(all(abs(p - q) < d for p, q in zip(b, o)) for o in out): out.append(b)
     return out
+couleur = lambda c: tuple(c) if isinstance(c, (list, tuple)) else () if c is None else (c,)
 TAB = {'\uf0d8': '►', '\uf0a7': '•', '\uf0b7': '•', '\uf0fe': '☑', 'Ø': '►', '\uf075': '►', '\uf077': '►'}
 class Page:
     def __init__(s, doc, n):
@@ -25,7 +26,7 @@ class Page:
         ch = []
         for c in sorted(cs, key=lambda c: ((c['top'] + c['bottom']) / 2, c['x0'])):
             t = TAB.get(c['text'], c['text'])
-            if t.strip(): ch.append((t, c['x0'], c['top'], c['x1'], c['bottom'], 'Bold' in c['fontname'], tuple(c['non_stroking_color'] or ()), c['fontname'], c['size']))
+            if t.strip(): ch.append((t, c['x0'], c['top'], c['x1'], c['bottom'], 'Bold' in c['fontname'], couleur(c['non_stroking_color']), c['fontname'], c['size']))
         """ombres : la même lettre imprimée deux fois"""
         k = []
         for c in ch:
@@ -47,8 +48,8 @@ class Page:
         """suite de points tapés au clavier = pointillé"""
         T = []; dots = []
         for t in toks:
-            m = re.fullmatch(r'(.*?[^.…]|)([.…]{4,}|…+|[.…]*…[.…]+)(.*)', t[1])
-            if m and (len(m[2]) > 3 or '…' in m[2]):
+            m = re.fullmatch(r'(.*?[^.…]|)([.…]{4,}|…+|[.…]*…[.…]+|\.{3}(?=[a-zà-ÿ]))(.*)', t[1])
+            if m and (len(m[2]) > 3 or '…' in m[2] and not (m[2] == '…' and t[1].endswith('…') and not (t[1] == '…' and any(u[1][0] == '-' and abs(u[6] - t[6]) < 3 and 0 < u[2][0] - t[2][2] < 9 for u in toks))) or m[2] == '...' and m[3][:1].isalpha()):
                 b = t[2]; n0 = len(t[1]); k1 = b[0] + (b[2] - b[0]) * len(m[1]) / n0; k2 = b[0] + (b[2] - b[0]) * (len(m[1]) + len(m[2])) / n0
                 if m[1]: T.append(['m', m[1], [b[0], b[1], k1, b[3]], *t[3:]])
                 dots.append((k1, t[6] + 1, k2, t[6] + 1))
@@ -60,10 +61,13 @@ class Page:
             q = next((o for o in D if abs(o[1] - d[1]) < 3 and d[0] - o[2] < 4 and o[0] - d[2] < 4), None)
             if q and not any(t[2][0] < d[0] + 1 and t[2][2] > q[2] - 1 and abs(t[6] - d[1]) < 5 and t[2][2] - t[2][0] > 2 and d[0] - q[2] > 2 for t in T): q[0] = min(q[0], d[0]); q[2] = max(q[2], d[2])
             else: D.append(list(d))
-        g = [(r['x0'], r['top'], r['x1'], r['bottom'], r.get('stroke'), r.get('fill'), r.get('non_stroking_color') or ()) for k in ('rects', 'curves') for r in getattr(p, k) if 78 < r['bottom'] and r['top'] < 742 and r['x1'] > 21 and r['x0'] < 616]
+        g = [(r['x0'], r['top'], r['x1'], r['bottom'], r.get('stroke'), r.get('fill'), couleur(r.get('non_stroking_color'))) for k in ('rects', 'curves') for r in getattr(p, k) if 78 < r['bottom'] and r['top'] < 742 and r['x1'] > 21 and r['x0'] < 616]
         wd = lambda b: b[2] - b[0]; ht = lambda b: b[3] - b[1]; vide = lambda b, m=2: not any(b[0] - 1 < (t[2][0] + t[2][2]) / 2 < b[2] + 1 and b[1] - 1 < mid(t[2]) < b[3] + 1 for t in T)
         s.box = uniq([b[:4] for b in g if b[4] and wd(b) > 8 and ht(b) > 8])
-        s.cases = [b for b in s.box if 8 < wd(b) < 46 and 8 < ht(b) < 30 and wd(b) < 2.2 * ht(b) and vide(b) and not any(b[0] < d[2] and b[2] > d[0] and b[1] < d[1] < b[3] + 2 for d in D)]
+        teinte = lambda c: len(c) == 4 and sum(c) > .3 or len(c) == 3 and min(c) < .85
+        s.pave = uniq([b[:4] for b in g if b[5] and not b[4] and 13 < wd(b) < 32 and abs(wd(b) - ht(b)) < 5 and b[1] > 88 and teinte(b[6]) and vide(b)])
+        hz = [l for l in s.sol if 16 < wd(l) < 200]; s.petit = s.box + [(a[0], a[1], a[2], b[1]) for a in hz for b in hz if abs(a[0] - b[0]) < 2.5 and abs(a[2] - b[2]) < 2.5 and 12 < b[1] - a[1] < 42]
+        s.cases = s.pave + [b for b in s.box if b[3] > 88 and 8 < wd(b) < 46 and 8 < ht(b) < 30 and wd(b) < 2.2 * ht(b) and vide(b) and not any(b[0] < d[2] and b[2] > d[0] and b[1] < d[1] < b[3] + 2 for d in D)]
         s.pts = uniq([b[:4] for b in g if b[5] and 3 < wd(b) < 9 and 3 < ht(b) < 9 and abs(wd(b) - ht(b)) < 1.2 and b[1] > 90], 3)
         """cellules vides d'un tableau (cadres dessinés) sans pointillé dedans"""
         s.cel = [b for b in s.box if wd(b) >= 34 and 13 < ht(b) < 400 and not b in s.cases and vide(b) and not any(b[0] - 1 < (d[0] + d[2]) / 2 < b[2] + 1 and b[1] < d[1] < b[3] + 3 for d in D) and not any(b[0] - 3 < (i[0] + i[2]) / 2 < b[2] + 3 and b[1] - 3 < mid(i) < b[3] + 3 for i in s.im)]

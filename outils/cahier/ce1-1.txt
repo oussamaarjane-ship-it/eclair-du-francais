@@ -4,16 +4,369 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 0 w pr ; tr ; dr ; br
 2 .
 3 w fromage ; fenêtre
-6+2 w br ; dr ; gr ; fr ; pr ; tr ; cr ; vr ; pr ; dr ; cr ; fr ; br ; tr ; gr ; fr
+6+2 w br ; dr ; gr ; fr ; pr ; tr ; cr ; vr ; br ; dr ; cr ; fr ; br ; tr ; gr ; fr
 12 tcP ?
+=9
+1 c"J’écris ce que j’entends : bl - cl - fl - gl" w cl ; bl ; gl ; fl
+2 w planète ; cartable ; bicyclette
+8 te( plage ; sable ; les flaques ; planche ; glisser ; vrai ; brosse ; dentifrice
+=10
+0 w bl ; br ; fr ; gr
+2 .
+3 teP plume ; train ; branche
+7 tcB elle ; branche ; belle ; pla # o
+=11
+0 w cr ; br ; dr ; fl
+2 .
+3 w clé ; glace ; flûte
+9 w ~Mercredi, promené, pré, frère ; ~cartable, livre, règle, crayon
+=12
+0 w je colorie ; je coche ; je relie ; j’entoure ; j’écris ; je colle
+4 lc 3 1 2 5 4
+=13
+0 w Le pêcheur attrape trois crabes. ; Il montre le drapeau. ; Elle lève les deux bras.
+=14
+0 o 2-11 # w O ; D ; N ; R ; G ; T ; A ; F ; E ; U ; R ; C ; É/E ; I ; O ; È/E ; ! ; C ; R ; A ; Y ; O ; C ; N ; H ; G ; E ; P ; U ; I ; E
+12 w crayon ; train ; règle ; triangle
+17 w cartable
+=15
+0 z # w ~Dans mon cartable, il y a quatre cahiers et trois livres. Il y a aussi une trousse qui contient des crayons, des stylos, une règle et une gomme.
+6 w _
 =16
 0 w ette ; elle ; ette ; erre ; elle ; elle ; enne ; esse
 3 .
-4 w elle ; elle ; erre ; enne ; elle/ette ; ette ; ette ; elle/ette
+4 w elle ; elle ; erre ; enne ; elle ; ette ; ette ; elle
 8 w princesse ; antenne
 13 w allumette ; adresse ; verre ; poussette ; chienne
 =17
-0 s taxi ; expliquer ; exercice | examiner ; exact ; exemple ; exister | genoux ; doux ; mieux | six ; dix ; soixante | dixième ; sixième ; deux
+0 s taxi ; expliquer ; exercice ; texte ; index ; extérieur | examiner ; exact ; exemple ; exister | genoux ; doux ; mieux | six ; dix ; soixante | dixième ; sixième ; deux
 11 w taxi ; exercice ; exemples
 14 w taxi ; klaxon ; prix ; soixante ; saxophone
 19 teP malaxer ; soixante ; texte ; exemple ; exercice ; mixage ; taxi ; examen
+=18
+0 te ette ; x ; erre
+2 .
+3 teP brouette ; sauterelle ; genoux ; index#2
+9 teB elle ; branche ; ettes ; ette # o
+=19
+0 w ette ; erre ; esse ; x
+2 w antenne ; boxeur ; soixante ; selle
+8 w adresse ; antenne ; verre ; texte
+=20
+0 k 1 3 4 6
+8 w ~Souligne le titre. ; ~J’entoure l’intrus. ; ~Coche la bonne réponse. ; ~Je colorie la phrase correcte. ; ~Je complète chaque liste.
+=21
+0 w Il jette les déchets dans une poubelle. ; Le professeur explique le texte. ; Elle porte des lunettes.
+=22
+0 o 1-11 # + 35x27 257,221 291,221 361,221 395,221 431,221 465,193 465,307 326,249 326,307 # w o ; u ; e ; t ; t ; a ; d ; e ; u ; l ; o ; i ; a ; n ; t ; h ; e ; e ; n
+12 w index ; marelle ; brouette ; allumette
+18 w poussette
+=23
+0 z # w ~Nous sommes à l’école. Il est dix heures. C’est la récréation. Dans la cour, les fillettes jouent à la marelle. Les garçons jouent à cache-cache.
+5 w _
+=24
+0 w geo ; gu ; gi
+2 .
+3 w pigeon ; géométrie
+7 w g ; g ; gu ; ge
+11 tcP tigre ; nageoire ; guidon
+=25
+0 w s ; ç ; t ; ss
+2 w citrouille ; lacet ; moisson
+6 teB moissone ; soupe ; maïs # o
+=26
+0 w ss ; tie ; ge ; g
+2 .
+3 teP multiplication ; céréales ; mangue
+7 tcB Les céréales ; la santé ; nageoire ; diriger ; nage # o
+=27
+0 .
+1 c"J’écris le mot qui correspond à l’image :" w station ; garage ; gâteau ; bracelet
+3 w fromage ; galette ; balançoire
+9 w ~Samira, vase, fragiles ; ~Jalal, mangé, gorge
+=28
+0 c"J’écris mon prénom, puis celui de mon camarade." w _ ; _
+7 c"Je dessine dans le cadre." d 172 262 400 505
+=29
+0 w Préparez vos bagages, nous partons en voyage./Nous partons en voyage, préparez vos bagages. ; Elle attend avec impatience dans la station./Elle attend dans la station avec impatience. ; Le médecin fait le diagnostic, le patient n’a pas de risque.
+=30
+0 f antenne ; patient ; voici ; regarde ; gorge
+6 w nageoire ; balançoire ; légumes ; glaçon
+=31
+0 z # w ~Maman, nous prépare une soupe avec des légumes, et un bon jus bien frais avec des glaçons. Je suis impatient de prendre mon goûter.
+6 w _
+=32
+0 w ien ; ier ; ion
+2 .
+3 w mécanicien ; cahier
+6 w ion ; ien ; ier
+10 tcP cahier ; mécanicien ; lion
+=33
+0 c"Je dis le mot et je l’écris." w papillon ; chenille ; maillot ; cailloux/galets
+1 w chenille ; lentilles ; oisillon
+5 teB fille ; espadrilles ; caillou ; cheville # o
+=34
+0 w illon ; ien ; iller ; ille
+2 .
+3 teP cuillère ; magicien ; récréation
+12 tcB Le magicien ; le lion ; juillet ; portail # o
+=35
+0 .
+1 c"J’écris le mot qui correspond à l’image :" w citrouille ; chevalier/cavalier ; musicien/guitariste ; abeille
+3 w opticien ; cahier ; cueillette
+7 w ~oisillon, chenille, abeille ; ~magicien, lion, cavalier
+=36
+0 w 2 ; 1 ; 4 ; 3
+7 w ~Prends ; ~la page 32 de ton livre ; ~Lis ; ~le texte silencieusement ; ~Réponds ; ~tout seul aux deux premières questions ; ~Tracez ; ~un tableau de deux colonnes ; ~Écrivez ; ~les mots où vous entendez le son [s] ; ~Écrivez ; ~les mots où vous entendez le son [z]
+=37
+0 w La fillette met un joli maillot. ; La chenille et l’abeille sont des insectes./L’abeille et la chenille sont des insectes. ; Voici un cuisinier et un mécanicien./Voici un mécanicien et un cuisinier.
+=38
+0 o 1-7 # w c ; e ; l ; i ; l ; l ; e
+8 w lion ; pharmacien ; chenille ; maillot
+=39
+0 z # w ~Les yeux de ce chien brillent, ils sont bien ouverts. Il aboie quand quelqu’un passe près de son maître, le gardien de la villa.
+5 w _
+=40
+1 q
+5 c"Je lis le texte : Le coffret du savoir" v
+=41
+0 c"Je lis la fin du texte." v
+7 .
+8 q
+14 q
+16 q
+=42
+0 te cr ; ette#1 ; elle#2 ; fr#2
+2 w terre ; guêpe ; cartable ; tasse
+5 w citrouille ; orange ; taxi ; rouge
+8 j # w Les oiseaux volent dans le ciel.
+=43
+0 w fr ; br ; t ; s ; cr ; ss
+2 w elle ; gu ; g ; erre ; ette
+4 w taxi ; boxeur ; mangue ; balançoire
+7 w Il explique l’exercice à son camarade.
+=44
+1 F 3 # k?
+4 w _
+=45
+0 z # w ~Le pire, c’est les spaghettis à la bolognaise. Impossible d’en avaler la moindre bouchée avant d’avoir calculé la longueur totale d’un kilo de spaghettis mis bout à bout et évalué le prix de revient par portion de 20, 50 et 250 grammes. Quand j’ai terminé mes calculs, les spaghettis sont froids, et immangeables.
+11 c"J’écris le texte dicté." w _
+=46
+1 F 2 4 5
+6 F 7 8
+=47
+0 w _ ; _ ; ~les spaghettis ; _
+10 w ~Elle est médecin.
+=48
+0+2 c"J’écris mon premier jet." F 1
+=49
+0+2 c"J’écris mon deuxième jet." F 1
+=50
+1 F 5 # k?
+6 w _
+=51
+0 z # w ~Au début, la maman souriait, toute fière de son génie de fils, mais très vite son sourire a viré à la grimace, et, quand j’ai eu fini, elle semblait avoir pris un sérieux coup de vieux. À table, elle ne m’a demandé ni de calculer, à la virgule près, le nombre de petits pois par invité, ni d’évaluer la circonférence, la surface et le volume du gâteau d’anniversaire.
+12 c"J’écris le texte dicté." w _
+=52
+1 w _
+8 w _
+=53
+0 w _
+10 w la plage ; le restaurant ; la forêt ; l’aéroport
+=54
+2 tsL 4 5
+7 c"J’entoure le mot qui porte la majuscule au début de chaque phrase et j’indique le nombre de phrases." te C’est ; Toute ; Jalal ; Il # w 4
+13 w Le professeur explique la leçon. Elle achète des livres et des cahiers.
+=55
+2 te sert ; embrasse ; allons ; visiterons
+7 w écrivons/écrire ; visitent/visiter ; travaille/travailler ; dessines/dessiner
+14 ts portent ; obéit ; fermes ; prenons
+=56
+2 s courageux ; rouge | garçon ; marigot ; regarde ; regagne
+11 tbP guidon ; guitare ; gourmand ; virgule ; légume ; baguette
+17 w _
+=57
+2 w B ; D ; F ; H ; T ; U ; W ; X
+6 w beurre - forêt - maison - travail ; cirque - drone - jupe - ville ; armoire - groupe - sac - vélo
+=58
+1 F 3 # k?
+4 w _
+=59
+0 z # w ~Il était un village dans lequel vivaient trois frères. L’aîné prit son arc et ses flèches, et s’en alla chasser. Il s’installa près d’un fleuve dans lequel vivaient des poissons. Il banda son arc, et une flèche toucha un poisson que le frère plaça sous une pierre.
+8 c"J’écris le texte dicté." w _
+=60
+1 w _
+8 w _
+=61
+0 w _
+12 w l’automne ; l’été ; ~l’Aïd el-Kébir (l’Aïd al-Adha)
+=62
+1 w _
+=63
+0 n # w B ; A/C ; C/A
+12 w ~Souligne les verbes. ; ~Mets une croix devant les noms de garçons./Mets une croix devant les prénoms. ; ~Écris (colorie) en vert les prénoms de filles.
+=64
+2 w déclarative ; interrogative ; interrogative ; déclarative
+8 w . ; ? ; ? ; . # tseL 11 12 | 10 13
+15 w Est-ce que je peux disposer ? ; Est-ce que tout le monde est parti ? ; Est-ce que les élèves cherchent le stylo ?
+20 w Qui ; Où/Comment/Quand ; Quand/Comment ; Pourquoi/Comment
+=65
+2 tcccP avant ; hier | maintenant ; aujourd’hui | demain ; bientôt # C bleu jaune rouge
+7 x 0 5 7
+13 b # w 2 ; 1 ; 3 ; ! ; ! ; !
+=66
+2 teP une maison ; diviser ; une musique
+6 c"Je touche les mots où j’entends [s]." teP tapis ; boisson ; citron ; sardine ; adresse ; farce ; poste ; tasse ; leçon ; poisson
+10 w ! ; poisson ; cinq ; rose ; vase/fleurs ; zèbre
+13 s respecter | classe | place ; leçon | punition | maison | zèbre
+=67
+2 w balai - banc - barrière - bateau - boule ; danse - dé - dire - domino - dune
+8 w animation - animaux - animer - anniversaire ; poule - pousse - poussette - poux ; ligament - ligue - lire - livre
+=68
+0 .
+1 c"Je lis le texte : L’aïeul et le petit-fils" v
+24 v
+=69
+0 w _
+16 w ~yeux, oreilles, genoux, mains ; ~grand-père, fils, bru, papa, maman ; ~cuillère, plat, écuelle ; ~tristement, larmes, soupir
+20 w ~le grand-père (l’homme vieux) ; ~le grand-père (le vieillard) ; ~le grand-père (le vieillard)
+27 .
+28 q
+=70
+1 c"J’entoure le mot qui porte la majuscule au début de chaque phrase." te Tous ; Ils ; Les
+5 w Ma cousine assiste à mon anniversaire.
+8 w Mon neveu est au CP. ; Son oncle est médecin. ; Tous les enfants sont dans la piscine./Les enfants sont tous dans la piscine. ; Sa tante est professeure de français.
+20 w _
+=71
+1 ts accueille ; range ; s’occupe ; taille ; Porte-t-elle
+7 w ~nettoient ; ~sont ; ~fête ; ~prépare
+12 w Hier ; demain ; Aujourd’hui
+16 w _
+=72
+1 w ~plage, rage, sage, gage, âge, genou, gilet, givre, gibier ; ~gare, gorille, grand, gris, goulotte, goût, guide, grave, aggraver, agrandir, égout, aiguille
+6 w ~classe, place, grimace, façade, recyclage, ficelle, tousser, opération, citron, sirop, maçon, recevoir, reçu, attraction
+=73
+1 w Q ; N ; H ; U ; K
+7 F 8 # w A - B - C - D - E - F - G - H - I - J - K - L - M - O
+9 w souriant - souriceau - sourire - souris - sourd ; roue - rouge - route - routier - routine ; ~courbe, courgette, courir, court, courtoisie ; louche - loup - lourd - lourdeur - louve ; ~préalable, prépare, prétendre, prévenir, prévention
+=74
+0 q
+=75
+0 w acheter - achever - adore - adresse - appeler - apporteront ; adore ; adresse ; achever ; acheter ; apporteront ; appeler ; ~Est-ce que demain, ils apporteront tout le matériel nécessaire avant d’appeler le technicien ?
+10 s espérer ; ésotérique | essence ; poisson | reçu | | poison ; voisin ; voisinage ; vaporiser ; vaporisation | zéro ; zone
+=76
+1 F 3 # k?
+4 w _
+=77
+0 z # w ~Tous les animaux sont stupéfaits. « Mais, nous sommes là, nous », murmure Totor le castor qui, pour une fois, ne songe plus à plaisanter. C’est incroyable, et pourtant, ce matin, Solange est partie.
+7 c"J’écris le texte dicté." w _
+=78
+1 F 2 3
+4 F 5 7
+=79
+0 c"J’écris ce que remplace chaque mot." w _
+13 w ~sur un terrain de football (au stade) ; ~dans la chambre ; ~dans une voiture
+=80
+0+2 c"J’écris mon premier jet." F 1
+=81
+0+2 c"J’écris mon deuxième jet." F 1
+=82
+1 F 3 # k?
+4 w _
+=83
+0 z # w ~Hérisson se prépare à hiberner. Comme il n’a jamais vu l’hiver, il demande à son ami Lapin de lui garder un petit peu d’hiver. Mais comme il sait que Lapin a une mauvaise mémoire, il lui a écrit un message sur l’écorce d’un arbre.
+9 c"J’écris le texte dicté." w _
+=84
+1 w _
+8 w _
+=85
+0 c"J’écris ce que remplace chaque mot." w _
+11 w joie ; jalousie ; colère ; peur
+=86
+2 w ~Comme il est brave ! C’est vraiment très utile d’apprendre à lire ! Quelle gentille maman ! Qu’il est content !
+8 w ~Écoute ton ami. Élaborez des règles. Parle à ton ami. Rangeons nos affaires.
+15 tesL 17 19 19b 20 | 17b 18 18b 20b
+=87
+2 tbP peut ; voient ; rencontre
+6 l 3 4 1 2
+11 w ~regarder, chercher, prendre, préparer
+17 ts manger ; regarder ; écouter ; s’occuper ; avons ; font ; aiment ; dois
+=88
+2 w _
+11 tbP citron ; chameau ; un banc
+20 w ~kilogramme, cholestérol, coq, accompagner, sac, nuque
+=89
+2 s un panda ; une pie ; une vache ; un ours | rouge ; verte ; bleu ; gris | un kiwi ; une banane ; une pomme ; une poire
+8 w arbres/les arbres/arbre ; métiers/les métiers/métier ; mois/les mois/les mois de l’année
+13 w ~une courgette - des oignons - une pomme de terre - des artichauts ; ~le football - le rugby - la natation - le patinage ; ~un crayon - des ciseaux - une règle - une gomme
+23 tbP moulin ; banane
+=90
+1 F 3 # k?
+4 w _
+=91
+0 z # w ~Le hérisson fait exprès de tomber dans les pommes ! Ainsi, il les transperce avec ses piquants et ne se fatigue pas à les transporter jusqu’à son nid.
+7 c"J’écris le texte dicté." w _
+=92
+1 w _
+8 w _
+=93
+0 w _
+11 w ~d’un hélicoptère ; ~d’un bateau de croisière (un paquebot)
+=95
+1 te Dessine ; Complète ; Encadre ; souligne ; Explique ; retrouve ; Coche ; Entoure ; Colorie ; Barre
+11 w _
+=96
+2 teL 4 4b 5 5b 6b
+7 w ~n’… pas, n’… rien, ne … plus, n’… personne
+9 w ne ; pas/plus/jamais ; n’ ; pas/plus ; n’ ; pas/plus/jamais ; ne ; pas/plus ; n’ ; personne
+16 teL 19 20
+=97
+2 s joue ; mangez ; rêve ; travailles ; dessine | sentir ; grandir ; arriver ; sortir ; laver
+8 w ~prends, va, aime, va ; ~prendre, aller, aimer, aller
+15 w _
+=98
+2 w ~lampe, bombe, tombe, emmène, temps, tambour, pompe
+7 tbP une bonbonnière
+13 w _
+=99
+2 c"J’écris le mot de base de chaque liste :" q # w grand ; lait ; peur
+6 tbP accrocher ; accroupi ; peau ; potable ; présent ; presser
+11 w dessin ; vertébrale ; explications/explication
+15 w avertissement ; animateur ; grincement
+=100
+0 .
+1 c"Je lis le texte : Pourquoi les hérissons ont-ils des piquants ?" v
+14 v
+=101
+0 w _
+11 w ~C’est avoir la peau brûlée par le soleil.
+13 w _
+16 w ~les hérissons ; ~le hérisson gourmand ; ~le hérisson gourmand ; ~les hérissons
+=102
+1 tesS 3 4 | 2 4b
+5 w Les fourmis ne s’entraident pas entre elles. ; Le hérisson a des piquants. ; Le caméléon ne change pas de couleur.
+10 w Le chien garde les bêtes. ; Il faut dormir dans la classe./Il faut toujours dormir dans la classe. ; Je mange des piments forts./Je mange encore des piments forts.
+17 w _
+=103
+1 ts accueille ; continue ; cesse ; est ; Porte-t-elle ; va
+7 te sortir ; voyager ; faire ; préparer
+12 w ~visiter, partir, écouter
+17 w _
+20 te( résoudre ; préparer ; participer ; faire
+=104
+1 w _
+11 w m ; n ; m ; m ; m ; n ; m ; n ; n ; m ; n ; m ; n ; n ; n ; m
+=105
+1 w adroit ; acte ; blanc
+5 w ~dortoir, endormir ; ~calmer, calmement ; ~cafetière, cafétéria
+10 w outils/les outils ; insectes/les insectes ; nombres/les nombres ; chiens/les chiens ; repas/les repas ; opérations/les opérations/calculs ; véhicules/les véhicules/moyens de transport/les moyens de transport/transports
+=106
+0 q
+=107
+0 tsL 2 3 5 # w Ne faites pas de bruit. ; Ne frappez pas le chat. ; Ne jetez pas les ordures par terre.
+10 tr donne ; venons ; cesses ; finiras-tu ; Prépare ; vont # w donner ; venir ; cesser ; finir ; préparer ; aller
+17 w cc ; ~compagnon ; ~compagnie ; ~coureur ; ~course ; ~chrono ; ~chronométrer ; ~acrobatie ; ~acrobatique
+23 w vêtements/les vêtements/habits ; poissons/les poissons ; véhicules/les véhicules/moyens de transport/les moyens de transport/transports
+27 w _
+=94
+1 Q Quel est le rôle de chacun des membres de la fourmilière ? | Comment les dauphins répartissent-ils leurs tâches ? | Est-ce que le benjamin est intelligent ? Justifie ta réponse. | Qui est-ce qui commande chez les éléphants ? | Qui est-ce qui s’occupe des éléphanteaux ? | Quel est l’esprit qui règne entre les animaux ? | Que peut-il arriver si un animal n’accomplit pas sa tâche ? | Que remplace « elle » dans « Elle barrit pour donner l’alerte » ? | Que remplace « lui » dans « …et tous lui obéissent. » ? | Que remplace « les » dans « …pendant que les autres les dévorent. » ? | Que remplace « les occupants » dans « …quand les occupants sont plus d’un million » ?
