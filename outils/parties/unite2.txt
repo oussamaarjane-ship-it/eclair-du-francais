@@ -1,0 +1,111 @@
+@42
+1 | Projet | 1=Réaliser l'arbre généalogique de sa famille.
+2 | Je découvre mon projet | [270 178 360 290]=Papy; [430 138 506 230]=Papy; [144 250 212 337]=Mamy; [485 206 566 280]=Mamy; [364 274 467 392]=Papa; [260 306 351 414]=Maman; [158 340 236 416]=une femme; [264 425 345 504]=un garçon; [460 394 537 470]=une fille; [558 300 629 368]=une fille
+[175 677 385 700] | Je réalise mon projet | [105 722 450 743]=Réalise l'arbre généalogique de ta famille.; 15=Choisis des photos de tes parents.; 17+18=Choisis les photos de tes grands-parents paternels et maternels.; 21=Choisis des photos de tes frères.; 23=Choisis des photos de tes sœurs.; 25+26=Colle chaque photo à sa place.; 28+29=Prépare des photos d'autres éléments de ta famille.; 31=Prépare-toi à une présentation.; 33-35=Prépare-toi à parler des liens dans ta famille.
+@43
+0 | J'améliore mon projet | 1=Je vérifie si :; 3-6=les photos de mes grands-parents sont collées en premier.; 9-11=les photos de mes parents sont collées juste après.; 13-16=les photos de mes frères et sœurs sont bien collées à leurs places.; [838 334 1121 379]=je peux parler des liens dans ma famille.; 24=J'ai bien :; 27=organisé mon arbre.; 28=préparé ce que j'ai à dire.; 31=accompli ma tâche.; 7=les grands-parents; 17,18,25,26=les parents; 29,30=les enfants
+32 | Je partage mon projet | 36+37=Je prends la parole.; 38=Je présente mon travail.; 40-42=Je parle des liens dans ma famille.; 45=J'articule bien.; 46=Je regarde mes camarades quand je parle.; 48=Je réponds aux questions de mes camarades.; 49+50=J'écoute attentivement les présentations des autres élèves.; 51=Je pose des questions.
+@45
+2 | Je produis | 3=la famille; 4=les parents; 5=Mila; 6=Imam; 10=la maison; 8=la chambre; 9=la cuisine; 13=la salle de bain; 14=le salon
+@46
+~ | La lettre o | 2-5=/o/
+9 | J'entends | [825 260 950 335]=un bureau; [975 241 1100 334]=un tableau; 11=une moto; [1305 237 1458 333]=un vélo
+13 | J'entends, je vois | 14-17=/o/; 18=un polo; 19=la peau; 20=l'eau; [878 601 933 629]=polo; 21,22=peau/eau; [816 631 998 717]=polo; [1048 631 1230 717]=peau; [1282 631 1464 717]=eau
+24 | Je lis | 25-45=lo/mo/po/leau/mau/Loli/mamo/popu/lalolu/papaupi/mameaumi/pipopu/lopo/molo/polo/eau/pot/peau/maux/pomme/mot; 46=Amal a une pomme.; 47=Le polo de papa est sur le lit.
+@47
+1 | Je comprends | 2,3=une pomme/pomme; [57 110 706 470]=le jardin; 8+9=Mila et Paul sont dans le jardin.; 11+10=Paul a une pomme.; 13+12=Mila a un pot.
+15 | Je retiens | 17-21=pomme/Paul/polo/pot/l'eau; 24-26=peau/maux/mot
+<16 | Mots outils | 23=dans
+@48
+~ | La lettre n | 2-5=/n/
+6 | J'entends | 10=un bonnet; [974 245 1137 300]=des lunettes; [1148 212 1302 316]=une banane; [1322 230 1459 295]=un domino
+13 | J'entends, je vois | 14-17=/n/; 18=la lune; 19=une nappe; 20=/n/; 21,22=lune/nappe; [832 596 1050 683]=lune; 23=nappe
+25 | Je combine | 36=/n/; 37=/a/; 38=na; 45=/n/; 46=/o/; 47=no; 55=/n/; [923 882 942 904]=/u/; 56=nu; 60=/n/; 61=/i/; 62=ni
+27 | Je lis | 28-34=na/nu/ni/neau/nau/no/nina; 39-43=nini/nanino/ninaneau/polina/nonilu; 48=naminu; 49-53=nid/Manal/Pauline/animal/nappe; 57=Mina a un animal.; 58=La lapine est sous le lit.; 63+64=Pauline plane au-dessus des Alpes.
+@49
+1 | Je comprends | 2,3=un nid/nid; [57 110 706 470]=le jardin; [73 487 548 590]=Mila et Pauline sont dans le jardin.; 9=Mila a une lapine.; 10=La lapine est près du nid.; 11=Dans le nid, il y a des plumes.
+13 | Je retiens | 15-19=lapine/nid/nappe/Pauline/animal; 24,25=Manal/lune
+<14 | Mots outils | 21,22=sous/près; [597 895 621 911]=du; 23=il y a
+@50
+2 | Je m'entraîne | 3+4=Mina plie la nappe.; 5=Pauline est une Alpine. Elle plane au-dessus des Alpes.; 6+7=Dans le nid, il y a des plumes.; 8=C'est la lapine de Pauline.
+10 | Je construis | 11-15=Pauline/Alpes/lapin/nid/nappe; 17=animal; 19=polo; 27=Alpine; 29=plume; 31-34=pomme/plie/plane/Manal; [1090 514 1145 536]=il y a; [1148 514 1193 532]=dans; 18=avec; 21-26=c'est/est/et/sont/du/elle; 30=au-dessus
+35 | J'apprends | 36=Paul a une pomme.; 37=Il a une pomme.; 38=Pauline a une lapine.; 39=Elle a une lapine.
+@51
+1 | Je dis | 4=des lunettes; 2+3+7+8=un domino; 5=un lapin; 6=une pomme; 9=un nid; 10=une plume; 11=un ordinateur; 12=une banane; 13=un pot; 14=un polo; 15=un bonnet; 16=une nappe; 17=un bureau; 18=un tableau; 19=une moto; 20=un vélo
+21 | Je lis des mots | 22-35=Manal/pomme/polo/nappe/plane/pot/maux/nid/lapine/Pauline/Mina/Paul/peau/mot
+36 | Je lis des mots outils | 37-44=au-dessus/dans/avec/sous/sur/près/du/des; 45+46+47=il y a; 48-55=aussi/voici/voilà/c'est/ils/elle/un/une
+@53
+2 | Je produis | 3=papy; 4=papa; 6,7=un garçon; 5=maman; 10=un immeuble; 8=une armoire; 9=un lit; 11=une table; 13=un canapé; 14=une télévision; 15=une cuisinière
+@54
+~ | La lettre é | 2-5=/é/
+9 | J'entends | 11=un nez; 12=un bouquet; 13=l'école; [534 202 705 325]=une boucherie
+17 | J'entends, je vois | 18,16,19,20=/é/; 21=une épée; 22=un minet; 23=un nez; 25-27=épée/minet/nez; 29,28,30=épée/minet/nez
+32 | Je combine | [78 780 104 801]=/m/; 35=/é/; [243 779 284 802]=mé; [80 833 99 858]=/p/; [155 833 187 853]=ez~é; [240 833 286 858]=pez~pé; [78 884 104 904]=/m/; [160 882 183 904]=et~é; [238 882 286 904]=met~mé; 52=/l/; [158 937 183 957]=er~é; 53=ler~lé
+33 | Je lis | 36-41=mez~mé/lé/met~mé/nez/pé/per~pé; 42-45=mémomé/popépi/lulilé/ninané; 47=mamumez; 49=Imam a mal au nez.; 50=Paul a une épée.; 54=Émile est pâle.
+@55
+1 | Je comprends | 2,5=une épée/épée; 8=Imam a mal au nez.; 9=Imam est pâle. Il a mal au nez.; 10+11=Il est allé à l'hôpital.
+13 | Je retiens | 15-18=nez/minet/pâle/allé; 22,23=épée/mal
+<14 | Mots outils | 20,21=à/au
+@56
+~ | La lettre t | 2-5=/t/
+6 | J'entends | 8=un tableau; [234 232 364 292]=une tortue; 9=un stylo; [530 225 686 293]=une voiture
+11 | J'entends, je vois | 12-15=/t/; 16=une mallette; 17=des patates; 18=/t/; 19=mallette; 20-23=Mila a des patates.; 24=mallette; 25=Mila a des patates.
+27 | Je combine | 31=/t/; 32=/i/; 33=ti; 48=/t/; [161 808 180 826]=/u/; 49=tu; 54=/t/; 55=/a/; 56=ta; 67=/t/; 68=/é/; 69=té; 74=/t/; [161 942 180 960]=/o/; 75=to
+29 | Je lis | 34-46=to/tu/tau/ti/teau/té/ter~té/pattes/auto/tapis/petit/moto/laitue; 50-52=petite/télé/tomate; 57-60=C'est à qui ce plat de pâtes aux tomates ?; 61-65=Ce plat de pâtes aux tomates est à Téo.; 70-72=Les lunettes de Tati sont sur le lit.; 76=Imam a une petite moto.
+@57
+1 | Je comprends | 2,3=une tomate/tomate; 6=la famille à table; 7+8=Tati, Nathalie et Téo sont à table.; 9=Les pâtes aux tomates sont à Téo. L'omelette est à Nathalie.; 10=Le thé est à Tati et les patates sont à Mila.
+12 | Je retiens | 14-16=mallette/pattes/patates; 21-23=tomates/pâtes/pattes
+<13 | Mots outils | 18-20=aux/ce/qui
+@58
+2 | Je m'entraîne | 3-5=Amal a un plat de pâtes aux tomates.; 6=Paul a une épée.; 7=Imam a mal au nez.; 8+9=C'est un plat de patates.; 10=Émile est pâle.; 11+12=Les lunettes de Tati sont sur le lit.
+14 | Je construis | 15-17=plat/épée/nez; 21,22=Imam/mal; 26=lit; 30=pâtes; 36-38=tomate/Tati/lunettes; 18-20=sur/ce/aux; 23=au; [316 591 344 609]=est; [360 591 405 609]=sont; 25=de; 27-29=a/qui/ce; 31-35=à/un/des/les/sous
+40 | J'apprends | 41=À qui est ce plat de patates ?; 42=Il est à Téo.; 43=À qui est ce thé ?; 44=Il est à Tati.
+@59
+1 | Je dis | 4=un plat; 2=une voiture; 3=un minet; 5=un tapis; 6=une moto; 7=une télévision; [1020 345 1128 440]=une tasse; [1132 317 1227 455]=un bouquet; 9=l'école; 10=un stylo; 11=un tableau; [984 512 1110 567]=une tortue; [1114 485 1282 608]=une boucherie; [1285 526 1450 596]=une voiture
+13 | Je lis des mots | 14-24=pattes/auto/tapis/épée/moto/minet/petite/télé/nez/tomates/nattes
+25 | Je lis des mots outils | 26-46=ce/sur/à/avec/une/voici/sur/aux/est/sont/de/au-dessus/sous/dans/qui/près/du/le/la/un/une
+@60
+3 | Je lis des syllabes et des pseudo-mots | 4-14=no/teau/to/né/nez/tez~té/nénomet/tunoté/neautétotonau/nénotoné/téneau
+15 | Je lis des mots | 16-26=lunettes/pattes/auto/tapis/épée/minet/télé/nez/tomates/nattes/patates
+27 | Je lis des mots outils | 28-48=ce/sont/son/est/sur/et/avec/dans/au/aux/qui/dans/près/du/sous/au-dessus/il y a/un/une/voici/voilà
+49 | Je lis des phrases | 50=Les lunettes de Tati sont sur le lit.; 51=Ce sont les patates de Mila.; 52=Ces pommes sont à qui ?; 53=Ce sont les lunettes d'Émile ?; 54+55=Voici un plat de pâtes aux tomates.; 56=L'animal a mal aux pattes.
+@61
+1 | Je construis | 2-5=lunettes/lit/Mila/nez; 24=tatie; 26=patates; 40-43=omelette/mal/plat/Imam; 7+8=au-dessus; 9,10=à/c'est; 12-18=un/est/une/et/il/ce/a; 22,19,23,20=sous/du/qui/dans; 27-30=avec/il y a/au/aux; 33-35=voici/voilà/aussi; 37=les
+@63
+2 | Je produis | 3=la famille à table; 4=Mila et Imam; 5=maman; 7=Mila; [403 420 455 541]=Imam; [455 330 522 541]=papa; 11=la table; 9=un poulet; 8=un poisson; 10=une salade; 12=du fromage; 13=du pain; 14=des crêpes; 15=du lait; 16=un jus d'orange; 17=un thé; 18=un gâteau; 19=un café
+@64
+~ | Les lettres e, eu | 2-5=/e/; 6=/eu/
+7 | J'entends | 9=un feu; 10=un pneu; [1184 208 1260 312]=un œuf; 12=des cerises
+14 | J'entends, je vois | 15-18=/e/; 19=un nœud; 20=un pneu; 21=une pelote; 22-24=nœud/pneu/pelote; [816 595 998 681]=nœud; [1048 595 1230 681]=pneu; 25=pelote
+27 | Je combine | 30=/l/; 31=/e/; 32=le; 42=/m/; 43=/e/; [1005 818 1042 838]=me; 46=/n/; 47=/e/; 48=ne; [842 908 858 932]=/p/; 55=/e/; [1008 908 1037 932]=pe; 59=/t/; 60=/e/; 61=te
+28 | Je lis | 33-40=lemime/lotemi/lupemi/pumemu/metipo/leloli/pepopu/nenoni; 44=memomu; 49-53=peu/pneu/pelote/nœud/petit; 56+57=Le petit pneu est à plat.; 62=La pelote est sous le lit.
+@65
+1 | Je comprends | 2,3=un pneu/pneu; [54 98 704 603]=la chambre d'Imam; 4=un tableau; 6=Mamy est étonnée. Le petit Imam est au lit !; 7=Il est tout pâle. Il a mal au nez.; 8=Il ne peut pas aller chez elle.
+10 | Je retiens | 12-16=pneu/peu/pelote/peut/petit; 21-24=étonnée/pâle/aller/mal
+<11 | Mots outils | 18-20=tout/au/chez
+@66
+~ | La lettre r | 2,4,6,8=/r/
+9 | J'entends | [828 210 966 309]=un râteau; 11=un ordinateur; [1154 231 1308 291]=une voiture; [1329 207 1438 316]=un parapluie
+13 | J'entends, je vois | 14-17=/r/; 18=une mare; 19=la terre; 20=/r/; 21,22=mare/terre; [816 585 1032 670]=mare; [1248 585 1465 670]=terre
+24 | Je combine | 32=/r/; 33=/a/; 34=ra; 40=/r/; [923 805 940 823]=/u/; 41=ru; 56=/r/; 57=/i/; 58=ri; 61=/r/; 62=/o/; 63=ro; 68=/r/; 69=/e/; 70=re
+26 | Je lis | 28-31=rarori/rureri/réroru/rerurora; 35-38=ralonu/liruno/niruluna/nerilonu; 42-54=mare/rame/tarte/partir/lire/perle/rue/tortue/rire/rit/rare/rat/terre; 59=râteau; 64+65=La tortue est dans la mare.; 66=Mila prépare une tarte aux pommes.; 71+72=Des rats partout ! Il en a marre.
+@67
+1 | Je comprends | 2,4=la terre/terre; [54 96 705 446]=la maison de Mamy; 6=Mamy prépare une tarte. Imam n'est plus au lit.; 7=Il est avec Mila dans la rue.; 8-10=Papa : Tu n'as plus mal au nez, Imam ?; 11-13=Imam : Non papa, je me porte bien.; 14-16=Papa : Prépare alors ton cartable, tu partiras à l'école.; 17+18=Imam : Mila ira avec moi ?; 19-22=Mila : Je prépare les tartes aux pommes pour les mettre dans nos cartables.
+24 | Je retiens | 26-31=pelote/pneu/nœud/rat/terre/rare; 39-44=parler/partir/rire/tortue/râteau/rue; 48-52=lire/mare/tare/tarte/mettre
+<25 | Mots outils | [505 859 583 878]=ne… plus; 32-34=alors/moi/je; 36-38=tu/ton/bien; 45-47=non/nos/me; 53=partout
+@68
+2 | Je m'entraîne | 3=Mamy prépare des tartes.; [851 189 1240 232]=Imam partira à l'école avec Mila.; [851 234 1055 262]=Elle porte un pull.; 5=Amal prépare une tarte aux prunes.; 6+7=Amira attrape une tortue dans la rue.
+9 | Je construis | 10-12=Amira/prépare/Amal; 19=tarte; 22=rue; 29,30=prunes/tortue; 32=attrape; 34=porte; 14=ne… plus; 16,17=moi/je; 20=aux; [1133 591 1177 610]=dans; [1198 589 1211 610]=à; 23-26=bien/la/une/me; 28=partout
+36 | J'apprends | 37=Imam a mal au nez.; 38=Imam n'a plus mal au nez.; 39=Mamy est étonnée.; 40=Mamy n'est plus étonnée.
+@69
+1 | Je dis | 2=un feu; [200 165 275 268]=un œuf; 4=une tarte; 5=des cerises; [72 282 150 405]=une rame; 8=un pneu; 6=une pelote; 7=un nœud; 9=une rue; 10=une tortue; 11=la terre; 12=un rat; 13=une mare; [70 514 205 612]=un râteau; 14=un ordinateur; 15=une voiture; 16=un parapluie
+17 | Je lis des mots | 18-33=rat/rire/râteau/pelote/tortue/rame/mare/tarte/marre/pneu/peu/partir/mettre/nœud/rue/terre
+34 | Je lis des mots outils | 35-58=sont/aussi/ce/chez/partout/bien/alors/pour/avec/ton/tu/moi/je/non/ne… plus/en/voici/voilà/il y a/un/une/des/le/la
+@70
+~ | Les lettres | 0=/o/; 1=/n/; [1381 30 1396 53]=/é/; [1420 36 1436 53]=/e/; 5=/r/; 6=/t/
+7 | Je lis des syllabes et des pseudo-mots | 11-29=ré/to/nez/ta/te/té/ro/re/ne/na/teau/no/rotené/terone/rétone/tonère/renetuto/roreré/toteté
+30 | Je lis des mots | 34-50=pelote/pneu/nœud/épée/rat/terre/rare/nez/parler/partir/rire/tortue/râteau/rue/lire/mare/tare
+51 | Je lis des mots outils | 55-86=voilà/voici/ils/la/sont/aussi/son/en/le/les/un/une/de/des/sur/elle/il/avec/à/est/c'est/et/non/alors/moi/tu/je/qui/ne… plus/sous/au-dessus/près; 87+88+89=il y a; 90-94=tout/aux/bien/non/partout
+95 | Je lis des phrases | 99-106=Les lunettes de Tati sont sur le lit./Imam n'a plus mal au nez./Ce sont les patates de Mila./Amira prépare une tarte aux prunes./Ces pommes sont à moi./Mila attrape une tortue dans la rue./Émile ! Ces lunettes sont à qui ?/Imam n'est plus au lit.; [820 942 1137 962]=Voici un plat de pâtes aux tomates.; [1143 942 1388 962]=La tortue est dans la mare.
+@71
+1 | Je construis | 2-6=lunettes/nez/Mamy/prunes/mare; 9=prépare; 24=tortue; 29=porte; 39-43=tatie/Imam/mal/rue/tarte; 7,8=ne… plus/alors; 10-22=moi/je/de/aux/dans/à/bien/au/me/les/la/elle/de; 25-27=des/sur/avec; [293 589 326 606]=son; [344 589 388 606]=sont; [406 589 453 606]=voici; [470 585 483 606]=à; 31-38=c'est/un/est/une/et/il/ce/a
