@@ -130,7 +130,7 @@ function paper(n){
   const parts = partsOf(n), spots = parts ? "" : E.page.acts.filter(a => a.pdfPage === n && a.hotspot && /^(quiz|exercice)$/.test(a.type)).map(a => { const [x, y, w, h] = a.hotspot; return `<a class="hot" href="#${a.id}" data-id="${a.id}" style="left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${h * 100}%" aria-label="Faire l’exercice : ${esc(a.title)}"></a>`; }).join("");
   const zones = parts ? spoken(n, parts) : E.page.readable(n).map((z, i) => { const [x, y, w, h] = z.b; return `<i class="hot k-read" data-id="read-${S.lv.id}-${n}-${i}" style="left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${h * 100}%"></i>`; }).join("");
   const badge = parts && !act ? parts.length < 2 ? "" : `<button class="lv-play" type="button" data-play="${n}" aria-label="Écouter la page" title="Écouter la page">${svg("son")}</button>` : !o || S.toc?.books && o.act?.type === "chant" ? "" : act ? `<a class="lv-play" href="#${act.id}" data-id="${act.id}" aria-label="${o.label}" title="${o.label}">${svg("crayon")}</a>` : `<button class="lv-play" type="button" data-play="${n}" aria-label="${o.label}" title="${o.label}">${svg("son")}</button>`;
-  const mots = S.toc?.books ? Object.values(S.imagier || {}).flatMap(p => p.words).filter(w => w.p === n).map(w => { const [x, y, a, b] = w.b; return `<button class="lv-mot" type="button" data-mot="${esc(w.w)}" style="left:${x * 100}%;top:${y * 100}%;width:${a * 100}%;height:${b * 100}%" aria-label="Écouter : ${esc(w.w)}"></button>`; }).join("") : "";
+  const mots = !parts && S.toc?.books ? Object.values(S.imagier || {}).flatMap(p => p.words).filter(w => w.p === n).map(w => { const [x, y, a, b] = w.b; return `<button class="lv-mot" type="button" data-mot="${esc(w.w)}" style="left:${x * 100}%;top:${y * 100}%;width:${a * 100}%;height:${b * 100}%" aria-label="Écouter : ${esc(w.w)}"></button>`; }).join("") : "";
   const lesson = Object.entries(S.lessons || {}).find(([, l]) => l.page === n);
   const son = lesson ? `<a class="lv-play lv-lesson" href="#${S.lv.id}-lecon-${lesson[0]}" aria-label="Leçon interactive : ${esc(lesson[1].title)}" title="Leçon interactive : ${esc(lesson[1].title)}">[${esc(lesson[1].sound)}]</a>` : "";
   const songs = E.page.acts.filter(a => a.pdfPage === n && a.type === "chant" && S.toc?.books).map(a => `<button class="lv-song${/-comptine/.test(a.id) ? " lv-comptine" : ""}" type="button" data-song="${a.id}"${a.at ? ` style="left:${a.at[0]}%;top:${a.at[1]}%"` : ""} aria-label="Écouter la chanson : ${esc(a.title)}">${svg("chant")}Je chante</button>`).join("");
@@ -193,8 +193,8 @@ function tap(e){
 }
 /* toute la page, du début à la fin */
 function whole(n){ const P = partsOf(n); if (P) part(n, P.map((x, i) => i)); else E.page.play(n); }
-/* chaque partie de la page a son bouton, chaque mot et chaque dessin parle (data/<niveau>-parties.json, écrits par outils/parties.py et outils/parties_manuels.py) */
-const PARLENT = /^(cp|ce1|ce2|cm1|cm2|ce6)$/;
+/* chaque partie de la page a son bouton, chaque mot et chaque dessin parle (data/<niveau>-parties.json, écrits par outils/parties.py, outils/parties_manuels.py et outils/parties_maternelle.py) */
+const PARLENT = /^(ps|ms|gs|cp|ce1|ce2|cm1|cm2|ce6)$/;
 const at = b => `left:${b[0] * 100}%;top:${b[1] * 100}%;width:${b[2] * 100}%;height:${b[3] * 100}%`;
 /* Activité orale (data/<niveau>-oral.json) : un bouton par image et par cadre de questions, avec les voix du dialogue.
    i : images ; l : images montrées par chaque réplique (vide = la scène s) ; q : cadres de questions. */
