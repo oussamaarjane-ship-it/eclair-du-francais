@@ -197,12 +197,12 @@ function spoken(n, parts){
   /* les petits passent devant les grands : Mila dans son école reste touchable */
   const all = parts.flatMap((p, i) => p.e.map((e, j) => ({ e, id: `dit-${n}-${i}-${j}` }))).sort((a, b) => b.e.b[2] * b.e.b[3] - a.e.b[2] * a.e.b[3]);
   return parts.map((p, i) => p.z ? `<i class="lv-titre" data-part="${n}-${i}" style="${at(p.z)}"></i>` : "").join("")
-    + all.map(({ e, id }) => `<button class="hot lv-dit" type="button" tabindex="-1" data-id="${id}" data-t="${esc(e.t)}" data-s="${esc(e.s || e.t)}" style="${at(e.b)}" aria-label="Écouter : ${esc(e.t)}"></button>`).join("")
+    + all.map(({ e, id }) => `<button class="hot lv-dit" type="button" tabindex="-1" data-id="${id}" data-t="${esc(e.t)}" data-s="${esc(e.s || e.t)}"${e.c ? ' data-c="1"' : ""} style="${at(e.b)}" aria-label="Écouter : ${esc(e.t)}"></button>`).join("")
     + parts.map((p, i) => `<button class="lv-part" type="button" data-part="${n}-${i}" style="left:${p.p[0] * 100}%;top:${p.p[1] * 100}%" aria-label="Écouter : ${esc(p.n)}" title="Écouter : ${esc(p.n)}">${svg("son")}</button>`).join("");
 }
 /* le trait de crayon qui entoure ce qui est dit, dessiné à la taille exacte du mot ou du dessin */
 function circle(b){
-  const w = b.offsetWidth, h = b.offsetHeight, text = h < book.clientWidth / (S.two ? 2 : 1) * .06 || /[.!?»]$/.test(b.dataset.t), big = w * h > (b.offsetParent?.offsetWidth || 1) ** 2 * .25;
+  const w = b.offsetWidth, h = b.offsetHeight, text = h < book.clientWidth / (S.two ? 2 : 1) * .06 || /[.!?»]$/.test(b.dataset.t) || !!b.dataset.c, big = w * h > (b.offsetParent?.offsetWidth || 1) ** 2 * .25;
   const px = big ? -4 : text ? 7 : w * .13 + 4, py = big ? -4 : text ? 5 : h * .13 + 4, W = w + 2 * px, H = h + 2 * py, f = v => v.toFixed(1);
   const line = big || text ? `<rect x="2" y="2" width="${f(W - 4)}" height="${f(H - 4)}" rx="${big ? 16 : f(Math.min(W, H) / 2 - 2)}" pathLength="100"/>`
     : `<path pathLength="100" d="M${f(W * .62)} ${f(H * .03)}C${f(W * .2)} ${f(-H * .02)} ${f(W * .01)} ${f(H * .25)} ${f(W * .02)} ${f(H * .52)}S${f(W * .22)} ${f(H * .99)} ${f(W * .52)} ${f(H * .98)}S${f(W * .99)} ${f(H * .78)} ${f(W * .98)} ${f(H * .48)}S${f(W * .78)} ${f(H * .01)} ${f(W * .44)} ${f(H * .05)}"/>`;
@@ -210,7 +210,7 @@ function circle(b){
   b.innerHTML = `<svg viewBox="0 0 ${f(W)} ${f(H)}" style="left:${f(-px / w * 100)}%;top:${f(-py / h * 100)}%;width:${f(W / w * 100)}%;height:${f(H / h * 100)}%" aria-hidden="true">${line}</svg>`;
 }
 function part(n, which, b){
-  const items = which.flatMap(i => { const p = S.parts[n][i]; return p.e.map((e, j) => ({ text: e.s || e.t, kind: "reader", k: 0, who: p.n, zone: `dit-${n}-${i}-${j}`, mark: circle, pause: j === p.e.length - 1 ? 1300 : /[.!?»]$/.test(e.t) ? 900 : 550 })); });
+  const items = which.flatMap(i => { const p = S.parts[n][i]; return p.e.map((e, j) => ({ text: e.s || e.t, kind: "reader", k: 0, who: p.n, zone: `dit-${n}-${i}-${j}`, mark: circle, pause: j === p.e.length - 1 ? 1300 : e.c ? 60 : /[.!?»]$/.test(e.t) ? 900 : 550 })); });
   book.querySelectorAll(".lv-dit.on").forEach(x => x.classList.remove("on"));
   E.page.say(items, { title: which.length > 1 ? "Lecture de la page" : S.parts[n][which[0]].n, href: "", hot: `part-${n}-${which.length > 1 ? "tout" : which[0]}`, lv: S.lv.id });
 }

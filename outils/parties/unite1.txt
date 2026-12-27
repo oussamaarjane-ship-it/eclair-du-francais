@@ -101,7 +101,7 @@
 15 | Je lis des mots | 16-25=pull/pile/papa/papy/mamy/plat/Lulu/pie/plume/palme
 26 | Je lis des mots outils | 27-44=voilà/voici/ils/la/sont/aussi/son/en/le/les/un/une/de/des/sur/elle/il/avec
 @38
->7 | Les lettres | 0-3=/a/,/m/,/i/,/l/; 6=/u/; 7=/p/
+~ | Les lettres | 0-3=/a/,/m/,/i/,/l/; 6=/u/; 7=/p/
 8 | Je lis des syllabes et des pseudo-mots | 12-27=ma/lu/pi/la/mi/pu/mu/li/pa/lamimu/pipapu/milalu/pupapi/lulilu/lalilu/papipu
 28 | Je lis des mots | 32-54=plume/lilas/lit/papa/papy/palme/plat/mamy/ami/lama/pile/pull/Lulu/Ali/Mila/Imam/Amal/amie/pie/plie/ammi/amis/Palma
 55 | Je lis des mots outils | 59-81=voilà/voici/ils/la/sont/aussi/son/en/le/les/un/une/de/des/sur/elle/il/avec/à/est/c'est/et/sous
