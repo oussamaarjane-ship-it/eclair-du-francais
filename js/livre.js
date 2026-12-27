@@ -98,6 +98,8 @@ function groups(u){
     s.push({ page: e.page, icon, label });
     if (e.kind === "lecture" && S.lv.id === "cp") s.push({ page: e.page + 2, icon: "combine", label: "Je combine" });
   });
+  /* la dernière partie de l’unité finit par le bilan (js/espaces.js) */
+  g.at(-1).steps.push({ page: Infinity, icon: "bilan", label: "Mon bilan", href: `#${S.lv.id}-bilan-${u.n}`, sub: "Ma note" });
   return g.filter(x => x.steps.length);
 }
 function side(){
@@ -116,7 +118,7 @@ function side(){
   $q(".lv-weeks").hidden = !u;
   $q(".lv-weeks").innerHTML = u ? g.map((x, i) => `<a href="#${S.lv.id}-p${pad3(x.steps[0].page)}"${i === cur ? ' aria-current="true"' : ""} aria-label="${/\d/.test(x.name) ? part + " " + x.name : x.name + " de l’unité"}">${/\d/.test(x.name) ? (i === cur ? part + "\u00a0" : "") + x.name : x.name}</a>`).join("") : "";
   $q(".lv-steps").classList.toggle("dense", steps.length > 5);
-  $q(".lv-steps").innerHTML = steps.map((s, i) => `<a href="#${S.lv.id}-p${pad3(s.page)}"${i === at ? ' aria-current="step"' : ""}>${svg(s.icon)}<span><b>${esc(s.label)}</b><small>p. ${num(s.page)}${s.sub ? " · " + esc(s.sub) : ""}</small></span></a>`).join("");
+  $q(".lv-steps").innerHTML = steps.map((s, i) => `<a href="${s.href || `#${S.lv.id}-p${pad3(s.page)}`}"${s.href ? ' class="lv-bilan"' : ""}${i === at ? ' aria-current="step"' : ""}>${svg(s.icon)}<span><b>${esc(s.label)}</b><small>${s.href ? esc(s.sub) : `p. ${num(s.page)}${s.sub ? " · " + esc(s.sub) : ""}`}</small></span></a>`).join("");
   /* étape et semaine en cours visibles quand la liste défile (téléphone, écran bas) */
   for (const q of [".lv-steps", ".lv-weeks"]){ const l = $q(q), c = l.querySelector("[aria-current]"); if (c && l.scrollWidth > l.clientWidth) l.scrollTo({ left: c.offsetLeft - l.offsetLeft - (l.clientWidth - c.offsetWidth) / 2, behavior: "instant" }); }
 }
