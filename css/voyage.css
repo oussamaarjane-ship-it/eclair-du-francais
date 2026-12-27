@@ -202,10 +202,3 @@
  body.in-voyage *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 @media (prefers-reduced-motion:reduce){.vy-cart,.vy-promo img,.vy-won .vy-sk,.vy-spark{animation:none}}
-
-/* onglet « Voyage » : sur téléphone, les 5 onglets tiennent sur une ligne */
-@media (max-width:520px){
- .tabs{gap:4px;justify-content:space-between}
- .tabs a{font-size:14px;gap:4px}
- .tabs .ico,.tabs .tab-defis .ico{display:none}
-}

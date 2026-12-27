@@ -37,6 +37,7 @@
 <link rel="stylesheet" href="css/espaces.css">
 <link rel="stylesheet" href="css/guides.css">
 <link rel="stylesheet" href="css/petits.css">
+<link rel="stylesheet" href="css/barre.css">
 <link rel="manifest" href="manifest.webmanifest">
 </head>
 <body>
@@ -69,10 +70,10 @@ if(h(v)===K){try{sessionStorage.setItem("eclair.acces",K)}catch{}document.docume
   </a>
   <nav class="tabs" aria-label="Navigation principale">
    <a href="#niveaux"><svg class="ico"><use href="#bookI"/></svg>Manuels</a>
-   <a href="#cahiers" class="tab-cahier"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h11.5a2 2 0 0 1 2 2V11M5 3.5v17h6M5 3.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2M9 8h5.5M9 12h3m1.5 8.5.8-3.2 5-5 2.4 2.4-5 5z"/></svg><span><span class="tab-long">Cahier d’activités</span><span class="tab-court">Cahier</span></span></a>
-   <a href="#activites"><svg class="ico"><use href="#quizzI"/></svg>Activités</a>
-   <a href="#defis" class="tab-defis"><span class="ico" aria-hidden="true">⚡</span>Défis</a>
-   <a href="#voyage" class="tab-defis tab-voyage"><span class="ico" aria-hidden="true">🎒</span>Voyage</a>
+   <a href="#cahiers"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h11.5a2 2 0 0 1 2 2V11M5 3.5v17h6M5 3.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2M9 8h5.5M9 12h3m1.5 8.5.8-3.2 5-5 2.4 2.4-5 5z"/></svg><span><span class="tab-long">Cahier d’activités</span><span class="tab-court">Cahier</span></span></a>
+   <a href="#activites"><svg class="ico"><use href="#quizzI"/></svg>Je m’entraîne</a>
+   <a href="#defis"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2.5 5 13.5h6l-1.5 8L19 10h-6.5z"/></svg>Défis</a>
+   <a href="#voyage" class="tab-defis"><span class="ico" aria-hidden="true">🎒</span>Voyage</a>
    <a href="#guides"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM8 20.5l4-4.5 4 4.5M7 8h6M7 11.5h9"/></svg>Guides<span class="sr"> pédagogiques</span></a>
   </nav>
   <nav class="top-nav" id="topNav" aria-label="Niveaux"></nav>
@@ -113,7 +114,7 @@ if(h(v)===K){try{sessionStorage.setItem("eclair.acces",K)}catch{}document.docume
      </a>
     </section>
     <section class="band" id="workshop" aria-labelledby="workTitle">
-      <div class="band-head"><h2 id="workTitle">Mes activités</h2></div>
+      <div class="band-head"><h2 id="workTitle">Je m’entraîne</h2></div>
       <div class="filters">
         <label>Niveau<select id="pickLevel"></select></label>
         <label>Unité<select id="pickUnit"></select></label>

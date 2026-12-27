@@ -1,4 +1,4 @@
-/* Maternelle (PS, MS, GS) : barre des niveaux, « Mes activités », Défis, Voyage et Espace Parents. NIVEAU=ps [TAILLE=telephone] node outils/tests/petits.js */
+/* Maternelle (PS, MS, GS) : barre des niveaux, « Je m’entraîne », Défis, Voyage et Espace Parents. NIVEAU=ps [TAILLE=telephone] node outils/tests/petits.js */
 const { chromium, BASE, ok, open, shot, end } = require("./commun");
 const LV = process.env.NIVEAU || "ps", ALL = ["PS", "MS", "GS", "CP", "CE1", "CE2", "CM1", "CM2", "CE6"];
 const SIZES = { ordinateur: { viewport: { width: 1366, height: 768 } }, petit: { viewport: { width: 1024, height: 768 } }, tablette: { viewport: { width: 768, height: 1024 }, hasTouch: true }, telephone: { viewport: { width: 360, height: 740 }, hasTouch: true, isMobile: true } };
