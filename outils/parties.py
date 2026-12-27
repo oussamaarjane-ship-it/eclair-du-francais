@@ -11,12 +11,31 @@ Lit outils/parties/unite*.txt (la transcription, relue page par page) et outils/
     <12 | Mots outils | …             bouton à gauche du titre au lieu de la droite
     ~ | La lettre i | …               pas de titre : le bouton suit le dernier élément de la première ligne
 Éléments : 3=mot, 3,5,7=a/b/c (un chacun), 3,5=/i/ (le même son pour tous), 3=ez~é (écrit, dit), 3=début > (la phrase continue à la ligne), 3+4=phrase (cadres réunis),
+T(x x x): v+i@y, … (tableau « Je combine »),
 [x1 y1 x2 y2]=… (à la main, repère des planches de relecture : 760 px par page).
 """
 import json, re, sys, glob, os
 ICI = os.path.dirname(os.path.abspath(__file__)); W, H = 1500, 2121; K = 1500 / 760
 SONS = dict(m="meu", l="leu", p="peu", n="neu", t="teu", r="reu", b="beu", s="seu", ch="cheu", d="deu", v="veu", f="feu",
             k="queu", z="zeu", ill="ille", j="jeu", g="gueu", gn="gneu", q="queu", c="queu", qu="queu")
+
+GRAPHIES = dict(ai="è", ei="è", ê="è", en="an", em="an", am="an", om="on", ez="é", et="é", er="é", im="in", ain="in", ein="in", yn="in", au="o", eau="o", œu="eu", ph="feu", eil="eille", ail="aille", ouil="ouille", ouill="ouille", euil="euille", nouil="nouille", pouill="pouille", y="i")
+
+def combine(e):
+    """T(85 162 246): v+i@694, … : le tableau « Je combine », trois colonnes et une hauteur par ligne ; g~jeu+i quand la lettre change de son."""
+    m = re.match(r"T\(([\d ]+)\):(.*)", e); xs = [int(x) for x in m[1].split()]
+    for l in m[2].split(","):
+        c, v, y = re.fullmatch(r"(\S+?)\+(\S+)@(\d+)", l.strip()).groups(); y = int(y)
+        c, _, dit = c.partition("~"); v, _, dv = v.partition("~")
+        for x, t, n in zip(xs, (c, v, c + v), (13, 14, 21)):
+            yield f"[{x - n} {y - 11} {x + n} {y + 11}]", f"{t}~{dit}" if dit and t == c else f"{t}~{dv}" if dv and t == v else f"{t}~{GRAPHIES.get(t, t)}" if t == c + v else f"{t}~{GRAPHIES.get(t) or SONS.get(t, t)}" if t in GRAPHIES or t in SONS else f"/{t}/"
+
+def grille(e):
+    """G(x y largeur hauteur pas_x pas_y)=un lama/un lapin/… : pages d'images, cinq cases par rangée."""
+    m = re.match(r"G\(([\d. ]+)\)=(.*)", e); x, y, w, h, px, py = map(float, m[1].split())
+    for i, t in enumerate(m[2].split("/")):
+        a, b = x + i % 5 * px + 5, y + i // 5 * py + 5
+        yield f"[{a:.0f} {b:.0f} {a + w - 10:.0f} {b + h - 10:.0f}]", t
 
 def cadre(j, bo, ou):
     m = re.fullmatch(r"\[([\d ]+)\]", j)
@@ -58,14 +77,14 @@ def lire(txt, boites):
     for n, l in enumerate(open(txt, encoding="utf-8"), 1):
         l = l.strip()
         if not l: continue
-        if l[0] == "@": page = l[1:]; pages[page] = []; bo = boites[page]; continue
+        if l[0] == "@": page = l[1:]; pages[page] = []; bo = boites.get(page, []); continue
         ou = f"{os.path.basename(txt)}:{n} (p{page})"
         titre, nom, reste = [x.strip() for x in l.split("|", 2)]
         els = []
-        for e in reste.split(";"):
-            if not e.strip(): continue
-            ids, s = e.strip().split("=", 1)
-            une = re.fullmatch(r"\s*\d+-\d+\s*", ids) and "/" not in s   # 8-11=phrase : cadres réunis
+        paires = [p for e in reste.split(";") if e.strip() for p in (combine(e.strip()) if e.strip().startswith("T(") else grille(e.strip()) if e.strip().startswith("G(") else [e.strip().split("=", 1)])]
+        for ids, s in paires:
+            e = f"{ids}={s}"
+            une = re.fullmatch(r"\s*\d+-\d+\s*", ids) and not re.search("[/~]", s)   # 8-11=phrase : cadres réunis
             bs = [union(groupes(ids, bo, ou))] if une else groupes(ids, bo, ou)
             son = re.fullmatch(r"/[^/]+/", s.strip())
             says = [s] if son else s.split("," if re.match(r"\s*/", s) else "/")
@@ -88,7 +107,8 @@ def lire(txt, boites):
             cy = b[1] + b[3] / 2
             if b[3] > 60: cy = b[1] + b[3] * (.70 if b[3] > 110 else .52)   # dessin et titre dans le même cadre
             T = fr(b); bt = [round((b[0] - 90 if gauche else b[0] + b[2] + 9) / W, 4), round((cy - 46 if gauche else cy) / H, 4)]
-            if gros(bt, els): bt[0] = max(.012, round(b[0] / W - .165, 4)) if b[0] > 200 else .012   # la place est prise : dans la marge, devant le titre
+            if gros(bt, els) and b[0] > 400 and b[2] < 300: bt[1] = round(bt[1] - .009, 4)   # au milieu de la page : un peu plus haut
+            elif gros(bt, els): bt[0] = max(.012, round(b[0] / W - .165, 4)) if b[0] > 200 else .012   # la place est prise : dans la marge, devant le titre
         p = dict(n=nom, p=bt, e=els)
         if T: p["z"] = T
         pages[page].append(p)
