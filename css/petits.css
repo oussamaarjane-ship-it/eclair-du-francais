@@ -36,3 +36,11 @@
 .vy-dip .vy-row span img{width:1.7em;height:1.7em;object-fit:contain;display:block;background:#fff;border-radius:8px}
 @media(max-width:700px){.pt-ask{grid-template-columns:minmax(0,min(300px,38vh));gap:8px}.pt-pairs{--c:3}.pt-pairs.n4{--c:2;grid-template-columns:repeat(2,minmax(0,min(150px,18vh)))}.pt-pairs.n6{--c:3}.pt-pick.n4,.pt-pick.n5{--c:3}.vy-choice.n4{--c:2;grid-template-columns:repeat(2,minmax(0,min(190px,24vh)))}.vy-choice.n3{--c:2}}
 @media(prefers-reduced-motion:reduce){.pt-rail.go,.pt-pick .shake{transition:none;animation:none}}
+/* six onglets en haut : « Cahier d’activités » (en jaune, bien visible) et « Guides » */
+.tabs .tab-cahier{background:#ffc53d;color:#07123a;border-radius:999px;padding:0 15px}.tabs .tab-cahier:hover{background:#ffd368;color:#07123a}.tabs .tab-cahier .ico{color:inherit}.tab-court{display:none}
+@media(min-width:981px){.tabs{gap:clamp(11px,1.35vw,24px)}.tabs a{white-space:nowrap}}
+@media(min-width:1301px){.brand{white-space:nowrap}.top{padding-inline:max(2.4%,(100% - 1470px)/2)}}
+@media(min-width:981px) and (max-width:1300px){.brand{font-size:19px;white-space:nowrap}.brand em{display:block;font-size:15px}}
+@media(min-width:981px) and (max-width:1480px){.tabs .ico,.tabs .tab-defis .ico{display:none!important}.top-nav a{padding-inline:9px}}
+@media(min-width:981px) and (max-width:1180px){.tab-long{display:none}.tab-court{display:inline}}
+@media(max-width:520px){.tab-long{display:none}.tab-court{display:inline}.tabs a{font-size:clamp(12px,3.55vw,14px)}.tabs .tab-cahier{padding:0 9px;min-height:36px}}

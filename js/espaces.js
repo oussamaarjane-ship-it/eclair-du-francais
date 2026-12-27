@@ -1,7 +1,7 @@
 /* L’Éclair du français — trois espaces ajoutés en décembre 2026 :
-   « Mon bilan » (fin d’unité, note et leçons à revoir), « Espace enseignants » (fiches à imprimer et corrigés), « La collection ».
+   « Mon bilan » (fin d’unité, note et leçons à revoir), « Espace enseignants » (fiches à imprimer et corrigés), « La collection » ; et « Cahier d’activités », l’étagère des cahiers interactifs (cahier/).
    Les questions sont celles des exercices du manuel (data/<niveau>-activities.json), les règles celles de data/aides.json.
-   Routes : #cm1-bilan-1, #enseignants/cm1/1, #cm1-fiche-1-2, #cm1-fiche-1-bilan (+ « -corrige »), #collection. */
+   Routes : #cm1-bilan-1, #enseignants/cm1/1, #cm1-fiche-1-2, #cm1-fiche-1-bilan (+ « -corrige »), #collection, #cahiers. */
 "use strict";
 {
 const E = window.eclair, L = E.livre, { $, esc, pad3, getJSON, store, level } = E;
@@ -163,6 +163,17 @@ async function collection(){
   el.querySelector("[data-go]").onclick = e => { e.preventDefault(); $("coContact").scrollIntoView({ behavior: E.reduceMotion ? "instant" : "smooth" }); };
 }
 
+/* ---------- Cahier d’activités : les cahiers interactifs, unité par unité ----------
+   levels.json, « cahier » : première page de chaque unité, puis la page qui suit la dernière. */
+async function cahiers(){
+  const themes = await getJSON("data/voyage.json").catch(() => ({})); if (!here("cahiers")) return;
+  open("Cahier d’activités");
+  const ici = lv => { try { return +localStorage.getItem(`eclair.cahier.${lv.id}.ici`) || 0; } catch { return 0; } };
+  el.innerHTML = `<div class="es lv-ui">${barre}<main class="es-in"><header class="es-head"><h1>Cahier d’activités</h1><p>Choisis ton unité et fais les exercices directement sur la page.</p></header>
+    ${E.allLevels.filter(l => l.cahier).map(l => `<section class="ca-lv"><div class="ca-head"><h2 class="es-h">${esc(l.name)} <small>${esc(l.grade)}</small></h2><a class="es-go" href="cahier/?n=${l.id}">${ici(l) ? "Reprendre page " + ici(l) : "Commencer"}</a></div>
+      <ul class="ca-units">${l.cahier.slice(0, -1).map((p, i) => `<li><a href="cahier/?n=${l.id}#${p}"><span class="ca-page"><img src="media/${l.id}/cahier/p${pad3(p + 3)}.webp" alt="" loading="lazy"></span><span class="ca-t"><small>Unité ${i + 1}</small><b>${esc(unitTitle(themes, l.id, i + 1))}</b><em>Pages ${p} à ${l.cahier[i + 1] - 1}</em></span></a></li>`).join("")}</ul></section>`).join("")}</main></div>`;
+}
+
 /* le code et l’habillage servent aussi à la rubrique des guides (js/guides.js) */
 E.profs = { entree, verrou, open, barre, el };
 
@@ -171,6 +182,7 @@ E.espaces = h => {
   let m;
   if (/^enseignants(\/|$)|-fiche-/.test(h) && !entree()) return verrou(() => E.espaces(h)), true;
   if (h === "collection") return collection();
+  if (h === "cahiers") return cahiers();
   if ((m = h.match(/^enseignants(?:\/(\w+)\/([1-6]))?$/))) return profs(m[1], m[2]);
   if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)-bilan-([1-6])$/)) && level(m[1])) return bilan(level(m[1]), +m[2]);
   if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)-fiche-([1-6])-([1-3]|bilan)(-corrige)?$/)) && level(m[1])) return fiche(level(m[1]), +m[2], m[3], !!m[4]);

@@ -25,6 +25,8 @@ const go = async (p, h) => { await p.goto(BASE + "#" + h); await p.waitForTimeou
   }
   ok(!wrong.length, `corrigés justes sur ${sheets} fiches`, wrong.slice(0, 4)); ok(!tall.length, "chaque fiche tient sur une page A4", tall);
   await go(p, "cm1-fiche-1-1"); const pdf = (await p.pdf({ preferCSSPageSize: true })).toString("latin1"); ok((pdf.match(/\/Type\s*\/Page\b/g) || []).length === 1, "impression : une seule page");
+  await go(p, "niveaux"); await p.click('.tabs a[href="#cahiers"]'); await p.waitForSelector(".ca-units a"); ok(await p.locator(".ca-units a").count() === 6, "« Cahier d’activités » dans la barre du haut : six unités");
+  await p.locator(".ca-units a").nth(2).click(); await p.waitForURL(/cahier\/\?n=cp#42$/); await p.waitForTimeout(600); ok(await p.evaluate(() => localStorage.getItem("eclair.cahier.cp.ici")) === "42", "le cahier s’ouvre à la page 42"); await p.goBack(); await p.waitForSelector(".ca-units a"); ok(/page 42/.test(await p.innerText(".ca-head .es-go")), "« Reprendre page 42 »");
   await go(p, "enseignants/ce1/3"); ok(await p.locator(".es-files .es-card").count() === 3 && await p.locator("[data-classe]:visible").count() > 5, "espace enseignants CE1, unité 3");
   await p.locator(".es-list [data-classe]").first().click(); await p.waitForSelector("body.in-classe"); ok(true, "projeter une leçon"); await p.goBack(); await p.waitForTimeout(300); ok(/enseignants\/ce1\/3$/.test(p.url()) && await p.isVisible(".es-list"), "retour à l’espace enseignants");
   await p.locator(".es-list [data-partage]").first().click(); await p.waitForTimeout(300); ok(await p.locator("svg[aria-label^='QR']").count() === 1, "QR code d’une leçon");

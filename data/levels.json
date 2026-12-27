@@ -45,7 +45,7 @@
   "cover": "media/covers/cp.webp",
   "color": "#2fb36b",
   "read": "data/cp-read.json",
-  "cahier": true
+  "cahier": [6, 24, 42, 60, 78, 96, 113]
  },
  {
   "id": "ce1",
