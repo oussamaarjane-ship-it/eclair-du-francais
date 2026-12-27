@@ -114,7 +114,8 @@ class Ex:
         s.body = [r for r in s.body if r]
         if 'Q' in ov:
             o['kind'] = 'mix'; o['B'] = []
-            for q in ov['Q'].split('|'): o['B'] += [['p', [q.strip()]], ['p', [s.add(dict(k='in', h=fr([64, s.top, 572, s.bot]), l=[], s=q.strip()))]]]
+            for q in ov['Q'].split('|'):
+                q, _, a = q.partition('='); o['B'] += [['p', [q.strip()]], ['p', [s.add(dict(k='in', h=fr([64, s.top, 572, s.bot]), l=[], s=q.strip(), **({'ok': [x.strip() for x in a.split('/')]} if a.strip() else {})))]]]
             return
         if 'f' in ov: return s.find(ov['f'])
         if 'v' in ov:
@@ -290,7 +291,7 @@ class Ex:
             for n0, l in s.paras(rows):
                 cur = []; ins = unit in 'PB'
                 def fl():
-                    while cur and re.fullmatch(r'(\d+|[a-zA-Z])\s*[.)°]+', cur[0][1]): cur.pop(0)
+                    while cur and re.fullmatch(r'(\d+|[a-zA-Z])\s*[-.)°]+', cur[0][1]): cur.pop(0)
                     if cur: mk(list(cur), cls(join(cur)))
                     cur.clear()
                 px = None
@@ -479,7 +480,7 @@ class Ex:
         if bul: xs = xs[1:]
         if len(xs) < 2 * (nc - 1):
             """pas de points imprimés : deux colonnes de texte"""
-            sg = [q for r in s.body for q in s.segs(r)]; x0 = [stretch(q)[0] for q in sg]; cl = []
+            nu = [[t for t in r if not re.fullmatch('[•►■▪]', str(t[1]))] for r in s.body]; sg = [q for r in nu if r for q in s.segs(r)]; x0 = [stretch(q)[0] for q in sg]; cl = []
             for q in sorted(sg, key=lambda q: stretch(q)[0]):
                 if cl and stretch(q)[0] - min(stretch(p)[0] for p in cl[-1]) < 40: cl[-1].append(q)
                 else: cl.append([q])
