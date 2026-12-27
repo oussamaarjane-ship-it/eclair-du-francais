@@ -194,7 +194,7 @@ function tap(e){
 /* toute la page, du début à la fin */
 function whole(n){ const P = partsOf(n); if (P) part(n, P.map((x, i) => i)); else E.page.play(n); }
 /* chaque partie de la page a son bouton, chaque mot et chaque dessin parle (data/<niveau>-parties.json, écrits par outils/parties.py et outils/parties_manuels.py) */
-const PARLENT = /^(cp|cm1|cm2|ce6)$/;
+const PARLENT = /^(cp|ce1|ce2|cm1|cm2|ce6)$/;
 const at = b => `left:${b[0] * 100}%;top:${b[1] * 100}%;width:${b[2] * 100}%;height:${b[3] * 100}%`;
 /* Activité orale (data/<niveau>-oral.json) : un bouton par image et par cadre de questions, avec les voix du dialogue.
    i : images ; l : images montrées par chaque réplique (vide = la scène s) ; q : cadres de questions. */

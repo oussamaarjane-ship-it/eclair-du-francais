@@ -74,6 +74,7 @@ def uni(l):
     return [round(v,4) for v in (x,y,max(b[0]+b[2] for b in l)-x,max(b[1]+b[3] for b in l)-y)]
 def blanc(s): return s['c'].strip('0.,')=='' and s['c'].count(',')==3
 def titre(s):
+    if 'h' in s: return s['h']                     # CE1, CE2 : outils/parties_images.py a déjà repéré les titres
     f=s['f']
     if re.match(r'^J.enrichis mon lexique|^Réinvestissement ?:?$',s['t']): return True
     if 'ArialRounded' in f and 13<=s['s']<=17: return True
@@ -81,7 +82,7 @@ def titre(s):
     return False
 def entete(s):
     t,b=s['t'],s['b']
-    if re.match(r"^(Unité|Projet) ?\d( |$)|^Unité$|^Semaines? ?(…)? ?\d|^\d+$|^Date\b",t) and (b[1]<.12 or b[1]>.92 or b[0]>.9): return True
+    if re.match(r"^\W?(Unité|Projet) ?\d( |$)|^Unités?$|^Semaines? ?(…)? ?\d|^\d+$|^Date\b",t) and (b[1]<.12 or b[1]>.92 or b[0]>.9): return True
     if s['s']>=23 and b[1]<.1: return True
     if b[1]<.13 and re.match(r'^(Unité \d )?\s*(Projet de classe|Grammaire|Conjugaison|Orthographe|Vocabulaire|Production( écrite)?|Activité (de lecture|orale)|Compréhension|Communication.*)$',t): return True
     return b[1]>.95 and len(t)<16 and bool(re.search(r"\d",t) or t.startswith('Semaine'))
@@ -100,11 +101,13 @@ def lignes(segs):
             cur=dict(g[k],w=list(g[k]['w']));k+=1
             while k<len(g):
                 n=g[k];gap=n['b'][0]-cur['b'][0]-cur['b'][2];reste=' '.join(x['t'] for x in g[k:])
-                if gap<.012: sep=' ' if gap>.002 else ''
+                if LOIN and re.fullmatch(r"(\d{1,2}|[a-h]) ?[-.)]?",cur['t']) and gap<.05 and len(n['t'])>4: sep=' '     # « 1.   Qui a écrit… »
+                elif gap<.012: sep=' ' if gap>.002 else ''
                 elif n['t'][0]==':' and gap<.3 and ':' not in cur['t']: sep=' '            # lexique : « colo   : colonie »
                 elif gap<.25 and re.match(r"[a-zà-ÿœ,(’]",n['t']) and re.match(r"\W*([a-h1-9][-).] ?)?[A-ZÀ-Ý]",cur['t']) and not FIN.search(cur['t']) and len(n['t'].split())>=5: sep=' … '
                 elif re.match(r"[a-zà-ÿœ,.;:?!»(]",n['t']) and not FIN.search(cur['t']) and re.search(r"[.?!]",reste) : sep=' … '
                 else: break
+                if sep==' … ' and TROU and not TROU(cur,n): break
                 off=len(cur['t'])+len(sep)
                 cur['w']+=[[a+off,x,y] for a,x,y in n['w']];cur['t']+=sep+n['t'];cur['b']=uni([cur['b'],n['b']]);k+=1
             cur['t']=cur['t'][:2]+re.sub(r'(?<=\s)[•●▪■►▶➤\uf000-\uf0ff](?=\s)','-',cur['t'][2:])
@@ -129,9 +132,14 @@ def ordre(segs):
     return out
 PUCE=re.compile(r"^\s*([•●▪■►▶➤\uf000-\uf0ff*]|[-–] ?(?=[A-ZÀ-Ýa-z«])|\d{1,2} ?[-).°/] ?|[a-h] ?[-).] ?(?=\S{2}))\s*")
 ARTI=re.compile(r"(un|une|des|le|la|les|l[’']|du|de|je|j[’']|tu|il|elle|on|nous|vous|ils|elles|être|avoir)\b",re.I)
+TROU = None     # pages lues sur l'image : dit si des points de suspension sont imprimés entre deux morceaux
+LOIN = False    # pages lues sur l'image : la suite d'une case peut venir après ses voisines
 def blocs(L):
     out=[]
     for s in L:
+        if LOIN and re.match(r"[a-zà-ÿœ]",s['t']):
+            q=next((q for q in out[:-1][-8:] if 0<cy(s['b'])-cy(q[-1]['b'])<.021 and not FIN.search(q[-1]['t']) and len(q[-1]['t'].split())>1 and (abs(s['b'][0]-q[-1]['b'][0])<.012 or abs(s['b'][0]+s['b'][2]/2-q[-1]['b'][0]-q[-1]['b'][2]/2)<.012)),None)
+            if q: q.append(s);continue
         if out:
             p=out[-1][-1];a,b=p['b'],s['b'];h=max(a[3],b[3])
             droite=max(q['b'][0]+q['b'][2] for q in L if q['b'][0]<a[0]+a[2] and q['b'][0]+q['b'][2]>a[0])
@@ -179,7 +187,7 @@ def elements(bl):
         for l in bl:
             if T and T.endswith('-') and not T.endswith(' -') and re.match('[a-zà-ÿ]',l['t']) and not re.search(r"[a-z]{3,}-$",T): pass
             elif T: 
-                if re.search(r"[a-zà-ÿ]{2}-$",T) and re.match('[a-zà-ÿ]',l['t']) and ' - ' not in T: T=T[:-1] if not re.search(r"(il|elle|on|tu|nous|vous|ce|là|je|les|le|la|toi|moi)$",l['t'].split()[0].strip('.,?!')) else T
+                if re.search(r"[a-zà-ÿ]{2}-$",T) and re.match('[a-zà-ÿ]',l['t']) and ' - ' not in T: T=T[:-1] if not re.search(r"\b(grands?|cache|arrière|demi|petits?|rendez|peut)-$",T) and not re.search(r"(il|elle|on|tu|nous|vous|ce|là|je|les|le|la|toi|moi)$",l['t'].split()[0].strip('.,?!')) else T
                 else: T+=' '
             lim.append(len(T));T+=l['t']
         def box(a,z):
@@ -334,12 +342,13 @@ def propre(s):
     N=lambda t:unicodedata.normalize('NFC',t)
     s['w']=[[len(N(s['t'][:k])),a,b] for k,a,b in s['w']];s['t']=re.sub(r"(?<=\w)[‛›‘](?=\w)","’",re.sub("[΄ʹ′´`']","’",N(s['t'])))
     return s
-def construire(d,sauf):
+def construire(d,sauf,finir=None):
     J=[];out={}
     for n,p in d.items():
         if int(n) in sauf: continue
         P=page([propre(s) for s in p['s']],n,J)
         if not P: J.append((n,'vide',''));continue
+        if finir: finir(P,n)
         for q in P:q['p']=bouton(q,P)
         out[n]=[{k:v for k,v in (('n',q['n']),('p',q['p']),('e',q['e']),('z',q['z'] if q['h']==1 else None)) if v} for q in P]
     return out,J
