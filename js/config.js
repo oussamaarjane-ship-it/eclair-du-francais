@@ -4,6 +4,6 @@
                les QR codes pointent vers l’adresse ouverte dans le navigateur et portent la mention « essai ». */
 var ECLAIR_CONFIG = { publicUrl: "", confirmed: false,
   /* empreinte du code de l’Espace enseignants (jamais le code lui-même) ; vide = pas de code. Calcul : node outils/code-enseignants.js CODE */
-  codeProfs: "" };
+  codeProfs: "12jn1on" };
 /* Lien d’une ressource pour les élèves : « ?eleve=1 » masque les outils du professeur. */
 var eclairLien = (target, base) => (ECLAIR_CONFIG.confirmed ? ECLAIR_CONFIG.publicUrl : base).replace(/[?#].*$/, "").replace(/index\.html$/, m => ECLAIR_CONFIG.confirmed ? "" : m) + "?eleve=1#" + target;

@@ -1,8 +1,9 @@
 /* Mon bilan, fiches à imprimer (une page A4 chacune, corrigé juste), Espace enseignants, La collection ; ordinateur et téléphone. */
 const { chromium, BASE, ok, open, end } = require("./commun.js");
+const K = require("fs").readFileSync(__dirname + "/../../js/config.js", "utf8").match(/codeProfs: "([^"]*)"/)[1];   // code des enseignants déjà entré (écran testé dans code-profs.js)
 const go = async (p, h) => { await p.goto(BASE + "#" + h); await p.waitForTimeout(350); };
 (async () => {
-  const b = await chromium.launch(), bad = [], p = await open(b); p.on("response", r => { if (r.status() >= 400) bad.push(r.url()); });
+  const b = await chromium.launch(), bad = [], p = await open(b); await p.addInitScript(k => { try { sessionStorage.setItem("eclair.profs", k); } catch {} }, K); p.on("response", r => { if (r.status() >= 400) bad.push(r.url()); });
   const acts = {}; for (const l of ["cp", "ce1", "ce2", "cm1", "cm2", "ce6"]) acts[l] = await (await p.request.get(BASE + `data/${l}-activities.json`)).json();
   const right = {}; for (const l in acts) for (const a of acts[l]) if (a.type === "quiz") for (const q of a.questions) right[q.text.replace(/\s+/g, " ")] = [...(right[q.text.replace(/\s+/g, " ")] || []), q.answer];
   const text = async s => (await p.innerText(s)).replace(/\s+/g, " ").trim();
@@ -28,7 +29,7 @@ const go = async (p, h) => { await p.goto(BASE + "#" + h); await p.waitForTimeou
   await p.locator(".es-list [data-classe]").first().click(); await p.waitForSelector("body.in-classe"); ok(true, "projeter une leçon"); await p.goBack(); await p.waitForTimeout(300); ok(/enseignants\/ce1\/3$/.test(p.url()) && await p.isVisible(".es-list"), "retour à l’espace enseignants");
   await p.locator(".es-list [data-partage]").first().click(); await p.waitForTimeout(300); ok(await p.locator("svg[aria-label^='QR']").count() === 1, "QR code d’une leçon");
   await go(p, "collection"); ok(await p.locator(".co-books a").count() === 9 && await p.getAttribute(".co-tel a", "href") === "tel:+212522440744", "neuf niveaux et contact");
-  const m = await open(b, { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }), wide = [];
+  const m = await open(b, { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }), wide = []; await m.addInitScript(k => { try { sessionStorage.setItem("eclair.profs", k); } catch {} }, K);
   for (const h of ["collection", "enseignants/cm2/6", "cm1-bilan-1", "cm1-fiche-1-1", "cp-p030", "cm1-p044"]){ await go(m, h); if (await m.evaluate(() => document.documentElement.scrollWidth > innerWidth)) wide.push(h); }
   ok(!wide.length, "téléphone : rien ne déborde", wide); ok(!bad.length && !p.errors.length && !m.errors.length, "aucune erreur", [...bad, ...p.errors, ...m.errors]);
   await end(b);
