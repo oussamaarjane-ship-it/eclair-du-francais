@@ -152,6 +152,6 @@ for lv, books in BOOKS.items():
             if z and n > 1: read[str(o + n)] = sorted(z, key=lambda v: (round(v["b"][1] * 25), v["b"][0]))
         o += pages + pages % 2
     dump = lambda name, v: (ROOT / f"data/{lv}-{name}.json").write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")) + "\n")
-    dump("toc", {"level": lv.upper(), "pageCount": o, "printedOffset": 0, "front": [], "units": units, "back": [], "books": shelf}); dump("read", read); dump("activities", [])
+    dump("toc", {"level": lv.upper(), "pageCount": o, "printedOffset": 0, "front": [], "units": units, "back": [], "books": shelf}); dump("read", read); (ROOT / f"data/{lv}-activities.json").exists() or dump("activities", [])   # les chansons (outils/chanson.py) sont gardées
     im = words(lv, docs, off); dump("imagier", im)
     print(lv, o, "pages,", len(units), "parties,", [len(v["words"]) for v in im.values()], "mots")

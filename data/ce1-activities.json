@@ -102,51 +102,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est bientôt la rentrée. Maman, Sami et Lina entrent dans une grande librairie. Il y a des rayons pour le CE1 et pour le CE2."
+    "text": "C’est bientôt la rentrée. Maman, Sami et Lina entrent dans une grande librairie. Il y a des rayons pour le CE1 et pour le CE2.",
+    "audio": "media/ce1/voix/ce1-u01-p012-oral-00.mp3"
    },
    {
     "role": 2,
-    "text": "Les enfants, nous allons acheter vos fournitures. Qui a la liste ?"
+    "text": "Les enfants, nous allons acheter vos fournitures. Qui a la liste ?",
+    "audio": "media/ce1/voix/ce1-u01-p012-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "C’est moi, Maman ! Il me faut une trousse, des crayons et un livre de lecture."
+    "text": "C’est moi, Maman ! Il me faut une trousse, des crayons et un livre de lecture.",
+    "audio": "media/ce1/voix/ce1-u01-p012-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Lina choisit un livre. Elle le montre à son frère."
+    "text": "Lina choisit un livre. Elle le montre à son frère.",
+    "audio": "media/ce1/voix/ce1-u01-p012-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Lina, de quoi as-tu encore besoin ?"
+    "text": "Lina, de quoi as-tu encore besoin ?",
+    "audio": "media/ce1/voix/ce1-u01-p012-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Il me faut une nouvelle trousse. Et toi, Sami ?"
+    "text": "Il me faut une nouvelle trousse. Et toi, Sami ?",
+    "audio": "media/ce1/voix/ce1-u01-p012-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Moi, je cherche deux cahiers verts et une règle."
+    "text": "Moi, je cherche deux cahiers verts et une règle.",
+    "audio": "media/ce1/voix/ce1-u01-p012-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Maman s’approche du comptoir. Le libraire range des livres derrière la caisse."
+    "text": "Maman s’approche du comptoir. Le libraire range des livres derrière la caisse.",
+    "audio": "media/ce1/voix/ce1-u01-p012-oral-07.mp3"
    },
    {
     "role": 2,
-    "text": "Bonjour, monsieur. Où sont les cahiers du CE1, s’il vous plaît ?"
+    "text": "Bonjour, monsieur. Où sont les cahiers du CE1, s’il vous plaît ?",
+    "audio": "media/ce1/voix/ce1-u01-p012-oral-08.mp3"
    },
    {
     "role": 3,
-    "text": "Bonjour, madame. Ils sont dans le rayon, à côté des livres bleus."
+    "text": "Bonjour, madame. Ils sont dans le rayon, à côté des livres bleus.",
+    "audio": "media/ce1/voix/ce1-u01-p012-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, monsieur ! Je prends ces deux cahiers verts."
+    "text": "Merci, monsieur ! Je prends ces deux cahiers verts.",
+    "audio": "media/ce1/voix/ce1-u01-p012-oral-10.mp3"
    },
    {
     "role": 3,
-    "text": "Très bien. Bonne rentrée, les enfants !"
+    "text": "Très bien. Bonne rentrée, les enfants !",
+    "audio": "media/ce1/voix/ce1-u01-p012-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -232,43 +244,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est la rentrée. Devant le tableau, la maîtresse présente deux nouveaux élèves à la classe."
+    "text": "C’est la rentrée. Devant le tableau, la maîtresse présente deux nouveaux élèves à la classe.",
+    "audio": "media/ce1/voix/ce1-u01-p022-oral-00.mp3"
    },
    {
     "role": 2,
-    "text": "Bonjour, les enfants. Aujourd’hui, deux nouveaux élèves arrivent dans notre classe."
+    "text": "Bonjour, les enfants. Aujourd’hui, deux nouveaux élèves arrivent dans notre classe.",
+    "audio": "media/ce1/voix/ce1-u01-p022-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour ! Je m’appelle Badr. J’ai sept ans et j’habite à Salé."
+    "text": "Bonjour ! Je m’appelle Badr. J’ai sept ans et j’habite à Salé.",
+    "audio": "media/ce1/voix/ce1-u01-p022-oral-02.mp3"
    },
    {
     "role": 3,
-    "text": "Euh… Bonjour. Moi, c’est Karim. Je viens de Marrakech."
+    "text": "Euh… Bonjour. Moi, c’est Karim. Je viens de Marrakech.",
+    "audio": "media/ce1/voix/ce1-u01-p022-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Karim est un peu timide. Il réfléchit, le doigt sur le menton. Une élève, Lamia, lève la tête."
+    "text": "Karim est un peu timide. Il réfléchit, le doigt sur le menton. Une élève, Lamia, lève la tête.",
+    "audio": "media/ce1/voix/ce1-u01-p022-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Bienvenue, Badr ! Bienvenue, Karim ! Moi, je m’appelle Lamia. J’ai huit ans."
+    "text": "Bienvenue, Badr ! Bienvenue, Karim ! Moi, je m’appelle Lamia. J’ai huit ans.",
+    "audio": "media/ce1/voix/ce1-u01-p022-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Tu as huit ans ? Tu es plus grande que moi !"
+    "text": "Tu as huit ans ? Tu es plus grande que moi !",
+    "audio": "media/ce1/voix/ce1-u01-p022-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, mon anniversaire était en septembre. Je vais vous montrer la cour à la récréation."
+    "text": "Oui, mon anniversaire était en septembre. Je vais vous montrer la cour à la récréation.",
+    "audio": "media/ce1/voix/ce1-u01-p022-oral-07.mp3"
    },
    {
     "role": 2,
-    "text": "Très bien, Lamia. Badr et Karim, asseyez-vous près d’elle."
+    "text": "Très bien, Lamia. Badr et Karim, asseyez-vous près d’elle.",
+    "audio": "media/ce1/voix/ce1-u01-p022-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, madame !"
+    "text": "Merci, madame !",
+    "audio": "media/ce1/voix/ce1-u01-p022-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -353,39 +375,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Dans le salon, les affaires de classe sont par terre : un cartable rose ouvert, des cahiers, des crayons et une règle. Nada pleure."
+    "text": "Dans le salon, les affaires de classe sont par terre : un cartable rose ouvert, des cahiers, des crayons et une règle. Nada pleure.",
+    "audio": "media/ce1/voix/ce1-u01-p032-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Maman ! Maman ! Viens vite !"
+    "text": "Maman ! Maman ! Viens vite !",
+    "audio": "media/ce1/voix/ce1-u01-p032-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Qu’est-ce qui se passe, Nada ? Pourquoi tu pleures ?"
+    "text": "Qu’est-ce qui se passe, Nada ? Pourquoi tu pleures ?",
+    "audio": "media/ce1/voix/ce1-u01-p032-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Je ne trouve pas mon cahier de lecture ! Tout est mélangé dans mon cartable !"
+    "text": "Je ne trouve pas mon cahier de lecture ! Tout est mélangé dans mon cartable !",
+    "audio": "media/ce1/voix/ce1-u01-p032-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Son petit frère Sami regarde la scène, à côté de Maman. Sur le canapé, il y a un cartable bleu."
+    "text": "Son petit frère Sami regarde la scène, à côté de Maman. Sur le canapé, il y a un cartable bleu.",
+    "audio": "media/ce1/voix/ce1-u01-p032-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Nada, ton cartable est toujours en désordre !"
+    "text": "Nada, ton cartable est toujours en désordre !",
+    "audio": "media/ce1/voix/ce1-u01-p032-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Ne pleure pas, ma chérie. On va ranger ensemble. D’abord, les cahiers ; ensuite, la trousse."
+    "text": "Ne pleure pas, ma chérie. On va ranger ensemble. D’abord, les cahiers ; ensuite, la trousse.",
+    "audio": "media/ce1/voix/ce1-u01-p032-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Oh, regarde ! Mon cahier était sous le canapé !"
+    "text": "Oh, regarde ! Mon cahier était sous le canapé !",
+    "audio": "media/ce1/voix/ce1-u01-p032-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Tu vois ? Quand tes affaires sont rangées, tu trouves tout facilement."
+    "text": "Tu vois ? Quand tes affaires sont rangées, tu trouves tout facilement.",
+    "audio": "media/ce1/voix/ce1-u01-p032-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -469,43 +500,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Maman, Salma et Yassine sont dans un magasin de vêtements. Il y a des vestes, des pantalons et des sacs."
+    "text": "Maman, Salma et Yassine sont dans un magasin de vêtements. Il y a des vestes, des pantalons et des sacs.",
+    "audio": "media/ce1/voix/ce1-u01-p042-oral-00.mp3"
    },
    {
     "role": 2,
-    "text": "Les enfants, choisissez chacun un vêtement pour l’hiver."
+    "text": "Les enfants, choisissez chacun un vêtement pour l’hiver.",
+    "audio": "media/ce1/voix/ce1-u01-p042-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Devant le miroir, Salma tient un manteau jaune."
+    "text": "Devant le miroir, Salma tient un manteau jaune.",
+    "audio": "media/ce1/voix/ce1-u01-p042-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "J’aime beaucoup ce manteau jaune. Il est très joli !"
+    "text": "J’aime beaucoup ce manteau jaune. Il est très joli !",
+    "audio": "media/ce1/voix/ce1-u01-p042-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "Et ce manteau vert ? Il est plus chaud."
+    "text": "Et ce manteau vert ? Il est plus chaud.",
+    "audio": "media/ce1/voix/ce1-u01-p042-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Je préfère le jaune, Maman. C’est ma couleur préférée."
+    "text": "Je préfère le jaune, Maman. C’est ma couleur préférée.",
+    "audio": "media/ce1/voix/ce1-u01-p042-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Yassine tient un pantalon marron. Il n’a pas l’air content."
+    "text": "Yassine tient un pantalon marron. Il n’a pas l’air content.",
+    "audio": "media/ce1/voix/ce1-u01-p042-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Je n’aime pas ce pantalon marron. Je préfère le jean bleu."
+    "text": "Je n’aime pas ce pantalon marron. Je préfère le jean bleu.",
+    "audio": "media/ce1/voix/ce1-u01-p042-oral-07.mp3"
    },
    {
     "role": 2,
-    "text": "D’accord, Yassine. Va l’essayer."
+    "text": "D’accord, Yassine. Va l’essayer.",
+    "audio": "media/ce1/voix/ce1-u01-p042-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, Maman ! J’adore les jeans."
+    "text": "Merci, Maman ! J’adore les jeans.",
+    "audio": "media/ce1/voix/ce1-u01-p042-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -684,43 +725,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Dans le salon, Maman attend un bébé. Elle sourit et pose les mains sur son ventre. Sami, lui, croise les bras. Il boude."
+    "text": "Dans le salon, Maman attend un bébé. Elle sourit et pose les mains sur son ventre. Sami, lui, croise les bras. Il boude.",
+    "audio": "media/ce1/voix/ce1-u02-p056-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Sami, j’ai une bonne nouvelle : bientôt, tu auras une petite sœur !"
+    "text": "Sami, j’ai une bonne nouvelle : bientôt, tu auras une petite sœur !",
+    "audio": "media/ce1/voix/ce1-u02-p056-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Une sœur ? Je ne veux pas de sœur ! Je voulais un petit frère pour jouer au football."
+    "text": "Une sœur ? Je ne veux pas de sœur ! Je voulais un petit frère pour jouer au football.",
+    "audio": "media/ce1/voix/ce1-u02-p056-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Pourquoi tu ne veux pas d’une sœur, mon chéri ?"
+    "text": "Pourquoi tu ne veux pas d’une sœur, mon chéri ?",
+    "audio": "media/ce1/voix/ce1-u02-p056-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Parce qu’elle va pleurer toute la nuit. Et tu ne vas plus jouer avec moi."
+    "text": "Parce qu’elle va pleurer toute la nuit. Et tu ne vas plus jouer avec moi.",
+    "audio": "media/ce1/voix/ce1-u02-p056-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Maman s’approche doucement de Sami et lui caresse les cheveux."
+    "text": "Maman s’approche doucement de Sami et lui caresse les cheveux.",
+    "audio": "media/ce1/voix/ce1-u02-p056-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Mais si, je vais toujours jouer avec toi. Et les filles aussi aiment le football, tu sais !"
+    "text": "Mais si, je vais toujours jouer avec toi. Et les filles aussi aiment le football, tu sais !",
+    "audio": "media/ce1/voix/ce1-u02-p056-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "C’est vrai ? Alors je pourrai lui apprendre à jouer ?"
+    "text": "C’est vrai ? Alors je pourrai lui apprendre à jouer ?",
+    "audio": "media/ce1/voix/ce1-u02-p056-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Bien sûr. Tu seras son grand frère, son meilleur professeur."
+    "text": "Bien sûr. Tu seras son grand frère, son meilleur professeur.",
+    "audio": "media/ce1/voix/ce1-u02-p056-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "D’accord… Je veux bien avoir une petite sœur !"
+    "text": "D’accord… Je veux bien avoir une petite sœur !",
+    "audio": "media/ce1/voix/ce1-u02-p056-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -889,47 +940,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Jalal et Réda se rencontrent. Ils se serrent la main et parlent de leur famille."
+    "text": "Jalal et Réda se rencontrent. Ils se serrent la main et parlent de leur famille.",
+    "audio": "media/ce1/voix/ce1-u02-p070-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Salut, Réda ! Tu as des frères et sœurs ?"
+    "text": "Salut, Réda ! Tu as des frères et sœurs ?",
+    "audio": "media/ce1/voix/ce1-u02-p070-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la première bulle, on voit les frères et sœurs de Réda : une fille, un garçon avec une casquette et un bébé."
+    "text": "Dans la première bulle, on voit les frères et sœurs de Réda : une fille, un garçon avec une casquette et un bébé.",
+    "audio": "media/ce1/voix/ce1-u02-p070-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Oui ! J’ai trois frères et sœurs : une grande sœur, Hiba, un frère, Ayoub, et un petit bébé, Adam."
+    "text": "Oui ! J’ai trois frères et sœurs : une grande sœur, Hiba, un frère, Ayoub, et un petit bébé, Adam.",
+    "audio": "media/ce1/voix/ce1-u02-p070-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Un bébé ! Il a quel âge ?"
+    "text": "Un bébé ! Il a quel âge ?",
+    "audio": "media/ce1/voix/ce1-u02-p070-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Il a un an. Il marche à quatre pattes partout !"
+    "text": "Il a un an. Il marche à quatre pattes partout !",
+    "audio": "media/ce1/voix/ce1-u02-p070-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la deuxième bulle, on voit un homme et une femme : l’oncle et la tante de Jalal."
+    "text": "Dans la deuxième bulle, on voit un homme et une femme : l’oncle et la tante de Jalal.",
+    "audio": "media/ce1/voix/ce1-u02-p070-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Et toi, Jalal, tu vis avec tes parents ?"
+    "text": "Et toi, Jalal, tu vis avec tes parents ?",
+    "audio": "media/ce1/voix/ce1-u02-p070-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Non, je vis avec mon oncle et ma tante, parce que mes parents travaillent à l’étranger."
+    "text": "Non, je vis avec mon oncle et ma tante, parce que mes parents travaillent à l’étranger.",
+    "audio": "media/ce1/voix/ce1-u02-p070-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Ils te manquent ?"
+    "text": "Ils te manquent ?",
+    "audio": "media/ce1/voix/ce1-u02-p070-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Oui, mais ils m’appellent tous les soirs. Et mon oncle et ma tante sont très gentils avec moi."
+    "text": "Oui, mais ils m’appellent tous les soirs. Et mon oncle et ma tante sont très gentils avec moi.",
+    "audio": "media/ce1/voix/ce1-u02-p070-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -985,39 +1047,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Dans la chambre, Aymane prépare sa valise. Il tient une veste bleue. Ses deux sœurs, Kenza et Rim, ont l’air fâchées."
+    "text": "Dans la chambre, Aymane prépare sa valise. Il tient une veste bleue. Ses deux sœurs, Kenza et Rim, ont l’air fâchées.",
+    "audio": "media/ce1/voix/ce1-u02-p074-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Aymane, pourquoi tu fais ta valise ?"
+    "text": "Aymane, pourquoi tu fais ta valise ?",
+    "audio": "media/ce1/voix/ce1-u02-p074-oral-01.mp3"
    },
    {
     "role": 2,
-    "text": "Je pars étudier à l’étranger. Je veux devenir médecin."
+    "text": "Je pars étudier à l’étranger. Je veux devenir médecin.",
+    "audio": "media/ce1/voix/ce1-u02-p074-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Non ! Nous ne voulons pas que tu partes !"
+    "text": "Non ! Nous ne voulons pas que tu partes !",
+    "audio": "media/ce1/voix/ce1-u02-p074-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Près de l’armoire, Papa et Maman regardent la scène. Papa imagine déjà son fils en médecin."
+    "text": "Près de l’armoire, Papa et Maman regardent la scène. Papa imagine déjà son fils en médecin.",
+    "audio": "media/ce1/voix/ce1-u02-p074-oral-04.mp3"
    },
    {
     "role": 3,
-    "text": "Les filles, votre frère va faire de grandes études. Nous sommes fiers de lui."
+    "text": "Les filles, votre frère va faire de grandes études. Nous sommes fiers de lui.",
+    "audio": "media/ce1/voix/ce1-u02-p074-oral-05.mp3"
    },
    {
     "role": 4,
-    "text": "Il reviendra pour les vacances."
+    "text": "Il reviendra pour les vacances.",
+    "audio": "media/ce1/voix/ce1-u02-p074-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Mais qui va nous aider à faire nos devoirs ?"
+    "text": "Mais qui va nous aider à faire nos devoirs ?",
+    "audio": "media/ce1/voix/ce1-u02-p074-oral-07.mp3"
    },
    {
     "role": 2,
-    "text": "Je vous appellerai tous les soirs, promis ! Je vous aime tant, mes petites sœurs."
+    "text": "Je vous appellerai tous les soirs, promis ! Je vous aime tant, mes petites sœurs.",
+    "audio": "media/ce1/voix/ce1-u02-p074-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -1192,43 +1263,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Les années passent. Aymane revient de l’étranger. Il est devenu médecin. Toute la famille est à la plage."
+    "text": "Les années passent. Aymane revient de l’étranger. Il est devenu médecin. Toute la famille est à la plage.",
+    "audio": "media/ce1/voix/ce1-u02-p086-oral-00.mp3"
    },
    {
     "role": 2,
-    "text": "Mes filles, vous vous souvenez ? Votre frère est parti en avion, à cinq heures du matin."
+    "text": "Mes filles, vous vous souvenez ? Votre frère est parti en avion, à cinq heures du matin.",
+    "audio": "media/ce1/voix/ce1-u02-p086-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, Papa ! Nous avons pleuré toute la journée."
+    "text": "Oui, Papa ! Nous avons pleuré toute la journée.",
+    "audio": "media/ce1/voix/ce1-u02-p086-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle, on voit une horloge et un avion : c’est le souvenir du départ d’Aymane."
+    "text": "Dans la bulle, on voit une horloge et un avion : c’est le souvenir du départ d’Aymane.",
+    "audio": "media/ce1/voix/ce1-u02-p086-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Et me voilà de retour ! Maman, je vais travailler à l’hôpital de notre ville."
+    "text": "Et me voilà de retour ! Maman, je vais travailler à l’hôpital de notre ville.",
+    "audio": "media/ce1/voix/ce1-u02-p086-oral-04.mp3"
    },
    {
     "role": 4,
-    "text": "Quelle bonne nouvelle, mon fils ! Nous allons te voir tous les jours."
+    "text": "Quelle bonne nouvelle, mon fils ! Nous allons te voir tous les jours.",
+    "audio": "media/ce1/voix/ce1-u02-p086-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Papa porte Kenza et Rim dans ses bras. Les filles font de grands signes à leur frère."
+    "text": "Papa porte Kenza et Rim dans ses bras. Les filles font de grands signes à leur frère.",
+    "audio": "media/ce1/voix/ce1-u02-p086-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Bravo, Aymane ! Tu es docteur maintenant !"
+    "text": "Bravo, Aymane ! Tu es docteur maintenant !",
+    "audio": "media/ce1/voix/ce1-u02-p086-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Merci ! Et ce soir, je vous invite toutes les deux au restaurant."
+    "text": "Merci ! Et ce soir, je vous invite toutes les deux au restaurant.",
+    "audio": "media/ce1/voix/ce1-u02-p086-oral-08.mp3"
    },
    {
     "role": 3,
-    "text": "Les filles aiment tant leur frère !"
+    "text": "Les filles aiment tant leur frère !",
+    "audio": "media/ce1/voix/ce1-u02-p086-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -1376,39 +1457,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Dans un grand pré fleuri, Anas fait signe à son ami Ali. Derrière lui, un gros chien noir montre les dents et attrape son pantalon !"
+    "text": "Dans un grand pré fleuri, Anas fait signe à son ami Ali. Derrière lui, un gros chien noir montre les dents et attrape son pantalon !",
+    "audio": "media/ce1/voix/ce1-u03-p094-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Au secours, Ali ! Rex, le chien du voisin, me suit partout !"
+    "text": "Au secours, Ali ! Rex, le chien du voisin, me suit partout !",
+    "audio": "media/ce1/voix/ce1-u03-p094-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Ne cours pas, Anas ! Reste calme, il va partir."
+    "text": "Ne cours pas, Anas ! Reste calme, il va partir.",
+    "audio": "media/ce1/voix/ce1-u03-p094-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Il est énorme ! Il a le poil noir et court, et de grandes dents pointues. Il est très fort."
+    "text": "Il est énorme ! Il a le poil noir et court, et de grandes dents pointues. Il est très fort.",
+    "audio": "media/ce1/voix/ce1-u03-p094-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "À côté d’Ali, il y a une petite chatte blanche avec un ruban rose."
+    "text": "À côté d’Ali, il y a une petite chatte blanche avec un ruban rose.",
+    "audio": "media/ce1/voix/ce1-u03-p094-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Regarde ma chatte, Minette. Elle est toute douce."
+    "text": "Regarde ma chatte, Minette. Elle est toute douce.",
+    "audio": "media/ce1/voix/ce1-u03-p094-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Elle est jolie ! Comment est-elle ?"
+    "text": "Elle est jolie ! Comment est-elle ?",
+    "audio": "media/ce1/voix/ce1-u03-p094-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Elle est blanche. Elle a de grands yeux bleus et une fourrure longue et soyeuse."
+    "text": "Elle est blanche. Elle a de grands yeux bleus et une fourrure longue et soyeuse.",
+    "audio": "media/ce1/voix/ce1-u03-p094-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Ta Minette est gentille. Rex est fort, mais il n’est pas gentil !"
+    "text": "Ta Minette est gentille. Rex est fort, mais il n’est pas gentil !",
+    "audio": "media/ce1/voix/ce1-u03-p094-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -1578,43 +1668,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. À la ferme, le maître dort sous un arbre. L’âne mange de l’herbe. Sur son dos, il porte le panier du repas, avec un os. Le chien a très faim."
+    "text": "Image 1. À la ferme, le maître dort sous un arbre. L’âne mange de l’herbe. Sur son dos, il porte le panier du repas, avec un os. Le chien a très faim.",
+    "audio": "media/ce1/voix/ce1-u03-p108-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Âne, mon ami, baisse-toi un peu, s’il te plaît. Je voudrais prendre cet os dans le panier."
+    "text": "Âne, mon ami, baisse-toi un peu, s’il te plaît. Je voudrais prendre cet os dans le panier.",
+    "audio": "media/ce1/voix/ce1-u03-p108-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Non ! Attends que notre maître se réveille. Il te donnera à manger."
+    "text": "Non ! Attends que notre maître se réveille. Il te donnera à manger.",
+    "audio": "media/ce1/voix/ce1-u03-p108-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Mais j’ai faim maintenant… Tu ne veux pas m’aider ?"
+    "text": "Mais j’ai faim maintenant… Tu ne veux pas m’aider ?",
+    "audio": "media/ce1/voix/ce1-u03-p108-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Non, je mange mon herbe. Laisse-moi tranquille."
+    "text": "Non, je mange mon herbe. Laisse-moi tranquille.",
+    "audio": "media/ce1/voix/ce1-u03-p108-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Soudain, un renard sort du bois. Il saute vers l’âne !"
+    "text": "Image 2. Soudain, un renard sort du bois. Il saute vers l’âne !",
+    "audio": "media/ce1/voix/ce1-u03-p108-oral-05.mp3"
    },
    {
     "role": 2,
-    "text": "Ha ha ! Voilà un bon dîner pour moi !"
+    "text": "Ha ha ! Voilà un bon dîner pour moi !",
+    "audio": "media/ce1/voix/ce1-u03-p108-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Au secours, chien ! Viens m’aider ! Le renard m’attaque !"
+    "text": "Au secours, chien ! Viens m’aider ! Le renard m’attaque !",
+    "audio": "media/ce1/voix/ce1-u03-p108-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Attends que notre maître se réveille. Il viendra t’aider !"
+    "text": "Attends que notre maître se réveille. Il viendra t’aider !",
+    "audio": "media/ce1/voix/ce1-u03-p108-oral-08.mp3"
    },
    {
     "role": -1,
-    "text": "Morale de l’histoire : il faut s’aider les uns les autres."
+    "text": "Morale de l’histoire : il faut s’aider les uns les autres.",
+    "audio": "media/ce1/voix/ce1-u03-p108-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -1668,43 +1768,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est la veille de la rentrée. Damien est dans son lit, mais il ne dort pas. Il pense à l’école."
+    "text": "C’est la veille de la rentrée. Damien est dans son lit, mais il ne dort pas. Il pense à l’école.",
+    "audio": "media/ce1/voix/ce1-u03-p112-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Damien, il est tard. Il faut dormir. Demain, c’est la rentrée !"
+    "text": "Damien, il est tard. Il faut dormir. Demain, c’est la rentrée !",
+    "audio": "media/ce1/voix/ce1-u03-p112-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Je n’arrive pas à dormir, Maman."
+    "text": "Je n’arrive pas à dormir, Maman.",
+    "audio": "media/ce1/voix/ce1-u03-p112-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Dans son rêve, Damien voit une drôle de maîtresse aux cheveux roses, un âne qui lit un livre et un chien qui vole."
+    "text": "Dans son rêve, Damien voit une drôle de maîtresse aux cheveux roses, un âne qui lit un livre et un chien qui vole.",
+    "audio": "media/ce1/voix/ce1-u03-p112-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Maman, j’ai rêvé de ma nouvelle maîtresse. Elle avait des cheveux tout roses !"
+    "text": "Maman, j’ai rêvé de ma nouvelle maîtresse. Elle avait des cheveux tout roses !",
+    "audio": "media/ce1/voix/ce1-u03-p112-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Ha ha ! Et quoi d’autre ?"
+    "text": "Ha ha ! Et quoi d’autre ?",
+    "audio": "media/ce1/voix/ce1-u03-p112-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Il y avait un âne qui lisait et un chien qui volait dans la classe !"
+    "text": "Il y avait un âne qui lisait et un chien qui volait dans la classe !",
+    "audio": "media/ce1/voix/ce1-u03-p112-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "C’est un drôle de rêve ! Tu as peur de la rentrée ?"
+    "text": "C’est un drôle de rêve ! Tu as peur de la rentrée ?",
+    "audio": "media/ce1/voix/ce1-u03-p112-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Un peu… Je ne connais pas ma maîtresse."
+    "text": "Un peu… Je ne connais pas ma maîtresse.",
+    "audio": "media/ce1/voix/ce1-u03-p112-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Ne t’inquiète pas. Elle sera gentille, j’en suis sûre. Bonne nuit, mon chéri."
+    "text": "Ne t’inquiète pas. Elle sera gentille, j’en suis sûre. Bonne nuit, mon chéri.",
+    "audio": "media/ce1/voix/ce1-u03-p112-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -1873,39 +1983,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est le matin de la rentrée. Damien a pris son petit-déjeuner. Il porte son cartable et un livre. Son chat, Mahou, se frotte contre ses jambes."
+    "text": "C’est le matin de la rentrée. Damien a pris son petit-déjeuner. Il porte son cartable et un livre. Son chat, Mahou, se frotte contre ses jambes.",
+    "audio": "media/ce1/voix/ce1-u03-p124-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Miaou ! Où vas-tu, Damien ?"
+    "text": "Miaou ! Où vas-tu, Damien ?",
+    "audio": "media/ce1/voix/ce1-u03-p124-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Je vais à l’école, Mahou ! Aujourd’hui, je rencontre ma nouvelle maîtresse."
+    "text": "Je vais à l’école, Mahou ! Aujourd’hui, je rencontre ma nouvelle maîtresse.",
+    "audio": "media/ce1/voix/ce1-u03-p124-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Tu n’as plus peur ?"
+    "text": "Tu n’as plus peur ?",
+    "audio": "media/ce1/voix/ce1-u03-p124-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Non ! Mon rêve était drôle, mais ce n’était qu’un rêve."
+    "text": "Non ! Mon rêve était drôle, mais ce n’était qu’un rêve.",
+    "audio": "media/ce1/voix/ce1-u03-p124-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Damien fait au revoir de la main. Il sourit."
+    "text": "Damien fait au revoir de la main. Il sourit.",
+    "audio": "media/ce1/voix/ce1-u03-p124-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Je peux venir avec toi ?"
+    "text": "Je peux venir avec toi ?",
+    "audio": "media/ce1/voix/ce1-u03-p124-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Non, Mahou. Les chats ne vont pas à l’école ! Reste à la maison et garde mon bol."
+    "text": "Non, Mahou. Les chats ne vont pas à l’école ! Reste à la maison et garde mon bol.",
+    "audio": "media/ce1/voix/ce1-u03-p124-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "D’accord. Bonne rentrée, Damien !"
+    "text": "D’accord. Bonne rentrée, Damien !",
+    "audio": "media/ce1/voix/ce1-u03-p124-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -2044,43 +2163,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Un voisin lave sa voiture avec un tuyau d’arrosage. L’eau coule partout et forme une grande flaque. En dessous, une goutte d’eau est triste."
+    "text": "Image 1. Un voisin lave sa voiture avec un tuyau d’arrosage. L’eau coule partout et forme une grande flaque. En dessous, une goutte d’eau est triste.",
+    "audio": "media/ce1/voix/ce1-u04-p132-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Monsieur, s’il vous plaît, arrêtez ! Vous gaspillez beaucoup d’eau !"
+    "text": "Monsieur, s’il vous plaît, arrêtez ! Vous gaspillez beaucoup d’eau !",
+    "audio": "media/ce1/voix/ce1-u04-p132-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Mais non, petite goutte. Il faut beaucoup d’eau pour laver une voiture."
+    "text": "Mais non, petite goutte. Il faut beaucoup d’eau pour laver une voiture.",
+    "audio": "media/ce1/voix/ce1-u04-p132-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Je ne suis pas d’accord ! L’eau est précieuse. Beaucoup de gens n’en ont pas assez."
+    "text": "Je ne suis pas d’accord ! L’eau est précieuse. Beaucoup de gens n’en ont pas assez.",
+    "audio": "media/ce1/voix/ce1-u04-p132-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Tu as peut-être raison…"
+    "text": "Tu as peut-être raison…",
+    "audio": "media/ce1/voix/ce1-u04-p132-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Deux garçons lavent une voiture avec une éponge et un seau. Ils utilisent très peu d’eau. La goutte d’eau sourit."
+    "text": "Image 2. Deux garçons lavent une voiture avec une éponge et un seau. Ils utilisent très peu d’eau. La goutte d’eau sourit.",
+    "audio": "media/ce1/voix/ce1-u04-p132-oral-05.mp3"
    },
    {
     "role": 2,
-    "text": "Nous, nous lavons la voiture avec un seul seau d’eau !"
+    "text": "Nous, nous lavons la voiture avec un seul seau d’eau !",
+    "audio": "media/ce1/voix/ce1-u04-p132-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Bravo, les garçons ! Je suis tout à fait d’accord avec vous."
+    "text": "Bravo, les garçons ! Je suis tout à fait d’accord avec vous.",
+    "audio": "media/ce1/voix/ce1-u04-p132-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "C’est vrai, c’est une bonne idée. La prochaine fois, je prendrai un seau."
+    "text": "C’est vrai, c’est une bonne idée. La prochaine fois, je prendrai un seau.",
+    "audio": "media/ce1/voix/ce1-u04-p132-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, monsieur ! Ensemble, protégeons l’eau."
+    "text": "Merci, monsieur ! Ensemble, protégeons l’eau.",
+    "audio": "media/ce1/voix/ce1-u04-p132-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -2252,51 +2381,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Quatre enfants se promènent dans un endroit triste : les arbres ont brûlé, le sol est sec et la fumée monte dans le ciel."
+    "text": "Quatre enfants se promènent dans un endroit triste : les arbres ont brûlé, le sol est sec et la fumée monte dans le ciel.",
+    "audio": "media/ce1/voix/ce1-u04-p146-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Oh ! Regardez ! Tous les arbres ont brûlé. C’est horrible !"
+    "text": "Oh ! Regardez ! Tous les arbres ont brûlé. C’est horrible !",
+    "audio": "media/ce1/voix/ce1-u04-p146-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Qui détruit la nature comme ça ?"
+    "text": "Qui détruit la nature comme ça ?",
+    "audio": "media/ce1/voix/ce1-u04-p146-oral-02.mp3"
    },
    {
     "role": 3,
-    "text": "C’est l’homme ! Il allume des feux, il coupe les arbres et il jette ses déchets partout."
+    "text": "C’est l’homme ! Il allume des feux, il coupe les arbres et il jette ses déchets partout.",
+    "audio": "media/ce1/voix/ce1-u04-p146-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Qu’est-ce que nous pouvons faire pour sauver la nature ?"
+    "text": "Qu’est-ce que nous pouvons faire pour sauver la nature ?",
+    "audio": "media/ce1/voix/ce1-u04-p146-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la première bulle, on voit des gens qui nettoient la rue devant des maisons colorées."
+    "text": "Dans la première bulle, on voit des gens qui nettoient la rue devant des maisons colorées.",
+    "audio": "media/ce1/voix/ce1-u04-p146-oral-05.mp3"
    },
    {
     "role": 2,
-    "text": "Je vous conseille de ramasser les déchets dans notre quartier."
+    "text": "Je vous conseille de ramasser les déchets dans notre quartier.",
+    "audio": "media/ce1/voix/ce1-u04-p146-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la deuxième bulle, des enfants plantent et arrosent de jeunes plantes."
+    "text": "Dans la deuxième bulle, des enfants plantent et arrosent de jeunes plantes.",
+    "audio": "media/ce1/voix/ce1-u04-p146-oral-07.mp3"
    },
    {
     "role": 3,
-    "text": "Et nous devons planter des arbres et des fleurs !"
+    "text": "Et nous devons planter des arbres et des fleurs !",
+    "audio": "media/ce1/voix/ce1-u04-p146-oral-08.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la troisième bulle, un garçon creuse la terre et une fille arrose un petit arbre."
+    "text": "Dans la troisième bulle, un garçon creuse la terre et une fille arrose un petit arbre.",
+    "audio": "media/ce1/voix/ce1-u04-p146-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Bonne idée ! Il faut aussi arroser les arbres quand ils sont petits."
+    "text": "Bonne idée ! Il faut aussi arroser les arbres quand ils sont petits.",
+    "audio": "media/ce1/voix/ce1-u04-p146-oral-10.mp3"
    },
    {
     "role": 1,
-    "text": "Alors, samedi, on plante un arbre chacun !"
+    "text": "Alors, samedi, on plante un arbre chacun !",
+    "audio": "media/ce1/voix/ce1-u04-p146-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -2351,35 +2492,43 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Imane est au bord d’une rivière. Derrière elle, une usine rejette de la fumée grise et des eaux sales dans la rivière. Imane est en colère."
+    "text": "Imane est au bord d’une rivière. Derrière elle, une usine rejette de la fumée grise et des eaux sales dans la rivière. Imane est en colère.",
+    "audio": "media/ce1/voix/ce1-u04-p150-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "C’est inacceptable ! L’usine salit notre rivière !"
+    "text": "C’est inacceptable ! L’usine salit notre rivière !",
+    "audio": "media/ce1/voix/ce1-u04-p150-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Le lendemain, à l’école, Imane raconte ce qu’elle a vu à la maîtresse."
+    "text": "Le lendemain, à l’école, Imane raconte ce qu’elle a vu à la maîtresse.",
+    "audio": "media/ce1/voix/ce1-u04-p150-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Madame, l’usine jette de l’eau verte dans la rivière, et la fumée salit l’air !"
+    "text": "Madame, l’usine jette de l’eau verte dans la rivière, et la fumée salit l’air !",
+    "audio": "media/ce1/voix/ce1-u04-p150-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Tu as raison, Imane. La pollution est l’ennemie de la nature."
+    "text": "Tu as raison, Imane. La pollution est l’ennemie de la nature.",
+    "audio": "media/ce1/voix/ce1-u04-p150-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Alors, qui sont les amis de la nature ?"
+    "text": "Alors, qui sont les amis de la nature ?",
+    "audio": "media/ce1/voix/ce1-u04-p150-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Les arbres, les fleurs, l’eau propre… et les enfants qui les protègent !"
+    "text": "Les arbres, les fleurs, l’eau propre… et les enfants qui les protègent !",
+    "audio": "media/ce1/voix/ce1-u04-p150-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Alors, je serai toujours une amie de la nature !"
+    "text": "Alors, je serai toujours une amie de la nature !",
+    "audio": "media/ce1/voix/ce1-u04-p150-oral-07.mp3"
    }
   ],
   "adaptation": true,
@@ -2548,39 +2697,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Dans la cuisine, le robinet coule. Sous l’évier, le tuyau fuit : l’eau coule par terre."
+    "text": "Image 1. Dans la cuisine, le robinet coule. Sous l’évier, le tuyau fuit : l’eau coule par terre.",
+    "audio": "media/ce1/voix/ce1-u04-p162-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Naël, regarde ! Il y a une fuite sous l’évier !"
+    "text": "Naël, regarde ! Il y a une fuite sous l’évier !",
+    "audio": "media/ce1/voix/ce1-u04-p162-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Il faut vite appeler le plombier. Chaque goutte perdue, c’est de l’eau gaspillée."
+    "text": "Il faut vite appeler le plombier. Chaque goutte perdue, c’est de l’eau gaspillée.",
+    "audio": "media/ce1/voix/ce1-u04-p162-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Une usine rejette des eaux sales et des déchets dans la rivière."
+    "text": "Image 2. Une usine rejette des eaux sales et des déchets dans la rivière.",
+    "audio": "media/ce1/voix/ce1-u04-p162-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Et regarde cette photo : l’usine pollue la rivière !"
+    "text": "Et regarde cette photo : l’usine pollue la rivière !",
+    "audio": "media/ce1/voix/ce1-u04-p162-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Les poissons ne peuvent pas vivre dans une eau sale."
+    "text": "Les poissons ne peuvent pas vivre dans une eau sale.",
+    "audio": "media/ce1/voix/ce1-u04-p162-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Une personne lave la vaisselle et laisse le robinet ouvert."
+    "text": "Image 3. Une personne lave la vaisselle et laisse le robinet ouvert.",
+    "audio": "media/ce1/voix/ce1-u04-p162-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Quand on lave la vaisselle, il faut fermer le robinet."
+    "text": "Quand on lave la vaisselle, il faut fermer le robinet.",
+    "audio": "media/ce1/voix/ce1-u04-p162-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Oui ! L’eau est une ressource précieuse. Nous devons la préserver."
+    "text": "Oui ! L’eau est une ressource précieuse. Nous devons la préserver.",
+    "audio": "media/ce1/voix/ce1-u04-p162-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -2730,47 +2888,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Dans le couloir de l’école, Salma retrouve Rachid. Hier, il ne se sentait pas bien."
+    "text": "Dans le couloir de l’école, Salma retrouve Rachid. Hier, il ne se sentait pas bien.",
+    "audio": "media/ce1/voix/ce1-u05-p170-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Rachid, ça va mieux ? Hier, tu étais tout pâle."
+    "text": "Rachid, ça va mieux ? Hier, tu étais tout pâle.",
+    "audio": "media/ce1/voix/ce1-u05-p170-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, merci. Je suis allé chez l’infirmière de l’école."
+    "text": "Oui, merci. Je suis allé chez l’infirmière de l’école.",
+    "audio": "media/ce1/voix/ce1-u05-p170-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Salma, on voit une piqûre au doigt, une infirmière et un enfant sur une balance."
+    "text": "Dans la bulle de Salma, on voit une piqûre au doigt, une infirmière et un enfant sur une balance.",
+    "audio": "media/ce1/voix/ce1-u05-p170-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Qu’est-ce qu’elle a fait, l’infirmière ?"
+    "text": "Qu’est-ce qu’elle a fait, l’infirmière ?",
+    "audio": "media/ce1/voix/ce1-u05-p170-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Elle m’a pesé, elle a pris ma tension et elle m’a piqué le doigt pour une analyse de sang."
+    "text": "Elle m’a pesé, elle a pris ma tension et elle m’a piqué le doigt pour une analyse de sang.",
+    "audio": "media/ce1/voix/ce1-u05-p170-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Et comment est ta tension ?"
+    "text": "Et comment est ta tension ?",
+    "audio": "media/ce1/voix/ce1-u05-p170-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Elle est un peu basse. L’infirmière m’a dit de bien manger le matin et de boire de l’eau."
+    "text": "Elle est un peu basse. L’infirmière m’a dit de bien manger le matin et de boire de l’eau.",
+    "audio": "media/ce1/voix/ce1-u05-p170-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Rachid, on voit un grand laboratoire où des chercheurs analysent le sang."
+    "text": "Dans la bulle de Rachid, on voit un grand laboratoire où des chercheurs analysent le sang.",
+    "audio": "media/ce1/voix/ce1-u05-p170-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Ma goutte de sang est partie au laboratoire. Les résultats arrivent demain."
+    "text": "Ma goutte de sang est partie au laboratoire. Les résultats arrivent demain.",
+    "audio": "media/ce1/voix/ce1-u05-p170-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Moi aussi, je vais aller voir l’infirmière pour un contrôle. C’est important pour la santé !"
+    "text": "Moi aussi, je vais aller voir l’infirmière pour un contrôle. C’est important pour la santé !",
+    "audio": "media/ce1/voix/ce1-u05-p170-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -2941,43 +3110,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Ziad rentre à la maison. Ses vêtements et ses mains sont pleins de boue. Il veut s’asseoir devant l’ordinateur."
+    "text": "Ziad rentre à la maison. Ses vêtements et ses mains sont pleins de boue. Il veut s’asseoir devant l’ordinateur.",
+    "audio": "media/ce1/voix/ce1-u05-p184-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Ziad ! Regarde-toi ! Tu es tout sale !"
+    "text": "Ziad ! Regarde-toi ! Tu es tout sale !",
+    "audio": "media/ce1/voix/ce1-u05-p184-oral-01.mp3"
    },
    {
     "role": 2,
-    "text": "Ce n’est pas grave, Maman. Je veux jouer à l’ordinateur."
+    "text": "Ce n’est pas grave, Maman. Je veux jouer à l’ordinateur.",
+    "audio": "media/ce1/voix/ce1-u05-p184-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de la mère, on voit un enfant qui se lave les mains, qui se brosse les dents et qui prend une douche."
+    "text": "Dans la bulle de la mère, on voit un enfant qui se lave les mains, qui se brosse les dents et qui prend une douche.",
+    "audio": "media/ce1/voix/ce1-u05-p184-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Non ! Quand on néglige son hygiène, on attrape des microbes et on tombe malade. Va prendre une douche."
+    "text": "Non ! Quand on néglige son hygiène, on attrape des microbes et on tombe malade. Va prendre une douche.",
+    "audio": "media/ce1/voix/ce1-u05-p184-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Lila lève le doigt. Dans sa bulle, on voit des microbes sur des mains qu’on lave."
+    "text": "Lila lève le doigt. Dans sa bulle, on voit des microbes sur des mains qu’on lave.",
+    "audio": "media/ce1/voix/ce1-u05-p184-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Et il faut te couper les ongles ! Les microbes se cachent sous les ongles sales."
+    "text": "Et il faut te couper les ongles ! Les microbes se cachent sous les ongles sales.",
+    "audio": "media/ce1/voix/ce1-u05-p184-oral-06.mp3"
    },
    {
     "role": 3,
-    "text": "Et n’oublie pas de te brosser les dents après chaque repas."
+    "text": "Et n’oublie pas de te brosser les dents après chaque repas.",
+    "audio": "media/ce1/voix/ce1-u05-p184-oral-07.mp3"
    },
    {
     "role": 2,
-    "text": "D’accord, d’accord ! Je vais à la salle de bain."
+    "text": "D’accord, d’accord ! Je vais à la salle de bain.",
+    "audio": "media/ce1/voix/ce1-u05-p184-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Bravo ! Un corps propre, c’est un corps en bonne santé. Après, tu pourras jouer."
+    "text": "Bravo ! Un corps propre, c’est un corps en bonne santé. Après, tu pourras jouer.",
+    "audio": "media/ce1/voix/ce1-u05-p184-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -3032,43 +3211,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Dans la forêt, des enfants courent, des adultes font du jogging et d’autres enfants font du vélo avec un casque."
+    "text": "Image 1. Dans la forêt, des enfants courent, des adultes font du jogging et d’autres enfants font du vélo avec un casque.",
+    "audio": "media/ce1/voix/ce1-u05-p188-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Nora, regarde ! Tout le monde fait du sport aujourd’hui !"
+    "text": "Nora, regarde ! Tout le monde fait du sport aujourd’hui !",
+    "audio": "media/ce1/voix/ce1-u05-p188-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, le sport est bon pour le cœur et pour les muscles."
+    "text": "Oui, le sport est bon pour le cœur et pour les muscles.",
+    "audio": "media/ce1/voix/ce1-u05-p188-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Un garçon dort dans son lit. Il est neuf heures du soir."
+    "text": "Image 2. Un garçon dort dans son lit. Il est neuf heures du soir.",
+    "audio": "media/ce1/voix/ce1-u05-p188-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Pour être en forme, il faut aussi bien dormir."
+    "text": "Pour être en forme, il faut aussi bien dormir.",
+    "audio": "media/ce1/voix/ce1-u05-p188-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "C’est vrai. Moi, je me couche à neuf heures tous les soirs."
+    "text": "C’est vrai. Moi, je me couche à neuf heures tous les soirs.",
+    "audio": "media/ce1/voix/ce1-u05-p188-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Voici la pyramide des aliments : en bas, les fruits et les légumes ; en haut, l’huile et les gâteaux."
+    "text": "Image 3. Voici la pyramide des aliments : en bas, les fruits et les légumes ; en haut, l’huile et les gâteaux.",
+    "audio": "media/ce1/voix/ce1-u05-p188-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Et il faut bien manger : beaucoup de fruits et de légumes."
+    "text": "Et il faut bien manger : beaucoup de fruits et de légumes.",
+    "audio": "media/ce1/voix/ce1-u05-p188-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Mais peu de gâteaux et de sucreries !"
+    "text": "Mais peu de gâteaux et de sucreries !",
+    "audio": "media/ce1/voix/ce1-u05-p188-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Sport, sommeil et bonne alimentation : voilà le secret de la santé !"
+    "text": "Sport, sommeil et bonne alimentation : voilà le secret de la santé !",
+    "audio": "media/ce1/voix/ce1-u05-p188-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -3237,43 +3426,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Adam regarde des aliments : des dattes, du chocolat, du gingembre, des œufs, du thé, du brocoli, des noix et un avocat."
+    "text": "Adam regarde des aliments : des dattes, du chocolat, du gingembre, des œufs, du thé, du brocoli, des noix et un avocat.",
+    "audio": "media/ce1/voix/ce1-u05-p200-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Nora, quels aliments sont bons pour la santé ?"
+    "text": "Nora, quels aliments sont bons pour la santé ?",
+    "audio": "media/ce1/voix/ce1-u05-p200-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Les dattes donnent beaucoup d’énergie. Les œufs sont riches en protéines."
+    "text": "Les dattes donnent beaucoup d’énergie. Les œufs sont riches en protéines.",
+    "audio": "media/ce1/voix/ce1-u05-p200-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Et le brocoli ? Je n’aime pas beaucoup ça…"
+    "text": "Et le brocoli ? Je n’aime pas beaucoup ça…",
+    "audio": "media/ce1/voix/ce1-u05-p200-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Le brocoli est plein de vitamines. Il aide à ne pas tomber malade."
+    "text": "Le brocoli est plein de vitamines. Il aide à ne pas tomber malade.",
+    "audio": "media/ce1/voix/ce1-u05-p200-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Adam montre les noix et l’avocat."
+    "text": "Adam montre les noix et l’avocat.",
+    "audio": "media/ce1/voix/ce1-u05-p200-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Et les noix et l’avocat ?"
+    "text": "Et les noix et l’avocat ?",
+    "audio": "media/ce1/voix/ce1-u05-p200-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Ils sont très bons pour le cerveau. Ça aide à bien apprendre !"
+    "text": "Ils sont très bons pour le cerveau. Ça aide à bien apprendre !",
+    "audio": "media/ce1/voix/ce1-u05-p200-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Et le chocolat ?"
+    "text": "Et le chocolat ?",
+    "audio": "media/ce1/voix/ce1-u05-p200-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Un petit morceau de temps en temps, mais pas trop !"
+    "text": "Un petit morceau de temps en temps, mais pas trop !",
+    "audio": "media/ce1/voix/ce1-u05-p200-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -3413,47 +3612,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est la rentrée. Dans le jardin de l’école, Imane, Maria et Jalil parlent de leurs vacances."
+    "text": "C’est la rentrée. Dans le jardin de l’école, Imane, Maria et Jalil parlent de leurs vacances.",
+    "audio": "media/ce1/voix/ce1-u06-p208-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Maria, Jalil, où avez-vous passé vos vacances ?"
+    "text": "Maria, Jalil, où avez-vous passé vos vacances ?",
+    "audio": "media/ce1/voix/ce1-u06-p208-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Maria et de Jalil, on voit deux enfants avec des sacs à dos qui marchent dans les montagnes."
+    "text": "Dans la bulle de Maria et de Jalil, on voit deux enfants avec des sacs à dos qui marchent dans les montagnes.",
+    "audio": "media/ce1/voix/ce1-u06-p208-oral-02.mp3"
    },
    {
     "role": 2,
-    "text": "Nous sommes partis à la montagne avec nos parents, au début du mois de juillet."
+    "text": "Nous sommes partis à la montagne avec nos parents, au début du mois de juillet.",
+    "audio": "media/ce1/voix/ce1-u06-p208-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Nous avons fait de longues randonnées. C’était génial !"
+    "text": "Nous avons fait de longues randonnées. C’était génial !",
+    "audio": "media/ce1/voix/ce1-u06-p208-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Et moi, chaque matin, je faisais du jogging avant le petit-déjeuner."
+    "text": "Et moi, chaque matin, je faisais du jogging avant le petit-déjeuner.",
+    "audio": "media/ce1/voix/ce1-u06-p208-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle d’Imane, on voit une grande plage avec des parasols et des baigneurs."
+    "text": "Dans la bulle d’Imane, on voit une grande plage avec des parasols et des baigneurs.",
+    "audio": "media/ce1/voix/ce1-u06-p208-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Et toi, Imane, tu as voyagé ?"
+    "text": "Et toi, Imane, tu as voyagé ?",
+    "audio": "media/ce1/voix/ce1-u06-p208-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Non, je suis restée dans ma ville. Mais nous habitons près de la mer !"
+    "text": "Non, je suis restée dans ma ville. Mais nous habitons près de la mer !",
+    "audio": "media/ce1/voix/ce1-u06-p208-oral-08.mp3"
    },
    {
     "role": 2,
-    "text": "Qu’est-ce que tu faisais à la plage ?"
+    "text": "Qu’est-ce que tu faisais à la plage ?",
+    "audio": "media/ce1/voix/ce1-u06-p208-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Je nageais, je faisais des châteaux de sable et je lisais sous le parasol."
+    "text": "Je nageais, je faisais des châteaux de sable et je lisais sous le parasol.",
+    "audio": "media/ce1/voix/ce1-u06-p208-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -3624,43 +3834,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Trois amis sont sur la plage. Chacun rêve d’une ville du Maroc qu’il souhaite visiter."
+    "text": "Trois amis sont sur la plage. Chacun rêve d’une ville du Maroc qu’il souhaite visiter.",
+    "audio": "media/ce1/voix/ce1-u06-p222-oral-00.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Wiam, on voit une vieille kasbah rouge au bord d’une rivière, près de Ouarzazate."
+    "text": "Dans la bulle de Wiam, on voit une vieille kasbah rouge au bord d’une rivière, près de Ouarzazate.",
+    "audio": "media/ce1/voix/ce1-u06-p222-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Moi, je souhaite visiter la kasbah d’Aït Ben Haddou, près de Ouarzazate. Elle est construite en terre rouge !"
+    "text": "Moi, je souhaite visiter la kasbah d’Aït Ben Haddou, près de Ouarzazate. Elle est construite en terre rouge !",
+    "audio": "media/ce1/voix/ce1-u06-p222-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Mourad, on voit le lion de pierre de la ville d’Ifrane."
+    "text": "Dans la bulle de Mourad, on voit le lion de pierre de la ville d’Ifrane.",
+    "audio": "media/ce1/voix/ce1-u06-p222-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Mon souhait, c’est d’aller à Ifrane, parce que j’aimerais voir le lion de pierre et jouer dans la neige."
+    "text": "Mon souhait, c’est d’aller à Ifrane, parce que j’aimerais voir le lion de pierre et jouer dans la neige.",
+    "audio": "media/ce1/voix/ce1-u06-p222-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Merouane, on voit une ville du Sud, avec un immense drapeau du Maroc sur une grande place."
+    "text": "Dans la bulle de Merouane, on voit une ville du Sud, avec un immense drapeau du Maroc sur une grande place.",
+    "audio": "media/ce1/voix/ce1-u06-p222-oral-05.mp3"
    },
    {
     "role": 2,
-    "text": "Moi, je préfère Laâyoune, dans notre Sahara, parce que je veux voir le désert et le grand drapeau sur la place."
+    "text": "Moi, je préfère Laâyoune, dans notre Sahara, parce que je veux voir le désert et le grand drapeau sur la place.",
+    "audio": "media/ce1/voix/ce1-u06-p222-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Merouane, je te suggère d’y aller en hiver. En été, il fait très chaud dans le Sud !"
+    "text": "Merouane, je te suggère d’y aller en hiver. En été, il fait très chaud dans le Sud !",
+    "audio": "media/ce1/voix/ce1-u06-p222-oral-07.mp3"
    },
    {
     "role": 2,
-    "text": "Merci pour ton conseil, Wiam !"
+    "text": "Merci pour ton conseil, Wiam !",
+    "audio": "media/ce1/voix/ce1-u06-p222-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Je souhaite que nos parents organisent un grand voyage pour visiter les trois villes !"
+    "text": "Je souhaite que nos parents organisent un grand voyage pour visiter les trois villes !",
+    "audio": "media/ce1/voix/ce1-u06-p222-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -3714,47 +3934,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Leila montre à Nabil des photos de la Chine : une rue pleine de monde, des montagnes de toutes les couleurs, des plats chinois et la Grande Muraille."
+    "text": "Leila montre à Nabil des photos de la Chine : une rue pleine de monde, des montagnes de toutes les couleurs, des plats chinois et la Grande Muraille.",
+    "audio": "media/ce1/voix/ce1-u06-p226-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Leila, de quel pays sont ces photos ?"
+    "text": "Leila, de quel pays sont ces photos ?",
+    "audio": "media/ce1/voix/ce1-u06-p226-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "C’est la Chine ! J’y suis allée avec mon père, l’été dernier."
+    "text": "C’est la Chine ! J’y suis allée avec mon père, l’été dernier.",
+    "audio": "media/ce1/voix/ce1-u06-p226-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la première photo, il y a une foule dans une grande rue."
+    "text": "Sur la première photo, il y a une foule dans une grande rue.",
+    "audio": "media/ce1/voix/ce1-u06-p226-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Il y a beaucoup de monde dans cette rue !"
+    "text": "Il y a beaucoup de monde dans cette rue !",
+    "audio": "media/ce1/voix/ce1-u06-p226-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Oui, la Chine est le pays où vivent le plus de gens au monde."
+    "text": "Oui, la Chine est le pays où vivent le plus de gens au monde.",
+    "audio": "media/ce1/voix/ce1-u06-p226-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Sur les autres photos, on voit des plats chinois, la Grande Muraille et une écriture faite au pinceau."
+    "text": "Sur les autres photos, on voit des plats chinois, la Grande Muraille et une écriture faite au pinceau.",
+    "audio": "media/ce1/voix/ce1-u06-p226-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Et ce long mur, sur la montagne ?"
+    "text": "Et ce long mur, sur la montagne ?",
+    "audio": "media/ce1/voix/ce1-u06-p226-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "C’est la Grande Muraille de Chine. Elle mesure des milliers de kilomètres !"
+    "text": "C’est la Grande Muraille de Chine. Elle mesure des milliers de kilomètres !",
+    "audio": "media/ce1/voix/ce1-u06-p226-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Et ces dessins noirs ?"
+    "text": "Et ces dessins noirs ?",
+    "audio": "media/ce1/voix/ce1-u06-p226-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Ce ne sont pas des dessins : c’est l’écriture chinoise. On l’écrit avec un pinceau."
+    "text": "Ce ne sont pas des dessins : c’est l’écriture chinoise. On l’écrit avec un pinceau.",
+    "audio": "media/ce1/voix/ce1-u06-p226-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -3923,43 +4154,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Leila montre à Sami deux photos de la Turquie : la ville d’Istanbul avec sa grande mosquée au bord de l’eau, et un vieux château au milieu des maisons aux toits rouges."
+    "text": "Leila montre à Sami deux photos de la Turquie : la ville d’Istanbul avec sa grande mosquée au bord de l’eau, et un vieux château au milieu des maisons aux toits rouges.",
+    "audio": "media/ce1/voix/ce1-u06-p238-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Leila, tu connais bien la Turquie ?"
+    "text": "Leila, tu connais bien la Turquie ?",
+    "audio": "media/ce1/voix/ce1-u06-p238-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Oui ! Ma maman est turque, et mon papa est marocain."
+    "text": "Oui ! Ma maman est turque, et mon papa est marocain.",
+    "audio": "media/ce1/voix/ce1-u06-p238-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Où se trouve la Turquie ?"
+    "text": "Où se trouve la Turquie ?",
+    "audio": "media/ce1/voix/ce1-u06-p238-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Elle se trouve entre l’Europe et l’Asie. Elle est entourée par quatre mers."
+    "text": "Elle se trouve entre l’Europe et l’Asie. Elle est entourée par quatre mers.",
+    "audio": "media/ce1/voix/ce1-u06-p238-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Sami regarde la photo d’Istanbul, avec les bateaux sur l’eau."
+    "text": "Sami regarde la photo d’Istanbul, avec les bateaux sur l’eau.",
+    "audio": "media/ce1/voix/ce1-u06-p238-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "C’est la capitale, Istanbul ?"
+    "text": "C’est la capitale, Istanbul ?",
+    "audio": "media/ce1/voix/ce1-u06-p238-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Non ! La capitale, c’est Ankara. Istanbul est la capitale économique de la Turquie."
+    "text": "Non ! La capitale, c’est Ankara. Istanbul est la capitale économique de la Turquie.",
+    "audio": "media/ce1/voix/ce1-u06-p238-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Et ce vieux château ?"
+    "text": "Et ce vieux château ?",
+    "audio": "media/ce1/voix/ce1-u06-p238-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "La Turquie a une longue histoire. Ses monuments sont un grand trésor culturel."
+    "text": "La Turquie a une longue histoire. Ses monuments sont un grand trésor culturel.",
+    "audio": "media/ce1/voix/ce1-u06-p238-oral-09.mp3"
    }
   ],
   "adaptation": true,

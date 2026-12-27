@@ -15,6 +15,22 @@ const here = h => location.hash.slice(1) === h;
 const skillOf = a => a.type === "exercice" ? "Étude de la langue" : a.skill;
 const unitTitle = (themes, lv, u) => themes[lv]?.find(x => x.n === u)?.title || "Unité " + u;
 
+/* ---------- code de l’Espace enseignants : même écran que le code du site, avec un autre code ----------
+   Demandé à chaque nouvelle ouverture (sessionStorage). Il garde les corrigés loin des élèves ; ce n’est pas un coffre-fort. */
+const entree = () => { try { return !ECLAIR_CONFIG.codeProfs || sessionStorage.getItem("eclair.profs") === ECLAIR_CONFIG.codeProfs; } catch { return !ECLAIR_CONFIG.codeProfs; } };
+function verrou(suite){
+  open("Espace enseignants");
+  el.innerHTML = `<div class="es es-lock"><form autocomplete="off"><div aria-hidden="true">🔒</div><h1>Espace enseignants</h1><p>Réservé aux enseignants. Entrez le code.</p>
+    <label class="sr" for="profCode">Code des enseignants</label><input id="profCode" type="password" required><button type="submit">Entrer</button><output role="alert"></output><a href="#">Retour à l’accueil</a></form></div>`;
+  const f = el.querySelector("form"), i = $("profCode"); i.focus({ preventScroll: true });
+  f.onsubmit = e => {
+    e.preventDefault();
+    if (hash("eclair-profs|" + i.value.trim().toUpperCase()).toString(36) !== ECLAIR_CONFIG.codeProfs){ i.value = ""; i.focus(); f.querySelector("output").textContent = "Code incorrect, réessayez."; return; }
+    try { sessionStorage.setItem("eclair.profs", ECLAIR_CONFIG.codeProfs); } catch {}
+    suite();
+  };
+}
+
 /* les exercices d’une unité, chacun avec ses questions à deux réponses */
 async function lessons(lv, unit){
   const [acts, aides] = await Promise.all([getJSON(lv.activities), getJSON("data/aides.json").catch(() => ({ exercices: {} }))]);
@@ -149,6 +165,7 @@ async function collection(){
 /* appelé par le routeur ; renvoie false si l’adresse n’est pas à nous */
 E.espaces = h => {
   let m;
+  if (/^enseignants(\/|$)|-fiche-/.test(h) && !entree()) return verrou(() => E.espaces(h)), true;
   if (h === "collection") return collection();
   if ((m = h.match(/^enseignants(?:\/(\w+)\/([1-6]))?$/))) return profs(m[1], m[2]);
   if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)-bilan-([1-6])$/)) && level(m[1])) return bilan(level(m[1]), +m[2]);

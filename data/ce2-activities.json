@@ -102,51 +102,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est la rentrée devant l’école. Le drapeau du Maroc flotte au-dessus de la porte. Lina rencontre un nouvel élève, Alain."
+    "text": "C’est la rentrée devant l’école. Le drapeau du Maroc flotte au-dessus de la porte. Lina rencontre un nouvel élève, Alain.",
+    "audio": "media/ce2/voix/ce2-u01-p012-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour ! Tu es nouveau ? Je ne t’ai jamais vu ici."
+    "text": "Bonjour ! Tu es nouveau ? Je ne t’ai jamais vu ici.",
+    "audio": "media/ce2/voix/ce2-u01-p012-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Bonjour ! Oui, je m’appelle Alain. J’arrive de Paris."
+    "text": "Bonjour ! Oui, je m’appelle Alain. J’arrive de Paris.",
+    "audio": "media/ce2/voix/ce2-u01-p012-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Paris ? C’est la capitale de la France, n’est-ce pas ?"
+    "text": "Paris ? C’est la capitale de la France, n’est-ce pas ?",
+    "audio": "media/ce2/voix/ce2-u01-p012-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Oui ! Mais maintenant, j’habite à Rabat, près de cette école."
+    "text": "Oui ! Mais maintenant, j’habite à Rabat, près de cette école.",
+    "audio": "media/ce2/voix/ce2-u01-p012-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle, on voit la tour Eiffel, et la petite sœur et le frère d’Alain."
+    "text": "Dans la bulle, on voit la tour Eiffel, et la petite sœur et le frère d’Alain.",
+    "audio": "media/ce2/voix/ce2-u01-p012-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Tu as des frères et sœurs ?"
+    "text": "Tu as des frères et sœurs ?",
+    "audio": "media/ce2/voix/ce2-u01-p012-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, un frère, Luc, et une petite sœur, Léa. Nos parents travaillent à la bibliothèque de Rabat."
+    "text": "Oui, un frère, Luc, et une petite sœur, Léa. Nos parents travaillent à la bibliothèque de Rabat.",
+    "audio": "media/ce2/voix/ce2-u01-p012-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Plus loin, Lina présente Alain à ses amis. Dans la bulle, on voit une mosquée et des maisons du quartier."
+    "text": "Plus loin, Lina présente Alain à ses amis. Dans la bulle, on voit une mosquée et des maisons du quartier.",
+    "audio": "media/ce2/voix/ce2-u01-p012-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Sami, je te présente Alain. Il habite à côté de la mosquée."
+    "text": "Sami, je te présente Alain. Il habite à côté de la mosquée.",
+    "audio": "media/ce2/voix/ce2-u01-p012-oral-09.mp3"
    },
    {
     "role": 2,
-    "text": "Bienvenue, Alain ! Tu veux que je te montre notre classe ?"
+    "text": "Bienvenue, Alain ! Tu veux que je te montre notre classe ?",
+    "audio": "media/ce2/voix/ce2-u01-p012-oral-10.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, merci ! Vous êtes très gentils."
+    "text": "Oui, merci ! Vous êtes très gentils.",
+    "audio": "media/ce2/voix/ce2-u01-p012-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -316,39 +328,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Salma et Adam sont assis dans le salon. Ils parlent de l’école, où ils vont demain."
+    "text": "Salma et Adam sont assis dans le salon. Ils parlent de l’école, où ils vont demain.",
+    "audio": "media/ce2/voix/ce2-u01-p026-oral-00.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Salma, on voit des enfants devant la porte de l’école, puis des filles qui portent des livres."
+    "text": "Dans la bulle de Salma, on voit des enfants devant la porte de l’école, puis des filles qui portent des livres.",
+    "audio": "media/ce2/voix/ce2-u01-p026-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Adam, tu sais que tous les enfants ont le droit d’aller à l’école ?"
+    "text": "Adam, tu sais que tous les enfants ont le droit d’aller à l’école ?",
+    "audio": "media/ce2/voix/ce2-u01-p026-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, c’est un droit pour les filles et pour les garçons !"
+    "text": "Oui, c’est un droit pour les filles et pour les garçons !",
+    "audio": "media/ce2/voix/ce2-u01-p026-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Mais dans certains pays, des enfants travaillent au lieu d’étudier."
+    "text": "Mais dans certains pays, des enfants travaillent au lieu d’étudier.",
+    "audio": "media/ce2/voix/ce2-u01-p026-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle d’Adam, on voit une classe : des élèves écoutent la maîtresse."
+    "text": "Dans la bulle d’Adam, on voit une classe : des élèves écoutent la maîtresse.",
+    "audio": "media/ce2/voix/ce2-u01-p026-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "C’est injuste ! À l’école, on apprend à lire, à écrire et à compter."
+    "text": "C’est injuste ! À l’école, on apprend à lire, à écrire et à compter.",
+    "audio": "media/ce2/voix/ce2-u01-p026-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Et quand nous serons grands, nous irons au collège, au lycée, puis à l’université !"
+    "text": "Et quand nous serons grands, nous irons au collège, au lycée, puis à l’université !",
+    "audio": "media/ce2/voix/ce2-u01-p026-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Moi, je veux devenir ingénieur. Il faut bien travailler pour réaliser nos rêves."
+    "text": "Moi, je veux devenir ingénieur. Il faut bien travailler pour réaliser nos rêves.",
+    "audio": "media/ce2/voix/ce2-u01-p026-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -401,51 +422,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Dans le salon, Sami et Taha parlent de la rentrée. Sami sourit, mais Taha a l’air inquiet."
+    "text": "Dans le salon, Sami et Taha parlent de la rentrée. Sami sourit, mais Taha a l’air inquiet.",
+    "audio": "media/ce2/voix/ce2-u01-p030-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Sami, cette année, j’ai changé d’école. Je suis stressé…"
+    "text": "Sami, cette année, j’ai changé d’école. Je suis stressé…",
+    "audio": "media/ce2/voix/ce2-u01-p030-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Pourquoi es-tu stressé ?"
+    "text": "Pourquoi es-tu stressé ?",
+    "audio": "media/ce2/voix/ce2-u01-p030-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Taha, on voit une nouvelle école, avec beaucoup d’élèves qu’il ne connaît pas."
+    "text": "Dans la bulle de Taha, on voit une nouvelle école, avec beaucoup d’élèves qu’il ne connaît pas.",
+    "audio": "media/ce2/voix/ce2-u01-p030-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "J’ai peur de ne pas avoir d’amis. Je ne connais personne là-bas."
+    "text": "J’ai peur de ne pas avoir d’amis. Je ne connais personne là-bas.",
+    "audio": "media/ce2/voix/ce2-u01-p030-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Et on dit que le nouveau maître est très sévère."
+    "text": "Et on dit que le nouveau maître est très sévère.",
+    "audio": "media/ce2/voix/ce2-u01-p030-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Ne t’inquiète pas ! Un maître sévère, c’est souvent un maître juste."
+    "text": "Ne t’inquiète pas ! Un maître sévère, c’est souvent un maître juste.",
+    "audio": "media/ce2/voix/ce2-u01-p030-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Sami, on voit une classe joyeuse, où les élèves écoutent la maîtresse."
+    "text": "Dans la bulle de Sami, on voit une classe joyeuse, où les élèves écoutent la maîtresse.",
+    "audio": "media/ce2/voix/ce2-u01-p030-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Moi aussi, j’avais peur l’an dernier. Et finalement, j’adore ma classe !"
+    "text": "Moi aussi, j’avais peur l’an dernier. Et finalement, j’adore ma classe !",
+    "audio": "media/ce2/voix/ce2-u01-p030-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "C’est vrai ?"
+    "text": "C’est vrai ?",
+    "audio": "media/ce2/voix/ce2-u01-p030-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Oui ! Tu vas vite te faire des amis. Souris, et tout ira bien."
+    "text": "Oui ! Tu vas vite te faire des amis. Souris, et tout ira bien.",
+    "audio": "media/ce2/voix/ce2-u01-p030-oral-10.mp3"
    },
    {
     "role": 1,
-    "text": "Merci, Sami. Je me sens mieux maintenant !"
+    "text": "Merci, Sami. Je me sens mieux maintenant !",
+    "audio": "media/ce2/voix/ce2-u01-p030-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -614,43 +647,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Léo et Mehdi se promènent dans le parc. Mehdi pense à la rentrée. Dans la bulle, on voit l’école primaire et les élèves qui entrent."
+    "text": "Léo et Mehdi se promènent dans le parc. Mehdi pense à la rentrée. Dans la bulle, on voit l’école primaire et les élèves qui entrent.",
+    "audio": "media/ce2/voix/ce2-u01-p042-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Léo, la rentrée, c’est dans deux jours. J’ai un peu de stress."
+    "text": "Léo, la rentrée, c’est dans deux jours. J’ai un peu de stress.",
+    "audio": "media/ce2/voix/ce2-u01-p042-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "C’est normal ! Moi aussi, au début. Mais j’ai des astuces."
+    "text": "C’est normal ! Moi aussi, au début. Mais j’ai des astuces.",
+    "audio": "media/ce2/voix/ce2-u01-p042-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Lesquelles ?"
+    "text": "Lesquelles ?",
+    "audio": "media/ce2/voix/ce2-u01-p042-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "D’abord, prépare ton cartable la veille. Comme ça, tu n’oublies rien."
+    "text": "D’abord, prépare ton cartable la veille. Comme ça, tu n’oublies rien.",
+    "audio": "media/ce2/voix/ce2-u01-p042-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Et le matin ?"
+    "text": "Et le matin ?",
+    "audio": "media/ce2/voix/ce2-u01-p042-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Couche-toi tôt pour être en forme, et prends un bon petit-déjeuner."
+    "text": "Couche-toi tôt pour être en forme, et prends un bon petit-déjeuner.",
+    "audio": "media/ce2/voix/ce2-u01-p042-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Et si je ne connais personne ?"
+    "text": "Et si je ne connais personne ?",
+    "audio": "media/ce2/voix/ce2-u01-p042-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Souris et dis bonjour ! Et tu me connais déjà, moi. On ira ensemble !"
+    "text": "Souris et dis bonjour ! Et tu me connais déjà, moi. On ira ensemble !",
+    "audio": "media/ce2/voix/ce2-u01-p042-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Merci, Léo. Je n’ai plus de stress !"
+    "text": "Merci, Léo. Je n’ai plus de stress !",
+    "audio": "media/ce2/voix/ce2-u01-p042-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -772,47 +815,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est le dernier jour d’école. Devant le portail, Ali et Meriam parlent des vacances d’été."
+    "text": "C’est le dernier jour d’école. Devant le portail, Ali et Meriam parlent des vacances d’été.",
+    "audio": "media/ce2/voix/ce2-u02-p050-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Meriam, que feras-tu pendant les vacances ?"
+    "text": "Meriam, que feras-tu pendant les vacances ?",
+    "audio": "media/ce2/voix/ce2-u02-p050-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Meriam, on voit des enfants qui font une randonnée dans la forêt avec des sacs à dos et un petit chien."
+    "text": "Dans la bulle de Meriam, on voit des enfants qui font une randonnée dans la forêt avec des sacs à dos et un petit chien.",
+    "audio": "media/ce2/voix/ce2-u02-p050-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Je partirai en colonie de vacances, dans la forêt d’Ifrane. Nous ferons des randonnées et du camping !"
+    "text": "Je partirai en colonie de vacances, dans la forêt d’Ifrane. Nous ferons des randonnées et du camping !",
+    "audio": "media/ce2/voix/ce2-u02-p050-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Quand partiras-tu ?"
+    "text": "Quand partiras-tu ?",
+    "audio": "media/ce2/voix/ce2-u02-p050-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Je partirai le premier juillet, avec les scouts de mon quartier. Tu viendras avec moi ?"
+    "text": "Je partirai le premier juillet, avec les scouts de mon quartier. Tu viendras avec moi ?",
+    "audio": "media/ce2/voix/ce2-u02-p050-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Non, je ne partirai pas avec toi. Je resterai au village avec mon père."
+    "text": "Non, je ne partirai pas avec toi. Je resterai au village avec mon père.",
+    "audio": "media/ce2/voix/ce2-u02-p050-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle d’Ali, on voit un papa qui plante un arbre avec deux enfants."
+    "text": "Dans la bulle d’Ali, on voit un papa qui plante un arbre avec deux enfants.",
+    "audio": "media/ce2/voix/ce2-u02-p050-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Et que feras-tu au village ?"
+    "text": "Et que feras-tu au village ?",
+    "audio": "media/ce2/voix/ce2-u02-p050-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Nous planterons des arbres et nous arroserons le jardin de mon grand-père."
+    "text": "Nous planterons des arbres et nous arroserons le jardin de mon grand-père.",
+    "audio": "media/ce2/voix/ce2-u02-p050-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Bonnes vacances, Ali ! Je t’enverrai des photos."
+    "text": "Bonnes vacances, Ali ! Je t’enverrai des photos.",
+    "audio": "media/ce2/voix/ce2-u02-p050-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -981,55 +1035,68 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Tout est blanc. La neige couvre la maison et les arbres n’ont plus de feuilles. Un renard marche dans la neige."
+    "text": "Image 1. Tout est blanc. La neige couvre la maison et les arbres n’ont plus de feuilles. Un renard marche dans la neige.",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Brrr ! Sur cette image, c’est l’hiver. Il fait très froid."
+    "text": "Brrr ! Sur cette image, c’est l’hiver. Il fait très froid.",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Les arbres sont nus et le renard cherche à manger."
+    "text": "Les arbres sont nus et le renard cherche à manger.",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Les vaches mangent l’herbe verte. Il y a des fleurs et des ruches pour les abeilles."
+    "text": "Image 2. Les vaches mangent l’herbe verte. Il y a des fleurs et des ruches pour les abeilles.",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Ici, c’est l’été ! Pourquoi fait-il si chaud en été ?"
+    "text": "Ici, c’est l’été ! Pourquoi fait-il si chaud en été ?",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "La Terre tourne autour du Soleil en un an. En été, les rayons du Soleil arrivent plus droit sur nous, et les journées sont plus longues."
+    "text": "La Terre tourne autour du Soleil en un an. En été, les rayons du Soleil arrivent plus droit sur nous, et les journées sont plus longues.",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. La neige fond. Les premières fleurs sortent de la terre et les oiseaux reviennent."
+    "text": "Image 3. La neige fond. Les premières fleurs sortent de la terre et les oiseaux reviennent.",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Et là, la neige fond et les tulipes poussent. C’est le printemps !"
+    "text": "Et là, la neige fond et les tulipes poussent. C’est le printemps !",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Les oiseaux reviennent des pays chauds."
+    "text": "Les oiseaux reviennent des pays chauds.",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-08.mp3"
    },
    {
     "role": -1,
-    "text": "Image 4. Les arbres sont jaunes et orange. Un moulin tourne au milieu des champs."
+    "text": "Image 4. Les arbres sont jaunes et orange. Un moulin tourne au milieu des champs.",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Sur la dernière image, les feuilles sont jaunes et orange. C’est l’automne."
+    "text": "Sur la dernière image, les feuilles sont jaunes et orange. C’est l’automne.",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-10.mp3"
    },
    {
     "role": 0,
-    "text": "Alors, les quatre saisons changent selon la position de la Terre autour du Soleil."
+    "text": "Alors, les quatre saisons changent selon la position de la Terre autour du Soleil.",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-11.mp3"
    },
    {
     "role": 1,
-    "text": "Exactement ! Moi, je préfère l’été, pour les vacances !"
+    "text": "Exactement ! Moi, je préfère l’été, pour les vacances !",
+    "audio": "media/ce2/voix/ce2-u02-p064-oral-12.mp3"
    }
   ],
   "adaptation": true,
@@ -1083,47 +1150,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. La famille arrive dans une station de ski, à la montagne. Les télécabines rouges montent vers les sommets."
+    "text": "Image 1. La famille arrive dans une station de ski, à la montagne. Les télécabines rouges montent vers les sommets.",
+    "audio": "media/ce2/voix/ce2-u02-p068-oral-00.mp3"
    },
    {
     "role": 2,
-    "text": "Maman, on peut monter dans la télécabine ?"
+    "text": "Maman, on peut monter dans la télécabine ?",
+    "audio": "media/ce2/voix/ce2-u02-p068-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Oui, vous avez le droit. Mais restez bien assis."
+    "text": "Oui, vous avez le droit. Mais restez bien assis.",
+    "audio": "media/ce2/voix/ce2-u02-p068-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Devant le chalet, la mère parle avec un employé de la station."
+    "text": "Image 2. Devant le chalet, la mère parle avec un employé de la station.",
+    "audio": "media/ce2/voix/ce2-u02-p068-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, monsieur. Mes enfants peuvent faire du ski sur la grande piste ?"
+    "text": "Bonjour, monsieur. Mes enfants peuvent faire du ski sur la grande piste ?",
+    "audio": "media/ce2/voix/ce2-u02-p068-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Non, madame, c’est interdit pour les débutants. C’est trop dangereux."
+    "text": "Non, madame, c’est interdit pour les débutants. C’est trop dangereux.",
+    "audio": "media/ce2/voix/ce2-u02-p068-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Où peuvent-ils skier, alors ?"
+    "text": "Où peuvent-ils skier, alors ?",
+    "audio": "media/ce2/voix/ce2-u02-p068-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Ils sont autorisés à skier sur la petite piste, à côté du chalet. Et le casque est obligatoire."
+    "text": "Ils sont autorisés à skier sur la petite piste, à côté du chalet. Et le casque est obligatoire.",
+    "audio": "media/ce2/voix/ce2-u02-p068-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Les enfants font de la luge et un bonhomme de neige."
+    "text": "Image 3. Les enfants font de la luge et un bonhomme de neige.",
+    "audio": "media/ce2/voix/ce2-u02-p068-oral-08.mp3"
    },
    {
     "role": 2,
-    "text": "On a le droit de faire de la luge ici ?"
+    "text": "On a le droit de faire de la luge ici ?",
+    "audio": "media/ce2/voix/ce2-u02-p068-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, bien sûr ! Amusez-vous bien."
+    "text": "Oui, bien sûr ! Amusez-vous bien.",
+    "audio": "media/ce2/voix/ce2-u02-p068-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -1295,47 +1373,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est samedi matin. Dans la rue, la famille charge la voiture : une chaise longue, un ballon et un panier de pique-nique."
+    "text": "C’est samedi matin. Dans la rue, la famille charge la voiture : une chaise longue, un ballon et un panier de pique-nique.",
+    "audio": "media/ce2/voix/ce2-u02-p080-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Tout le monde est prêt ? Nous partons à la montagne !"
+    "text": "Tout le monde est prêt ? Nous partons à la montagne !",
+    "audio": "media/ce2/voix/ce2-u02-p080-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Papa, j’ai pris mon ballon !"
+    "text": "Papa, j’ai pris mon ballon !",
+    "audio": "media/ce2/voix/ce2-u02-p080-oral-02.mp3"
    },
    {
     "role": 3,
-    "text": "Et moi, j’ai pris le panier du pique-nique."
+    "text": "Et moi, j’ai pris le panier du pique-nique.",
+    "audio": "media/ce2/voix/ce2-u02-p080-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "N’oubliez pas vos casquettes. Il va faire chaud."
+    "text": "N’oubliez pas vos casquettes. Il va faire chaud.",
+    "audio": "media/ce2/voix/ce2-u02-p080-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "La voiture traverse la ville. Papa s’arrête au feu rouge."
+    "text": "La voiture traverse la ville. Papa s’arrête au feu rouge.",
+    "audio": "media/ce2/voix/ce2-u02-p080-oral-05.mp3"
    },
    {
     "role": 3,
-    "text": "Papa, le feu est rouge !"
+    "text": "Papa, le feu est rouge !",
+    "audio": "media/ce2/voix/ce2-u02-p080-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, Rayan. Au feu rouge, on s’arrête toujours."
+    "text": "Oui, Rayan. Au feu rouge, on s’arrête toujours.",
+    "audio": "media/ce2/voix/ce2-u02-p080-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la dernière image, la famille arrive enfin au pied des montagnes."
+    "text": "Sur la dernière image, la famille arrive enfin au pied des montagnes.",
+    "audio": "media/ce2/voix/ce2-u02-p080-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Que c’est beau ! Regardez les montagnes !"
+    "text": "Que c’est beau ! Regardez les montagnes !",
+    "audio": "media/ce2/voix/ce2-u02-p080-oral-09.mp3"
    },
    {
     "role": 2,
-    "text": "On va pique-niquer ici, près de la rivière."
+    "text": "On va pique-niquer ici, près de la rivière.",
+    "audio": "media/ce2/voix/ce2-u02-p080-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -1487,51 +1576,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Le bus scolaire jaune arrive devant l’entrée du zoo de Rabat. Les élèves descendent, tout contents."
+    "text": "Image 1. Le bus scolaire jaune arrive devant l’entrée du zoo de Rabat. Les élèves descendent, tout contents.",
+    "audio": "media/ce2/voix/ce2-u03-p088-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Regardez ! Le portail du zoo est décoré avec un lion et une girafe !"
+    "text": "Regardez ! Le portail du zoo est décoré avec un lion et une girafe !",
+    "audio": "media/ce2/voix/ce2-u03-p088-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. La maîtresse rassemble les élèves devant le guichet des tickets."
+    "text": "Image 2. La maîtresse rassemble les élèves devant le guichet des tickets.",
+    "audio": "media/ce2/voix/ce2-u03-p088-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Les enfants, avant d’entrer, il faut acheter les tickets et rester en rang près de moi."
+    "text": "Les enfants, avant d’entrer, il faut acheter les tickets et rester en rang près de moi.",
+    "audio": "media/ce2/voix/ce2-u03-p088-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Dans le zoo, il y a des kangourous, des phoques, des chèvres, un panda et beaucoup de visiteurs."
+    "text": "Image 3. Dans le zoo, il y a des kangourous, des phoques, des chèvres, un panda et beaucoup de visiteurs.",
+    "audio": "media/ce2/voix/ce2-u03-p088-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Le zoo est immense et plein de couleurs ! Il y a des bassins et des allées."
+    "text": "Le zoo est immense et plein de couleurs ! Il y a des bassins et des allées.",
+    "audio": "media/ce2/voix/ce2-u03-p088-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Madame, qui s’occupe de tous ces animaux ?"
+    "text": "Madame, qui s’occupe de tous ces animaux ?",
+    "audio": "media/ce2/voix/ce2-u03-p088-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Ce sont les soigneurs. Ils les nourrissent, les lavent et les soignent."
+    "text": "Ce sont les soigneurs. Ils les nourrissent, les lavent et les soignent.",
+    "audio": "media/ce2/voix/ce2-u03-p088-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Image 4. Les girafes boivent au bord de l’eau et mangent les feuilles des arbres."
+    "text": "Image 4. Les girafes boivent au bord de l’eau et mangent les feuilles des arbres.",
+    "audio": "media/ce2/voix/ce2-u03-p088-oral-08.mp3"
    },
    {
     "role": 2,
-    "text": "Mon animal préféré, c’est la girafe. Elle a un très long cou et des taches marron."
+    "text": "Mon animal préféré, c’est la girafe. Elle a un très long cou et des taches marron.",
+    "audio": "media/ce2/voix/ce2-u03-p088-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Moi, j’adore le panda : il est gros, noir et blanc, et il mange du bambou."
+    "text": "Moi, j’adore le panda : il est gros, noir et blanc, et il mange du bambou.",
+    "audio": "media/ce2/voix/ce2-u03-p088-oral-10.mp3"
    },
    {
     "role": 0,
-    "text": "Bravo ! Vous savez bien décrire les animaux."
+    "text": "Bravo ! Vous savez bien décrire les animaux.",
+    "audio": "media/ce2/voix/ce2-u03-p088-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -1701,47 +1802,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Naël et Lina visitent une ferme. Il y a une grange rouge, des arbres fruitiers et beaucoup d’animaux."
+    "text": "Naël et Lina visitent une ferme. Il y a une grange rouge, des arbres fruitiers et beaucoup d’animaux.",
+    "audio": "media/ce2/voix/ce2-u03-p102-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Naël, regarde tous ces animaux ! Il y a une vache, une chèvre, un mouton et un âne."
+    "text": "Naël, regarde tous ces animaux ! Il y a une vache, une chèvre, un mouton et un âne.",
+    "audio": "media/ce2/voix/ce2-u03-p102-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Et là, devant la grange, un petit cheval marron et un chien."
+    "text": "Et là, devant la grange, un petit cheval marron et un chien.",
+    "audio": "media/ce2/voix/ce2-u03-p102-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Sur les arbres, il y a des pommes rouges, des poires jaunes et des pêches."
+    "text": "Sur les arbres, il y a des pommes rouges, des poires jaunes et des pêches.",
+    "audio": "media/ce2/voix/ce2-u03-p102-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Les arbres sont pleins de fruits. On peut cueillir une pomme ?"
+    "text": "Les arbres sont pleins de fruits. On peut cueillir une pomme ?",
+    "audio": "media/ce2/voix/ce2-u03-p102-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Demandons d’abord au fermier !"
+    "text": "Demandons d’abord au fermier !",
+    "audio": "media/ce2/voix/ce2-u03-p102-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "À droite, deux dindons sont dans un enclos. Un hérisson, un lapin et une petite souris se cachent aussi."
+    "text": "À droite, deux dindons sont dans un enclos. Un hérisson, un lapin et une petite souris se cachent aussi.",
+    "audio": "media/ce2/voix/ce2-u03-p102-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Oh, des dindons ! Et regarde la petite souris dans la grange !"
+    "text": "Oh, des dindons ! Et regarde la petite souris dans la grange !",
+    "audio": "media/ce2/voix/ce2-u03-p102-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Et la taupe qui sort de son trou ! La ferme est vraiment pleine de vie."
+    "text": "Et la taupe qui sort de son trou ! La ferme est vraiment pleine de vie.",
+    "audio": "media/ce2/voix/ce2-u03-p102-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Qu’est-ce que nous donne la vache ?"
+    "text": "Qu’est-ce que nous donne la vache ?",
+    "audio": "media/ce2/voix/ce2-u03-p102-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Elle nous donne du lait. Et la poule nous donne des œufs."
+    "text": "Elle nous donne du lait. Et la poule nous donne des œufs.",
+    "audio": "media/ce2/voix/ce2-u03-p102-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -1796,47 +1908,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Trois enfants arrivent à la ferme de leur grand-père. Grand-père porte un seau. Il y a une vache, des moutons, un âne, une poule et un chien."
+    "text": "Trois enfants arrivent à la ferme de leur grand-père. Grand-père porte un seau. Il y a une vache, des moutons, un âne, une poule et un chien.",
+    "audio": "media/ce2/voix/ce2-u03-p106-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bienvenue à la ferme, mes chers petits-enfants ! Quelle joie de vous voir !"
+    "text": "Bienvenue à la ferme, mes chers petits-enfants ! Quelle joie de vous voir !",
+    "audio": "media/ce2/voix/ce2-u03-p106-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Bonjour, Grand-père ! Je suis si content d’être ici !"
+    "text": "Bonjour, Grand-père ! Je suis si content d’être ici !",
+    "audio": "media/ce2/voix/ce2-u03-p106-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Farid regarde l’âne, près de la barrière."
+    "text": "Farid regarde l’âne, près de la barrière.",
+    "audio": "media/ce2/voix/ce2-u03-p106-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "Grand-père, je peux monter sur l’âne, comme la dernière fois ?"
+    "text": "Grand-père, je peux monter sur l’âne, comme la dernière fois ?",
+    "audio": "media/ce2/voix/ce2-u03-p106-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Pas aujourd’hui, Farid. L’âne est fatigué : il a porté le blé toute la matinée."
+    "text": "Pas aujourd’hui, Farid. L’âne est fatigué : il a porté le blé toute la matinée.",
+    "audio": "media/ce2/voix/ce2-u03-p106-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Moi, mon animal préféré, c’est la vache, parce qu’elle nous donne du bon lait."
+    "text": "Moi, mon animal préféré, c’est la vache, parce qu’elle nous donne du bon lait.",
+    "audio": "media/ce2/voix/ce2-u03-p106-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Et elle est gourmande ! Elle mange de l’herbe toute la journée pour faire son lait."
+    "text": "Et elle est gourmande ! Elle mange de l’herbe toute la journée pour faire son lait.",
+    "audio": "media/ce2/voix/ce2-u03-p106-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Salma joue avec le chien près du tas de foin. La poule a pondu des œufs."
+    "text": "Salma joue avec le chien près du tas de foin. La poule a pondu des œufs.",
+    "audio": "media/ce2/voix/ce2-u03-p106-oral-08.mp3"
    },
    {
     "role": 3,
-    "text": "Grand-père, où vivent les moutons et les brebis ?"
+    "text": "Grand-père, où vivent les moutons et les brebis ?",
+    "audio": "media/ce2/voix/ce2-u03-p106-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Dans la bergerie, là-bas. Venez, nous allons leur donner à manger !"
+    "text": "Dans la bergerie, là-bas. Venez, nous allons leur donner à manger !",
+    "audio": "media/ce2/voix/ce2-u03-p106-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -2007,47 +2130,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Mina et Ali regardent une grande image : des animaux sauvages sont réunis dans la nature, devant les montagnes. Au milieu, sur un rocher, il y a un lion à crinière noire."
+    "text": "Mina et Ali regardent une grande image : des animaux sauvages sont réunis dans la nature, devant les montagnes. Au milieu, sur un rocher, il y a un lion à crinière noire.",
+    "audio": "media/ce2/voix/ce2-u03-p118-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Mina, regarde ce lion ! C’est un animal sauvage ?"
+    "text": "Mina, regarde ce lion ! C’est un animal sauvage ?",
+    "audio": "media/ce2/voix/ce2-u03-p118-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Oui ! C’est le lion de l’Atlas. Il vivait autrefois dans les montagnes de l’Atlas, au Maroc."
+    "text": "Oui ! C’est le lion de l’Atlas. Il vivait autrefois dans les montagnes de l’Atlas, au Maroc.",
+    "audio": "media/ce2/voix/ce2-u03-p118-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Qu’est-ce qu’il a autour de la tête et du cou ?"
+    "text": "Qu’est-ce qu’il a autour de la tête et du cou ?",
+    "audio": "media/ce2/voix/ce2-u03-p118-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Une grande crinière noire et épaisse. Elle le protège du froid des montagnes."
+    "text": "Une grande crinière noire et épaisse. Elle le protège du froid des montagnes.",
+    "audio": "media/ce2/voix/ce2-u03-p118-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Et son pelage, de quelle couleur est-il ?"
+    "text": "Et son pelage, de quelle couleur est-il ?",
+    "audio": "media/ce2/voix/ce2-u03-p118-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Il est fauve, couleur sable. Il est plus grand que les autres lions."
+    "text": "Il est fauve, couleur sable. Il est plus grand que les autres lions.",
+    "audio": "media/ce2/voix/ce2-u03-p118-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Autour du lion, il y a un ours, un éléphant, un gorille, un rhinocéros, un guépard et une girafe."
+    "text": "Autour du lion, il y a un ours, un éléphant, un gorille, un rhinocéros, un guépard et une girafe.",
+    "audio": "media/ce2/voix/ce2-u03-p118-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Tous les animaux l’entourent. On dirait que c’est le roi !"
+    "text": "Tous les animaux l’entourent. On dirait que c’est le roi !",
+    "audio": "media/ce2/voix/ce2-u03-p118-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Aujourd’hui, il a disparu de la nature. On peut encore le voir au zoo de Rabat."
+    "text": "Aujourd’hui, il a disparu de la nature. On peut encore le voir au zoo de Rabat.",
+    "audio": "media/ce2/voix/ce2-u03-p118-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Il faut protéger les animaux pour qu’ils ne disparaissent pas."
+    "text": "Il faut protéger les animaux pour qu’ils ne disparaissent pas.",
+    "audio": "media/ce2/voix/ce2-u03-p118-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -2227,43 +2361,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Anis est assis sur la table d’examen. Le médecin, une femme en blouse blanche avec un stéthoscope, examine sa cheville."
+    "text": "Anis est assis sur la table d’examen. Le médecin, une femme en blouse blanche avec un stéthoscope, examine sa cheville.",
+    "audio": "media/ce2/voix/ce2-u04-p126-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, Anis. Qu’est-ce qui t’arrive ?"
+    "text": "Bonjour, Anis. Qu’est-ce qui t’arrive ?",
+    "audio": "media/ce2/voix/ce2-u04-p126-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Aïe, docteur ! J’ai très mal au pied. Je suis tombé en jouant au football."
+    "text": "Aïe, docteur ! J’ai très mal au pied. Je suis tombé en jouant au football.",
+    "audio": "media/ce2/voix/ce2-u04-p126-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Montre-moi. Où as-tu mal exactement ?"
+    "text": "Montre-moi. Où as-tu mal exactement ?",
+    "audio": "media/ce2/voix/ce2-u04-p126-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Ici, à la cheville. Ouille ! Ça me fait souffrir quand je marche."
+    "text": "Ici, à la cheville. Ouille ! Ça me fait souffrir quand je marche.",
+    "audio": "media/ce2/voix/ce2-u04-p126-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la petite photo, on voit un pied tout gonflé et rouge."
+    "text": "Sur la petite photo, on voit un pied tout gonflé et rouge.",
+    "audio": "media/ce2/voix/ce2-u04-p126-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Ta cheville est gonflée. C’est une entorse."
+    "text": "Ta cheville est gonflée. C’est une entorse.",
+    "audio": "media/ce2/voix/ce2-u04-p126-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Est-ce que c’est grave ?"
+    "text": "Est-ce que c’est grave ?",
+    "audio": "media/ce2/voix/ce2-u04-p126-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Non, mais tu dois te reposer une semaine, mettre de la glace et porter un bandage."
+    "text": "Non, mais tu dois te reposer une semaine, mettre de la glace et porter un bandage.",
+    "audio": "media/ce2/voix/ce2-u04-p126-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Une semaine sans football ? Quelle tristesse !"
+    "text": "Une semaine sans football ? Quelle tristesse !",
+    "audio": "media/ce2/voix/ce2-u04-p126-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -2432,43 +2576,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Une petite fille est couchée avec son ours en peluche. Elle a des boutons rouges sur le visage et sur les bras. On prend sa température. C’est la varicelle."
+    "text": "Image 1. Une petite fille est couchée avec son ours en peluche. Elle a des boutons rouges sur le visage et sur les bras. On prend sa température. C’est la varicelle.",
+    "audio": "media/ce2/voix/ce2-u04-p140-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Madame, ma petite sœur a des boutons partout. C’est grave ?"
+    "text": "Madame, ma petite sœur a des boutons partout. C’est grave ?",
+    "audio": "media/ce2/voix/ce2-u04-p140-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "C’est sûrement la varicelle, Nina. C’est une maladie infantile."
+    "text": "C’est sûrement la varicelle, Nina. C’est une maladie infantile.",
+    "audio": "media/ce2/voix/ce2-u04-p140-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Qu’est-ce que ça veut dire, une maladie infantile ?"
+    "text": "Qu’est-ce que ça veut dire, une maladie infantile ?",
+    "audio": "media/ce2/voix/ce2-u04-p140-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "C’est une maladie qu’on attrape surtout quand on est enfant. Elle donne de la fièvre et des boutons qui grattent."
+    "text": "C’est une maladie qu’on attrape surtout quand on est enfant. Elle donne de la fièvre et des boutons qui grattent.",
+    "audio": "media/ce2/voix/ce2-u04-p140-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Un médecin examine un petit garçon. Son dos est couvert de petites taches rouges. C’est la rubéole."
+    "text": "Image 2. Un médecin examine un petit garçon. Son dos est couvert de petites taches rouges. C’est la rubéole.",
+    "audio": "media/ce2/voix/ce2-u04-p140-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Et ce petit garçon, il a aussi la varicelle ?"
+    "text": "Et ce petit garçon, il a aussi la varicelle ?",
+    "audio": "media/ce2/voix/ce2-u04-p140-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Non, c’est la rubéole. Les taches sont plus petites et plus roses."
+    "text": "Non, c’est la rubéole. Les taches sont plus petites et plus roses.",
+    "audio": "media/ce2/voix/ce2-u04-p140-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Comment peut-on se protéger ?"
+    "text": "Comment peut-on se protéger ?",
+    "audio": "media/ce2/voix/ce2-u04-p140-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Grâce au vaccin ! Et quand on est malade, on reste à la maison pour ne pas contaminer les autres."
+    "text": "Grâce au vaccin ! Et quand on est malade, on reste à la maison pour ne pas contaminer les autres.",
+    "audio": "media/ce2/voix/ce2-u04-p140-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -2521,39 +2675,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Ali entre dans une pharmacie. Les étagères sont pleines de boîtes et de flacons. La pharmacienne tient une boîte de médicaments."
+    "text": "Ali entre dans une pharmacie. Les étagères sont pleines de boîtes et de flacons. La pharmacienne tient une boîte de médicaments.",
+    "audio": "media/ce2/voix/ce2-u04-p144-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Bonjour, jeune homme. Que puis-je faire pour toi ?"
+    "text": "Bonjour, jeune homme. Que puis-je faire pour toi ?",
+    "audio": "media/ce2/voix/ce2-u04-p144-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, madame. Je voudrais acheter un sirop pour mon petit frère. Il a de la fièvre. Voici l’ordonnance du médecin."
+    "text": "Bonjour, madame. Je voudrais acheter un sirop pour mon petit frère. Il a de la fièvre. Voici l’ordonnance du médecin.",
+    "audio": "media/ce2/voix/ce2-u04-p144-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Voici le sirop. Je vais t’expliquer comment le prendre."
+    "text": "Voici le sirop. Je vais t’expliquer comment le prendre.",
+    "audio": "media/ce2/voix/ce2-u04-p144-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "La pharmacienne pense aux médicaments rangés dans les tiroirs : des comprimés, des gélules et des sirops."
+    "text": "La pharmacienne pense aux médicaments rangés dans les tiroirs : des comprimés, des gélules et des sirops.",
+    "audio": "media/ce2/voix/ce2-u04-p144-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Ton frère doit prendre une cuillère de sirop trois fois par jour, après les repas, pendant cinq jours."
+    "text": "Ton frère doit prendre une cuillère de sirop trois fois par jour, après les repas, pendant cinq jours.",
+    "audio": "media/ce2/voix/ce2-u04-p144-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Madame, pourquoi on ne vend pas de médicaments au supermarché ?"
+    "text": "Madame, pourquoi on ne vend pas de médicaments au supermarché ?",
+    "audio": "media/ce2/voix/ce2-u04-p144-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Parce que les médicaments peuvent être dangereux. Seul le pharmacien sait expliquer comment les prendre."
+    "text": "Parce que les médicaments peuvent être dangereux. Seul le pharmacien sait expliquer comment les prendre.",
+    "audio": "media/ce2/voix/ce2-u04-p144-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Je comprends. Merci beaucoup pour vos explications !"
+    "text": "Je comprends. Merci beaucoup pour vos explications !",
+    "audio": "media/ce2/voix/ce2-u04-p144-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -2722,43 +2885,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "En classe, la maîtresse affiche un grand poster : « Protégeons-nous les uns les autres ». On y voit les gestes barrières."
+    "text": "En classe, la maîtresse affiche un grand poster : « Protégeons-nous les uns les autres ». On y voit les gestes barrières.",
+    "audio": "media/ce2/voix/ce2-u04-p156-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Samia, peux-tu lire les premiers gestes barrières ?"
+    "text": "Samia, peux-tu lire les premiers gestes barrières ?",
+    "audio": "media/ce2/voix/ce2-u04-p156-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Se laver souvent les mains. Tousser ou éternuer dans son coude. Se moucher dans un mouchoir et le jeter."
+    "text": "Se laver souvent les mains. Tousser ou éternuer dans son coude. Se moucher dans un mouchoir et le jeter.",
+    "audio": "media/ce2/voix/ce2-u04-p156-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Très bien ! Et pourquoi tousser dans son coude ?"
+    "text": "Très bien ! Et pourquoi tousser dans son coude ?",
+    "audio": "media/ce2/voix/ce2-u04-p156-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Pour ne pas envoyer les microbes sur les autres."
+    "text": "Pour ne pas envoyer les microbes sur les autres.",
+    "audio": "media/ce2/voix/ce2-u04-p156-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième ligne du poster, on voit une poignée de main barrée et une fenêtre ouverte."
+    "text": "Sur la deuxième ligne du poster, on voit une poignée de main barrée et une fenêtre ouverte.",
+    "audio": "media/ce2/voix/ce2-u04-p156-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Et quels sont les autres gestes ?"
+    "text": "Et quels sont les autres gestes ?",
+    "audio": "media/ce2/voix/ce2-u04-p156-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Garder un mètre de distance, porter un masque, ne pas se toucher le visage et saluer sans serrer la main."
+    "text": "Garder un mètre de distance, porter un masque, ne pas se toucher le visage et saluer sans serrer la main.",
+    "audio": "media/ce2/voix/ce2-u04-p156-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Parfait. Il faut aussi aérer la classe dix minutes, trois fois par jour."
+    "text": "Parfait. Il faut aussi aérer la classe dix minutes, trois fois par jour.",
+    "audio": "media/ce2/voix/ce2-u04-p156-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Je vais expliquer ces gestes à ma famille ce soir !"
+    "text": "Je vais expliquer ces gestes à ma famille ce soir !",
+    "audio": "media/ce2/voix/ce2-u04-p156-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -2910,39 +3083,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Kamal et Ilyas font du vélo sur un chemin de campagne, plein de cailloux. Kamal porte un casque orange sur la tête. Ilyas porte des genouillères, mais pas de casque."
+    "text": "Kamal et Ilyas font du vélo sur un chemin de campagne, plein de cailloux. Kamal porte un casque orange sur la tête. Ilyas porte des genouillères, mais pas de casque.",
+    "audio": "media/ce2/voix/ce2-u05-p164-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Kamal, pourquoi tu portes ce casque ? Il fait chaud !"
+    "text": "Kamal, pourquoi tu portes ce casque ? Il fait chaud !",
+    "audio": "media/ce2/voix/ce2-u05-p164-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Pour protéger ma tête. Si je tombe sur ces rochers, le casque me protège."
+    "text": "Pour protéger ma tête. Si je tombe sur ces rochers, le casque me protège.",
+    "audio": "media/ce2/voix/ce2-u05-p164-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "La roue d’Ilyas glisse sur la terre. Il manque de tomber."
+    "text": "La roue d’Ilyas glisse sur la terre. Il manque de tomber.",
+    "audio": "media/ce2/voix/ce2-u05-p164-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Ouf ! J’ai failli tomber !"
+    "text": "Ouf ! J’ai failli tomber !",
+    "audio": "media/ce2/voix/ce2-u05-p164-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Tu vois ? C’est pour ça qu’il faut porter un casque. La tête, c’est le plus fragile."
+    "text": "Tu vois ? C’est pour ça qu’il faut porter un casque. La tête, c’est le plus fragile.",
+    "audio": "media/ce2/voix/ce2-u05-p164-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Tu as raison. Je croyais que les genouillères suffisaient."
+    "text": "Tu as raison. Je croyais que les genouillères suffisaient.",
+    "audio": "media/ce2/voix/ce2-u05-p164-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Et un cycliste doit aussi ralentir dans les descentes et respecter le code de la route."
+    "text": "Et un cycliste doit aussi ralentir dans les descentes et respecter le code de la route.",
+    "audio": "media/ce2/voix/ce2-u05-p164-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Tu m’as convaincu ! Demain, je mettrai mon casque."
+    "text": "Tu m’as convaincu ! Demain, je mettrai mon casque.",
+    "audio": "media/ce2/voix/ce2-u05-p164-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -3112,47 +3294,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Au feu rouge pour les voitures, des familles traversent la rue sur le passage piéton."
+    "text": "Image 1. Au feu rouge pour les voitures, des familles traversent la rue sur le passage piéton.",
+    "audio": "media/ce2/voix/ce2-u05-p178-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Papa, pourquoi tout le monde traverse maintenant ?"
+    "text": "Papa, pourquoi tout le monde traverse maintenant ?",
+    "audio": "media/ce2/voix/ce2-u05-p178-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Parce que le feu est rouge pour les voitures. Les piétons peuvent traverser sur les bandes blanches."
+    "text": "Parce que le feu est rouge pour les voitures. Les piétons peuvent traverser sur les bandes blanches.",
+    "audio": "media/ce2/voix/ce2-u05-p178-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Un garçon, Nabil, attend sur le trottoir, devant le passage piéton."
+    "text": "Image 2. Un garçon, Nabil, attend sur le trottoir, devant le passage piéton.",
+    "audio": "media/ce2/voix/ce2-u05-p178-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "J’attends que le petit bonhomme devienne vert."
+    "text": "J’attends que le petit bonhomme devienne vert.",
+    "audio": "media/ce2/voix/ce2-u05-p178-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Nabil traverse avec une amie, sur le passage piéton."
+    "text": "Image 3. Nabil traverse avec une amie, sur le passage piéton.",
+    "audio": "media/ce2/voix/ce2-u05-p178-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Bravo ! Ils regardent à gauche et à droite avant de traverser."
+    "text": "Bravo ! Ils regardent à gauche et à droite avant de traverser.",
+    "audio": "media/ce2/voix/ce2-u05-p178-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Image 4. Un garçon court après son ballon sur la route. Une voiture rouge arrive !"
+    "text": "Image 4. Un garçon court après son ballon sur la route. Une voiture rouge arrive !",
+    "audio": "media/ce2/voix/ce2-u05-p178-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Oh non ! Ce garçon traverse sans regarder, pour attraper son ballon !"
+    "text": "Oh non ! Ce garçon traverse sans regarder, pour attraper son ballon !",
+    "audio": "media/ce2/voix/ce2-u05-p178-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "C’est très dangereux. Il ne faut jamais jouer au ballon près de la route."
+    "text": "C’est très dangereux. Il ne faut jamais jouer au ballon près de la route.",
+    "audio": "media/ce2/voix/ce2-u05-p178-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Je ferai toujours attention, Papa !"
+    "text": "Je ferai toujours attention, Papa !",
+    "audio": "media/ce2/voix/ce2-u05-p178-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -3206,43 +3399,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Au carrefour, deux motos se sont heurtées. Le feu était rouge."
+    "text": "Image 1. Au carrefour, deux motos se sont heurtées. Le feu était rouge.",
+    "audio": "media/ce2/voix/ce2-u05-p182-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Adam, tu as vu cet accident hier, au carrefour ?"
+    "text": "Adam, tu as vu cet accident hier, au carrefour ?",
+    "audio": "media/ce2/voix/ce2-u05-p182-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Oui ! Un motard n’a pas respecté le feu rouge. Est-ce qu’il y a des blessés ?"
+    "text": "Oui ! Un motard n’a pas respecté le feu rouge. Est-ce qu’il y a des blessés ?",
+    "audio": "media/ce2/voix/ce2-u05-p182-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Heureusement, non. Les deux motards portaient un casque."
+    "text": "Heureusement, non. Les deux motards portaient un casque.",
+    "audio": "media/ce2/voix/ce2-u05-p182-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Le casque leur a sauvé la vie !"
+    "text": "Le casque leur a sauvé la vie !",
+    "audio": "media/ce2/voix/ce2-u05-p182-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Sous la pluie, un cycliste roule sur une piste cyclable. Il porte un casque et un gilet."
+    "text": "Image 2. Sous la pluie, un cycliste roule sur une piste cyclable. Il porte un casque et un gilet.",
+    "audio": "media/ce2/voix/ce2-u05-p182-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Regarde ce cycliste. Il roule sur la piste réservée aux vélos."
+    "text": "Regarde ce cycliste. Il roule sur la piste réservée aux vélos.",
+    "audio": "media/ce2/voix/ce2-u05-p182-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Et il porte un casque, même sous la pluie."
+    "text": "Et il porte un casque, même sous la pluie.",
+    "audio": "media/ce2/voix/ce2-u05-p182-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Tu sais pourquoi il faut rouler sur la piste cyclable ?"
+    "text": "Tu sais pourquoi il faut rouler sur la piste cyclable ?",
+    "audio": "media/ce2/voix/ce2-u05-p182-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Pour être protégé des voitures. C’est plus sûr."
+    "text": "Pour être protégé des voitures. C’est plus sûr.",
+    "audio": "media/ce2/voix/ce2-u05-p182-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -3412,47 +3615,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. À la piscine, un maître-nageur parle dans un mégaphone. Une fille glisse sur le toboggan."
+    "text": "Image 1. À la piscine, un maître-nageur parle dans un mégaphone. Une fille glisse sur le toboggan.",
+    "audio": "media/ce2/voix/ce2-u05-p194-oral-00.mp3"
    },
    {
     "role": 2,
-    "text": "Les enfants, ne courez pas autour de la piscine ! Le sol est glissant."
+    "text": "Les enfants, ne courez pas autour de la piscine ! Le sol est glissant.",
+    "audio": "media/ce2/voix/ce2-u05-p194-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. À la plage, le drapeau est jaune. Le maître-nageur appelle deux filles."
+    "text": "Image 2. À la plage, le drapeau est jaune. Le maître-nageur appelle deux filles.",
+    "audio": "media/ce2/voix/ce2-u05-p194-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Papa, pourquoi le maître-nageur nous appelle ?"
+    "text": "Papa, pourquoi le maître-nageur nous appelle ?",
+    "audio": "media/ce2/voix/ce2-u05-p194-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Parce que le drapeau est jaune. La mer est un peu agitée : il faut se baigner près du bord."
+    "text": "Parce que le drapeau est jaune. La mer est un peu agitée : il faut se baigner près du bord.",
+    "audio": "media/ce2/voix/ce2-u05-p194-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Voici un barrage, avec un lac au milieu des montagnes."
+    "text": "Image 3. Voici un barrage, avec un lac au milieu des montagnes.",
+    "audio": "media/ce2/voix/ce2-u05-p194-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Et là, on peut se baigner ?"
+    "text": "Et là, on peut se baigner ?",
+    "audio": "media/ce2/voix/ce2-u05-p194-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Non, jamais ! Se baigner dans un barrage, un lac ou une rivière est très dangereux. L’eau est profonde et froide."
+    "text": "Non, jamais ! Se baigner dans un barrage, un lac ou une rivière est très dangereux. L’eau est profonde et froide.",
+    "audio": "media/ce2/voix/ce2-u05-p194-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Image 4. À la plage, le drapeau est vert. Les gens nagent, jouent et se reposent sur le sable."
+    "text": "Image 4. À la plage, le drapeau est vert. Les gens nagent, jouent et se reposent sur le sable.",
+    "audio": "media/ce2/voix/ce2-u05-p194-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Le drapeau vert veut dire que la baignade est autorisée et surveillée."
+    "text": "Le drapeau vert veut dire que la baignade est autorisée et surveillée.",
+    "audio": "media/ce2/voix/ce2-u05-p194-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Alors, on va nager seulement quand il y a le drapeau vert et un maître-nageur !"
+    "text": "Alors, on va nager seulement quand il y a le drapeau vert et un maître-nageur !",
+    "audio": "media/ce2/voix/ce2-u05-p194-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -3604,43 +3818,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est la fin de l’année, devant l’école. Sanae et Ahmed parlent des vacances d’été. Ils sont très heureux."
+    "text": "C’est la fin de l’année, devant l’école. Sanae et Ahmed parlent des vacances d’été. Ils sont très heureux.",
+    "audio": "media/ce2/voix/ce2-u06-p202-oral-00.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Sanae, on voit un camping avec une piscine et un toboggan."
+    "text": "Dans la bulle de Sanae, on voit un camping avec une piscine et un toboggan.",
+    "audio": "media/ce2/voix/ce2-u06-p202-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Ahmed, cet été, je vais camper dans le nord du Maroc, près de Tétouan. Il y a une piscine avec un grand toboggan !"
+    "text": "Ahmed, cet été, je vais camper dans le nord du Maroc, près de Tétouan. Il y a une piscine avec un grand toboggan !",
+    "audio": "media/ce2/voix/ce2-u06-p202-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Super ! Moi, je vais passer mes vacances dans le sud, à Agadir."
+    "text": "Super ! Moi, je vais passer mes vacances dans le sud, à Agadir.",
+    "audio": "media/ce2/voix/ce2-u06-p202-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle d’Ahmed, on voit un hôtel au bord de la mer, avec une piscine et un parasol."
+    "text": "Dans la bulle d’Ahmed, on voit un hôtel au bord de la mer, avec une piscine et un parasol.",
+    "audio": "media/ce2/voix/ce2-u06-p202-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Nous irons dans un hôtel au bord de la mer, avec mes parents."
+    "text": "Nous irons dans un hôtel au bord de la mer, avec mes parents.",
+    "audio": "media/ce2/voix/ce2-u06-p202-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Ahmed, je t’invite à venir camper avec nous une semaine, avant d’aller à Agadir !"
+    "text": "Ahmed, je t’invite à venir camper avec nous une semaine, avant d’aller à Agadir !",
+    "audio": "media/ce2/voix/ce2-u06-p202-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Merci, Sanae ! J’accepte ton invitation avec plaisir, si mes parents sont d’accord."
+    "text": "Merci, Sanae ! J’accepte ton invitation avec plaisir, si mes parents sont d’accord.",
+    "audio": "media/ce2/voix/ce2-u06-p202-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Nous visiterons aussi Chefchaouen et Tanger. Ce sont de belles villes du nord !"
+    "text": "Nous visiterons aussi Chefchaouen et Tanger. Ce sont de belles villes du nord !",
+    "audio": "media/ce2/voix/ce2-u06-p202-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Génial ! Je vais vite demander à mes parents."
+    "text": "Génial ! Je vais vite demander à mes parents.",
+    "audio": "media/ce2/voix/ce2-u06-p202-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -3811,47 +4035,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Une famille visite la ville de Fès. Devant les grandes murailles, un guide touristique leur présente la ville."
+    "text": "Une famille visite la ville de Fès. Devant les grandes murailles, un guide touristique leur présente la ville.",
+    "audio": "media/ce2/voix/ce2-u06-p216-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bienvenue à Fès, la plus ancienne ville impériale du Maroc !"
+    "text": "Bienvenue à Fès, la plus ancienne ville impériale du Maroc !",
+    "audio": "media/ce2/voix/ce2-u06-p216-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Dans les bulles, on voit des touristes qui prennent des photos sous une porte ancienne, un souk plein de tissus colorés et une ville toute bleue."
+    "text": "Dans les bulles, on voit des touristes qui prennent des photos sous une porte ancienne, un souk plein de tissus colorés et une ville toute bleue.",
+    "audio": "media/ce2/voix/ce2-u06-p216-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Monsieur, qu’est-ce qu’on peut visiter ici ?"
+    "text": "Monsieur, qu’est-ce qu’on peut visiter ici ?",
+    "audio": "media/ce2/voix/ce2-u06-p216-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Vous pouvez visiter la médina et ses souks. On y vend des tapis et des tissus de toutes les couleurs."
+    "text": "Vous pouvez visiter la médina et ses souks. On y vend des tapis et des tissus de toutes les couleurs.",
+    "audio": "media/ce2/voix/ce2-u06-p216-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Et cette ville bleue, sur la photo ?"
+    "text": "Et cette ville bleue, sur la photo ?",
+    "audio": "media/ce2/voix/ce2-u06-p216-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "C’est Chefchaouen, la perle bleue, dans les montagnes du Rif."
+    "text": "C’est Chefchaouen, la perle bleue, dans les montagnes du Rif.",
+    "audio": "media/ce2/voix/ce2-u06-p216-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la dernière bulle, des randonneurs marchent sur une colline verte."
+    "text": "Dans la dernière bulle, des randonneurs marchent sur une colline verte.",
+    "audio": "media/ce2/voix/ce2-u06-p216-oral-07.mp3"
    },
    {
     "role": 3,
-    "text": "Et pour les amoureux de la nature ?"
+    "text": "Et pour les amoureux de la nature ?",
+    "audio": "media/ce2/voix/ce2-u06-p216-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Vous pouvez faire de la randonnée dans le Moyen Atlas. Le Maroc a mille trésors !"
+    "text": "Vous pouvez faire de la randonnée dans le Moyen Atlas. Le Maroc a mille trésors !",
+    "audio": "media/ce2/voix/ce2-u06-p216-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "J’adore voyager ! Je vais tout noter dans mon carnet."
+    "text": "J’adore voyager ! Je vais tout noter dans mon carnet.",
+    "audio": "media/ce2/voix/ce2-u06-p216-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -3906,47 +4141,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Devant la grande porte bleue de Bab Boujloud, à Fès, un touriste avec un grand sac à dos s’approche d’un jeune homme. Il cherche un hôtel."
+    "text": "Devant la grande porte bleue de Bab Boujloud, à Fès, un touriste avec un grand sac à dos s’approche d’un jeune homme. Il cherche un hôtel.",
+    "audio": "media/ce2/voix/ce2-u06-p220-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, monsieur. Je cherche un hôtel pour cette nuit. Pouvez-vous m’aider ?"
+    "text": "Bonjour, monsieur. Je cherche un hôtel pour cette nuit. Pouvez-vous m’aider ?",
+    "audio": "media/ce2/voix/ce2-u06-p220-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Bonjour ! Dans la ville nouvelle, il y a des hôtels de toutes catégories."
+    "text": "Bonjour ! Dans la ville nouvelle, il y a des hôtels de toutes catégories.",
+    "audio": "media/ce2/voix/ce2-u06-p220-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Combien coûte une nuit à l’hôtel ?"
+    "text": "Combien coûte une nuit à l’hôtel ?",
+    "audio": "media/ce2/voix/ce2-u06-p220-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Une chambre simple coûte environ trois cents dirhams."
+    "text": "Une chambre simple coûte environ trois cents dirhams.",
+    "audio": "media/ce2/voix/ce2-u06-p220-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "À gauche, des petits taxis rouges attendent les clients."
+    "text": "À gauche, des petits taxis rouges attendent les clients.",
+    "audio": "media/ce2/voix/ce2-u06-p220-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Et pour aller à la médina demain, je prends quoi ?"
+    "text": "Et pour aller à la médina demain, je prends quoi ?",
+    "audio": "media/ce2/voix/ce2-u06-p220-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Prenez un petit taxi rouge. Vous en trouverez facilement ici, devant la porte."
+    "text": "Prenez un petit taxi rouge. Vous en trouverez facilement ici, devant la porte.",
+    "audio": "media/ce2/voix/ce2-u06-p220-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Merci ! Quels conseils me donnez-vous ?"
+    "text": "Merci ! Quels conseils me donnez-vous ?",
+    "audio": "media/ce2/voix/ce2-u06-p220-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Gardez bien votre sac, et dépêchez-vous de réserver : en été, les hôtels sont vite complets !"
+    "text": "Gardez bien votre sac, et dépêchez-vous de réserver : en été, les hôtels sont vite complets !",
+    "audio": "media/ce2/voix/ce2-u06-p220-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Merci beaucoup pour vos conseils !"
+    "text": "Merci beaucoup pour vos conseils !",
+    "audio": "media/ce2/voix/ce2-u06-p220-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -4115,55 +4361,68 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Un groupe de randonneurs marche sur un chemin de montagne, près d’un village aux champs en terrasses."
+    "text": "Image 1. Un groupe de randonneurs marche sur un chemin de montagne, près d’un village aux champs en terrasses.",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Mehdi, regarde ces photos de ma randonnée dans le Haut Atlas !"
+    "text": "Mehdi, regarde ces photos de ma randonnée dans le Haut Atlas !",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Le village est magnifique, avec ses champs en escalier !"
+    "text": "Le village est magnifique, avec ses champs en escalier !",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Des randonneurs grimpent avec des bâtons sur une montagne pleine de pierres."
+    "text": "Image 2. Des randonneurs grimpent avec des bâtons sur une montagne pleine de pierres.",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Là, nous montions vers le sommet du Toubkal, la plus haute montagne du Maroc."
+    "text": "Là, nous montions vers le sommet du Toubkal, la plus haute montagne du Maroc.",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "C’était difficile ?"
+    "text": "C’était difficile ?",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Oui, mais avec de bonnes chaussures et des bâtons, on y arrive."
+    "text": "Oui, mais avec de bonnes chaussures et des bâtons, on y arrive.",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Un campement avec une tente blanche, au milieu du désert d’Agafay."
+    "text": "Image 3. Un campement avec une tente blanche, au milieu du désert d’Agafay.",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Ensuite, nous avons dormi sous une tente dans le désert d’Agafay, près de Marrakech."
+    "text": "Ensuite, nous avons dormi sous une tente dans le désert d’Agafay, près de Marrakech.",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-08.mp3"
    },
    {
     "role": -1,
-    "text": "Image 4. Une caravane de dromadaires marche sur les grandes dunes dorées."
+    "text": "Image 4. Une caravane de dromadaires marche sur les grandes dunes dorées.",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Et ici, vous êtes montés sur des dromadaires ?"
+    "text": "Et ici, vous êtes montés sur des dromadaires ?",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-10.mp3"
    },
    {
     "role": 0,
-    "text": "Oui, dans les dunes de Merzouga ! Le Maroc est parfait pour les randonnées."
+    "text": "Oui, dans les dunes de Merzouga ! Le Maroc est parfait pour les randonnées.",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-11.mp3"
    },
    {
     "role": 1,
-    "text": "L’été prochain, je veux y aller aussi !"
+    "text": "L’été prochain, je veux y aller aussi !",
+    "audio": "media/ce2/voix/ce2-u06-p232-oral-12.mp3"
    }
   ],
   "adaptation": true,

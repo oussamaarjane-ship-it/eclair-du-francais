@@ -59,6 +59,9 @@
 /* une seule pastille par page : l’écouter, ou faire son exercice */
 .lv-play{position:absolute;z-index:3;top:3%;right:calc(var(--e)*-.7);width:clamp(40px,3vw,46px);aspect-ratio:1;box-sizing:border-box;padding:0;display:grid;place-items:center;border:0;border-radius:50%;background:#fff;color:var(--icon)!important;box-shadow:0 3px 10px #0b2f7a40}
 .lv-play svg{width:56%;height:56%;stroke-width:2.1}.lv-play:hover{background:var(--blue);color:#fff!important}
+/* chanson ajoutée à la page */
+.lv-song{position:absolute;z-index:3;top:3%;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border:0;border-radius:999px;background:#ffc629;color:#031f5c;font:800 18px/1 var(--round);white-space:nowrap;box-shadow:0 3px 10px #0b2f7a40}
+.lv-song svg{width:24px;height:24px}.lv-song:hover{background:#ffd55c}
 .lv-book:not(.one) .lv-page:nth-last-child(2) .lv-play{right:auto;left:calc(var(--e)*-.7)}
 .lv a.lv-lesson{top:calc(3% + clamp(48px,3.7vw,56px));background:#024fd9;color:#fff!important;font-weight:800;font-size:clamp(17px,1.35vw,21px);line-height:1}.lv a.lv-lesson:hover{background:#0340b0}
 /* feuille qui tourne */
@@ -99,7 +102,7 @@
  .lv-steps a{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:2px;min-height:60px;padding:4px 2px;text-align:center}
  .lv-steps svg{width:27px;stroke-width:1.8}.lv-steps b{font-size:clamp(12.5px,3.5vw,17px);line-height:1.1}.lv-steps small{display:none}
  .lv-steps [aria-current]::before{inset:0 0 auto;width:auto;height:4px}
- .lv-play{right:6px;top:6px}.lv a.lv-lesson{top:54px}
+ .lv-play{right:6px;top:6px}.lv-song{top:3px;min-height:40px;padding:0 14px;font-size:16px}.lv a.lv-lesson{top:54px}
  #reader.livre .mini{bottom:62px}
 }
 @media(max-width:430px){.lv-full,.lv-pill i:has(+.lv-full){display:none}.lv-brand{font-size:21px}.lv-brand svg{width:38px}}

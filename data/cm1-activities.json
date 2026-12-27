@@ -132,51 +132,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est le premier jour de l’année, devant l’école. Deux garçons font connaissance près du mur de briques. Un peu plus loin, le maître, M. Alaoui, les observe en souriant."
+    "text": "C’est le premier jour de l’année, devant l’école. Deux garçons font connaissance près du mur de briques. Un peu plus loin, le maître, M. Alaoui, les observe en souriant.",
+    "audio": "media/cm1/voix/cm1-u01-p012-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Salut ! Je suis nouveau ici. Je m’appelle Sami. Et toi ?"
+    "text": "Salut ! Je suis nouveau ici. Je m’appelle Sami. Et toi ?",
+    "audio": "media/cm1/voix/cm1-u01-p012-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, Sami ! Moi, c’est Khalid. J’ai neuf ans. Tu as des frères et sœurs ?"
+    "text": "Bonjour, Sami ! Moi, c’est Khalid. J’ai neuf ans. Tu as des frères et sœurs ?",
+    "audio": "media/cm1/voix/cm1-u01-p012-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Non, je suis fils unique. Et toi ?"
+    "text": "Non, je suis fils unique. Et toi ?",
+    "audio": "media/cm1/voix/cm1-u01-p012-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Khalid, on voit une grande fille qui tient un bébé dans ses bras."
+    "text": "Dans la bulle de Khalid, on voit une grande fille qui tient un bébé dans ses bras.",
+    "audio": "media/cm1/voix/cm1-u01-p012-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Moi, j’ai une grande sœur, Lina. Elle a quatorze ans. Elle est gentille, amusante et un peu bavarde !"
+    "text": "Moi, j’ai une grande sœur, Lina. Elle a quatorze ans. Elle est gentille, amusante et un peu bavarde !",
+    "audio": "media/cm1/voix/cm1-u01-p012-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Et j’ai un petit frère, Adam. Il a seulement un an. C’est le bébé de la maison."
+    "text": "Et j’ai un petit frère, Adam. Il a seulement un an. C’est le bébé de la maison.",
+    "audio": "media/cm1/voix/cm1-u01-p012-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Tu as de la chance ! Qu’est-ce que tu aimes faire le week-end ?"
+    "text": "Tu as de la chance ! Qu’est-ce que tu aimes faire le week-end ?",
+    "audio": "media/cm1/voix/cm1-u01-p012-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "J’adore lire des bandes dessinées et jouer au football avec mes cousins."
+    "text": "J’adore lire des bandes dessinées et jouer au football avec mes cousins.",
+    "audio": "media/cm1/voix/cm1-u01-p012-oral-08.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la bulle de Sami, on voit un garçon qui nage dans une piscine."
+    "text": "Dans la bulle de Sami, on voit un garçon qui nage dans une piscine.",
+    "audio": "media/cm1/voix/cm1-u01-p012-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Moi, je fais de la natation. Je vais à la piscine trois fois par semaine. Je suis calme et patient, alors j’aime bien nager longtemps."
+    "text": "Moi, je fais de la natation. Je vais à la piscine trois fois par semaine. Je suis calme et patient, alors j’aime bien nager longtemps.",
+    "audio": "media/cm1/voix/cm1-u01-p012-oral-10.mp3"
    },
    {
     "role": 2,
-    "text": "Bonjour, les garçons ! Je vois que vous êtes déjà amis. Allez, la cloche va sonner, on entre en classe !"
+    "text": "Bonjour, les garçons ! Je vois que vous êtes déjà amis. Allez, la cloche va sonner, on entre en classe !",
+    "audio": "media/cm1/voix/cm1-u01-p012-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -367,47 +379,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Le narrateur est un homme. Il raconte un souvenir d’enfance : son tout premier jour d’école."
+    "text": "Le narrateur est un homme. Il raconte un souvenir d’enfance : son tout premier jour d’école.",
+    "audio": "media/cm1/voix/cm1-u01-p026-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Je me souviens très bien de ce matin-là. J’étais un petit enfant, et maman préparait mon cartable sur la table de la cuisine."
+    "text": "Je me souviens très bien de ce matin-là. J’étais un petit enfant, et maman préparait mon cartable sur la table de la cuisine.",
+    "audio": "media/cm1/voix/cm1-u01-p026-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la première image, la maman montre une boîte à goûter au petit garçon. Sur la table, il y a un cartable neuf, une bouteille d’eau et des crayons."
+    "text": "Sur la première image, la maman montre une boîte à goûter au petit garçon. Sur la table, il y a un cartable neuf, une bouteille d’eau et des crayons.",
+    "audio": "media/cm1/voix/cm1-u01-p026-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Regarde, mon chéri : voici ton goûter, ta bouteille d’eau et tes crayons neufs. Tout est prêt dans ton cartable !"
+    "text": "Regarde, mon chéri : voici ton goûter, ta bouteille d’eau et tes crayons neufs. Tout est prêt dans ton cartable !",
+    "audio": "media/cm1/voix/cm1-u01-p026-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "J’étais content d’avoir des affaires neuves, mais j’avais un peu peur."
+    "text": "J’étais content d’avoir des affaires neuves, mais j’avais un peu peur.",
+    "audio": "media/cm1/voix/cm1-u01-p026-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième image, devant la porte de l’école, la maman fait au revoir de la main. Le petit garçon la regarde partir, son cartable sur le dos."
+    "text": "Sur la deuxième image, devant la porte de l’école, la maman fait au revoir de la main. Le petit garçon la regarde partir, son cartable sur le dos.",
+    "audio": "media/cm1/voix/cm1-u01-p026-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Sois sage et écoute bien la maîtresse. Je viens te chercher à midi !"
+    "text": "Sois sage et écoute bien la maîtresse. Je viens te chercher à midi !",
+    "audio": "media/cm1/voix/cm1-u01-p026-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Je n’ai pas pleuré, mais mon cœur battait très fort."
+    "text": "Je n’ai pas pleuré, mais mon cœur battait très fort.",
+    "audio": "media/cm1/voix/cm1-u01-p026-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la troisième image, l’enfant entre dans la cour de l’école primaire. Le drapeau du Maroc flotte au-dessus de l’entrée. La maîtresse accueille les élèves."
+    "text": "Sur la troisième image, l’enfant entre dans la cour de l’école primaire. Le drapeau du Maroc flotte au-dessus de l’entrée. La maîtresse accueille les élèves.",
+    "audio": "media/cm1/voix/cm1-u01-p026-oral-08.mp3"
    },
    {
     "role": 2,
-    "text": "Bienvenue à tous ! Ici, on lève la main pour parler et on se range deux par deux."
+    "text": "Bienvenue à tous ! Ici, on lève la main pour parler et on se range deux par deux.",
+    "audio": "media/cm1/voix/cm1-u01-p026-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "La vie à l’école n’était pas facile au début : je devais apprendre de nouvelles règles. Mais très vite, je me suis fait des amis, et ce jour est devenu un beau souvenir."
+    "text": "La vie à l’école n’était pas facile au début : je devais apprendre de nouvelles règles. Mais très vite, je me suis fait des amis, et ce jour est devenu un beau souvenir.",
+    "audio": "media/cm1/voix/cm1-u01-p026-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -462,43 +485,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est le soir, dans la chambre de Karim. Sur le lit, il y a un pull rouge. Maman a l’air étonnée."
+    "text": "C’est le soir, dans la chambre de Karim. Sur le lit, il y a un pull rouge. Maman a l’air étonnée.",
+    "audio": "media/cm1/voix/cm1-u01-p030-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Karim, à qui est ce pull rouge sur ton lit ? Ce n’est pas le tien !"
+    "text": "Karim, à qui est ce pull rouge sur ton lit ? Ce n’est pas le tien !",
+    "audio": "media/cm1/voix/cm1-u01-p030-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Si, maman, c’est le mien… enfin, non. C’est celui de ma sœur Nora. J’ai oublié mon pull à l’école, alors j’ai mis le sien pour ne pas avoir froid."
+    "text": "Si, maman, c’est le mien… enfin, non. C’est celui de ma sœur Nora. J’ai oublié mon pull à l’école, alors j’ai mis le sien pour ne pas avoir froid.",
+    "audio": "media/cm1/voix/cm1-u01-p030-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Ton pull est resté à l’école ? Il faut aller le chercher demain matin."
+    "text": "Ton pull est resté à l’école ? Il faut aller le chercher demain matin.",
+    "audio": "media/cm1/voix/cm1-u01-p030-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Dans le cadre, on voit Karim en classe, le matin même. Son voisin, Youssef, lui montre une feuille sur la table."
+    "text": "Dans le cadre, on voit Karim en classe, le matin même. Son voisin, Youssef, lui montre une feuille sur la table.",
+    "audio": "media/cm1/voix/cm1-u01-p030-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Karim, regarde cette feuille ! Il n’y a pas de nom dessus. Elle est à toi ?"
+    "text": "Karim, regarde cette feuille ! Il n’y a pas de nom dessus. Elle est à toi ?",
+    "audio": "media/cm1/voix/cm1-u01-p030-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Oui, c’est la mienne ! J’ai oublié d’écrire mon nom en haut de la feuille."
+    "text": "Oui, c’est la mienne ! J’ai oublié d’écrire mon nom en haut de la feuille.",
+    "audio": "media/cm1/voix/cm1-u01-p030-oral-06.mp3"
    },
    {
     "role": 2,
-    "text": "Fais attention : la maîtresse a dit que si elle ne retrouve pas le propriétaire d’une feuille, elle la met à la poubelle !"
+    "text": "Fais attention : la maîtresse a dit que si elle ne retrouve pas le propriétaire d’une feuille, elle la met à la poubelle !",
+    "audio": "media/cm1/voix/cm1-u01-p030-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, Youssef ! Cette fois, j’écris mon nom tout de suite."
+    "text": "Merci, Youssef ! Cette fois, j’écris mon nom tout de suite.",
+    "audio": "media/cm1/voix/cm1-u01-p030-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Tu vois, Karim : il faut faire attention à tes affaires. Chaque chose doit être à sa place !"
+    "text": "Tu vois, Karim : il faut faire attention à tes affaires. Chaque chose doit être à sa place !",
+    "audio": "media/cm1/voix/cm1-u01-p030-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -689,43 +722,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Voici une petite histoire. Le petit garçon s’appelle Robert. Ce matin, il s’habille tout seul pour la première fois."
+    "text": "Voici une petite histoire. Le petit garçon s’appelle Robert. Ce matin, il s’habille tout seul pour la première fois.",
+    "audio": "media/cm1/voix/cm1-u01-p042-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Maman, regarde ! Je me suis habillé tout seul !"
+    "text": "Maman, regarde ! Je me suis habillé tout seul !",
+    "audio": "media/cm1/voix/cm1-u01-p042-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Maman lève les yeux de son livre. Elle regarde Robert de la tête aux pieds et elle a l’air surprise."
+    "text": "Maman lève les yeux de son livre. Elle regarde Robert de la tête aux pieds et elle a l’air surprise.",
+    "audio": "media/cm1/voix/cm1-u01-p042-oral-02.mp3"
    },
    {
     "role": 2,
-    "text": "Oh, Robert… Ta chemise est boutonnée de travers ! Et ton pantalon est à l’envers."
+    "text": "Oh, Robert… Ta chemise est boutonnée de travers ! Et ton pantalon est à l’envers.",
+    "audio": "media/cm1/voix/cm1-u01-p042-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "À l’envers ? Mais je l’ai mis très vite !"
+    "text": "À l’envers ? Mais je l’ai mis très vite !",
+    "audio": "media/cm1/voix/cm1-u01-p042-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Robert retourne dans sa chambre. Dans le premier cadre, il essaie de remettre sa chemise. Dans le deuxième, il revient avec sa casquette sur la tête."
+    "text": "Robert retourne dans sa chambre. Dans le premier cadre, il essaie de remettre sa chemise. Dans le deuxième, il revient avec sa casquette sur la tête.",
+    "audio": "media/cm1/voix/cm1-u01-p042-oral-05.mp3"
    },
    {
     "role": 2,
-    "text": "Et ta casquette ? La visière est derrière ! Et tes chaussures sont inversées : le pied droit est à gauche !"
+    "text": "Et ta casquette ? La visière est derrière ! Et tes chaussures sont inversées : le pied droit est à gauche !",
+    "audio": "media/cm1/voix/cm1-u01-p042-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Oh là là ! Tout est à l’envers aujourd’hui !"
+    "text": "Oh là là ! Tout est à l’envers aujourd’hui !",
+    "audio": "media/cm1/voix/cm1-u01-p042-oral-07.mp3"
    },
    {
     "role": 2,
-    "text": "Ce n’est pas grave, mon chéri. Assieds-toi, on va tout remettre à l’endroit ensemble."
+    "text": "Ce n’est pas grave, mon chéri. Assieds-toi, on va tout remettre à l’endroit ensemble.",
+    "audio": "media/cm1/voix/cm1-u01-p042-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Et depuis ce jour, avant de sortir, Robert vérifie toujours ses vêtements devant le miroir."
+    "text": "Et depuis ce jour, avant de sortir, Robert vérifie toujours ses vêtements devant le miroir.",
+    "audio": "media/cm1/voix/cm1-u01-p042-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -912,51 +955,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Le soir, Hamza téléphone à sa grand-mère. Autour de lui, quatre bulles montrent les moments de sa journée."
+    "text": "Le soir, Hamza téléphone à sa grand-mère. Autour de lui, quatre bulles montrent les moments de sa journée.",
+    "audio": "media/cm1/voix/cm1-u02-p050-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Allô, Hamza ? Comment vas-tu, mon petit ?"
+    "text": "Allô, Hamza ? Comment vas-tu, mon petit ?",
+    "audio": "media/cm1/voix/cm1-u02-p050-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Bonsoir, Mamie ! Je vais bien. J’ai dix ans maintenant, tu sais ! Je vais te raconter ma journée."
+    "text": "Bonsoir, Mamie ! Je vais bien. J’ai dix ans maintenant, tu sais ! Je vais te raconter ma journée.",
+    "audio": "media/cm1/voix/cm1-u02-p050-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la première bulle, Hamza s’étire dans son lit. Sur le réveil, il est sept heures."
+    "text": "Dans la première bulle, Hamza s’étire dans son lit. Sur le réveil, il est sept heures.",
+    "audio": "media/cm1/voix/cm1-u02-p050-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Ce matin, je me suis levé à sept heures. J’étais heureux, parce que c’était le premier jour à l’école Ibn Khaldoun."
+    "text": "Ce matin, je me suis levé à sept heures. J’étais heureux, parce que c’était le premier jour à l’école Ibn Khaldoun.",
+    "audio": "media/cm1/voix/cm1-u02-p050-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la deuxième bulle, on voit une salle de classe avec des tables et des élèves."
+    "text": "Dans la deuxième bulle, on voit une salle de classe avec des tables et des élèves.",
+    "audio": "media/cm1/voix/cm1-u02-p050-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "En classe, j’étais un peu inquiet. J’ai peur des dictées ! Mais la maîtresse est très gentille."
+    "text": "En classe, j’étais un peu inquiet. J’ai peur des dictées ! Mais la maîtresse est très gentille.",
+    "audio": "media/cm1/voix/cm1-u02-p050-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la troisième bulle, Hamza court dans la cour. Dans la quatrième, il partage son goûter avec un camarade."
+    "text": "Dans la troisième bulle, Hamza court dans la cour. Dans la quatrième, il partage son goûter avec un camarade.",
+    "audio": "media/cm1/voix/cm1-u02-p050-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "À la récréation, j’ai joué à cache-cache, et à midi, j’ai mangé avec mon nouvel ami Ilyas."
+    "text": "À la récréation, j’ai joué à cache-cache, et à midi, j’ai mangé avec mon nouvel ami Ilyas.",
+    "audio": "media/cm1/voix/cm1-u02-p050-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Et ce soir, tu as fait tes devoirs ?"
+    "text": "Et ce soir, tu as fait tes devoirs ?",
+    "audio": "media/cm1/voix/cm1-u02-p050-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Oui, Mamie, j’ai fait mes devoirs après l’école. Mais je regrette une chose : je n’ai pas eu le temps de jouer avec mon petit frère."
+    "text": "Oui, Mamie, j’ai fait mes devoirs après l’école. Mais je regrette une chose : je n’ai pas eu le temps de jouer avec mon petit frère.",
+    "audio": "media/cm1/voix/cm1-u02-p050-oral-10.mp3"
    },
    {
     "role": 1,
-    "text": "Tu joueras avec lui demain. Je suis fière de toi, Hamza !"
+    "text": "Tu joueras avec lui demain. Je suis fière de toi, Hamza !",
+    "audio": "media/cm1/voix/cm1-u02-p050-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -1147,47 +1202,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est l’anniversaire d’Elodie. Il y a des ballons et des guirlandes partout. Mais au début, la fête ne commence pas très bien."
+    "text": "C’est l’anniversaire d’Elodie. Il y a des ballons et des guirlandes partout. Mais au début, la fête ne commence pas très bien.",
+    "audio": "media/cm1/voix/cm1-u02-p064-oral-00.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la première petite image, Elodie est seule dans un coin, triste, une carte à la main, pendant que les autres enfants se donnent des cadeaux."
+    "text": "Sur la première petite image, Elodie est seule dans un coin, triste, une carte à la main, pendant que les autres enfants se donnent des cadeaux.",
+    "audio": "media/cm1/voix/cm1-u02-p064-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Elodie, pourquoi es-tu triste ? C’est ta fête aujourd’hui !"
+    "text": "Elodie, pourquoi es-tu triste ? C’est ta fête aujourd’hui !",
+    "audio": "media/cm1/voix/cm1-u02-p064-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Personne ne me parle, maman. Mes amis jouent entre eux, et moi, je suis toute seule."
+    "text": "Personne ne me parle, maman. Mes amis jouent entre eux, et moi, je suis toute seule.",
+    "audio": "media/cm1/voix/cm1-u02-p064-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième petite image, Elodie lève les bras, toute contente : son amie Laura vient d’arriver avec ses parents."
+    "text": "Sur la deuxième petite image, Elodie lève les bras, toute contente : son amie Laura vient d’arriver avec ses parents.",
+    "audio": "media/cm1/voix/cm1-u02-p064-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Joyeux anniversaire, Elodie ! Pardon pour le retard, il y avait des embouteillages !"
+    "text": "Joyeux anniversaire, Elodie ! Pardon pour le retard, il y avait des embouteillages !",
+    "audio": "media/cm1/voix/cm1-u02-p064-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Laura ! Tu es venue ! Maintenant, la fête peut vraiment commencer !"
+    "text": "Laura ! Tu es venue ! Maintenant, la fête peut vraiment commencer !",
+    "audio": "media/cm1/voix/cm1-u02-p064-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la grande image, tout le monde est réuni. Papa apporte un énorme cadeau rouge et jaune, et les enfants applaudissent."
+    "text": "Sur la grande image, tout le monde est réuni. Papa apporte un énorme cadeau rouge et jaune, et les enfants applaudissent.",
+    "audio": "media/cm1/voix/cm1-u02-p064-oral-07.mp3"
    },
    {
     "role": 3,
-    "text": "Et voici une surprise pour la reine de la fête ! Ouvre-le vite, Elodie !"
+    "text": "Et voici une surprise pour la reine de la fête ! Ouvre-le vite, Elodie !",
+    "audio": "media/cm1/voix/cm1-u02-p064-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, papa ! Merci à tous ! C’est le plus bel anniversaire de ma vie !"
+    "text": "Merci, papa ! Merci à tous ! C’est le plus bel anniversaire de ma vie !",
+    "audio": "media/cm1/voix/cm1-u02-p064-oral-09.mp3"
    },
    {
     "role": 2,
-    "text": "Allez, on met de la musique et on danse !"
+    "text": "Allez, on met de la musique et on danse !",
+    "audio": "media/cm1/voix/cm1-u02-p064-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -1242,47 +1308,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Dans la cour de l’école, Anas arrive avec le bras dans une écharpe. Son ami Mehdi s’approche, très étonné."
+    "text": "Dans la cour de l’école, Anas arrive avec le bras dans une écharpe. Son ami Mehdi s’approche, très étonné.",
+    "audio": "media/cm1/voix/cm1-u02-p068-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Anas ! Qu’est-ce qui t’est arrivé ? Tu as le bras cassé ?"
+    "text": "Anas ! Qu’est-ce qui t’est arrivé ? Tu as le bras cassé ?",
+    "audio": "media/cm1/voix/cm1-u02-p068-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Oui… Ça s’est passé dimanche dernier, chez mon grand-père, à la campagne."
+    "text": "Oui… Ça s’est passé dimanche dernier, chez mon grand-père, à la campagne.",
+    "audio": "media/cm1/voix/cm1-u02-p068-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la première bulle, on voit un garçon qui tombe d’une échelle, sous un pommier. Le panier de pommes tombe aussi."
+    "text": "Dans la première bulle, on voit un garçon qui tombe d’une échelle, sous un pommier. Le panier de pommes tombe aussi.",
+    "audio": "media/cm1/voix/cm1-u02-p068-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Je suis monté sur une échelle pour cueillir des pommes. J’ai grimpé trop haut, l’échelle a glissé et je suis tombé sur le bras."
+    "text": "Je suis monté sur une échelle pour cueillir des pommes. J’ai grimpé trop haut, l’échelle a glissé et je suis tombé sur le bras.",
+    "audio": "media/cm1/voix/cm1-u02-p068-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Aïe ! Tu as dû avoir très mal !"
+    "text": "Aïe ! Tu as dû avoir très mal !",
+    "audio": "media/cm1/voix/cm1-u02-p068-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Oh oui, j’ai pleuré très fort ! Mon grand-père m’a emmené tout de suite à l’hôpital."
+    "text": "Oh oui, j’ai pleuré très fort ! Mon grand-père m’a emmené tout de suite à l’hôpital.",
+    "audio": "media/cm1/voix/cm1-u02-p068-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la deuxième bulle, Anas est couché dans un lit d’hôpital. Un médecin et une infirmière s’occupent de lui."
+    "text": "Dans la deuxième bulle, Anas est couché dans un lit d’hôpital. Un médecin et une infirmière s’occupent de lui.",
+    "audio": "media/cm1/voix/cm1-u02-p068-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "À l’hôpital, le médecin m’a fait une radio. Ensuite, l’infirmière m’a mis un plâtre. Je dois le garder un mois."
+    "text": "À l’hôpital, le médecin m’a fait une radio. Ensuite, l’infirmière m’a mis un plâtre. Je dois le garder un mois.",
+    "audio": "media/cm1/voix/cm1-u02-p068-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Pauvre Anas ! Mais ne t’inquiète pas : je porterai ton cartable jusqu’à la fin du mois !"
+    "text": "Pauvre Anas ! Mais ne t’inquiète pas : je porterai ton cartable jusqu’à la fin du mois !",
+    "audio": "media/cm1/voix/cm1-u02-p068-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, Mehdi ! Tu es un vrai ami."
+    "text": "Merci, Mehdi ! Tu es un vrai ami.",
+    "audio": "media/cm1/voix/cm1-u02-p068-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -1467,47 +1544,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Farid raconte une journée ordinaire de sa vie. Les quatre images montrent les moments de cette journée."
+    "text": "Farid raconte une journée ordinaire de sa vie. Les quatre images montrent les moments de cette journée.",
+    "audio": "media/cm1/voix/cm1-u02-p080-oral-00.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la première image, il est sept heures. Farid prend son petit-déjeuner dans la cuisine avec sa maman."
+    "text": "Sur la première image, il est sept heures. Farid prend son petit-déjeuner dans la cuisine avec sa maman.",
+    "audio": "media/cm1/voix/cm1-u02-p080-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Ce matin, je me suis réveillé à sept heures. D’abord, j’ai pris mon petit-déjeuner avec maman : du pain, de l’huile d’olive et un verre de lait."
+    "text": "Ce matin, je me suis réveillé à sept heures. D’abord, j’ai pris mon petit-déjeuner avec maman : du pain, de l’huile d’olive et un verre de lait.",
+    "audio": "media/cm1/voix/cm1-u02-p080-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Mange bien, Farid ! Tu vas avoir besoin d’énergie aujourd’hui."
+    "text": "Mange bien, Farid ! Tu vas avoir besoin d’énergie aujourd’hui.",
+    "audio": "media/cm1/voix/cm1-u02-p080-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième image, l’horloge indique onze heures et demie. Farid joue au football avec ses amis."
+    "text": "Sur la deuxième image, l’horloge indique onze heures et demie. Farid joue au football avec ses amis.",
+    "audio": "media/cm1/voix/cm1-u02-p080-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Ensuite, à onze heures et demie, j’ai joué au football avec mes copains. J’ai marqué un but !"
+    "text": "Ensuite, à onze heures et demie, j’ai joué au football avec mes copains. J’ai marqué un but !",
+    "audio": "media/cm1/voix/cm1-u02-p080-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la troisième image, le soir, Farid est debout devant la télévision, les bras croisés. Ses parents sont assis sur le canapé."
+    "text": "Sur la troisième image, le soir, Farid est debout devant la télévision, les bras croisés. Ses parents sont assis sur le canapé.",
+    "audio": "media/cm1/voix/cm1-u02-p080-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "L’après-midi, j’ai voulu regarder la télévision, mais papa n’était pas d’accord."
+    "text": "L’après-midi, j’ai voulu regarder la télévision, mais papa n’était pas d’accord.",
+    "audio": "media/cm1/voix/cm1-u02-p080-oral-07.mp3"
    },
    {
     "role": 2,
-    "text": "Pas de télévision avant les devoirs, Farid !"
+    "text": "Pas de télévision avant les devoirs, Farid !",
+    "audio": "media/cm1/voix/cm1-u02-p080-oral-08.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la dernière image, Farid est assis à son bureau, dans sa chambre. Il écrit dans son cahier."
+    "text": "Sur la dernière image, Farid est assis à son bureau, dans sa chambre. Il écrit dans son cahier.",
+    "audio": "media/cm1/voix/cm1-u02-p080-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Alors, je suis monté dans ma chambre et j’ai fait mes devoirs. Enfin, je me suis couché tôt. C’était une journée ordinaire, mais bien remplie !"
+    "text": "Alors, je suis monté dans ma chambre et j’ai fait mes devoirs. Enfin, je me suis couché tôt. C’était une journée ordinaire, mais bien remplie !",
+    "audio": "media/cm1/voix/cm1-u02-p080-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -1707,47 +1795,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "En classe, la maîtresse a demandé à Yassine de décrire un paysage de campagne qu’il a vu pendant les vacances, chez ses grands-parents."
+    "text": "En classe, la maîtresse a demandé à Yassine de décrire un paysage de campagne qu’il a vu pendant les vacances, chez ses grands-parents.",
+    "audio": "media/cm1/voix/cm1-u03-p088-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Yassine, tu nous as dit que tu as passé le printemps à la campagne. Décris-nous ce paysage, s’il te plaît."
+    "text": "Yassine, tu nous as dit que tu as passé le printemps à la campagne. Décris-nous ce paysage, s’il te plaît.",
+    "audio": "media/cm1/voix/cm1-u03-p088-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Oui, madame. Ce jour-là, le ciel était bleu, avec quelques nuages blancs. C’était le printemps : l’herbe était verte et il y avait des fleurs jaunes partout."
+    "text": "Oui, madame. Ce jour-là, le ciel était bleu, avec quelques nuages blancs. C’était le printemps : l’herbe était verte et il y avait des fleurs jaunes partout.",
+    "audio": "media/cm1/voix/cm1-u03-p088-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la grande image, un garçon regarde la campagne : une prairie, des arbres, un ruisseau et un champ doré."
+    "text": "Sur la grande image, un garçon regarde la campagne : une prairie, des arbres, un ruisseau et un champ doré.",
+    "audio": "media/cm1/voix/cm1-u03-p088-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Au loin, au bord de la forêt, il y avait une petite maison violette avec un toit de paille."
+    "text": "Au loin, au bord de la forêt, il y avait une petite maison violette avec un toit de paille.",
+    "audio": "media/cm1/voix/cm1-u03-p088-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Dans le premier cadre, on voit la maison près des arbres. Devant elle coule un ruisseau, avec un petit pont rouge."
+    "text": "Dans le premier cadre, on voit la maison près des arbres. Devant elle coule un ruisseau, avec un petit pont rouge.",
+    "audio": "media/cm1/voix/cm1-u03-p088-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Et qu’y avait-il entre cette maison et la petite colline ?"
+    "text": "Et qu’y avait-il entre cette maison et la petite colline ?",
+    "audio": "media/cm1/voix/cm1-u03-p088-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Entre la maison et la colline, il y avait un ruisseau. L’eau était claire et on pouvait le traverser sur un petit pont."
+    "text": "Entre la maison et la colline, il y avait un ruisseau. L’eau était claire et on pouvait le traverser sur un petit pont.",
+    "audio": "media/cm1/voix/cm1-u03-p088-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Dans le deuxième cadre, on voit de près un champ de blé, avec des coquelicots rouges."
+    "text": "Dans le deuxième cadre, on voit de près un champ de blé, avec des coquelicots rouges.",
+    "audio": "media/cm1/voix/cm1-u03-p088-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Plus près de moi, il y avait un grand champ de blé doré, plein de coquelicots rouges. C’était calme et magnifique !"
+    "text": "Plus près de moi, il y avait un grand champ de blé doré, plein de coquelicots rouges. C’était calme et magnifique !",
+    "audio": "media/cm1/voix/cm1-u03-p088-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Bravo, Yassine ! Grâce à ta description, nous avons tous voyagé à la campagne."
+    "text": "Bravo, Yassine ! Grâce à ta description, nous avons tous voyagé à la campagne.",
+    "audio": "media/cm1/voix/cm1-u03-p088-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -1936,35 +2035,43 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Une guide montre à des touristes une grande photo de Casablanca prise du ciel, en fin d’après-midi."
+    "text": "Une guide montre à des touristes une grande photo de Casablanca prise du ciel, en fin d’après-midi.",
+    "audio": "media/cm1/voix/cm1-u03-p102-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Mesdames et messieurs, voici Casablanca, vue du ciel ! C’est la plus grande ville du Maroc."
+    "text": "Mesdames et messieurs, voici Casablanca, vue du ciel ! C’est la plus grande ville du Maroc.",
+    "audio": "media/cm1/voix/cm1-u03-p102-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Au premier plan, vous voyez le quartier ancien : la médina, avec ses maisons blanches serrées les unes contre les autres."
+    "text": "Au premier plan, vous voyez le quartier ancien : la médina, avec ses maisons blanches serrées les unes contre les autres.",
+    "audio": "media/cm1/voix/cm1-u03-p102-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Et cette très haute tour, là, à gauche ?"
+    "text": "Et cette très haute tour, là, à gauche ?",
+    "audio": "media/cm1/voix/cm1-u03-p102-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "C’est le minaret de la grande mosquée Hassan II. Il se détache sur le ciel. La mosquée est construite au bord de l’océan Atlantique."
+    "text": "C’est le minaret de la grande mosquée Hassan II. Il se détache sur le ciel. La mosquée est construite au bord de l’océan Atlantique.",
+    "audio": "media/cm1/voix/cm1-u03-p102-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Au dernier plan, l’océan touche l’horizon. À droite, de grands immeubles modernes se dressent près de la côte."
+    "text": "Au dernier plan, l’océan touche l’horizon. À droite, de grands immeubles modernes se dressent près de la côte.",
+    "audio": "media/cm1/voix/cm1-u03-p102-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Et ces grands immeubles, à droite ?"
+    "text": "Et ces grands immeubles, à droite ?",
+    "audio": "media/cm1/voix/cm1-u03-p102-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Ce sont les tours du quartier moderne. Casablanca mélange l’ancien et le moderne : c’est ce qui la rend si belle."
+    "text": "Ce sont les tours du quartier moderne. Casablanca mélange l’ancien et le moderne : c’est ce qui la rend si belle.",
+    "audio": "media/cm1/voix/cm1-u03-p102-oral-07.mp3"
    }
   ],
   "adaptation": true,
@@ -2017,35 +2124,43 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Nadia et Reda regardent quatre images : des embouteillages en ville, une rue avec un café et une école, une route de montagne et une campagne verte avec une rivière."
+    "text": "Nadia et Reda regardent quatre images : des embouteillages en ville, une rue avec un café et une école, une route de montagne et une campagne verte avec une rivière.",
+    "audio": "media/cm1/voix/cm1-u03-p106-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Moi, je préfère la campagne. L’air est pur, il n’y a pas de bruit, et on peut se promener au bord de la rivière."
+    "text": "Moi, je préfère la campagne. L’air est pur, il n’y a pas de bruit, et on peut se promener au bord de la rivière.",
+    "audio": "media/cm1/voix/cm1-u03-p106-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Moi, j’aime mieux la ville ! Regarde : il y a des écoles, des cafés, des magasins et des bus partout."
+    "text": "Moi, j’aime mieux la ville ! Regarde : il y a des écoles, des cafés, des magasins et des bus partout.",
+    "audio": "media/cm1/voix/cm1-u03-p106-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Oui, mais en ville, il y a trop de voitures. Les embouteillages, c’est fatigant, et la pollution, c’est mauvais pour la santé !"
+    "text": "Oui, mais en ville, il y a trop de voitures. Les embouteillages, c’est fatigant, et la pollution, c’est mauvais pour la santé !",
+    "audio": "media/cm1/voix/cm1-u03-p106-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "C’est vrai. Mais à la campagne, on attend longtemps le car sur la route, et l’hôpital est loin."
+    "text": "C’est vrai. Mais à la campagne, on attend longtemps le car sur la route, et l’hôpital est loin.",
+    "audio": "media/cm1/voix/cm1-u03-p106-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Sur l’image de la route de montagne, un homme fait signe à un vieux car chargé de bagages."
+    "text": "Sur l’image de la route de montagne, un homme fait signe à un vieux car chargé de bagages.",
+    "audio": "media/cm1/voix/cm1-u03-p106-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Je reconnais que la vie à la campagne n’est pas toujours facile. Mais je choisis la nature, parce que j’adore les animaux et le calme."
+    "text": "Je reconnais que la vie à la campagne n’est pas toujours facile. Mais je choisis la nature, parce que j’adore les animaux et le calme.",
+    "audio": "media/cm1/voix/cm1-u03-p106-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Et moi, je préfère la ville, parce que tout est près de chez moi. Chacun ses goûts !"
+    "text": "Et moi, je préfère la ville, parce que tout est près de chez moi. Chacun ses goûts !",
+    "audio": "media/cm1/voix/cm1-u03-p106-oral-07.mp3"
    }
   ],
   "adaptation": true,
@@ -2234,47 +2349,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "À la radio de l’école, Salma présente quatre photos des plus belles villes du Maroc avec un présentateur."
+    "text": "À la radio de l’école, Salma présente quatre photos des plus belles villes du Maroc avec un présentateur.",
+    "audio": "media/cm1/voix/cm1-u03-p118-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Salma, quelle est la ville de la première photo ?"
+    "text": "Salma, quelle est la ville de la première photo ?",
+    "audio": "media/cm1/voix/cm1-u03-p118-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "C’est Tanger ! On voit sa grande baie. Tanger relie la mer Méditerranée à l’océan Atlantique."
+    "text": "C’est Tanger ! On voit sa grande baie. Tanger relie la mer Méditerranée à l’océan Atlantique.",
+    "audio": "media/cm1/voix/cm1-u03-p118-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième photo, une ville aux maisons bleues est posée sur la montagne."
+    "text": "Sur la deuxième photo, une ville aux maisons bleues est posée sur la montagne.",
+    "audio": "media/cm1/voix/cm1-u03-p118-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "La deuxième, c’est Chefchaouen. Elle est connue pour sa couleur bleue. On dit que le bleu rappelle le ciel et garde les maisons fraîches."
+    "text": "La deuxième, c’est Chefchaouen. Elle est connue pour sa couleur bleue. On dit que le bleu rappelle le ciel et garde les maisons fraîches.",
+    "audio": "media/cm1/voix/cm1-u03-p118-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la troisième photo, une haute tour se dresse au milieu des palmiers."
+    "text": "Sur la troisième photo, une haute tour se dresse au milieu des palmiers.",
+    "audio": "media/cm1/voix/cm1-u03-p118-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Et cette belle tour, sur la troisième photo ?"
+    "text": "Et cette belle tour, sur la troisième photo ?",
+    "audio": "media/cm1/voix/cm1-u03-p118-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "C’est la Koutoubia, à Marrakech ! Marrakech est la ville où il y a le plus de divertissements : la place Jamaâ El Fna, les jardins, les souks…"
+    "text": "C’est la Koutoubia, à Marrakech ! Marrakech est la ville où il y a le plus de divertissements : la place Jamaâ El Fna, les jardins, les souks…",
+    "audio": "media/cm1/voix/cm1-u03-p118-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la dernière photo, on voit une longue plage en forme d’arc."
+    "text": "Sur la dernière photo, on voit une longue plage en forme d’arc.",
+    "audio": "media/cm1/voix/cm1-u03-p118-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Enfin, voici Agadir. Les touristes y viennent nombreux pour sa grande plage et son soleil toute l’année."
+    "text": "Enfin, voici Agadir. Les touristes y viennent nombreux pour sa grande plage et son soleil toute l’année.",
+    "audio": "media/cm1/voix/cm1-u03-p118-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, Salma ! Le Maroc a vraiment de très belles villes."
+    "text": "Merci, Salma ! Le Maroc a vraiment de très belles villes.",
+    "audio": "media/cm1/voix/cm1-u03-p118-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -2442,35 +2568,43 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est l’après-midi, dans un grand jardin public. Au fond, des enfants jouent au football et des parents les surveillent. Adam s’approche de sa maman."
+    "text": "C’est l’après-midi, dans un grand jardin public. Au fond, des enfants jouent au football et des parents les surveillent. Adam s’approche de sa maman.",
+    "audio": "media/cm1/voix/cm1-u04-p126-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Maman, est-ce que je peux aller jouer au football avec les garçons ?"
+    "text": "Maman, est-ce que je peux aller jouer au football avec les garçons ?",
+    "audio": "media/cm1/voix/cm1-u04-p126-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, tu peux y aller, mais seulement une demi-heure. Et tu ne dois pas sortir du jardin !"
+    "text": "Oui, tu peux y aller, mais seulement une demi-heure. Et tu ne dois pas sortir du jardin !",
+    "audio": "media/cm1/voix/cm1-u04-p126-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, maman ! Tu sais, la maîtresse nous a expliqué que jouer est un droit pour tous les enfants."
+    "text": "Merci, maman ! Tu sais, la maîtresse nous a expliqué que jouer est un droit pour tous les enfants.",
+    "audio": "media/cm1/voix/cm1-u04-p126-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "C’est vrai. De quels droits vous a-t-elle parlé ?"
+    "text": "C’est vrai. De quels droits vous a-t-elle parlé ?",
+    "audio": "media/cm1/voix/cm1-u04-p126-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Du droit à l’éducation, du droit à la santé et du droit de jouer. La semaine prochaine, elle va nous parler de nos devoirs."
+    "text": "Du droit à l’éducation, du droit à la santé et du droit de jouer. La semaine prochaine, elle va nous parler de nos devoirs.",
+    "audio": "media/cm1/voix/cm1-u04-p126-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Très bien. Et n’oublie pas ton devoir à toi : en rentrant, il faut finir tes exercices de mathématiques avant le dîner."
+    "text": "Très bien. Et n’oublie pas ton devoir à toi : en rentrant, il faut finir tes exercices de mathématiques avant le dîner.",
+    "audio": "media/cm1/voix/cm1-u04-p126-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Promis, maman ! À tout à l’heure !"
+    "text": "Promis, maman ! À tout à l’heure !",
+    "audio": "media/cm1/voix/cm1-u04-p126-oral-07.mp3"
    }
   ],
   "adaptation": true,
@@ -2655,35 +2789,43 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "En classe, la maîtresse montre un tableau avec deux colonnes : les droits et les devoirs. À côté, il y a une affiche de l’UNICEF : « Les enfants ont des droits »."
+    "text": "En classe, la maîtresse montre un tableau avec deux colonnes : les droits et les devoirs. À côté, il y a une affiche de l’UNICEF : « Les enfants ont des droits ».",
+    "audio": "media/cm1/voix/cm1-u04-p140-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Aujourd’hui, nous parlons des enfants du monde entier, qu’ils habitent à la ville ou à la campagne. Inès, qu’est-ce qu’un droit ?"
+    "text": "Aujourd’hui, nous parlons des enfants du monde entier, qu’ils habitent à la ville ou à la campagne. Inès, qu’est-ce qu’un droit ?",
+    "audio": "media/cm1/voix/cm1-u04-p140-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Un droit, c’est ce que nous pouvons avoir ou faire, comme aller à l’école, être protégé, s’exprimer et se distraire."
+    "text": "Un droit, c’est ce que nous pouvons avoir ou faire, comme aller à l’école, être protégé, s’exprimer et se distraire.",
+    "audio": "media/cm1/voix/cm1-u04-p140-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Très bien. Et toi, Omar, qu’est-ce qu’un devoir ?"
+    "text": "Très bien. Et toi, Omar, qu’est-ce qu’un devoir ?",
+    "audio": "media/cm1/voix/cm1-u04-p140-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "Un devoir, c’est une règle que nous devons respecter : respecter la loi, être solidaire et protéger l’environnement."
+    "text": "Un devoir, c’est une règle que nous devons respecter : respecter la loi, être solidaire et protéger l’environnement.",
+    "audio": "media/cm1/voix/cm1-u04-p140-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Exactement. Nous avons tous des droits, mais nous avons aussi le devoir de respecter les droits des autres enfants."
+    "text": "Exactement. Nous avons tous des droits, mais nous avons aussi le devoir de respecter les droits des autres enfants.",
+    "audio": "media/cm1/voix/cm1-u04-p140-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Alors, si je veux qu’on m’écoute, je dois aussi écouter mes camarades !"
+    "text": "Alors, si je veux qu’on m’écoute, je dois aussi écouter mes camarades !",
+    "audio": "media/cm1/voix/cm1-u04-p140-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Bravo ! Droits et devoirs vont toujours ensemble."
+    "text": "Bravo ! Droits et devoirs vont toujours ensemble.",
+    "audio": "media/cm1/voix/cm1-u04-p140-oral-07.mp3"
    }
   ],
   "adaptation": true,
@@ -2737,47 +2879,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Lina rentre de l’école, son cartable sur le dos. Sa maman l’attend dans le salon. Lina a l’air bouleversée."
+    "text": "Lina rentre de l’école, son cartable sur le dos. Sa maman l’attend dans le salon. Lina a l’air bouleversée.",
+    "audio": "media/cm1/voix/cm1-u04-p144-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Bonsoir, ma chérie. Tu as l’air toute pâle ! Qu’est-ce qui se passe ?"
+    "text": "Bonsoir, ma chérie. Tu as l’air toute pâle ! Qu’est-ce qui se passe ?",
+    "audio": "media/cm1/voix/cm1-u04-p144-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Maman, j’ai vu un accident ce matin, devant l’école, à huit heures moins cinq."
+    "text": "Maman, j’ai vu un accident ce matin, devant l’école, à huit heures moins cinq.",
+    "audio": "media/cm1/voix/cm1-u04-p144-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la première bulle, on voit une rue devant un mur. Un petit garçon traverse en courant, et une voiture orange arrive très vite."
+    "text": "Dans la première bulle, on voit une rue devant un mur. Un petit garçon traverse en courant, et une voiture orange arrive très vite.",
+    "audio": "media/cm1/voix/cm1-u04-p144-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "J’étais sur le trottoir avec mes amies. Un petit garçon a traversé la rue en courant, sans regarder. Une voiture orange l’a renversé."
+    "text": "J’étais sur le trottoir avec mes amies. Un petit garçon a traversé la rue en courant, sans regarder. Une voiture orange l’a renversé.",
+    "audio": "media/cm1/voix/cm1-u04-p144-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Oh mon Dieu ! Qui était le fautif ?"
+    "text": "Oh mon Dieu ! Qui était le fautif ?",
+    "audio": "media/cm1/voix/cm1-u04-p144-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Le conducteur roulait trop vite, mais le garçon n’a pas traversé au passage piéton."
+    "text": "Le conducteur roulait trop vite, mais le garçon n’a pas traversé au passage piéton.",
+    "audio": "media/cm1/voix/cm1-u04-p144-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Dans la deuxième bulle, une ambulance est arrivée. Des infirmiers s’occupent de l’enfant allongé."
+    "text": "Dans la deuxième bulle, une ambulance est arrivée. Des infirmiers s’occupent de l’enfant allongé.",
+    "audio": "media/cm1/voix/cm1-u04-p144-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Est-ce que l’enfant était gravement blessé ?"
+    "text": "Est-ce que l’enfant était gravement blessé ?",
+    "audio": "media/cm1/voix/cm1-u04-p144-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Non, heureusement ! Il avait seulement mal à la jambe. L’ambulance est arrivée et les infirmiers l’ont emmené à l’hôpital."
+    "text": "Non, heureusement ! Il avait seulement mal à la jambe. L’ambulance est arrivée et les infirmiers l’ont emmené à l’hôpital.",
+    "audio": "media/cm1/voix/cm1-u04-p144-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Tu vois, ma chérie, il faut toujours traverser sur le passage piéton et regarder des deux côtés."
+    "text": "Tu vois, ma chérie, il faut toujours traverser sur le passage piéton et regarder des deux côtés.",
+    "audio": "media/cm1/voix/cm1-u04-p144-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -2966,43 +3119,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "À la radio de l’école, un conseiller parle du respect des parents. Il commente trois photos."
+    "text": "À la radio de l’école, un conseiller parle du respect des parents. Il commente trois photos.",
+    "audio": "media/cm1/voix/cm1-u04-p156-oral-00.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la première photo, une maman parle à sa fille, mais la fille se bouche les oreilles."
+    "text": "Sur la première photo, une maman parle à sa fille, mais la fille se bouche les oreilles.",
+    "audio": "media/cm1/voix/cm1-u04-p156-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Regardez cette fillette : elle se bouche les oreilles quand sa maman lui parle. Ce comportement est inacceptable."
+    "text": "Regardez cette fillette : elle se bouche les oreilles quand sa maman lui parle. Ce comportement est inacceptable.",
+    "audio": "media/cm1/voix/cm1-u04-p156-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Alors, que faut-il faire quand nos parents ont quelque chose à nous dire ?"
+    "text": "Alors, que faut-il faire quand nos parents ont quelque chose à nous dire ?",
+    "audio": "media/cm1/voix/cm1-u04-p156-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Il faut les écouter jusqu’au bout, les regarder et leur répondre poliment, sans crier."
+    "text": "Il faut les écouter jusqu’au bout, les regarder et leur répondre poliment, sans crier.",
+    "audio": "media/cm1/voix/cm1-u04-p156-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième photo, toute la famille fait le ménage ensemble dans le salon."
+    "text": "Sur la deuxième photo, toute la famille fait le ménage ensemble dans le salon.",
+    "audio": "media/cm1/voix/cm1-u04-p156-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Ici, les enfants aident leurs parents à ranger la maison. Voilà un comportement correct !"
+    "text": "Ici, les enfants aident leurs parents à ranger la maison. Voilà un comportement correct !",
+    "audio": "media/cm1/voix/cm1-u04-p156-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la troisième photo, devant l’école, une fille embrasse sa maman."
+    "text": "Sur la troisième photo, devant l’école, une fille embrasse sa maman.",
+    "audio": "media/cm1/voix/cm1-u04-p156-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Et sur la dernière photo, la petite fille dit au revoir à sa maman avec un bisou !"
+    "text": "Et sur la dernière photo, la petite fille dit au revoir à sa maman avec un bisou !",
+    "audio": "media/cm1/voix/cm1-u04-p156-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Oui. Respecter ses parents, c’est leur parler avec douceur, les aider et leur montrer notre amour. C’est un devoir de chaque enfant."
+    "text": "Oui. Respecter ses parents, c’est leur parler avec douceur, les aider et leur montrer notre amour. C’est un devoir de chaque enfant.",
+    "audio": "media/cm1/voix/cm1-u04-p156-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -3168,47 +3331,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est dimanche. Ziad et son papa garent leur voiture à l’entrée d’une grande forêt. Sous les arbres, des familles pique-niquent et des enfants jouent."
+    "text": "C’est dimanche. Ziad et son papa garent leur voiture à l’entrée d’une grande forêt. Sous les arbres, des familles pique-niquent et des enfants jouent.",
+    "audio": "media/cm1/voix/cm1-u05-p164-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Waouh, papa ! Cette forêt est magnifique ! Les arbres sont si grands et l’air sent bon."
+    "text": "Waouh, papa ! Cette forêt est magnifique ! Les arbres sont si grands et l’air sent bon.",
+    "audio": "media/cm1/voix/cm1-u05-p164-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Je savais que tu aimerais cet endroit. Je te propose de faire une longue promenade, puis de pique-niquer près de la source."
+    "text": "Je savais que tu aimerais cet endroit. Je te propose de faire une longue promenade, puis de pique-niquer près de la source.",
+    "audio": "media/cm1/voix/cm1-u05-p164-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Pourquoi est-ce que tant de gens viennent ici le dimanche ?"
+    "text": "Pourquoi est-ce que tant de gens viennent ici le dimanche ?",
+    "audio": "media/cm1/voix/cm1-u05-p164-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "C’est parce que la forêt est calme et fraîche. On se repose loin du bruit de la ville."
+    "text": "C’est parce que la forêt est calme et fraîche. On se repose loin du bruit de la ville.",
+    "audio": "media/cm1/voix/cm1-u05-p164-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Près des tables de pique-nique, on voit des papiers et des bouteilles en plastique par terre."
+    "text": "Près des tables de pique-nique, on voit des papiers et des bouteilles en plastique par terre.",
+    "audio": "media/cm1/voix/cm1-u05-p164-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Papa, regarde ces bouteilles par terre ! Je suis inquiet pour cette belle nature. Si chacun jette ses déchets, la forêt va mourir."
+    "text": "Papa, regarde ces bouteilles par terre ! Je suis inquiet pour cette belle nature. Si chacun jette ses déchets, la forêt va mourir.",
+    "audio": "media/cm1/voix/cm1-u05-p164-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Tu as raison. C’est pour cela que les panneaux rappellent aux visiteurs de ne pas allumer de feu et de ne rien jeter."
+    "text": "Tu as raison. C’est pour cela que les panneaux rappellent aux visiteurs de ne pas allumer de feu et de ne rien jeter.",
+    "audio": "media/cm1/voix/cm1-u05-p164-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Alors, que faut-il faire pour garder l’endroit propre ?"
+    "text": "Alors, que faut-il faire pour garder l’endroit propre ?",
+    "audio": "media/cm1/voix/cm1-u05-p164-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Il faut ramasser nos déchets et les mettre dans un sac. Nous les jetterons dans la poubelle à la sortie."
+    "text": "Il faut ramasser nos déchets et les mettre dans un sac. Nous les jetterons dans la poubelle à la sortie.",
+    "audio": "media/cm1/voix/cm1-u05-p164-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "D’accord ! Et je ramasserai aussi ces bouteilles. La forêt sera contente !"
+    "text": "D’accord ! Et je ramasserai aussi ces bouteilles. La forêt sera contente !",
+    "audio": "media/cm1/voix/cm1-u05-p164-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -3397,43 +3571,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Ce document est un texte explicatif, pour nous mettre en garde. Sur la première image, la Terre a un œil qui pleure."
+    "text": "Ce document est un texte explicatif, pour nous mettre en garde. Sur la première image, la Terre a un œil qui pleure.",
+    "audio": "media/cm1/voix/cm1-u05-p178-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Humains, écoutez-moi ! Je suis votre planète, et je suis triste. Je pleure, parce que je suis malade."
+    "text": "Humains, écoutez-moi ! Je suis votre planète, et je suis triste. Je pleure, parce que je suis malade.",
+    "audio": "media/cm1/voix/cm1-u05-p178-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Malade ? Mais de quoi souffres-tu ?"
+    "text": "Malade ? Mais de quoi souffres-tu ?",
+    "audio": "media/cm1/voix/cm1-u05-p178-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Je souffre de la pollution : la fumée des usines salit mon air, les déchets salissent mes mers, et on coupe mes forêts."
+    "text": "Je souffre de la pollution : la fumée des usines salit mon air, les déchets salissent mes mers, et on coupe mes forêts.",
+    "audio": "media/cm1/voix/cm1-u05-p178-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la troisième image, la moitié d’un champ est verte, l’autre moitié est sèche et fissurée."
+    "text": "Sur la troisième image, la moitié d’un champ est verte, l’autre moitié est sèche et fissurée.",
+    "audio": "media/cm1/voix/cm1-u05-p178-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "À cause du réchauffement, mes terres deviennent sèches et l’eau manque. La santé de tous les êtres vivants est menacée."
+    "text": "À cause du réchauffement, mes terres deviennent sèches et l’eau manque. La santé de tous les êtres vivants est menacée.",
+    "audio": "media/cm1/voix/cm1-u05-p178-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième image, deux mains protègent la Terre. Sur la quatrième, des mains tiennent une petite plante."
+    "text": "Sur la deuxième image, deux mains protègent la Terre. Sur la quatrième, des mains tiennent une petite plante.",
+    "audio": "media/cm1/voix/cm1-u05-p178-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Que pouvons-nous faire pour te protéger ?"
+    "text": "Que pouvons-nous faire pour te protéger ?",
+    "audio": "media/cm1/voix/cm1-u05-p178-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Chaque jour, faites de bons gestes : fermez le robinet, éteignez la lumière, triez vos déchets et plantez des arbres."
+    "text": "Chaque jour, faites de bons gestes : fermez le robinet, éteignez la lumière, triez vos déchets et plantez des arbres.",
+    "audio": "media/cm1/voix/cm1-u05-p178-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Je promets de prendre soin de toi. Tu es notre seule maison !"
+    "text": "Je promets de prendre soin de toi. Tu es notre seule maison !",
+    "audio": "media/cm1/voix/cm1-u05-p178-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -3487,43 +3671,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est l’été, sur une plage très fréquentée. Les gens bronzent, nagent et jouent. Mais Hamza remarque quelque chose."
+    "text": "C’est l’été, sur une plage très fréquentée. Les gens bronzent, nagent et jouent. Mais Hamza remarque quelque chose.",
+    "audio": "media/cm1/voix/cm1-u05-p182-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Regarde, Sara : il y a des bouteilles, des sacs et des emballages partout sur le sable !"
+    "text": "Regarde, Sara : il y a des bouteilles, des sacs et des emballages partout sur le sable !",
+    "audio": "media/cm1/voix/cm1-u05-p182-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "C’est vrai. Les baigneurs laissent leurs déchets après le pique-nique. Ce n’est pas un bon geste du tout !"
+    "text": "C’est vrai. Les baigneurs laissent leurs déchets après le pique-nique. Ce n’est pas un bon geste du tout !",
+    "audio": "media/cm1/voix/cm1-u05-p182-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "J’ai une proposition à faire : et si on nettoyait la plage tous ensemble ?"
+    "text": "J’ai une proposition à faire : et si on nettoyait la plage tous ensemble ?",
+    "audio": "media/cm1/voix/cm1-u05-p182-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "Excellente idée, Hamza ! Je vous propose de commencer demain matin. Je vous donnerai des gants et des sacs."
+    "text": "Excellente idée, Hamza ! Je vous propose de commencer demain matin. Je vous donnerai des gants et des sacs.",
+    "audio": "media/cm1/voix/cm1-u05-p182-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième image, le lendemain, les enfants et un adulte ramassent les déchets avec des râteaux et des sacs verts et rouges."
+    "text": "Sur la deuxième image, le lendemain, les enfants et un adulte ramassent les déchets avec des râteaux et des sacs verts et rouges.",
+    "audio": "media/cm1/voix/cm1-u05-p182-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Dans quel sac met-on les bouteilles en plastique ?"
+    "text": "Dans quel sac met-on les bouteilles en plastique ?",
+    "audio": "media/cm1/voix/cm1-u05-p182-oral-06.mp3"
    },
    {
     "role": 2,
-    "text": "Dans le sac vert, on met le plastique et le verre, pour les recycler. Dans le sac rouge, on met les autres déchets."
+    "text": "Dans le sac vert, on met le plastique et le verre, pour les recycler. Dans le sac rouge, on met les autres déchets.",
+    "audio": "media/cm1/voix/cm1-u05-p182-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "On pourrait aussi faire des affiches pour dire aux baigneurs de garder la plage propre !"
+    "text": "On pourrait aussi faire des affiches pour dire aux baigneurs de garder la plage propre !",
+    "audio": "media/cm1/voix/cm1-u05-p182-oral-08.mp3"
    },
    {
     "role": 2,
-    "text": "Bravo ! C’est une action exceptionnelle. Grâce à vous, la plage sera belle pour tout le monde."
+    "text": "Bravo ! C’est une action exceptionnelle. Grâce à vous, la plage sera belle pour tout le monde.",
+    "audio": "media/cm1/voix/cm1-u05-p182-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -3713,51 +3907,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "À la radio, une journaliste interroge un garde forestier à l’occasion de la Journée nationale de l’arbre."
+    "text": "À la radio, une journaliste interroge un garde forestier à l’occasion de la Journée nationale de l’arbre.",
+    "audio": "media/cm1/voix/cm1-u05-p194-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Monsieur, pourquoi la forêt est-elle si importante ?"
+    "text": "Monsieur, pourquoi la forêt est-elle si importante ?",
+    "audio": "media/cm1/voix/cm1-u05-p194-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "La forêt nous donne de l’oxygène, du bois et des fruits. Elle abrite les animaux et elle protège le sol contre l’érosion."
+    "text": "La forêt nous donne de l’oxygène, du bois et des fruits. Elle abrite les animaux et elle protège le sol contre l’érosion.",
+    "audio": "media/cm1/voix/cm1-u05-p194-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la première photo, un vieil arbre se dresse seul dans un grand espace. Sur la deuxième, quelqu’un serre un tronc dans ses bras."
+    "text": "Sur la première photo, un vieil arbre se dresse seul dans un grand espace. Sur la deuxième, quelqu’un serre un tronc dans ses bras.",
+    "audio": "media/cm1/voix/cm1-u05-p194-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Pourtant, chaque année, beaucoup d’arbres disparaissent. Pourquoi ?"
+    "text": "Pourtant, chaque année, beaucoup d’arbres disparaissent. Pourquoi ?",
+    "audio": "media/cm1/voix/cm1-u05-p194-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Les principales causes de la déforestation sont les incendies, la sécheresse et la coupe des arbres."
+    "text": "Les principales causes de la déforestation sont les incendies, la sécheresse et la coupe des arbres.",
+    "audio": "media/cm1/voix/cm1-u05-p194-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Quand célèbre-t-on la Journée nationale de l’arbre ?"
+    "text": "Quand célèbre-t-on la Journée nationale de l’arbre ?",
+    "audio": "media/cm1/voix/cm1-u05-p194-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Au Maroc, on la célèbre le vingt et un mars, au début du printemps."
+    "text": "Au Maroc, on la célèbre le vingt et un mars, au début du printemps.",
+    "audio": "media/cm1/voix/cm1-u05-p194-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la troisième photo, des enfants et des adultes plantent un jeune arbre avec des pelles."
+    "text": "Sur la troisième photo, des enfants et des adultes plantent un jeune arbre avec des pelles.",
+    "audio": "media/cm1/voix/cm1-u05-p194-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Ce jour-là, les élèves et leurs familles plantent des arbres. Chaque arbre planté, c’est un poumon de plus pour notre pays."
+    "text": "Ce jour-là, les élèves et leurs familles plantent des arbres. Chaque arbre planté, c’est un poumon de plus pour notre pays.",
+    "audio": "media/cm1/voix/cm1-u05-p194-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "La protection de l’environnement est donc l’affaire de tous !"
+    "text": "La protection de l’environnement est donc l’affaire de tous !",
+    "audio": "media/cm1/voix/cm1-u05-p194-oral-10.mp3"
    },
    {
     "role": 1,
-    "text": "Exactement : tous les habitants du pays sont concernés."
+    "text": "Exactement : tous les habitants du pays sont concernés.",
+    "audio": "media/cm1/voix/cm1-u05-p194-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -3922,43 +4128,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "C’est le matin, devant la gare d’une grande ville. Il est neuf heures. Un touriste avec un gros sac à dos s’approche d’un jeune garçon, Ilyas."
+    "text": "C’est le matin, devant la gare d’une grande ville. Il est neuf heures. Un touriste avec un gros sac à dos s’approche d’un jeune garçon, Ilyas.",
+    "audio": "media/cm1/voix/cm1-u06-p202-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, jeune homme ! Excuse-moi, je cherche l’hôtel Atlas. Est-ce que c’est loin ? Je dois prendre un taxi ?"
+    "text": "Bonjour, jeune homme ! Excuse-moi, je cherche l’hôtel Atlas. Est-ce que c’est loin ? Je dois prendre un taxi ?",
+    "audio": "media/cm1/voix/cm1-u06-p202-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Bonjour, monsieur ! Non, ce n’est pas loin. Vous n’avez pas besoin de taxi, vous pouvez y aller à pied."
+    "text": "Bonjour, monsieur ! Non, ce n’est pas loin. Vous n’avez pas besoin de taxi, vous pouvez y aller à pied.",
+    "audio": "media/cm1/voix/cm1-u06-p202-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Très bien ! Comment je peux y arriver ?"
+    "text": "Très bien ! Comment je peux y arriver ?",
+    "audio": "media/cm1/voix/cm1-u06-p202-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "D’abord, prenez la grande rue en face de la gare. Allez tout droit jusqu’au bout de la rue. Là, vous trouverez une place avec une fontaine."
+    "text": "D’abord, prenez la grande rue en face de la gare. Allez tout droit jusqu’au bout de la rue. Là, vous trouverez une place avec une fontaine.",
+    "audio": "media/cm1/voix/cm1-u06-p202-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Le touriste écoute attentivement et regarde dans la direction qu’Ilyas lui montre."
+    "text": "Le touriste écoute attentivement et regarde dans la direction qu’Ilyas lui montre.",
+    "audio": "media/cm1/voix/cm1-u06-p202-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "L’hôtel Atlas est juste derrière la fontaine, à côté de la pharmacie."
+    "text": "L’hôtel Atlas est juste derrière la fontaine, à côté de la pharmacie.",
+    "audio": "media/cm1/voix/cm1-u06-p202-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Merci ! Et s’il est complet, y a-t-il un autre hôtel près d’ici ?"
+    "text": "Merci ! Et s’il est complet, y a-t-il un autre hôtel près d’ici ?",
+    "audio": "media/cm1/voix/cm1-u06-p202-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, l’hôtel des Roses. Il se trouve à gauche de la gare, en face de la poste."
+    "text": "Oui, l’hôtel des Roses. Il se trouve à gauche de la gare, en face de la poste.",
+    "audio": "media/cm1/voix/cm1-u06-p202-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Merci beaucoup ! Tu es très gentil."
+    "text": "Merci beaucoup ! Tu es très gentil.",
+    "audio": "media/cm1/voix/cm1-u06-p202-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -4146,35 +4362,43 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Ce texte s’adresse aux touristes. Sur la grande photo, une ville côtière s’illumine le soir, au pied d’une montagne."
+    "text": "Ce texte s’adresse aux touristes. Sur la grande photo, une ville côtière s’illumine le soir, au pied d’une montagne.",
+    "audio": "media/cm1/voix/cm1-u06-p216-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bienvenue à Agadir ! C’est une ville côtière, au sud du Maroc, au bord de l’océan Atlantique."
+    "text": "Bienvenue à Agadir ! C’est une ville côtière, au sud du Maroc, au bord de l’océan Atlantique.",
+    "audio": "media/cm1/voix/cm1-u06-p216-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Grâce à son soleil et à sa douceur, on peut la visiter toute l’année. Elle est dotée d’une immense plage et de beaux hôtels."
+    "text": "Grâce à son soleil et à sa douceur, on peut la visiter toute l’année. Elle est dotée d’une immense plage et de beaux hôtels.",
+    "audio": "media/cm1/voix/cm1-u06-p216-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la montagne, des lettres lumineuses brillent au-dessus de la ville."
+    "text": "Sur la montagne, des lettres lumineuses brillent au-dessus de la ville.",
+    "audio": "media/cm1/voix/cm1-u06-p216-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Montez à la kasbah d’Agadir Oufella : elle offre une vue panoramique sur toute la ville et sur la baie."
+    "text": "Montez à la kasbah d’Agadir Oufella : elle offre une vue panoramique sur toute la ville et sur la baie.",
+    "audio": "media/cm1/voix/cm1-u06-p216-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Dans les petits restaurants du port, vous mangerez du poisson frais grillé. Au souk El Had, vous achèterez des produits locaux et artisanaux."
+    "text": "Dans les petits restaurants du port, vous mangerez du poisson frais grillé. Au souk El Had, vous achèterez des produits locaux et artisanaux.",
+    "audio": "media/cm1/voix/cm1-u06-p216-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Sur les petites photos, on voit des flamants dans un parc, des jardins et une oasis."
+    "text": "Sur les petites photos, on voit des flamants dans un parc, des jardins et une oasis.",
+    "audio": "media/cm1/voix/cm1-u06-p216-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Visitez aussi la Vallée des Oiseaux, et la réserve naturelle de Souss Massa, qui abrite de nombreux oiseaux rares. Non loin d’Agadir, vous découvrirez Taroudant et Tiznit."
+    "text": "Visitez aussi la Vallée des Oiseaux, et la réserve naturelle de Souss Massa, qui abrite de nombreux oiseaux rares. Non loin d’Agadir, vous découvrirez Taroudant et Tiznit.",
+    "audio": "media/cm1/voix/cm1-u06-p216-oral-07.mp3"
    }
   ],
   "adaptation": true,
@@ -4226,47 +4450,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Devant Bab Boujloud, à Fès, Amine et son papa regardent un groupe de touristes qui descend d’un bus touristique."
+    "text": "Devant Bab Boujloud, à Fès, Amine et son papa regardent un groupe de touristes qui descend d’un bus touristique.",
+    "audio": "media/cm1/voix/cm1-u06-p220-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Papa, regarde tous ces touristes ! D’où viennent-ils ?"
+    "text": "Papa, regarde tous ces touristes ! D’où viennent-ils ?",
+    "audio": "media/cm1/voix/cm1-u06-p220-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Ils viennent d’Angleterre. Tu vois, la dame en jupe bleue a un petit drapeau anglais accroché à son sac à dos."
+    "text": "Ils viennent d’Angleterre. Tu vois, la dame en jupe bleue a un petit drapeau anglais accroché à son sac à dos.",
+    "audio": "media/cm1/voix/cm1-u06-p220-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Pourquoi viennent-ils au Maroc ?"
+    "text": "Pourquoi viennent-ils au Maroc ?",
+    "audio": "media/cm1/voix/cm1-u06-p220-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Ils viennent pour découvrir notre culture, nos monuments, la médina de Fès et notre cuisine."
+    "text": "Ils viennent pour découvrir notre culture, nos monuments, la médina de Fès et notre cuisine.",
+    "audio": "media/cm1/voix/cm1-u06-p220-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "À gauche, un monsieur en djellaba blanche et en tarbouche rouge leur montre la porte avec la main."
+    "text": "À gauche, un monsieur en djellaba blanche et en tarbouche rouge leur montre la porte avec la main.",
+    "audio": "media/cm1/voix/cm1-u06-p220-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Et qui est ce monsieur en djellaba ?"
+    "text": "Et qui est ce monsieur en djellaba ?",
+    "audio": "media/cm1/voix/cm1-u06-p220-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "C’est un guide touristique. Il porte un badge et il leur explique l’histoire de la ville."
+    "text": "C’est un guide touristique. Il porte un badge et il leur explique l’histoire de la ville.",
+    "audio": "media/cm1/voix/cm1-u06-p220-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Ils ont l’air très contents !"
+    "text": "Ils ont l’air très contents !",
+    "audio": "media/cm1/voix/cm1-u06-p220-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, parce que Fès est une ville magnifique, et les Marocains sont accueillants."
+    "text": "Oui, parce que Fès est une ville magnifique, et les Marocains sont accueillants.",
+    "audio": "media/cm1/voix/cm1-u06-p220-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Quand je serai grand, je voudrais devenir guide touristique, moi aussi !"
+    "text": "Quand je serai grand, je voudrais devenir guide touristique, moi aussi !",
+    "audio": "media/cm1/voix/cm1-u06-p220-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -4454,31 +4689,38 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Sur les photos, une grande chute d’eau tombe d’une falaise rouge, au milieu d’une végétation verte. Des touristes marchent sur un chemin de pierres."
+    "text": "Sur les photos, une grande chute d’eau tombe d’une falaise rouge, au milieu d’une végétation verte. Des touristes marchent sur un chemin de pierres.",
+    "audio": "media/cm1/voix/cm1-u06-p232-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Au Maroc, un touriste peut découvrir des déserts, des montagnes et des cascades. Après Marrakech, beaucoup vont aux cascades d’Ouzoud, dans le Moyen Atlas."
+    "text": "Au Maroc, un touriste peut découvrir des déserts, des montagnes et des cascades. Après Marrakech, beaucoup vont aux cascades d’Ouzoud, dans le Moyen Atlas.",
+    "audio": "media/cm1/voix/cm1-u06-p232-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Ces lieux sont verts et frais. Quand il fait chaud, les visiteurs viennent profiter de la fraîcheur de l’eau."
+    "text": "Ces lieux sont verts et frais. Quand il fait chaud, les visiteurs viennent profiter de la fraîcheur de l’eau.",
+    "audio": "media/cm1/voix/cm1-u06-p232-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Sur la deuxième photo, des visiteurs descendent un sentier vers le pied de la cascade."
+    "text": "Sur la deuxième photo, des visiteurs descendent un sentier vers le pied de la cascade.",
+    "audio": "media/cm1/voix/cm1-u06-p232-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Pour arriver au pied de la cascade, il faut descendre des escaliers. L’accès est un peu difficile : prévoyez de bonnes chaussures."
+    "text": "Pour arriver au pied de la cascade, il faut descendre des escaliers. L’accès est un peu difficile : prévoyez de bonnes chaussures.",
+    "audio": "media/cm1/voix/cm1-u06-p232-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Pendant la descente, vous croiserez des singes magots. Pour approcher des chutes, vous pouvez monter dans une petite barque."
+    "text": "Pendant la descente, vous croiserez des singes magots. Pour approcher des chutes, vous pouvez monter dans une petite barque.",
+    "audio": "media/cm1/voix/cm1-u06-p232-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Les restaurants se trouvent au bord de l’eau. On y mange un bon tajine en écoutant le bruit de la cascade."
+    "text": "Les restaurants se trouvent au bord de l’eau. On y mange un bon tajine en écoutant le bruit de la cascade.",
+    "audio": "media/cm1/voix/cm1-u06-p232-oral-06.mp3"
    }
   ],
   "adaptation": true,
