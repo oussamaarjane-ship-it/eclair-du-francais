@@ -4,6 +4,8 @@ Pour ajouter un niveau : relever la première page de chaque semaine dans SEMAIN
 import json, pathlib, re, sys
 import pymupdf
 from PIL import Image
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from guides_couleur import TEINTES, colorer   # les guides de maternelle arrivent en noir et gris
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SEMAINES = {   # première page de chaque semaine ; une ligne par projet (maternelle, 10 semaines) ou par unité (primaire, 5 semaines)
     "ps": [[19, 25, 31, 34, 39, 44, 47, 54, 59, 62], [62, 69, 75, 77, 83, 88, 91, 97, 103, 105], [106, 112, 118, 120, 126, 131, 134, 140, 145, 147]],
@@ -46,6 +48,7 @@ def main(src):
         out[lv] = {"pages": len(d), "ratio": round(d[0].trimbox.width / d[0].trimbox.height, 4), "part": "Projet" if stage else "Unité",
                    "front": DEBUT.get(lv, [[3, "Avant-propos"], [4, "Considérations pédagogiques"]]), "titles": PROJETS.get(lv, []), "weeks": weeks, "manuel": man,
                    "trame": [n for n, t in enumerate(texts, 1) if re.search(r"(?i)trame méthodologique (unité|ud?)|UD3 Semaine 3|Durée Act", t)]}
+        if lv in TEINTES: colorer(d, lv)
         px = d[0].get_pixmap(clip=d[0].trimbox, dpi=110); (ROOT / "media/ui/guides").mkdir(parents=True, exist_ok=True)
         Image.frombytes("RGB", (px.width, px.height), px.samples).resize((420, round(420 / out[lv]["ratio"])), Image.LANCZOS).save(ROOT / f"media/ui/guides/{lv}.webp", quality=82, method=6)
         for p in d: p.set_cropbox(p.trimbox)
