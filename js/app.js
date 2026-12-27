@@ -801,13 +801,8 @@ function sayRun(i,token){
   sayI=i;const it=sayItems[i];
   $("sWho").textContent=it.who;$("sLine").textContent=it.text;
   hotRoot().querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
-<<<<<<< HEAD
-  if(it.zone)hotRoot().querySelector(`.hot[data-id="${it.zone}"]`)?.classList.add("reading");
-  const u=utter(it.text,it.kind,it.k,sayLv,it.rec);
-=======
   const z=it.zone&&hotRoot().querySelector(`.hot[data-id="${it.zone}"]`);if(z){z.classList.add("reading");it.mark?.(z)}
-  const u=utter(it.text,it.kind,it.k,sayLv);
->>>>>>> origin/main
+  const u=utter(it.text,it.kind,it.k,sayLv,it.rec);
   if(!u){$("sLine").textContent="Active une voix française sur ton appareil pour écouter.";sayState(false);return}
   u.onend=()=>{if(token===voiceSession)setTimeout(()=>sayRun(i+1,token),it.pause??280)};
   u.onerror=()=>{if(token===voiceSession)sayState(false)};
