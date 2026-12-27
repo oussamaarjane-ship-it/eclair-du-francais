@@ -1,0 +1,642 @@
+# CE1 et CE2 : ce que la lecture des images a manqué ou mal lu
+# @niveau page   puis, une par ligne :
+#   texte lu => texte juste        (rien après la flèche : on retire la ligne)
+#   T x0 y0 x1 y1 : titre          titre manqué, position en millièmes de la page
+#   + x0 y0 x1 y1 : a b c | d e f  tableau recopié à la main, rangée par rangée (« ; » entre des cases de plusieurs mots)
+#   ~ x0 y0 x1 y1 : a b c          mots imprimés collés les uns aux autres, à dire séparément
+
+@ce1 32
+T 186 190 529 207 : J’écoute pour comprendre
+
+@ce1 42
+T 188 170 530 187 : J’écoute pour comprendre
+
+@ce1 68
+T 72 760 305 773 : Je m’entraîne
+
+@ce1 95
+T 155 714 304 730 : Exploitation
+
+@ce1 106
+T 101 810 277 823 : Je m’entraîne
+
+@ce1 121
+T 100 238 276 251 : Je m’entraîne
+
+@ce1 141
+T 98 56 224 70 : Je retiens
+
+@ce1 142
+T 70 321 435 334 : J’observe et je découvre
+
+@ce1 161
+T 71 59 260 74 : Je retiens
+
+@ce1 162
+T 160 185 444 201 : J’observe et je réagis
+
+@ce1 170
+T 149 180 445 197 : J’observe et je réagis
+
+@ce1 178
+T 86 315 451 329 : J’observe et je découvre
+
+@ce1 180
+T 70 319 435 332 : J’observe et je découvre
+
+@ce1 195
+T 71 362 304 375 : Je m’entraîne
+
+@ce1 197
+T 98 56 224 70 : Je retiens
+
+@ce1 198
+T 78 271 442 284 : J’observe et je découvre
+
+@ce1 214
+T 85 179 330 193 : Je me rappelle
+
+@ce1 216
+T 85 178 330 191 : Je me rappelle
+
+@ce1 218
+T 89 174 334 187 : Je me rappelle
+T 82 338 448 352 : J’observe et je découvre
+
+@ce1 226
+T 178 798 520 814 : J’écoute pour comprendre
+
+@ce1 230
+T 94 278 459 292 : J’observe et je découvre
+
+@ce1 232
+T 106 188 295 201 : Je me rappelle
+
+@ce1 236
+T 80 309 445 322 : J’observe et je découvre
+
+@ce2 16
+T 88 182 336 195 : Je me rappelle
+
+@ce2 19
+T 71 426 304 439 : Je m’entraîne
+
+@ce2 23
+T 71 516 304 529 : Je m’entraîne
+
+@ce2 34
+T 98 223 346 237 : Je me rappelle
+
+@ce2 35
+T 71 344 224 356 : Je retiens
+
+@ce2 57
+T 71 426 304 439 : Je m’entraîne
+
+@ce2 59
+T 89 233 241 246 : Je retiens
+T 71 537 304 550 : Je m’entraîne
+
+@ce2 61
+T 71 254 224 266 : Je retiens
+
+@ce2 62
+T 105 189 444 201 : J’observe et je découvre
+
+@ce2 73
+T 71 646 304 659 : Je m’entraîne
+
+@ce2 77
+T 72 394 305 407 : Je m’entraîne
+
+@ce2 81
+T 289 128 475 148 : Après l’écoute
+
+@ce2 96
+T 116 187 305 201 : Je me rappelle
+
+@ce2 97
+T 89 233 241 246 : Je retiens
+
+@ce2 100
+T 100 189 439 201 : J’observe et je découvre
+
+@ce2 110
+T 110 172 299 186 : Je me rappelle
+
+@ce2 117
+T 74 386 306 398 : Je m’entraîne
+T 88 165 240 178 : Je retiens
+
+@ce2 131
+T 74 394 306 406 : Je m’entraîne
+
+@ce2 139
+T 74 202 192 215 : J’écris
+
+@ce2 173
+T 94 173 246 186 : Je retiens
+
+@ce2 182
+T 230 477 426 496 : Avant l’écoute
+
+@ce2 188
+T 105 187 294 201 : Je me rappelle
+
+@ce2 193
+T 86 209 239 222 : Je retiens
+
+@ce2 195
+T 289 109 475 128 : Après l’écoute
+
+@ce2 210
+T 86 181 335 194 : Je me rappelle
+
+@ce2 214
+T 99 178 438 191 : J’observe et je découvre
+
+@ce2 218
+T 76 219 286 235 : Avant la lecture
+
+@ce2 220
+T 670 646 850 665 : Avant l’écoute
+
+@ce2 231
+T 81 56 271 68 : Je retiens
+T 81 722 418 734 : Je m’exerce à la maison
+
+@ce1 14
++ 72 319 930 440 : bro pri tro cri frai gre dra | pri trè crai creu fron grou dro | bron pré trou crou fra gran drou | brui pru train crain froi gro dri
+
+@ce1 15
++ 133 133 867 161 : bl pl cl fl gl
++ 71 261 928 380 : blo cli flo pli plai ble fla | fli blè plai pleu blon flou glo | glon blé clou blou bla plan plou | flui flui plain blain gloi blo fli
+
+@ce1 16
++ 98 188 919 218 : bl pl cl fl gl br tr dr cr gr fr vr
++ 72 319 930 440 : blo cri flo bri plai blou fra | fli grè plai fleu blon trou glo | bron blé clou flou bla plan frou | flui clu crain grain gloi plo gri
+~ 72 873 754 893 : dragon train crayon avril grotte prénom chèvre prune drapeau abricot
+~ 72 908 617 927 : table boucle flaque plat fleur tablier plume cloche gland
+
+@ce1 17
++ 79 109 915 138 : bl pl cl fl gl br tr dr cr gr fr vr
++ 83 216 916 310 : bro pri tro cri frai gre dra | pri trè crai creu fron grou dro | bron pré trou crou fra gran drou | brui pru train crain froi gro dri
++ 83 320 916 414 : blo cli flo pli plai ble fla | fli blè plai pleu blon flou glo | glon blé clou blou bla plan plou | flui plu plain blain gloi blo fli
+
+@ce1 24
++ 119 324 881 445 : nette resse delle ienne querre | chesse nerre tenne selle tette | chette desse relle renne lerre | quette telle cesse relle delle
++ 79 186 918 214 : ette esse elle enne erre
+
+@ce1 25
++ 121 248 883 383 : exa ouxe ixe foxe toxe | taxi oxy fixa boxe vox | laxone rèxe dix doux xième | proxy six faxe uxe taxe
++ 127 121 868 149 : x_=_ks x_=_gz x_=_s x_=_z x
+T 155 71 362 90 : Je reconnais
+
+@ce1 26
++ 83 322 916 516 : exa toxe ouxe ixe foxe | nette resse delle ienne querre | chesse nerre tenne selle tette | chette desse relle renne lerre | quette telle cesse relle delle | taxi vox oxy fixe boxe | laxone xième rèxe dix doux | proxy taxe six faxe uxe
++ 215 176 788 203 : ette esse elle enne erre
++ 207 211 811 239 : x_=_ks x_=_gz x_=_s x_=_z x
++ 83 600 913 619 : rennes ; verre ; dixième ; poubelle ; sixième ; maîtresse
++ 89 625 373 645 : exactement ; explication
+~ 132 890 553 907 : taxi dix texte boxe malaxer excellent exact
+~ 132 918 648 935 : poubelle tigresse fillette chienne tonnerre poussette
+
+@ce1 34
++ 72 188 954 218 : gi ge gea geo gu ga go
++ 66 314 934 450 : go gi gou gui gai ge ga | gei gè gai geu gon gou go | gea gé gua gou ga gan gu | gui gu gain gin guoi geon gi
+
+@ce1 35
++ 56 126 939 152 : s ss c ç t sc x
++ 85 245 918 378 : so ci ça isse çai se sa | sci cè tion ceu isson scé ço | son cé çou sou essa san dix | atie su sin sein soi ço ce
+
+@ce1 36
++ 60 170 949 199 : gi ge gea geo gu ga go
++ 42 204 955 232 : s ss c ç t sc x
++ 82 305 917 508 : go gi gou gui gai ge ga | so ci ço isse çai se sa | sci cè tion ceu isson scé ço | son cé çou sou essa san dix | atie su sin sein soi ço ce | gei gè gai geu gon gou go | gea gé gua gou ga gan gu | gui gu gain gin guoi geon gi
+~ 72 900 763 918 : fragile plongée alligator guitare tige garçon hameçon espace balançoire
+~ 72 927 810 946 : moisson cinéma scène lacet citrouille guidon gel grille régate guêpe nageoire
+
+@ce1 37
++ 49 112 943 140 : gi ge gea geo gu ga go
++ 40 146 955 173 : s ss c ç t sc x
++ 82 240 915 441 : atie su sin sein soi ço ce | gei gè gai geu gon gou go | gea gé gua gou ga gan gu | gui gu gain gin guoi geon gi | go gi gou gui gai ge ga | so ci ço isse çai se sa | sci cè tion ceu isson scé ço | son cé çou sou essa san dix
+
+@ce1 39
+T 143 73 351 90 : Je lis des mots
+
+@ce1 44
++ 250 193 721 221 : ion ien ier
++ 95 322 905 456 : sion rien dion sien fier | cheir nien tion sier trier | chien dien rier rion lien | quier tien cier brion pion
+
+@ce1 45
++ 109 247 894 358 : ille iller illon illeux illet | illé illot ouill aille aillou | illard illon illot illet illage
++ 572 458 802 477 : million ; maillot
++ 325 485 547 506 : caillou ; oisillon
+
+@ce1 46
++ 343 177 668 206 : ill ion ien ier
++ 82 281 917 458 : sion rien dion sien fier | ille iller illon illeux illet | illé illot ouill aille aillou | illard illon illot illet illage | cheir nien tion sier trier | chien dien rier rion lien | quier tien cier brion pion
+~ 72 895 777 914 : juillet milliard récréation maillot caillou citrouille habiller bille millième
+~ 72 923 790 941 : fille grille bouillon bijoutier fichier question camion cahier magicien chien
+
+@ce1 47
++ 108 128 894 289 : sion bien dion lien rien | lien dien rier rion lien | quier tien cier brion pion | illard illon illot illard illon
+
+@ce1 13
+sJe mets => Je mets
+
+@ce1 43
+sJ aime => J’aime
+
+@ce1 47
+- question => question
+
+@ce1 59
+
+@ce1 61
+
+@ce1 64
+lettre £g => lettre g
+nageoiïre => nageoire
+
+@ce1 65
+nageoïre => nageoire
+
+@ce1 66
+dMaà7Z => de M à Z
+cvbn =>
+
+@ce1 68
+{AH l’AH’AH’IL => « AH ! AH ! AH ! IL
+{IL => « IL
+
+@ce1 71
+adîné => aîné
+
+@ce1 72
+êtreencoreplusprécis => être encore plus précis
+19986480minutes => 19 986 480 minutes
+
+@ce1 75
+narraïion => narration
+
+@ce1 77
+humaïent => humaient
+
+@ce1 80
+……… ; 1S aChèteront => … , ils achèteront
+………  @lle => … , elle
+
+@ce1 83
+pre. € => pre…e
+
+@ce1 84
+{est interdit => Il est interdit
+collé. # Contraire => collé. Contraire
+plañ, => plaît,
+
+@ce1 88
+etses => et ses
+
+@ce1 95
+°il boit => il boit
+°il hennit- => il hennit -
+
+@ce1 97
+DELPE CH => DELPECH
+Cogs => Coqs
+Oh, ouil S’exclame => Oh, oui ! s’exclame
+
+@ce1 111
+ça pincel => ça pince !
+
+@ce1 120
+- €...trer => - e...trer
+
+@ce1 130
+mér => mer
+Evaporation => Évaporation
+
+@ce1 131
+«= du => du
+
+@ce1 149
+eriveraines => riveraines
+
+@ce1 153
+eincinération => incinération
+
+@ce1 156
+Tu /J° ai => Tu / J’ai
+
+@ce1 168
+A chagq => À chaque repas
+
+@ce1 169
+mexprime => m’exprime
+
+@ce1 175
+santè => santé
+
+@ce1 203
+einfections => infections
+
+@ce1 206
+{e all =>
+
+@ce1 207
+mexprime => m’exprime
+
+@ce1 210
+abimerait => abîmerait
+
+@ce1 223
+souhaïte => souhaite
+
+@ce1 225
+Pourquoi MPerret => Pourquoi M. Perret
+déclare MPerret => déclare M. Perret
+derecommandation => de recommandation
+
+@ce1 228
+NFIRMERIE => INFIRMERIE
+
+@ce1 231
+«l° » => « l’ »
+
+@ce1 235
+Exempls => Exemples
+
+@ce1 237
+cuisine }) => cuisine )
+
+@ce1 240
+1°" octobre => 1er octobre
+
+@ce2 16
+Tuaimespartiràl => Tu aimes partir à l
+
+@ce2 20
+sgraphème => graphème
+[Kk], [s 1, [2] =>
+
+@ce2 24
+ePzoubours => Azouhour
+
+@ce2 29
+eeffrayer => effrayer
+
+@ce2 37
+2ème oroupe => 2ème groupe
+3°" oroupe => 3ème groupe
+
+@ce2 41
+)etson => ) et son
+
+@ce2 45
+einterrompre => interrompre
+
+@ce2 62
+Canger => Tanger
+
+@ce2 69
+mIln’est => Il n’est
+
+@ce2 71
+Aïnsi => Ainsi
+
+@ce2 72
+iln’y => il n’y
+
+@ce2 75
+présent de =" => présent de
+\ l’indicatif => l’indicatif
+
+@ce2 86
+raYUESS => rayures
+
+@ce2 87
+_mJe => Je
+
+@ce2 90
+mangeaïit => mangeait
+
+@ce2 91
+eluisant => luisant
+eravi => ravi
+
+@ce2 97
+lé...umes gi => lé...umes gi
+
+@ce2 100
+
+@ce2 103
+<une => une
+
+@ce2 107
+»>Tues => Tu es
+
+@ce2 115
+baïil => bail
+ellyauntrav => Il y a un trav
+Il ya des => Il y a des
+
+@ce2 116
+diférence => différence
+
+@ce2 119
+_des => des
+
+@ce2 131
+ïil-ils => il / ils
+
+@ce2 133
+1° per => 1re pers
+
+@ce2 134
+b) Lese => b) Les e
+onbon, => bonbon,
+obilisé => mobilisé
+
+@ce2 147
+la 1? ou la 2°" ? => la 1re ou la 2e ?
+
+@ce2 150
+esalir ealler => salir - aller
+
+@ce2 151
+iSsions => issions
+2°"° ou du 3°" scroupe => 2ème ou du 3ème groupe
+
+@ce2 153
+muet + muette => muet → muette
+beau + belle => beau → belle
+
+@ce2 158
+Ettoi => Et toi
+
+@ce2 163
+_: = Je => Je
+7 = Je => Je
+
+@ce2 167
+eintense => intense
+
+@ce2 171
+SETONS => serons
+SETEZ => serez
+SEra => sera
+
+@ce2 175
+{TE- » - KTÉ- » - K SOU- » - K trans- » - & para- » - & pré- » - ( EM- » - & SUT- » => re-, ré-, sou-, trans-, para-, pré-, em-, sur-
+enlaïdir => enlaidir
+
+@ce2 179
+Réi nvestissement => Réinvestissement
+
+@ce2 188
+voyage au # => voyage au
+trouvera { => trouvera
+
+@ce2 189
+mürir => mûrir
+
+@ce2 190
+11 nous à => Il nous a
+
+@ce2 201
+Papi de dasse =>
+
+@ce2 203
+bien yÿ aller => bien y aller
+
+@ce2 207
+\e Amira => Amira
+
+@ce2 209
+Jen (oublier => N’(oublier)
+
+@ce2 210
+quise prononcent => qui se prononcent
+
+@ce2 211
+même faço => même façon
+Un orage s° => Un orage s’
+
+@ce2 217
+Reinvestissement => Réinvestissement
+
+@ce2 222
+nageaïent => nageaient
+
+@ce2 223
+etallais => et allais
+mourirnoyé => mourir noyé
+
+@ce2 225
+Laiïla => Laïla
+
+@ce2 227
+2°" ou => 2e ou
+
+@ce2 229
+ertains mots => Certains mots
+erenne => renne
+
+@ce2 231
+chaquesituation => chaque situation
+
+@ce2 239
+venue }s => venu(e)s
+
+@ce2 135
+motcontenant«m» devant«m»,«b»ou«p>» => mot contenant « m » devant « m », « b » ou « p ».
+
+@ce2 38
+puni severement => puni sévèrement
+
+@ce2 24
++ 100 280 900 480 : .
+
+@ce2 176
++ 80 225 960 495 : .
+
+@ce2 40
++ 130 325 860 560 : .
+
+@ce2 21
+T 95 259 225 275 : Je retiens
++ 85 298 910 322 : Le_son_[s] Le_son_[k]
+
+@ce1 25
++ 363 758 432 777 : boxe.
+
+@ce1 25
++ 819 758 906 777 : texte.
+
+@ce1 26
++ 424 760 528 779 : explique
+
+@ce1 36
++ 766 768 925 807 : les_hérissonneaux.
+
+@ce1 36
++ 781 832 913 852 : les_lionceaux.
+
+@ce1 36
++ 572 781 717 849 : Les_petits | du_hérisson | s’appellent
+
+@ce1 37
++ 514 865 701 886 : Imam_a_mal_à_la
+
+@ce1 37
++ 816 868 882 886 : forge.
+
+@ce1 37
++ 79 723 242 764 : Sophie_pose_les | roses_dans
+
+@ce1 46
++ 214 816 356 835 : Elle_porte_des
+
+@ce1 46
++ 664 816 845 835 : pour_faire_du_sport.
+
+@ce1 47
++ 96 658 225 676 : La_fille_porte
+
+@ce1 47
++ 313 658 512 676 : de_belles_espadrilles.
+
+@ce1 47
++ 563 632 744 696 : Le_cavalier | rencontre_un_indien | au_milieu_de
+
+@ce1 47
++ 823 657 913 675 : la_forêt.
+
+@ce1 47
++ 225 822 485 865 : La_pluie_mouille_les_feuilles | des
+
+@ce2 40
+e =>
+
+@ce2 99
+e =>
+
+@ce2 113
+e =>
+
+@ce2 117
+o =>
+
+@ce2 135
+m =>
+
+@ce2 193
+e =>
+
+@ce2 229
+e =>
+
+@ce1 84
++ 85 235 910 668 : .
++ 470 60 540 95 : .
