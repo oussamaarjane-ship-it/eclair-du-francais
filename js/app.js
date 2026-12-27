@@ -243,7 +243,7 @@ Object.assign(window.eclair,{
   utter:(...x)=>utter(...x),speak:u=>speak(u),castOf:(a,r)=>castOf(a,r),sentences:t=>sentences(t),
   quiet(){stopAudio();hideMini();sayClose();stopSpeech()},
   /* une page du manuel, pour le livre ouvert (js/livre.js) */
-  page:{get acts(){return R.acts},offer:n=>offerOf(n),readable:n=>readable(n),play:n=>{if(n!==R.page)R.page=n;return playPage(n)},song:id=>{const a=R.acts.find(a=>a.id===id);if(a)miniToggle(a)},
+  page:{get acts(){return R.acts},lines:a=>dialogueItems(a),offer:n=>offerOf(n),readable:n=>readable(n),play:n=>{if(n!==R.page)R.page=n;return playPage(n)},song:id=>{const a=R.acts.find(a=>a.id===id);if(a)miniToggle(a)},
     /* une partie de la page (js/livre.js) : le même bouton met en pause et reprend */
     say:(items,o)=>{if(sayHot===o.hot&&!sayBar.hidden){$("sPlay").click();return}sayStart(items,o)},
     go(n){sayClose();try{history.replaceState(null,"","#"+R.lv+"-p"+pad3(n));route()}catch{location.hash=R.lv+"-p"+pad3(n)}}},
@@ -795,6 +795,7 @@ function sayState(on){
   hotRoot().querySelector(`.hot[data-id="${sayHot}"]`)?.classList.toggle("on",on);
   if(!on)hotRoot().querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
 }
+let sayFail=0;
 function sayRun(i,token){
   if(token!==voiceSession)return;
   if(i>=sayItems.length){sayI=0;sayState(false);return}
@@ -804,8 +805,10 @@ function sayRun(i,token){
   const z=it.zone&&hotRoot().querySelector(`.hot[data-id="${it.zone}"]`);if(z){z.classList.add("reading");it.mark?.(z)}
   const u=utter(it.text,it.kind,it.k,sayLv,it.rec);
   if(!u){$("sLine").textContent="Active une voix française sur ton appareil pour écouter.";sayState(false);return}
-  u.onend=()=>{if(token===voiceSession)setTimeout(()=>sayRun(i+1,token),it.pause??280)};
-  u.onerror=()=>{if(token===voiceSession)sayState(false)};
+  const next=()=>setTimeout(()=>sayRun(i+1,token),it.pause??280);
+  u.onend=()=>{if(token===voiceSession){sayFail=0;next()}};
+  /* une phrase ratée ne coupe pas la lecture ; deux de suite : la voix est vraiment absente */
+  u.onerror=()=>{if(token!==voiceSession)return;if(++sayFail<2)next();else{sayFail=0;sayState(false)}};
   speak(u);
 }
 function sayStart(items,{title,href,hot,lv}){
@@ -826,10 +829,10 @@ $("sPlay").onclick=()=>{
 };
 $("sClose").onclick=()=>{const h=sayHot;sayClose();hotRoot().querySelector(`.hot[data-id="${h}"]`)?.focus({preventScroll:true})};
 addEventListener("hashchange",sayClose);
+const dialogueItems=a=>a.dialogue.map(({role,text,audio:rec})=>{const [kind,k]=castOf(a,role);return{text,kind,k,rec,who:role<0?"Le conteur":a.roles[role]}});
 function sayDialogue(a){
   if(sayHot===a.id&&!sayBar.hidden){$("sPlay").click();return}
-  const items=a.dialogue.map(({role,text,audio:rec})=>{const [kind,k]=castOf(a,role);return{text,kind,k,rec,who:role<0?"Le conteur":a.roles[role]}});
-  sayStart(items,{title:a.title,href:"#"+a.id,hot:a.id,lv:a.level});
+  sayStart(dialogueItems(a),{title:a.title,href:"#"+a.id,hot:a.id,lv:a.level});
 }
 /* Texte d’une zone de lecture, découpé en phrases. */
 function sentences(t){t=t.replace(/\s+[-–/]\s+/g,", ").replace(/^[-–•]\s*/,"");return(t.match(/[^.!?…]+(?:[.!?…]+[»"”)]*|$)/g)||[t]).map(x=>x.trim()).filter(Boolean)}
@@ -1218,7 +1221,7 @@ function renderPoem(a, lv, el){
     const pause = lines[i].parentElement.nextElementSibling?.classList.contains("gap") ? 1100 : 520;
     u.onend = () => { if (token === voiceSession) setTimeout(() => say(i + 1, token), pause); };
     u.onerror = () => { if (token === voiceSession){ reset(); info.textContent = `La voix est indisponible. Lis ${sung?"le chant":"la poésie"} à voix haute.`; } };
-    speechSynthesis.speak(u);
+    speak(u);
   }
   const rec = $("pRec"), pa = $("pAudio");
   if (rec) rec.onclick = () => { reset(); pa.hidden = false; pa.paused ? pa.play().catch(() => {}) : pa.pause(); };
@@ -1278,19 +1281,34 @@ const clip=new Audio();clip.preload="auto";
 let clipNow=null;
 function stopClip(){clipNow=null;clip.pause()}
 function speak(u){
-  if(!u.rec){speechSynthesis.speak(u);return}
+  if(!u.rec){speakDevice(u);return}
   clipNow=u;
   /* fichier absent ou réseau coupé : la voix de l’appareil prend le relais */
   const fail=()=>{
     if(clipNow!==u)return;
     clipNow=null;
     if(!u.tts){u.onerror?.({});return}
-    u.tts.onend=u.onend;u.tts.onerror=u.onerror;speechSynthesis.speak(u.tts);
+    u.tts.onend=u.onend;u.tts.onerror=u.onerror;speakDevice(u.tts);
   };
   clip.onended=()=>{if(clipNow===u){clipNow=null;u.onend?.({})}};
   clip.onerror=fail;
   clip.src=u.rec;clip.defaultPlaybackRate=clip.playbackRate=u.rate;
   clip.play().catch(fail);
+}
+/* Voix de l’appareil : certains navigateurs oublient de dire qu’une phrase est finie (ou la coupent), et la lecture s’arrêtait là.
+   On garde la phrase en main et on passe à la suivante quand la voix s’est tue. */
+let deviceNow=null,deviceTimer=0;
+function speakDevice(u){
+  const s=speechSynthesis,end=u.onend,err=u.onerror,t0=Date.now(),max=6000+u.text.length*220/(u.rate||1);
+  let heard=false,quiet=0;clearInterval(deviceTimer);deviceNow=u;
+  const done=f=>e=>{if(deviceNow!==u)return;deviceNow=null;clearInterval(deviceTimer);f?.(e||{})};
+  u.onend=done(end);u.onerror=done(err);
+  deviceTimer=setInterval(()=>{
+    if(s.speaking){heard=true;quiet=0}else quiet++;
+    if(heard&&quiet>=3)u.onend();
+    else if(Date.now()-t0>max){if(heard){const next=u.onend;u.onend=null;s.cancel();next()}else u.onerror()}
+  },400);
+  s.speak(u);
 }
 function deviceUtter(text,kind,k,lvId){
   if(!window.SpeechSynthesisUtterance||!window.speechSynthesis)return null;
@@ -1307,7 +1325,7 @@ function deviceUtter(text,kind,k,lvId){
 /* Dialogues et questions complémentaires. */
 let voiceSession = 0;
 function stopSpeech(){
-  voiceSession++;stopClip();
+  voiceSession++;stopClip();deviceNow=null;clearInterval(deviceTimer);
   window.speechSynthesis?.cancel();
 }
 function renderOral(a,lv,el){
