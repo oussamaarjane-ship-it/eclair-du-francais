@@ -8,7 +8,7 @@ const encre = (p, n) => p.evaluate(n => { const c = document.querySelector(`.gp-
 (async () => {
   const b = await chromium.launch(), errors = [], bad = [];
   const q = await open(b); for (const h of ["guides", "guide-cp", "guide-ce1-p010"]){ await go(q, h, "#profCode"); ok(!await q.locator(".gp-shelf,.gp-page").count(), "fermé sans le code : " + h); }
-  await q.goto(BASE + "index.html#niveaux"); ok(await q.locator('.foot a[href="#guides"]').count() === 1, "lien en bas de l’accueil"); errors.push(...q.errors);
+  await q.goto(BASE + "index.html#niveaux"); ok(await q.locator('.tabs a[href="#guides"]').isVisible(), "« Guides » dans la barre du haut"); errors.push(...q.errors);
   const p = await prof(b); p.on("response", r => { if (r.status() >= 400) bad.push(r.url()); });
   await go(p, "guides", ".gp-card"); ok(await p.locator(".gp-card").count() === Object.keys(G).length, Object.keys(G).length + " guides sur l’étagère"); await p.evaluate(() => Promise.all([...document.querySelectorAll(".gp-card img")].map(i => i.decode()))); await shot(p, "guides");
   await Promise.all([Object.keys(G).slice(0, 4), Object.keys(G).slice(4)].map(async ls => { const p = await prof(b);
