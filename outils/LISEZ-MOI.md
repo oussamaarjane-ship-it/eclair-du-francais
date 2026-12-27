@@ -10,6 +10,7 @@ Rien ici n’est nécessaire pour faire marcher le site.
 | `generer-offline.py` | `js/offline.js`, copie des données pour l’ouverture en `file://` |
 | `generer-hors-ligne.py` | `data/hors-ligne.json` et la version de `sw.js`, **toujours en dernier** |
 | `qr/exporter.js` | QR en SVG et index CSV, relus automatiquement |
+| `guides.py` | guides pédagogiques : PDF allégés, couvertures, sommaire par semaine et pages du manuel citées (`data/guides.json`) |
 | `code-enseignants.js` | empreinte du code de l’Espace enseignants, à mettre dans `js/config.js` |
 | `chanson.py` | ajoute une chanson de maternelle (son, paroles, page) |
 | `professeur-dessin.py` | les trois images du Professeur Éclair |
@@ -38,6 +39,7 @@ node outils/tests/hors-ligne.js    # lance et coupe son propre serveur
 node outils/tests/chansons.js   # chansons de la maternelle
 node outils/tests/parents.js
 node outils/tests/code-profs.js # code de l’Espace enseignants
+node outils/tests/guides.js     # guides pédagogiques : code, étagère, lecture, recherche, liens vers le manuel
 node outils/tests/espaces.js   # bilan, fiches et corrigés, espace enseignants, collection
 CODE=… node outils/tests/acces.js  # le code n’est écrit nulle part dans le dépôt
 NIVEAU=ce1 node outils/tests/niveaux.js   # cp, ce1, ce2, cm1, cm2, ce6
