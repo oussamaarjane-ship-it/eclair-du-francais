@@ -1,0 +1,112 @@
+@106
+1 | Projet | 1=Réaliser un dossier sur l'hygiène et la santé.
+3 | Je découvre mon projet | 4=Pour être toujours en bonne santé; 6+10+11+14=Il faut se faire vacciner; [512 236 698 434]=Manger équilibré, varié, et riche en vitamines; 12+17=Ne pas manger trop de sucreries et de pâtes; 16+22=Manger beaucoup de légumes et de fruits; [510 455 690 643]=Faire du sport
+[175 709 384 731] | Je réalise mon projet | 24-26=Prépare un dossier sur l'hygiène et la santé.; 28+29=Choisis des images sur l'hygiène.; 32-34=Prépare des phrases pour légender les images.; 36+37=Choisis des images sur la santé.; 39+40=Prépare des phrases qui leur correspondent.; 42+43=Organise ton document à partir des renseignements recueillis.; 45+46=Colle tes images sur ton fichier.; 48=Prépare-toi à une présentation.
+@107
+1 | J'améliore mon projet | 2=Je vérifie si :; 4+5=les images sont bien en rapport avec l'hygiène.; 7+8=les images sont en rapport avec la santé.; 12+13=les images sont bien collées.; 18=les phrases correspondent aux images.; 20=les phrases sont bien formulées.; 24=J'ai bien :; 27=organisé mon dossier.; 30=préparé ce que j'ai à dire.; 32=tiré des conclusions.; 34=accompli ma tâche.; 36-38=discuté le travail avec mon groupe.; [1249 135 1441 327]=ma journée; [831 425 1070 654]=Journée « Bien bouger, bien manger »; [1080 425 1452 654]=le vélo, les fruits et les légumes
+42 | Je partage mon projet | 47+48=Je prends la parole.; 53=Je présente mon dossier.; 56=J'articule bien.; 61+63=Je regarde mes camarades quand je parle.; 67=Je parle à haute voix.; 50+54=Je réponds aux questions de mes camarades.; 57+62+64=J'écoute attentivement les présentations des autres groupes.; 69=Je pose des questions.
+@109
+2 | Je produis | 4=un garçon dans la salle de bain; 3=une fenêtre; 5=maman et son enfant dans les toilettes; [75 194 149 275]=un miroir; [78 278 155 390]=un lavabo; [243 324 411 425]=une baignoire; 6=le jardin; [220 728 316 905]=une petite fille; [368 643 455 943]=un garçon
+@110
+~ | Le son on | 2,3,7,4=/on/; 10=om~on
+11 | J'entends | [828 209 978 306]=un salon; [1028 202 1107 312]=des ballons; 13=des marrons; 14=un chaton
+16 | J'entends, je vois | 17-20=/on/; 21+23=des bonbons; 22=un pompier; 25=/on/; 24,26=bonbon/pompier; [834 543 1017 629]=bonbon; 27=pompier
+29 | Je combine | T(851 919 1009): b+on@721, p+om@756, m+on@790, n+on@823, r+on@856, l+on@891, t+on@923, s+on@955
+30 | Je lis | 32,36,37,33,34,38,35,39=chon/ron/pon/ton/bon/mon/lon/son; 41-45=pont/mouton/marron/hérisson/bonbon; 47-51=rond/bâton/pompe/salon/trompe; 54=ballon; 58=Où est le chaton ? Il est dans le salon.; 60=Est-ce que c'est ton bonbon ?; 63=Non, ce n'est pas le mien.; 67=Voilà encore un mouton sur le pont.
+@111
+2 | Je comprends | 0+3=des bonbons; 4=bonbon; [54 112 706 531]=Imam est sur le pont; 9=Pas de bonbons pour Imam !; 10-17=Tante Salima apporte des bonbons à Mila et ses amies.; 18=Un >; 19-28=bonbon pour Lili, un bonbon pour Nathalie, mais pas de >; 29-31=bonbons pour Imam.; 32=Imam est triste, il va sur le pont et prend un bâton pour chasser >; 33=les moutons.; 34=Il ramasse un marron.; 35-39=Il le place sur la tête et >; 40=tourne en rond. Mila et ses amies rient.
+42 | Je retiens | 44-47=bonbon/mouton/bâton/marron; 53-57=rond/pompier/chaton/non/pont
+<43 | Mots outils | 49-52=ses/mais/et/le mien; 58=encore
+@112
+~ | La lettre d | 2,4,6,8=/d/
+9 | J'entends | 11=un dé; [1000 212 1100 308]=une douche; [1163 206 1292 312]=des radis; 13=un panda
+15 | J'entends, je vois | 16-19=/d/; [866 415 966 514]=une douche; 22=une addition; 24=/d/; 23,25=douche/addition; [819 549 1001 636]=douche; 26=addition
+28 | Je combine | T(842 919 1008): d+a@728, d+o@762, d+u@797, d+ai@829, d+é@863, d+i@896, d+on@931, d+ou@962
+30 | Je lis | 33-41=da/di/do/du/dé/dai/de/don/dab; 43-50=den~dan/dom~don/dou/dè/bidibédé/dububédé/dédédidi/deaudu; 52-56=douche/panda/addition/domino/danse; 58,59=dix/danseur; 62=C'est une addition.; 63=Le panda adore monter dans un arbre.; 65+66=Imam prend une douche.
+@113
+1 | Je comprends | 2,3=un dé/dé; [65 126 404 420]=Minouche est sur le tapis; [408 126 707 420]=Madame Dalida est dans la salle de bain; 6=Où est le dé doré ?; 7-16=Le dé doré de madame Dalida est sur la table.; 17+18=Minouche, le >; 19-27=chaton, le prend et le met sur le tapis.; 28=« Qu'est-ce que c'est ? » dit-il. Il ne sait pas. Il le prend et le met >; 29=dans la douche. Madame Dalida cherche son dé doré. Il n'est ni >; 30=sur la table, ni sur le tapis. Pas dans sa chambre non plus. Elle le >; 31=cherche partout. Ah !; 32+33=Le voici dans la douche !; 34=C'est Minouche >; 35=qui l'a mis dedans.
+37 | Je retiens | 38-41=addition/douche/dé/doré; 44-47=panda/Madame/dedans/Dalida; 52-54=dix/dire/adorer
+<42 | Mots outils | 43,49,50,51=partout/qu'est-ce que c'est ?/qui/dedans
+@114
+1 | Je m'entraîne | 2+3=Tante Salima apporte des bonbons pour les amies de Mila.; 4=Imam est sur le pont.; 5=Avec un bâton, il chasse les moutons.; 6=Imam place un marron sur la tête et tourne en rond.; 7=Madame Dalida a un dé doré.; 8+9=Minouche l'a pris et l'a mis sur le tapis.; 10=Madame Dalida cherche son dé partout.; 11=Ah ! Le voici dans la douche.
+13 | Je construis | 14-16=tante/madame/Minouche; 23,29=met/Imam; 39,42=dé/chasse; 51,55=doré/moutons; 57-64=Mila/amies/bâton/bonbons/apporte/Salima/douche/Dalida; 19-21=a/un/des; 30,27,31=aux/de/avec; 35-37=les/le/la; 45,46=dedans/qui; 53=mien
+66 | J'apprends | 67=Où est le dé doré ?; 68=Il n'est ni sur la table, ni sur le tapis.; 69=Où est mon stylo ?; 70=Il n'est ni dans la trousse, ni sur le bureau.
+@115
+1 | Je dis | 5=un salon; 2=des marrons; [396 160 475 275]=des ballons; 6=un chaton; 4+7=des bonbons; 14=un pompier; 8=un dé; [335 280 428 364]=une dent; 19=un pont; 17=une salade; [576 314 686 420]=une douche; 20=un bâton; 22=un mouton; 23=un panda; 21=des radis
+24 | Je lis des mots | 25-37=rond/chaton/salon/dé/radis/mouton/pont/bouton/bâton/marron/douche/addition/panda
+38 | Je lis des mots outils | 39-42=ses/mais/partout/et; 43+44=le mien; 45-51=encore/quand/qu'est-ce que c'est ?/qui/dedans/maintenant/pourquoi ?
+@117
+2 | Je produis | [952 146 1127 608]=le médecin; 10=un garçon sur la balance; 3+4+5=la pyramide des aliments; [852 170 968 298]=une affiche; [822 385 958 525]=un fauteuil; 11=une fille et un garçon mangent des bonbons; 12=le dentiste
+@118
+~ | Le son oi | 4,5,7,9=/oi/
+[124 159 236 179] | J'entends | 11=des poires; 12=une boîte; [372 212 518 285]=un poisson; 13=une voiture
+16 | J'entends, je vois | 17-20=/oi/; 21=une balançoire; 22=un tiroir; 25=/oi/; 24,26,27=balançoire/tiroir/balançoire; [501 549 683 636]=tiroir
+29 | Je combine | T(87 160 248): m+oi@731, p+oi@767, n+oi@801, l+oi@833, b+oi@867, r+oi@902, d+oi@934, t+oi@967
+31 | Je lis | 33-40=choi/loi/poi/moi/noi/roi/boi/doi; 42-45=toi/doiloula/poitoiroi/moipoinoi; 47-54=miroir/noir/soir/roi/histoire/poire/tiroir/boire; 56=Mila est devant son miroir.; 59=Imam lit une histoire.; 61=C'est quoi ce choix ?
+@119
+1 | Je comprends | 2,3=un miroir/miroir; [892 172 1035 382]=Imam; [1033 217 1155 333]=Mila et Minouche; [1235 165 1325 317]=un miroir; 5=Minouche est malade; 6=Ce soir, Minouche est malade. Il est sur le tapis près du miroir.; 7=Mila est triste.; 8-11=Elle lui parle : « Oh ! dis-moi mon ami, qu'est- >; 12=ce que tu as ?; 13+14=Où as-tu mal ? »; 15=Minouche ne répond pas. Mila >; 16=appelle Imam.; 17=Il est aussi embêté.; 18-20=« Imam dis-moi ! Tu as une idée toi ? »; 21+22=« Je ne sais pas, parfois, il est comme ça. Donne-lui à boire. »; 23=« De l'eau ou du lait ? »; 24+25=« Du lait bien sûr, mets-le dans le biberon. »; 26-29=Minouche se met debout.; 30-33=Mila sourit et l'embrasse.; 34=Imam >; 35=retourne dans sa chambre. Il doit terminer l'histoire de la semaine >; 36=dernière.
+38 | Je retiens | 41-45=choix/miroir/poire/noir/boire; 49-52=tiroir/poisson/boîte/histoire; 56-58=soir/roi/balançoire
+<39+40 | Mots outils | 47,48=toi/quoi; 53-55=parfois/comme/lui
+@120
+~ | La lettre v | 2,3,4,6=/v/
+8 | J'entends | [90 205 176 287]=la vapeur; [225 212 380 276]=une voiture; [400 200 541 287]=un vélo; [571 203 681 285]=un savon
+13 | J'entends, je vois | 14-17=/v/; 18=un vélo; 19=un navire; 21=/v/; 20,22=vélo/navire; [95 521 278 607]=vélo; [489 521 671 607]=navire
+24 | Je combine | T(86 159 248): v+i@695, v+u@724, v+a@754, v+é@783, v+o@814, v+ou@844, v+ai@874, v+oi@904, v+eu@935, v+an@966
+26 | Je lis | 28-36=voi/van/vou/vé/vu/va/vi/vo/veu; 39-42=vavoivou/vuvouvi/vovoivou/vévèvi; 43-48=avion/voler/volet/vélo/voiture/arrive; 51-54=navire/rive/voir/recevoir; [600 757 698 778]=apercevoir; 56-59=ventre/vite/vente/venir; [565 781 637 801]=revenir; 60=savon; 62-64=lavabo/sauver/vouloir; 66+67=C'est une petite voiture. Elle est très utile en ville.; 68+69=Tu vas chercher du savon pour laver la vaisselle.; 70=Il vole comme un avion.; 71=Il n'arrive jamais à l'heure.
+@121
+1 | Je comprends | 2,4=une voiture/voiture; [815 235 1115 465]=Imam et Mila; 6=Minouche; 7=une souris; [1234 180 1340 355]=un lavabo; 8=Minouche chasse la souris; 9-13=Imam et Mila sont seuls à la maison.; 14-17=Leurs parents vont voir >; 18-20=mamie en ville.; 21-25=Mila va chercher son vélo.; 26-29=Tout à coup, elle >; 30+31=voit une souris. Elle a peur et appelle Imam. Celui-ci arrive pour >; 32=voir. La souris est dans le noir. Imam ne voit rien. Alors, il ouvre >; 33=les vitres.; 34=Toujours rien.; 35-38=« Mila va vite chercher Minouche ! »; 39=Minouche trouve la souris derrière un vieux lavabo. Elle se sauve.; 40-43=Pauvre Minouche, il est encore petit pour attraper une souris.
+45 | Je retiens | 48-51=voiture/vélo/trouver/sauver; 53-56=vite/tout à coup/viens/reviens; 58-61=navire/savon/vapeur/arriver; 65,66,67,63=voir/recevoir/apercevoir/voler; 69=vouloir
+<46+47 | Mots outils | 52,57,62,64,68=celui-ci/toujours/rien/derrière/alors
+@122
+1 | Je m'entraîne | 2=Imam retourne dans sa chambre pour lire une histoire.; 3+4=Mila descend pour chercher son vélo.; 5=Minouche s'approche du lavabo pour attraper la souris.; 6=Mila appelle Imam pour sauver Minouche.; 7-9=Les parents vont en ville pour voir mamie.; 10+11=Elle part en ville pour acheter un vélo.; 12+13=Il vient vite pour voir ce qui ne va pas.
+15 | Je construis | 16-18=appeler/voir/attraper; 24,27=aller/chercher; 35,38=Mila/Minouche; 46-48=maman/papa/douche; 31=pour
+50 | J'apprends | 51=Mila appelle Imam.; 52=Celui-ci arrive.; 53=Minouche veut attraper la souris.; 54=Celle-ci se sauve.
+@123
+1 | Je dis | 2=une boîte; 5=une balançoire; 3=un poisson; 4=une voiture; 6=un vélo; 7=un miroir; 8=des poires; 9=la vapeur; 10=un avion; 11=un lavabo; [985 498 1095 578]=un savon; 12=un tiroir; 13=un navire
+15 | Je lis des mots | 16-28=histoire/perchoir/poire/miroir/noir/voiture/navire/ville/vélo/panda/poisson/savon/choix
+29 | Je lis des mots outils | 30-32=partout/parfois/comme; 33+34=celui-ci; 35-42=rien/toujours/moi/quoi/qui/encore/mien/dedans
+@124
+2 | Je lis des syllabes et des pseudo-mots | 3-18=loi/doi/voi/boi/moi/toi/ond/onv/von/don/oiv/oid/boiloiton/vélodon/naviro/deuvoidon
+19+20 | Je lis des mots | 21-45=bâton/biberon/rond/salon/bonbon/mouton/pont/poisson/ville/vélo/savon/lavabo/avion/pantalon/voir/recevoir/devoir/toilettes/choix/voiture/violet/venir/poire/histoire/navire
+46 | Je lis des mots outils | 47-67=partout/qu'est-ce que c'est ?/mais/chez/lui/près/très/ses/partout/mien/encore/qui/toi/moi/quoi/parfois/comme/jamais/rien/toujours/tout à coup; 68+69=celui-ci; 70=dedans
+71 | Je lis des phrases | 72-80=Mila va vite chercher Minouche./Mila parle à Minouche./Mila et ses amies ont des bonbons./Imam est sur le pont./Le chaton trouve la souris derrière le vieux lavabo./Madame Dalida ne trouve pas son dé doré./Papa va voir mamie. Il part en voiture./Imam ouvre les vitres pour voir./Mila a peur de la souris et revient vers Imam.
+@125
+1 | Je construis | 5,2,4,9,10=trouver/vitre/chasser/Minouche/ouvrir; 25,24=maman/bâton; [862 532 915 556]=papa; 52=pont; 72=Imam; 76-81=bonbons/mouton/salon/douche/Mila/lavabo; 16,17=chez/moi; 23=tout à coup; 34,35=lui/mais; 40,46=partout/toujours; 58,63,68=jamais/toi/qu'est-ce que c'est ?
+@127
+2 | Je produis | 6=un écolier; 7=le dentiste; 8=une écolière; 12=une brosse à dents; 9+10=du dentifrice; 14=du fil dentaire; 13=un bain de bouche; [318 122 438 276]=Protégez vos dents et gardez un beau sourire
+@128
+~ | Le son in | [1037 104 1080 130]=/in/; [1117 104 1177 132]=im~in; [1206 104 1273 132]=ain~in; [1306 104 1374 134]=ein~in; 4-7=in~in/im~in/ain~in/ein~in
+[884 160 996 180] | J'entends | 9=un frein; [1024 197 1117 306]=un médecin; 10=un train; 11=un lapin
+17 | J'entends, je vois | [1100 356 1132 374]=/in/; [1155 356 1196 374]=im~in; 15=ain~in; 16=ein~in; 18-21=in~in/im~in/ain~in/ein~in; 22=une ceinture; 23=un timbre; 24=un poussin; 25=un train; 26-29=ceinture/timbre/poussin/train; [815 537 959 622]=ceinture; 30,31=timbre/poussin; [1317 537 1462 622]=train
+33 | Je combine | T(847 921 1007): l+ain@709, m+in@739, n+un@772, p+ein@801, t+in@832, s+ain@863, b+ain@894, r+ein@929, v+in@964
+35 | Je lis | 36-43=tin/tim/vin/lin/pain/main/din/pin; 45-48=rin/bain/linlondindon/timdonlinmonlutin; 49-53=pinceau/peint/marin/chemin/ravin; 55-59=simple/timbre/peinture/peintre/demain; 61-68=pain/train/prince/main/sapin/lapin/ceinture/rein; 69=Ce matin, Imam a vu un lapin sur son chemin.; 71=Le marin rentrera demain.; 73+74=Mamie a mal au rein. Elle va chez le médecin.; 76=Papa prend le train pour aller en ville.
+@129
+1 | Je comprends | 2,5=un lapin/lapin; [105 232 265 434]=Imam; [390 330 525 400]=un lapin; [585 190 708 325]=un cheval; 6=un bon plat; 9=Un lapin malin; 10=Sur son chemin, à quelques mètres de la voie du train, Imam aperçoit un >; 11=lapin brun.; 12=Il pense qu'avec du pain, il peut tromper le lapin. Celui-ci se sauve. Le >; 13=voilà, derrière le sapin.; 14=Le lendemain matin, Imam revient avec un bâton à la main. Il veut à tout >; 15=prix attraper le lapin. Mais celui-ci est très malin. Il n'emprunte pas le >; 16=même chemin. Il est maintenant dans les plaines.; 17=« Quelle chance ! » se dit-il.; 18=« Si je t'attrape, ce sera un bon plat avec du romarin. »
+20 | Je retiens | 21-24=chemin/poussin/brun/lapin; 25-28=romarin/train/pin/demain; 31-35=lendemain/rein/main/pain/sapin; 40-43=bain/ceinture/peinture/peintre
+<[590 828 638 868] | Mots outils | [486 862 586 880]=maintenant; 29=moins; 36-39=quelques/que/quelle/avec; 44=celui-ci
+@130
+~ | La lettre f | 2-5=/f/; 6=ph~feu
+[884 154 996 174] | J'entends | [870 188 968 303]=de la farine; [1008 205 1072 294]=un œuf; [1129 190 1238 300]=un feu; 9=un éléphant
+11 | J'entends, je vois | 12-15=/f/; 16=une girafe; 17=une affiche; 18=un dauphin; [868 527 943 550]=girafe; 22=affiche; [1323 523 1424 547]=dauphin; [816 552 998 639]=girafe; 24=affiche; [1283 552 1465 639]=dauphin
+27 | Je combine | T(847 914 1002): f+a@735, ph+u@766, ph+i@796, f+o@826, f+u@855, f+e@884, ph+ou@913, ph+ai@942, f+an@971
+29 | Je lis | [1068 730 1088 748]=fa; [1105 730 1138 752]=phu; 31=fi; [1189 730 1222 752]=pho; [1240 730 1271 752]=phe; [1290 730 1319 748]=fou; [1338 730 1366 748]=fan; [1386 730 1406 748]=fai; 34=phé; 36-40=foi/fin/fein/favafovofivi/foivoivufu; 41-45=pharmacie/fumée/affiche/forte/foire; [1068 806 1130 824]=affamé; [1149 806 1196 826]=phare; [1216 806 1254 824]=faire; [1283 806 1337 824]=fondre; [1358 806 1405 824]=flûte; 48=frite; [1068 832 1136 850]=difficile; [1155 832 1206 850]=fourmi; [1225 832 1276 850]=affaire; 50=fort; [1336 832 1376 850]=frère; [1393 832 1457 853]=dauphin; 52,53=fleur/fée; [1168 858 1219 876]=farine; [1236 858 1277 876]=foule; [1296 858 1336 876]=ferme; 55=photo; 57=Voici la photo du dauphin.; 58=Dans la ferme, il y a plusieurs fleurs.; 59-61=Qu'est-ce que c'est ? Certaines sont des photos, d'autres sont des affiches.
+@131
+0 | Je comprends | 1=une fleur; [243 316 312 456]=Imam; [312 316 372 456]=Farid; [402 250 556 456]=un bûcheron; [92 310 225 415]=la fumée et le feu; 3+4=Une partie de chasse dans les bois; 5+6=Imam, son frère Farid et leur papa partent à la chasse. Ils traversent la >; 7=rivière et arrivent enfin à la forêt. Quelle chance ! Pas de perdrix, pas de >; 8=lièvres… Ils avancent… toujours rien. Ils sont affamés.; 9=Ils voient de la fumée.; 10=« Il n'y a pas de fumée sans feu. » dit Imam.; 11=Ils s'approchent du fond de la forêt.; 12=« On est presque arrivé », dit Farid.; 13=Ils trouvent un bûcheron en train de faire du charbon de bois. Il sert à >; 14=chacun un bol de soupe de farine d'avoine et un faux-filet.; 15=« Merci monsieur, cela mettra fin à notre faim », dit le papa.
+17 | Je retiens | 19-23=forêt/farine/matin/lapin/chemin; 27-31=main/pain/feu/dauphin/photo; 34-38=affiche/frère/faire/faim/affamé
+<18 | Mots outils | 24=quelle; [542 875 620 892]=certaines; 32,26=sans/chacun; 33,39=presque/plusieurs
+@132
+1 | Je m'entraîne | 2=Pour préparer une soupe de la farine d'avoine :; 3-6=Mélanger une tasse de farine d'avoine avec deux verres d'eau froide.; 7=Ajouter un peu de sel et du poivre.; 8=Remuer avec une louche ou une fourchette.; 9-11=Mettre le tout sur le feu pendant quinze minutes.; 12+13=Servir chaud dans un bol.
+15 | Je construis | 24,38,54,67,83=préparer/mélanger/mettre/ajouter/remuer; 25,39,55,68,84=un bol/trois verres/une louche/une fourchette/un peu de sel; 27,41,57=dans/le/un; 29,36,49,62,71,81,93=le plat/le four/le feu/farine de/blé/miel/soupe
+102 | J'apprends | 103=Imam et Farid sont affamés.; 104=Ils sont affamés.; 105=Mila et Lili sont affamées.; 106=Elles sont affamées.
+@133
+1 | Je dis | 2=un dauphin; 3=un médecin; 4=un poussin; 5=un lapin; 6=une ceinture; 7=un timbre; 8=un sapin; 9=une girafe; [599 306 662 390]=un œuf; 11=un train; 12=un feu; 14=un éléphant; 15=une affiche; 16=une fleur; 13=une main
+18 | Je lis des mots | 19-35=ceinture/timbre/train/sapin/lapin/main/fin/faim/farine/affiche/dauphin/feu/frère/parfum/rein/pinceau/pain
+36 | Je lis des mots outils | 37-49=maintenant/enfin/chacun/presque/certains/plusieurs/certaines/quelques/quelle/que/toujours/voilà/voici; 50+51=combien ?; 52-56=qu'est-ce que c'est ?/comme/beaucoup/soudain/tout à coup
+@134
+~ | Les sons | 0-3=/on/,/d/,/v/,/f/; 6,7=/oi/,/in/
+8 | Je lis des syllabes et des pseudo-mots | 12-30=voi/foi/pha/pho/fin/faim/fein/vin/vain/main/pain/vou/veau/fé/vé/phé/fau/vo/phorototo
+31 | Je lis des mots | 35-65=voir/voiture/moi/toi/noir/photo/phare/pain/main/lapin/chemin/timbre/facile/difficile/four/feu/recevoir/apercevoir/train/matin/ferme/farine/dauphin/fleur/ceintures/vélo/sauver/vite/frère/faire/fort
+66 | Je lis des mots outils | 70-88=voilà/voici/combien/qu'est-ce que c'est ?/comme/beaucoup/soudain/tout à coup/maintenant/enfin/chacun/presque/certains/plusieurs/certaines/quelques/quelle/que/toujours
+89 | Je lis des phrases | 94,96,98,100,102,104,106,108,110,112=Imam et Farid vont à la forêt./Le bûcheron leur donne à manger./Madame Dalida cherche son dé doré./Imam trouve un lapin sur son chemin./Mes parents vont voir mamie./Ils sont affamés./Voilà un bon bol de soupe de farine d'avoine./Minouche l'a mis dans la douche./Le voilà, il est derrière le sapin./Ils prennent le train de bon matin.
+@135
+1 | Je construis | 4,5,3,9,10=donne/mes parents/Mila/dé/Imam; 12,16=madame/Dalida; 14,28,31,56,59=soupe/Farid/bol/voir/doré; 81,86=manger/mamy; 92,94,97,91=attendent/train/avoine/farine; 99-101=cherche/Dalida/madame; [272 325 324 343]=voilà; [343 325 385 343]=voici; [404 325 488 343]=combien; 26=qu'est-ce que c'est ?; 34-36=comme/beaucoup/la; 42,44=soudain/tout à coup; 48,49=sont/maintenant; [289 511 335 529]=enfin; [357 511 378 529]=de; [400 511 470 529]=chacun; 65,62,63=presque/à/certains; 69,70=plusieurs/certaines; 75-77=quelques/quelle/que; 83,84=toujours/leur
