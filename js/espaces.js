@@ -18,9 +18,9 @@ const unitTitle = (themes, lv, u) => themes[lv]?.find(x => x.n === u)?.title || 
 /* ---------- code de l’Espace enseignants : même écran que le code du site, avec un autre code ----------
    Demandé à chaque nouvelle ouverture (sessionStorage). Il garde les corrigés loin des élèves ; ce n’est pas un coffre-fort. */
 const entree = () => { try { return !ECLAIR_CONFIG.codeProfs || sessionStorage.getItem("eclair.profs") === ECLAIR_CONFIG.codeProfs; } catch { return !ECLAIR_CONFIG.codeProfs; } };
-function verrou(suite){
-  open("Espace enseignants");
-  el.innerHTML = `<div class="es es-lock"><form autocomplete="off"><div aria-hidden="true">🔒</div><h1>Espace enseignants</h1><p>Réservé aux enseignants. Entrez le code.</p>
+function verrou(suite, titre = "Espace enseignants"){
+  open(titre);
+  el.innerHTML = `<div class="es es-lock"><form autocomplete="off"><div aria-hidden="true">🔒</div><h1>${titre}</h1><p>Réservé aux enseignants. Entrez le code.</p>
     <label class="sr" for="profCode">Code des enseignants</label><input id="profCode" type="password" required><button type="submit">Entrer</button><output role="alert"></output><a href="#">Retour à l’accueil</a></form></div>`;
   const f = el.querySelector("form"), i = $("profCode"); i.focus({ preventScroll: true });
   f.onsubmit = e => {
@@ -126,7 +126,7 @@ async function fiche(lv, unit, key, fixed){
 const NOMS = { chant: "Chant", poeme: "Poésie", projet: "Projet de classe", oral: "Activité orale", lecture: "Lecture", grammaire: "Grammaire", conjugaison: "Conjugaison", orthographe: "Orthographe", vocabulaire: "Vocabulaire", ecrit: "Production écrite", consolidation: "Consolidation", evaluation: "Évaluation" };
 async function profs(lvId, unit){
   const h = location.hash.slice(1), last = store.get("prof.classe") || ["cp", 1], lv = E.levels.find(l => l.id === (lvId || last[0])) || E.levels[0]; unit = Math.min(6, Math.max(1, +unit || (lvId ? 1 : last[1])));
-  const [ls, toc, acts, themes] = await Promise.all([lessons(lv, unit), getJSON(lv.toc), getJSON(lv.activities), getJSON("data/voyage.json").catch(() => ({}))]);
+  const [ls, toc, acts, themes, guide] = await Promise.all([lessons(lv, unit), getJSON(lv.toc), getJSON(lv.activities), getJSON("data/voyage.json").catch(() => ({})), getJSON("data/guides.json").then(g => g[lv.id]).catch(() => null)]);
   if (!here(h)) return;
   store.set("prof.classe", [lv.id, unit]); open("Espace enseignants", lv.id);
   const u = toc.units.find(x => x.n === unit), name = unitTitle(themes, lv.id, unit), rows = u.entries.filter(e => NOMS[e.kind]);
@@ -134,6 +134,7 @@ async function profs(lvId, unit){
   el.innerHTML = `<div class="es lv-ui">${barre}<main class="es-in"><header class="es-head"><h1>Espace enseignants</h1><p>Choisissez le niveau et l’unité : les fiches, les corrigés et les supports à projeter sont prêts.</p></header>
     <nav class="es-pick" aria-label="Niveau">${E.levels.map(l => `<a href="#enseignants/${l.id}/${unit}"${l === lv ? ' aria-current="true"' : ""}>${esc(l.name)}</a>`).join("")}</nav>
     <nav class="es-pick es-units" aria-label="Unité">${toc.units.map(x => `<a href="#enseignants/${lv.id}/${x.n}"${x.n === unit ? ' aria-current="true"' : ""}><b>${x.n}</b><span>${esc(unitTitle(themes, lv.id, x.n))}</span></a>`).join("")}</nav>
+    ${guide ? `<a class="es-guide" href="#guide-${lv.id}-p${pad3(guide.weeks[unit - 1][0])}"><img src="media/ui/guides/${lv.id}.webp" width="420" height="${Math.round(420 / guide.ratio)}" alt=""><span><b>Guide pédagogique ${esc(lv.name)}</b><small>Le déroulement de l’unité ${unit}, semaine par semaine</small></span></a>` : ""}
     <h2 class="es-h">À imprimer</h2><div class="es-files">${files.map(f => `<section class="es-card"><h3>${f.t}</h3><p>${esc(f.d)}</p><div><a class="es-btn" href="#${lv.id}-fiche-${unit}-${f.key}">Fiche élève</a><a class="es-btn" href="#${lv.id}-fiche-${unit}-${f.key}-corrige">Corrigé</a></div></section>`).join("")}</div>
     <h2 class="es-h">Les leçons de l’unité ${unit} : ${esc(name)}</h2><ul class="es-list">${rows.map((e, i) => { const end = rows[i + 1]?.page || u.end + 1, a = acts.find(x => x.pdfPage >= e.page && x.pdfPage < end && /^(quiz|exercice|oral)$/.test(x.type)), name1 = (a && a.type !== "oral" ? a.title : e.title) || a?.title;
       return `<li><span class="es-p">p. ${E.printedOf(toc, e.page)}</span><a class="es-t" href="#${lv.id}-p${pad3(e.page)}">${name1 && name1 !== NOMS[e.kind] ? `<small>${NOMS[e.kind]}</small>${esc(name1)}` : NOMS[e.kind]}</a>
@@ -161,6 +162,9 @@ async function collection(){
     <section class="co-c" id="coContact"><img src="media/ui/edition-pe.webp" width="250" height="215" alt="Edition PE"><div><h2>Diffusion Al Ouma</h2><p>15 - 17, rue Al Imam Kastallani, Habous, Casablanca</p><p class="co-tel"><a href="tel:+212522440744">05 22 44 07 44</a><a href="tel:+212522319489">05 22 31 94 89</a><span>Fax : 05 22 30 65 69</span></p></div></section></main></div>`;
   el.querySelector("[data-go]").onclick = e => { e.preventDefault(); $("coContact").scrollIntoView({ behavior: E.reduceMotion ? "instant" : "smooth" }); };
 }
+
+/* le code et l’habillage servent aussi à la rubrique des guides (js/guides.js) */
+E.profs = { entree, verrou, open, barre, el };
 
 /* appelé par le routeur ; renvoie false si l’adresse n’est pas à nous */
 E.espaces = h => {

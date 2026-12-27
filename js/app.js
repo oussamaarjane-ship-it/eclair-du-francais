@@ -211,7 +211,7 @@ async function route(){
     if(dest) $(dest).scrollIntoView({behavior:reduceMotion?"instant":"smooth"}); else scrollTo({top:0,behavior:"instant"});
     return;
   }
-  const espace = window.eclair.espaces?.(h); if (espace) return espace;
+  const espace = window.eclair.espaces?.(h) || window.eclair.guides?.(h); if (espace) return espace;
   if (h==="defis"||h.startsWith("defis/")) return renderDefis(h);
   if (h==="voyage"||h.startsWith("voyage/")) return renderVoyage(h);
   if ((m = h.match(/^(ps|ms|gs|cp|ce1|ce2|cm1|cm2|ce6)(?:-p(\d{1,3}))?$/)) && level(m[1])){

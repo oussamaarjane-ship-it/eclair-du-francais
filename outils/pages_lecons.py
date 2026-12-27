@@ -236,6 +236,6 @@ for lv in LVS:
 
 (S / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
-(S / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n" if LAUNCH else
+(S / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /guides/\nSitemap: {SITE}/sitemap.xml\n" if LAUNCH else
                               "# Site pas encore lancé : relancer pages_lecons.py avec LAUNCH=1 au lancement\nUser-agent: *\nDisallow: /\n")
 print("pages", total, "urls", len(urls), "launch" if LAUNCH else "fermé (code + noindex)")
