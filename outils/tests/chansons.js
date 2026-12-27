@@ -9,9 +9,9 @@ const SIZES = { ordinateur: { viewport: { width: 1366, height: 768 } }, telephon
     for (const a of acts){
       const T = s => `${a.id} · ${n} · ${s}`, page = "#" + lv + "-p" + String(a.pdfPage).padStart(3, "0");
       await p.goto("about:blank"); await p.goto(BASE + "index.html" + page);
-      const go = p.locator(a.extra ? `[data-song="${a.id}"]` : `.lv-play[data-play="${a.pdfPage}"]`); await go.waitFor();
+      const go = p.locator(`[data-song="${a.id}"]`); await go.waitFor();
       ok(await go.evaluate(x => { const r = x.getBoundingClientRect(), t = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return x.contains(t) && r.height >= 40 && r.left >= 0 && r.right <= innerWidth; }), T("bouton visible, assez grand"));
-      await shot(p, `${a.id}-${n}-page`);
+      await p.waitForFunction(() => [...document.querySelectorAll(".lv-page img")].every(i => i.complete)); await shot(p, `${a.id}-${n}-page`);
       await go.click(); await p.waitForFunction(() => !document.getElementById("mini").hidden && document.getElementById("mCur").textContent !== "0:00");
       ok(await p.textContent("#mTitle") === a.title, T("la chanson joue")); await shot(p, `${a.id}-${n}-joue`);
       if (a.extra){ await p.evaluate(() => __said.splice(0)); await p.locator(`.lv-play[data-play="${a.pdfPage}"]`).click(); await p.waitForFunction(() => __said.length); ok(await p.evaluate(() => document.getElementById("mini").hidden), T("la page se lit toujours, la chanson s’arrête")); await go.click(); }

@@ -8,8 +8,12 @@ import json, re, shutil, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-# paroles absentes du livre : la page garde sa lecture ; place du bouton (x, y en % de la page) s’il gênerait en haut au milieu
-HORS_LIVRE = {"ps-u01-p004-chant": None, "ps-u02-p068-chant": None, "ps-u03-p132-chant": None, "ms-u01-p008-chant": [77, 11.5]}
+# paroles absentes du livre : la page garde sa lecture
+HORS_LIVRE = {"ps-u01-p004-chant", "ps-u02-p068-chant", "ps-u03-p132-chant", "ms-u01-p008-chant"}
+# place du bouton « Je chante » (x, y en % de la page) quand il gênerait en haut au milieu
+PLACE = {"ms-u01-p008-chant": [77, 11.5], "ms-u05-p187-chant": [70, 9.5], "ms-u06-p235-chant": [70, 9.5],
+         "gs-u01-p011-chant": [57, 37], "gs-u02-p047-chant": [70, 51]}
+AUTEUR = {"gs-u02-p047-chant": "Maria Louis"}   # signé dans le livre
 # lettres écrites comme elles se prononcent pour l’outil de musique : à remettre comme dans le livre avant l’ajout
 PHONETIQUE = {"gs-u02-p083-comptine", "gs-u02-p085-comptine", "gs-u03-p119-comptine"}
 
@@ -33,15 +37,22 @@ toc = json.loads((ROOT / f"data/{lv}-toc.json").read_text())
 page = int(page)
 book = next(b for b in toc["books"] if b["start"] <= page <= b["end"])
 sound = f"media/{lv}/{name}.mp3"
-shutil.copyfile(mp3, ROOT / sound)
+# au-delà de 128 kbit/s, le fichier est allégé : le site approche de la limite d’hébergement
+rate = int(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=bit_rate", "-of", "csv=p=0", str(mp3)], capture_output=True, text=True, check=True).stdout)
+if rate > 140000:
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp3), "-map", "0:a", "-map_metadata", "-1", "-b:a", "128k", str(ROOT / sound)], check=True)
+else:
+    shutil.copyfile(mp3, ROOT / sound)
 seconds = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp3)], capture_output=True, text=True, check=True).stdout)
 act = {"id": name, "level": lv, "unit": int(unit), "printedPage": page - book["start"] + 1, "pdfPage": page, "type": "chant", "title": title, "action": "Écouter le chant", "skill": "Chant",
        "lines": lines, "lyrics": lines, "audio": sound, "duration": round(seconds, 2),
        "art": {"src": f"media/{lv}/unites/u{book['n']}.webp", "w": 512, "h": 512, "alt": ""}}
 if name in HORS_LIVRE:
     act["extra"] = True
-    if HORS_LIVRE[name]:
-        act["at"] = HORS_LIVRE[name]
+if name in AUTEUR:
+    act["author"] = act["credit"] = AUTEUR[name]
+if name in PLACE:
+    act["at"] = PLACE[name]
 path = ROOT / f"data/{lv}-activities.json"
 acts = [a for a in json.loads(path.read_text()) if a["id"] != name] + [act]
 path.write_text(json.dumps(sorted(acts, key=lambda a: (a["pdfPage"], a["id"])), ensure_ascii=False, separators=(",", ":")) + "\n")
