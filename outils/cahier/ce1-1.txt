@@ -1,0 +1,19 @@
+nom=CE1, cahier 1
+unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis, les animaux 76-107
+=8
+0 w pr ; tr ; dr ; br
+2 .
+3 w fromage ; fenêtre
+6+2 w br ; dr ; gr ; fr ; pr ; tr ; cr ; vr ; pr ; dr ; cr ; fr ; br ; tr ; gr ; fr
+12 tcP ?
+=16
+0 w ette ; elle ; ette ; erre ; elle ; elle ; enne ; esse
+3 .
+4 w elle ; elle ; erre ; enne ; elle/ette ; ette ; ette ; elle/ette
+8 w princesse ; antenne
+13 w allumette ; adresse ; verre ; poussette ; chienne
+=17
+0 s taxi ; expliquer ; exercice | examiner ; exact ; exemple ; exister | genoux ; doux ; mieux | six ; dix ; soixante | dixième ; sixième ; deux
+11 w taxi ; exercice ; exemples
+14 w taxi ; klaxon ; prix ; soixante ; saxophone
+19 teP malaxer ; soixante ; texte ; exemple ; exercice ; mixage ; taxi ; examen

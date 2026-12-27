@@ -21,6 +21,11 @@ const D = JSON.parse(fs.readFileSync(path.join(__dirname, `../../data/cahiers/${
         else if (e.kind === "find") { for (const f of e.find) { const y = e.rowsTxt.findIndex(r => r.toLowerCase().includes(f.toLowerCase())), x = e.rowsTxt[y].toLowerCase().indexOf(f.toLowerCase()); await p.locator("#body .solo").evaluate(q => q.scrollIntoView({ block: "center" })); const r = await p.locator("#body .gridl").boundingBox(), c = (u, v) => [r.x + (u + .5) * r.width / 8, r.y + (v + .5) * r.height / e.rowsTxt.length]; await drag(c(x, y), c(x + f.length - 1, y)); } }
         else if (e.kind === "link") { for (const [n, a] of e.items.entries()) if (a.k === "A" && a.to.length) { await p.locator("#body .solo").evaluate(q => q.scrollIntoView({ block: "center" })); await drag(await at(it(n)), await at(it(a.to.at(-1)))); } }
         else if (e.kind === "sort") { for (const [n, a] of e.items.entries()) { await p.click(`[data-w="${n}"]`); await p.click(`.colb[data-c="${a.to[0]}"] .fr`, { force: true, position: { x: 5, y: 5 } }).catch(() => p.locator(`.colb[data-c="${a.to[0]}"]`).evaluate(q => q.click())); } }
+        else if (e.kind === "mix") {
+          const q = e.items.findIndex(x => x.ok); if (q >= 0 && !i) { await p.locator(`#body [data-f="${q}"]`).fill("zzz"); await p.click("#go"); if (await p.locator("#steps .done").count()) bad.push(id + " accepte une erreur"); await p.waitForTimeout(1350); }
+          for (const [n, a] of e.items.entries()) {
+            if (a.k === "in") { const u = a.u ? e.items.filter((o, j) => j < n && o.u && String(o.ok) === String(a.ok)).length : 0; await p.locator(`#body [data-f="${n}"]`).fill(a.ok ? a.ok[u] || a.ok[0] : "ma réponse"); }
+            else { const v = a.v > 0 ? a.v : a.v === -1 && !e.items.some(o => o.l) && n < 2 ? 1 : 0; for (let c = 0; c < v; c++) await p.click(`#body [data-k="${n}"]`); if (v) { const r = await p.locator(`#body [data-k="${n}"]`).boundingBox(); if (Math.min(r.width, r.height) < 20) small.push(`${id} ${Math.round(r.width)}×${Math.round(r.height)}`); } } } }
         else if (e.kind === "write") { for (let n = 0; n < e.items.length; n++) await p.locator(".ask textarea").nth(n).fill("ma réponse numéro " + (n + 1)); }
         else if (e.kind === "read") { for (let n = 0; n < e.items.length; n++) await p.click(`.line[data-i="${n}"]`); }
         else { const seen = new Set(); for (const [n, a] of e.items.entries()) { if (a.k !== "tap" || !a.ok || a.ok === 2 && !a.g || a.g && seen.has(a.g)) continue; seen.add(a.g); const r = await p.locator(it(n)).boundingBox(); if (Math.min(r.width, r.height) < 20) small.push(`${id} ${Math.round(r.width)}×${Math.round(r.height)}`); await p.click(it(n)); } }
@@ -33,6 +38,6 @@ const D = JSON.parse(fs.readFileSync(path.join(__dirname, `../../data/cahiers/${
   }
   const n = D.pages.filter((_, k) => k % parts === part).reduce((a, g) => a + g.ex.length, 0);
   ok(done === n && !bad.length, `${mobile ? "téléphone" : "ordinateur"} ${part + 1}/${parts} : ${done} exercices réussis sur ${n}`, bad); ok(!small.length, "cases assez grandes (20 px au moins, zone de toucher élargie autour)", [...new Set(small)].slice(0, 12)); ok(!p.errors.length, "aucune erreur", p.errors);
-  const v = Object.values(D.voix).filter(f => !fs.existsSync(path.join(__dirname, `../../media/${LV}/cahier/voix/${f}.mp3`))), said = await p.evaluate(() => window.__said); ok(!v.length && !said.length, "toutes les voix sont enregistrées, la voix de l’appareil n’est pas utilisée", [v, said]);
+  const v = Object.values(D.voix).filter(f => !fs.existsSync(path.join(__dirname, D.dv ? `../../media/${D.dv}${f}.mp3` : `../../media/${LV}/cahier/voix/${f}.mp3`))), said = await p.evaluate(() => window.__said); ok(!v.length && (D.dv || !said.length), "toutes les voix sont enregistrées, la voix de l’appareil n’est pas utilisée", [v, said]);
   await end(b);
 })();
