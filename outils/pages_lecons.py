@@ -19,7 +19,7 @@ THEMES = json.loads((S / "data/voyage.json").read_text())
 KINDNAME = {"chant": "Chant", "poeme": "Poésie", "projet": "Projet de classe", "oral": "Activité orale",
             "lecture": "Lecture", "langue": "Étude de la langue", "grammaire": "Grammaire", "conjugaison": "Conjugaison",
             "orthographe": "Orthographe", "vocabulaire": "Vocabulaire", "ecrit": "Production écrite",
-            "consolidation": "Consolidation", "evaluation": "Évaluation et soutien", "recap": "Récapitulation"}
+            "comptine": "Comptine", "livre": "Livre", "consolidation": "Consolidation", "evaluation": "Évaluation et soutien", "recap": "Récapitulation"}
 
 # écran à code : le même bloc que index.html, tant que le site n’est pas lancé
 idx = (S / "index.html").read_text()
@@ -79,7 +79,7 @@ def shell(title, desc, url, rel, body, color, ld, image):
 {GATE}
 <header><a href="{rel}">⚡ L’Éclair <em>du français</em></a></header>
 <main>{body}</main>
-<footer>L’Éclair du français · Manuels de français du primaire (programme marocain) · {" · ".join(f'<a href="{rel}{l["id"]}/">{esc(l["name"])}</a>' for l in LVS)}</footer>
+<footer>L’Éclair du français · Manuels de français de la maternelle et du primaire (programme marocain) · {" · ".join(f'<a href="{rel}{l["id"]}/">{esc(l["name"])}</a>' for l in LVS)}</footer>
 </body>
 </html>
 """
@@ -110,7 +110,26 @@ for lv in LVS:
         shutil.rmtree(out)
     # leçons : une par entrée du sommaire ; une page « Étude de la langue » sans titre rejoint la leçon d’avant
     lessons = []
-    for u in toc["units"]:
+    # maternelle : un projet réunit plusieurs livres ; une page par livre et par projet, plus les sons, comptines et chansons de GS
+    small = bool(lv.get("stage"))
+    U, de_u = ("Projet", "projet") if small else ("Unité", "unité")
+    book = lambda p: next((b for b in toc.get("books", []) if b["start"] <= p <= b["end"]), None)
+    pr = lambda p: p - book(p)["start"] + 1 if small else p      # numéro imprimé sur la page
+    imagier = json.loads((S / f"data/{lid}-imagier.json").read_text()) if small else {}
+    groups = [{"n": n, "title": next(u["title"] for u in toc["units"] if u["project"] == n)} for n in (1, 2, 3)] if small else [{"n": u["n"], "title": themes.get(u["n"], "")} for u in toc["units"]]
+    if small:
+        for g in groups:
+            for u in (u for u in toc["units"] if u["project"] == g["n"]):
+                b = book(u["start"]); own = [x for x in toc["units"] if x["book"] == b["n"]]
+                name_ = b["long"] if len(own) == 1 else f'{b["long"]}, projet {g["n"]} : {g["title"]}'
+                lessons.append({"unit": g["n"], "start": u["start"], "end": u["end"], "kind": "livre", "label": "Livre", "title": clean(name_), "theme": g["title"]})
+                if b["long"] != "Manuel" or lid != "gs":
+                    continue
+                for i, e in enumerate(u["entries"]):
+                    if e["kind"] in ("lecture", "comptine", "chant") and e["title"]:
+                        end = u["entries"][i + 1]["page"] - 1 if i + 1 < len(u["entries"]) else u["end"]
+                        lessons.append({"unit": g["n"], "start": e["page"], "end": max(e["page"], end), "kind": e["kind"], "label": {"lecture": "Lecture", "comptine": "Comptine", "chant": "Chanson"}[e["kind"]], "title": clean(e["title"]), "theme": g["title"]})
+    for u in [] if small else toc["units"]:
         ents = u["entries"]
         for i, e in enumerate(ents):
             end = (ents[i + 1]["page"] - 1) if i + 1 < len(ents) else u["end"]
@@ -154,6 +173,10 @@ for lv in LVS:
             elif a["type"] == "exercice" and a.get("items"):
                 qs = "".join(f"<li>… {esc(it.get('noun', ''))}<details><summary>Voir la correction</summary>{esc(it.get('answer', ''))} {esc(it.get('noun', ''))}</details></li>" for it in a["items"])
                 parts.append(f'<section class="card"><h2>Exercice corrigé : {esc(a["title"])}</h2><p>{esc(a.get("question", ""))}</p><ol>{qs}</ol><p><a href="{rel}#{a["id"]}">✏️ Faire l’exercice en ligne</a></p></section>')
+        if L["kind"] == "livre":
+            mots = [w["w"] for x in imagier.values() for w in x["words"] if L["start"] <= w["p"] <= L["end"]]
+            if mots:
+                parts.append(f'<section class="card"><h2>Les mots en images</h2><p>{esc(", ".join(mots))}.</p><p><a href="{rel}#{lid}-imagier-{L["unit"]}">🔊 Écouter les mots dans « Mon imagier »</a></p></section>')
         first_text = ""
         for p in range(L["start"], L["end"] + 1):
             tx = zones_text(read, p)
@@ -161,17 +184,17 @@ for lv in LVS:
                 continue
             first_text = first_text or " ".join(tx)
             img = f"pages/{lid}/std/p{p:03d}.webp"
-            parts.append(f'<section class="card page"><a href="{rel}#{lid}-p{p:03d}"><img src="{rel}{img}" width="1001" height="1415" loading="lazy" alt="Manuel {esc(name)}, page {p} : {esc(L["title"])}"></a>'
-                         f'<div><h2>Page {p}</h2>{"".join(f"<p>{esc(t)}</p>" for t in tx)}</div></section>')
-        sib = "".join(f'<a href="../{x["slug"]}/"' + (' aria-current="page"' if x is L else "") + f'>{esc(x["label"] + " · " + x["title"] if x["title"] != x["label"] + " : " + x["theme"] else x["title"])}<span>p. {x["start"]}</span></a>'
+            parts.append(f'<section class="card page"><a href="{rel}#{lid}-p{p:03d}"><img src="{rel}{img}" width="1001" height="1415" loading="lazy" alt="{"Livre" if small else "Manuel"} {esc(name)}, page {pr(p)} : {esc(L["title"])}"></a>'
+                         f'<div><h2>Page {pr(p)}</h2>{"".join(f"<p>{esc(t)}</p>" for t in tx)}</div></section>')
+        sib = "".join(f'<a href="../{x["slug"]}/"' + (' aria-current="page"' if x is L else "") + f'>{esc(x["label"] + " · " + x["title"] if x["title"] != x["label"] + " : " + x["theme"] else x["title"])}<span>p. {pr(x["start"])}</span></a>'
                       for x in lessons if x["unit"] == L["unit"])
         prv, nxt = (lessons[k - 1] if k else None), (lessons[k + 1] if k + 1 < len(lessons) else None)
         nav = ('<nav class="nav" aria-label="Leçons">' + (f'<a href="../{prv["slug"]}/">← {esc(prv["title"])}</a>' if prv else "<span></span>")
                + (f'<a href="../{nxt["slug"]}/" style="text-align:right">{esc(nxt["title"])} →</a>' if nxt else "") + "</nav>")
-        pages = f"p. {L['start']}" + (f" à {L['end']}" if L["end"] > L["start"] else "")
+        pages = f"p. {pr(L['start'])}" + (f" à {pr(L['end'])}" if L["end"] > L["start"] else "")
         title = f"{L['title']} – {L['label'] if L['label'] not in L['title'] else 'Français'} {name} | L’Éclair du français"
-        desc = clean(f"{L['label']} « {L['title']} », manuel de français {name} ({lv['grade']}, programme marocain), unité {L['unit']}, {pages}. "
-                     f"Texte, exercices corrigés et lecture à voix haute en ligne. {first_text}")
+        desc = clean(f"{L['label']} « {L['title']} », {"livres de français" if small else "manuel de français"} {name} ({lv['grade']}, programme marocain), {de_u} {L['unit']}, {pages}. "
+                     f"{'Pages du livre, images' if small else 'Texte, exercices corrigés'} et lecture à voix haute en ligne. {first_text}")
         if len(desc) > 300:
             desc = desc[:297].rsplit(" ", 1)[0] + "…"
         ld = [{"@context": "https://schema.org", "@type": "LearningResource", "name": L["title"], "description": desc, "url": url,
@@ -182,11 +205,11 @@ for lv in LVS:
                   {"@type": "ListItem", "position": 1, "name": "L’Éclair du français", "item": SITE + "/"},
                   {"@type": "ListItem", "position": 2, "name": f"Manuel {name}", "item": f"{SITE}/{lid}/"},
                   {"@type": "ListItem", "position": 3, "name": L["title"], "item": url}]}]
-        body = (f'<p class="bc"><a href="{rel}">Accueil</a> › <a href="../">Manuel {esc(name)}</a> › Unité {L["unit"]}</p>'
-                f'<h1>{esc(L["title"])}</h1><ul class="chips"><li>{esc(name)}</li><li>{esc(L["label"])}</li><li>Unité {L["unit"]}{" · " + esc(L["theme"]) if L["theme"] else ""}</li><li>{pages}</li></ul>'
-                f'<a class="cta" href="{rel}#{lid}-p{L["start"]:03d}">📖 Ouvrir la page {L["start"]} dans le manuel en ligne (lecture à voix haute)</a>'
+        body = (f'<p class="bc"><a href="{rel}">Accueil</a> › <a href="../">Manuel {esc(name)}</a> › {U} {L["unit"]}</p>'
+                f'<h1>{esc(L["title"])}</h1><ul class="chips"><li>{esc(name)}</li><li>{esc(L["label"])}</li><li>{U} {L["unit"]}{" · " + esc(L["theme"]) if L["theme"] else ""}</li><li>{pages}</li></ul>'
+                f'<a class="cta" href="{rel}#{lid}-p{L["start"]:03d}">📖 Ouvrir la page {pr(L["start"])} dans le {"livre" if small else "manuel"} en ligne (lecture à voix haute)</a>'
                 + "".join(parts)
-                + f'<section class="card list"><h2>Unité {L["unit"]} : toutes les leçons</h2>{sib}</section>{nav}')
+                + f'<section class="card list"><h2>{U} {L["unit"]} : {"tous les livres et leçons" if small else "toutes les leçons"}</h2>{sib}</section>{nav}')
         d = out / L["slug"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(shell(title, desc, url, rel, body, color, ld, f"pages/{lid}/std/p{L['start']:03d}.webp"))
@@ -195,16 +218,18 @@ for lv in LVS:
 
     # sommaire du niveau
     units = ""
-    for u in toc["units"]:
-        items = "".join(f'<a href="{x["slug"]}/">{esc(x["label"] + " · " + x["title"] if x["title"] != x["label"] + " : " + x["theme"] else x["title"])}<span>p. {x["start"]}</span></a>' for x in lessons if x["unit"] == u["n"])
-        units += f'<section class="card list"><h2>Unité {u["n"]}{" · " + esc(themes.get(u["n"], "")) if themes.get(u["n"]) else ""}</h2>{items}</section>'
-    title = f"Manuel de français {name} ({lv['grade']}) : leçons, poésies, dialogues | L’Éclair du français"
+    for u in groups:
+        items = "".join(f'<a href="{x["slug"]}/">{esc(x["label"] + " · " + x["title"] if x["title"] != x["label"] + " : " + x["theme"] else x["title"])}<span>p. {pr(x["start"])}</span></a>' for x in lessons if x["unit"] == u["n"])
+        units += f'<section class="card list"><h2>{U} {u["n"]}{" · " + esc(u["title"]) if u["title"] else ""}</h2>{items}</section>'
+    title = f"{'Livres' if small else 'Manuel'} de français {name} ({lv['grade']}) : {'images, comptines, jeux' if small else 'leçons, poésies, dialogues'} | L’Éclair du français"
     desc = f"Toutes les leçons du manuel de français {name} L’Éclair du français ({lv['grade']}, programme marocain) : lecture, grammaire, conjugaison, poésies, chants, dialogues et exercices corrigés, avec lecture à voix haute."
+    if small:
+        desc = f"Tous les livres de maternelle {name} L’Éclair du français ({lv['grade']}) : {', '.join(b['long'] for b in toc['books'])}, avec images qui parlent, jeux d’écoute et lecture à voix haute."
     ld = {"@context": "https://schema.org", "@type": "Book", "name": f"L’Éclair du français {name}", "inLanguage": "fr",
           "educationalLevel": lv["grade"], "numberOfPages": lv.get("pages"), "url": f"{SITE}/{lid}/", "image": f"{SITE}/{lv['cover']}"}
-    body = (f'<p class="bc"><a href="../">Accueil</a> › Manuel {esc(name)}</p><h1>Manuel de français {esc(name)}</h1>'
-            f'<ul class="chips"><li>{esc(lv["grade"])}</li><li>{lv.get("pages", "")} pages</li><li>{len(lessons)} leçons</li></ul>'
-            f'<a class="cta" href="../#{lid}">📖 Lire le manuel {esc(name)} en ligne</a>{units}')
+    body = (f'<p class="bc"><a href="../">Accueil</a> › Manuel {esc(name)}</p><h1>{"Livres" if small else "Manuel"} de français {esc(name)}</h1>'
+            f'<ul class="chips"><li>{esc(lv["grade"])}</li><li>{lv.get("pages", "")} pages</li><li>{str(len(toc["books"])) + " livres" if small else str(len(lessons)) + " leçons"}</li></ul>'
+            f'<a class="cta" href="../#{lid}">📖 {"Lire les livres" if small else "Lire le manuel"} {esc(name)} en ligne</a>{units}')
     out.mkdir(exist_ok=True)
     (out / "index.html").write_text(shell(title, desc, f"{SITE}/{lid}/", "../", body, color, ld, lv["cover"]))
     urls.insert(1, f"{SITE}/{lid}/")

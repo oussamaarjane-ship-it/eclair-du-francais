@@ -33,6 +33,7 @@ node outils/tests/parents.js
 node outils/tests/espaces.js   # bilan, fiches et corrigés, espace enseignants, collection
 CODE=… node outils/tests/acces.js  # le code n’est écrit nulle part dans le dépôt
 NIVEAU=ce1 node outils/tests/niveaux.js   # cp, ce1, ce2, cm1, cm2, ce6
+NIVEAU=ps node outils/tests/petits.js     # ps, ms, gs
 ```
 
 ## À fournir ou à valider

@@ -13,7 +13,7 @@ const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const cache = {};
 const getJSON = url => cache[url] ||= window.eclairLocal ? Promise.resolve(eclairLocal[url]) : fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); });
 let LEVELS = [];
-const PRIMAIRE = () => LEVELS.filter(l => !l.stage);   // les niveaux qui ont dialogues, défis et voyage
+const PRIMAIRE = () => LEVELS.filter(l => !l.stage);   // les niveaux avec dialogues et exercices ; la maternelle a ses propres activités (js/petits.js)
 const level = id => LEVELS.find(l => l.id === id && !l.url);   // niveaux de cet aperçu
 const levelHref = l => l.url || `#${l.id}`;                        // un niveau peut vivre dans un autre aperçu
 const pageSrc = (lv, n, hd) => `pages/${lv}/${hd ? "hd" : "std"}/p${pad3(n)}.webp`;
@@ -267,13 +267,13 @@ Object.assign(window.eclair,{
 });
 
 function renderNav(){
-  $("topNav").innerHTML = PRIMAIRE().map(l => `<a href="${esc(levelHref(l))}" data-lv="${l.id}">${esc(l.name)}</a>`).join("");
+  $("topNav").innerHTML = LEVELS.map(l => `<a href="${esc(levelHref(l))}" data-lv="${l.id}">${esc(l.name)}</a>`).join("");
 }
 
 /* ---------- Accueil ---------- */
 async function renderHome(){
   show("home");
-  document.title = "L’Éclair du français – Manuels de français du CP au CE6";
+  document.title = "L’Éclair du français – Manuels de français de la PS au CE6";
   renderLibrary();
   document.querySelector(".hero-song").hidden = !level("cp");
   await renderWork();
@@ -318,20 +318,33 @@ async function openBook(l){
 }
 let work=[];
 function updateWork(){
- const lv=$("pickLevel").value,u=+$("pickUnit").value,k=$("pickKind").value;
+ const lv=$("pickLevel").value;
+ if(level(lv).stage){window.eclair.petits?.work(level(lv));return}
+ const u=+$("pickUnit").value,k=$("pickKind").value;
  const ls=work.filter(a=>a.level===lv&&a.unit===u&&(k==="all"||(k==="oral")===(a.type==="oral")));
  $("workList").innerHTML=ls.map(a=>`<a href="#${a.id}" class="workItem ${a.type}"><svg class="ico" aria-hidden="true"><use href="#${a.type==="oral"?"bookI":a.type==="poesie"?"musicI":"quizzI"}"/></svg><div><small>${a.type==="oral"?"Dialogue":esc(a.type==="exercice"?"Exercice":a.skill)} · p. ${a.pdfPage}</small><strong>${esc(a.title)}</strong></div></a>`).join("")||"<p>Choisis une autre unité.</p>";
  store.set('filter',[lv,u,k]);
 }
-for(const id of ['pickLevel','pickUnit','pickKind']) $(id).onchange=updateWork;
+/* les choix « Unité » et « Activité » suivent le niveau */
+const KINDS='<option value="all">Toutes</option><option value="oral">Dialogues</option><option value="ex">Exercices</option>';
+async function pickWork(lv,unit,kind){
+  $("pickLevel").value=lv;
+  if(level(lv).stage){await window.eclair.petits?.choices(level(lv),unit,kind);if($("pickLevel").value===lv)updateWork();return}
+  $("pickUnit").previousSibling.textContent="Unité";
+  $("pickUnit").innerHTML=[1,2,3,4,5,6].map(n=>`<option value="${n}">Unité ${n}</option>`).join("");
+  $("pickKind").innerHTML=KINDS;
+  $("pickUnit").value=unit;$("pickKind").value=kind;if(!$("pickKind").value)$("pickKind").value="all";
+  updateWork();
+}
+$("pickLevel").onchange=e=>pickWork(e.target.value,1,"all");
+for(const id of ['pickUnit','pickKind']) $(id).onchange=updateWork;
 async function renderWork(){
   const local = PRIMAIRE().filter(l => !l.url);
   const lists = await Promise.all(local.map(l => getJSON(l.activities).catch(() => [])));
   work=lists.flat().filter(a=>a.type!=="chant");
   const [lv,unit,kind]=store.get('filter')||["cp",1,"all"];
-  $("pickLevel").innerHTML=PRIMAIRE().map(l=>`<option value="${l.id}">${l.name}</option>`).join("");
-  $("pickUnit").innerHTML=[1,2,3,4,5,6].map(n=>`<option value="${n}">Unité ${n}</option>`).join("");
-  $("pickLevel").value=lv;$("pickUnit").value=unit;$("pickKind").value=kind;updateWork();
+  $("pickLevel").innerHTML=LEVELS.map(l=>`<option value="${l.id}">${l.name}</option>`).join("");
+  await pickWork(level(lv)?lv:"cp",unit,kind);
 }
 $("openBook").addEventListener("click", () => {
   $("levels").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });

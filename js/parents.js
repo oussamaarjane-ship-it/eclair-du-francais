@@ -6,7 +6,7 @@
 const E = window.eclair;
 const { $, esc, pad3, store, getJSON, level } = E;
 const KIND = { oral: "Dialogue", quiz: "Exercice", exercice: "Exercice" };
-const GAMES = { course: "La course du cartable", qui: "Qui a dit ça ?", poesie: "La poésie en désordre", mot: "Le mot mystère" };
+const GAMES = { course: "La course du cartable", qui: "Qui a dit ça ?", poesie: "La poésie en désordre", mot: "Le mot mystère", paires: "Les paires", ouinon: "Oui ou non ?", train: "Le petit train" };
 const asks = a => a.type === "quiz" || a.type === "exercice" || a.type === "oral" && a.questions?.length;     // ce qui peut se réussir
 let box = null, from = null, lv = "cp", undo = null, pending = null;
 
@@ -36,7 +36,7 @@ async function lastOne(){
   const d = store.get("dernier"); if (!d) return null;
   const id = d.id.split("-")[0], l = level(id); if (!l) return null;
   if (d.kind === "activite"){ const a = (await getJSON(l.activities)).find(x => x.id === d.id), t = (store.get("essais") || {})[d.id]; return a && { at: d.at, text: `${KIND[a.type]} « ${a.title} »`, sub: `${l.name}, unité ${a.unit}${t ? ` · ${t.last} sur ${t.total} du premier coup` : ""}`, href: "#" + a.id }; }
-  const [, u, g] = d.id.split("-"); return { at: d.at, text: d.kind === "defis" ? `Défi « ${GAMES[g] || "de l’éclair"} »` : "Le voyage du cartable volant", sub: `${l.name}, unité ${u}`, href: d.kind === "defis" ? "#defis" : `#voyage/${id}/${u}` };
+  const [, u, g] = d.id.split("-"), part = l.stage ? "projet" : "unité"; return { at: d.at, text: d.kind === "defis" ? `Défi « ${GAMES[g] || "de l’éclair"} »` : "Le voyage du cartable volant", sub: `${l.name}, ${part} ${u}`, href: d.kind === "defis" ? "#defis" : `#voyage/${id}/${u}` };
 }
 function together(){
   try { const d = JSON.parse(localStorage.getItem("eclair.classe")); const n = Object.values(d?.fix || {}).filter(x => x.pick).length; return n; } catch { return 0; }
@@ -71,9 +71,9 @@ async function draw(){
       <div><dt>Imagiers gagnés</dt><dd><b>${won}</b> sur 3<progress max="3" value="${won}" aria-label="Imagiers gagnés"></progress></dd></div>` : `
       <div><dt>Activités terminées</dt><dd><b>${r.mine.length}</b> sur ${r.pool.length}<progress max="${r.pool.length}" value="${r.mine.length}" aria-label="Activités terminées"></progress></dd></div>
       <div><dt>Réussies du premier coup</dt><dd>${r.scored.length ? `<b>${r.good}</b> ${r.good > 1 ? "réponses" : "réponse"} sur ${r.total}, dans ${s(r.scored.length, "activité")}` : "Pas encore de résultat"}${r.mine.length > r.scored.length ? `<small>${s(r.mine.length - r.scored.length, "activité")} sans score, ${r.mine.length - r.scored.length > 1 ? "terminées" : "terminée"} avant ce suivi.</small>` : ""}</dd></div>
-      <div><dt>Bilans</dt><dd>${notes.length ? notes.map(([k, x]) => `Unité ${k.slice(-1)} : <b>${x.last}</b> sur ${x.total}`).join("<br>") : "Pas encore de résultat"}</dd></div>
+      <div><dt>Bilans</dt><dd>${notes.length ? notes.map(([k, x]) => `Unité ${k.slice(-1)} : <b>${x.last}</b> sur ${x.total}`).join("<br>") : "Pas encore de résultat"}</dd></div>`}
       <div><dt>Défis</dt><dd>${r.games ? `<b>${r.stars}</b> ${r.stars > 1 ? "étoiles" : "étoile"} dans ${s(r.games, "défi")}` : "Pas encore de résultat"}</dd></div>
-      <div><dt>Voyage</dt><dd>${r.stickers ? `<b>${r.stickers}</b> ${r.stickers > 1 ? "mots écrits" : "mot écrit"} sur 60${r.gold ? `, dont ${r.gold} sans erreur` : ""}` : "Pas encore de résultat"}</dd></div>`}
+      <div><dt>Voyage</dt><dd>${r.stickers ? `<b>${r.stickers}</b> ${r.stickers > 1 ? (small ? "images reconnues" : "mots écrits") : small ? "image reconnue" : "mot écrit"} sur ${small ? 30 : 60}${r.gold ? `, dont ${r.gold} sans erreur` : ""}` : "Pas encore de résultat"}</dd></div>
       <div><dt>Livre</dt><dd>${page ? `Ouvert à la page ${page}<small>Une page ouverte ne compte pas comme une réussite.</small>` : "Pas encore ouvert"}</dd></div>
       ${n ? `<div><dt>En classe</dt><dd>${s(n, "réponse")} de la classe ${n > 1 ? "gardées" : "gardée"}<small>Travail collectif, non compté ici.</small></dd></div>` : ""}
     </dl>
@@ -83,10 +83,12 @@ async function draw(){
 }
 
 /* ---------- sauvegarde et reprise ---------- */
+const SMALL = /^(imagier\.(ps|ms|gs)-[1-3]|lecon\.(gs|cp)-[a-z]{1,8})$/;           // imagiers et leçons des sons réussis
 const FIELDS = ["essais", "dernier", "defis", "voyage", "bilans"];           // ni prénom, ni son, ni annotations de classe
 function snapshot(){
   const d = { termines: doneIds() }; for (const k of FIELDS) if (store.get(k)) d[k] = store.get(k);
-  d.pages = Object.fromEntries(E.levels.map(l => [l.id, store.get("pos." + l.id)]).filter(([, n]) => n));
+  const small = keys().map(k => k.slice(7)).filter(k => SMALL.test(k) && store.get(k)); if (small.length) d.petits = small;
+  d.pages = Object.fromEntries(E.allLevels.map(l => [l.id, store.get("pos." + l.id)]).filter(([, n]) => n));
   return { application: "eclair-du-francais", version: 1, date: new Date().toISOString(), donnees: d };
 }
 function save(){
@@ -102,20 +104,22 @@ async function check(text){
   if (!obj(f) || f.application !== "eclair-du-francais" || !obj(f.donnees)) throw "Ce fichier ne vient pas de L’Éclair du français.";
   if (f.version !== 1) throw "Cette sauvegarde vient d’une autre version du site.";
   const d = f.donnees, known = new Map(), out = {}, bad = () => { throw "Cette sauvegarde est abîmée. Rien n’a été changé."; };
-  for (const l of E.levels) for (const a of await getJSON(l.activities)) known.set(a.id, a);
-  const words = await getJSON("data/voyage.json"), unit = /^(cp|ce1|ce2|cm1|cm2|ce6)-[1-6]$/, game = /^(cp|ce1|ce2|cm1|cm2|ce6)-[1-6]-(course|qui|poesie|mot)$/;
+  for (const l of E.allLevels) for (const a of await getJSON(l.activities)) known.set(a.id, a);
+  const words = [await getJSON("data/voyage.json"), ...await Promise.all(E.allLevels.filter(l => l.stage).map(l => getJSON(`data/${l.id}-imagier.json`)))];
+  const unit = /^((cp|ce1|ce2|cm1|cm2|ce6)-[1-6]|(ps|ms|gs)-[1-3])$/, game = /^((cp|ce1|ce2|cm1|cm2|ce6)-[1-6]-(course|qui|poesie|mot)|(ps|ms|gs)-[1-3]-(paires|ouinon|train))$/;
   if (!Array.isArray(d.termines) || !d.termines.every(x => known.has(x))) bad(); out.termines = [...new Set(d.termines)];
   if (d.essais !== undefined){ if (!obj(d.essais)) bad(); out.essais = {}; for (const [k, x] of Object.entries(d.essais)){ const a = known.get(k), t = a?.questions?.length || a?.items?.length; if (!a || !obj(x) || x.total !== t || !int(x.last, 0, t) || !int(x.best, x.last, t) || !int(x.n, 1, 1e5) || !date(x.at)) bad(); out.essais[k] = { n: x.n, last: x.last, best: x.best, total: x.total, at: x.at }; } }
   if (d.defis !== undefined){ if (!obj(d.defis) || !Object.entries(d.defis).every(([k, n]) => game.test(k) && int(n, 0, 3))) bad(); out.defis = { ...d.defis }; }
   if (d.bilans !== undefined){ if (!obj(d.bilans)) bad(); out.bilans = {}; for (const [k, x] of Object.entries(d.bilans)){ if (!unit.test(k) || !obj(x) || !int(x.total, 1, 10) || !int(x.best, 0, x.total) || !int(x.last, 0, x.best) || !date(x.at)) bad(); out.bilans[k] = { best: x.best, last: x.last, total: x.total, at: x.at }; } }
   if (d.voyage !== undefined){ if (!obj(d.voyage) || !Object.entries(d.voyage).every(([k, o]) => unit.test(k) && obj(o) && Object.keys(o).length <= 10 && Object.entries(o).every(([w, n]) => w.length < 40 && JSON.stringify(words).includes(JSON.stringify(w)) && int(n, 1, 2)))) bad(); out.voyage = d.voyage; }
   if (d.dernier !== undefined){ const x = d.dernier; if (!obj(x) || !date(x.at) || !(x.kind === "activite" ? known.has(x.id) : x.kind === "defis" ? game.test(x.id) : x.kind === "voyage" && unit.test(x.id))) bad(); out.dernier = { kind: x.kind, id: x.id, at: x.at }; }
+  if (d.petits !== undefined){ if (!Array.isArray(d.petits) || !d.petits.every(k => typeof k === "string" && SMALL.test(k))) bad(); out.petits = [...new Set(d.petits)]; }
   if (d.pages !== undefined){ if (!obj(d.pages) || !Object.entries(d.pages).every(([k, n]) => level(k) && int(n, 1, level(k).pages))) bad(); out.pages = d.pages; }
   return { date: date(f.date) ? f.date : "", donnees: out };
 }
 function write(d){
-  for (const k of keys()) if (k.startsWith("eclair.done.") || k.startsWith("eclair.pos.") || FIELDS.includes(k.slice(7))) localStorage.removeItem(k);
-  d.termines.forEach(id => store.set("done." + id, true)); for (const k of FIELDS) if (d[k]) store.set(k, d[k]);
+  for (const k of keys()) if (k.startsWith("eclair.done.") || k.startsWith("eclair.pos.") || SMALL.test(k.slice(7)) || FIELDS.includes(k.slice(7))) localStorage.removeItem(k);
+  d.termines.forEach(id => store.set("done." + id, true)); for (const k of FIELDS) if (d[k]) store.set(k, d[k]); (d.petits || []).forEach(k => store.set(k, true));
   for (const [k, n] of Object.entries(d.pages || {})) store.set("pos." + k, n);
 }
 const sum = d => `${s(d.termines.length, "activité")} ${d.termines.length > 1 ? "terminées" : "terminée"}, ${Object.values(d.defis || {}).reduce((a, b) => a + b, 0)} étoiles de défis, ${Object.values(d.voyage || {}).reduce((t, o) => t + Object.keys(o).length, 0)} mots du Voyage`;

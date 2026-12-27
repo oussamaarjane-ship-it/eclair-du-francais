@@ -1,5 +1,6 @@
 /* L’Éclair du français — « Le voyage du cartable volant »
    Une carte de 6 escales (une par unité), le jeu « Lettres magiques », l’album d’autocollants
+   (en maternelle : 3 escales, une par projet, et le jeu « Images magiques » avec les images des livres)
    et le diplôme de fin d’unité. Les mots de chaque unité sont dans data/voyage.json.
    La progression reste sur l’appareil (localStorage). */
 "use strict";
@@ -22,8 +23,13 @@ const countOf = (lv, u) => Object.keys(stickersOf(lv, u)).length;
 const starsOf = (lv, u) => { const c = countOf(lv, u); return c >= 10 ? 3 : c >= 6 ? 2 : c >= 3 ? 1 : 0; };
 const teacher = () => !!store.get("voyageOpen");
 const isOpen = (lv, u) => teacher() || u === 1 || countOf(lv, u - 1) >= OPEN_AT;
-const diplomas = lv => [1, 2, 3, 4, 5, 6].filter(u => countOf(lv, u) >= 10).length;
-const current = lv => { for (let u = 1; u <= 6; u++) if (countOf(lv, u) < 10 && isOpen(lv, u)) return u; return 6; };
+/* maternelle : trois projets, au primaire : six unités */
+const small = lv => !!level(lv)?.stage, count = lv => VY.data?.[lv]?.length || 6, all = lv => Array.from({ length: count(lv) }, (_, i) => i + 1);
+const T = lv => small(lv) ? { U: "Projet", de: "du projet", le: "le projet", au: "au projet", pour: "pour le projet" } : { U: "Unité", de: "de l’unité", le: "l’unité", au: "à l’unité", pour: "pour l’unité" };
+const face = x => x.src ? `<img src="${esc(x.src)}" alt="" draggable="false">` : x.e;
+const stopsOf = lv => count(lv) === 3 ? [POS[0], [43, 40], POS[4]] : POS;
+const diplomas = lv => all(lv).filter(u => countOf(lv, u) >= 10).length;
+const current = lv => { for (const u of all(lv)) if (countOf(lv, u) < 10 && isOpen(lv, u)) return u; return count(lv); };
 const starRow = n => `<b>${"★".repeat(n)}</b><i>${"★".repeat(3 - n)}</i>`;
 const label = x => x.a + x.w;
 const shuffle = arr => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--){ const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -66,29 +72,30 @@ async function renderVoyage(h){
   store.set("voyageLv", VY.lv);
   const token = VY.token;
   VY.data ||= await getJSON("data/voyage.json").catch(() => null);
+  if (small(VY.lv) && VY.data && !VY.data[VY.lv]){ const w = await window.eclair.petits.voyage(VY.lv).catch(() => null); if (w) VY.data[VY.lv] = w; }
   if (token !== VY.token) return;
   scrollTo({ top: 0, behavior: "instant" });
   const lv = level(VY.lv), units = VY.data?.[VY.lv];
   if (!units){ $("voyage").innerHTML = `<div class="vy-wrap"><p class="vy-panel">Le voyage arrive bientôt pour ce niveau.</p></div>`; return; }
   if (a === "album") return renderAlbum(lv, units, +b || current(lv.id));
-  if (a === "diplome") return renderDiploma(lv, units, Math.min(6, Math.max(1, +b || 1)));
+  if (a === "diplome") return renderDiploma(lv, units, Math.min(units.length, Math.max(1, +b || 1)));
   const u = +a;
-  if (u >= 1 && u <= 6){
+  if (u >= 1 && u <= units.length){
     if (!isOpen(lv.id, u)) return location.replace(`#voyage/${lv.id}`);
-    return playWords(lv, units[u - 1]);
+    return (lv.stage ? playPictures : playWords)(lv, units[u - 1]);
   }
   renderMap(lv, units);
 }
 
 function levelChips(lv, path = ""){
-  return `<div class="vy-lvs" role="group" aria-label="Choisir le niveau">${window.eclair.levels.filter(l => !l.url && VY.data?.[l.id]).map(l =>
+  return `<div class="vy-lvs" role="group" aria-label="Choisir le niveau">${window.eclair.allLevels.filter(l => !l.url && (l.stage || VY.data?.[l.id])).map(l =>
     `<a href="#voyage/${l.id}${path}" class="${l.id === lv.id ? "on" : ""}" ${l.id === lv.id ? 'aria-current="true"' : ""}>${esc(l.name)}</a>`).join("")}</div>`;
 }
 function stats(lv){
-  const st = [1, 2, 3, 4, 5, 6].reduce((t, u) => t + starsOf(lv.id, u), 0);
-  const sk = [1, 2, 3, 4, 5, 6].reduce((t, u) => t + countOf(lv.id, u), 0);
+  const st = all(lv.id).reduce((t, u) => t + starsOf(lv.id, u), 0);
+  const sk = all(lv.id).reduce((t, u) => t + countOf(lv.id, u), 0);
   const d = diplomas(lv.id);
-  return `<div class="vy-stats"><span>⭐ ${st} étoile${st > 1 ? "s" : ""}</span><a href="#voyage/${lv.id}/album">🎟️ ${sk} / 60 autocollants</a><span>🎓 ${d} diplôme${d > 1 ? "s" : ""}</span></div>`;
+  return `<div class="vy-stats"><span>⭐ ${st} étoile${st > 1 ? "s" : ""}</span><a href="#voyage/${lv.id}/album">🎟️ ${sk} / ${count(lv.id) * 10} autocollants</a><span>🎓 ${d} diplôme${d > 1 ? "s" : ""}</span></div>`;
 }
 
 /* ---------- la carte du voyage ---------- */
@@ -96,15 +103,15 @@ function renderMap(lv, units){
   document.title = "Le voyage du cartable volant · " + lv.name + " · L’Éclair du français";
   const cur = current(lv.id), cu = units[cur - 1], d = diplomas(lv.id);
   const done = countOf(lv.id, cur);
-  const msg = d === 6 ? "Bravo ! Tu as terminé tout le voyage. Ton cartable est le roi du ciel 👑"
+  const msg = d === units.length ? "Bravo ! Tu as terminé tout le voyage. Ton cartable est le roi du ciel 👑"
     : done ? `On continue l’escale « ${cu.title} » ! Encore ${10 - done} autocollant${10 - done > 1 ? "s" : ""} pour ton diplôme ${cu.icon}`
     : cur === 1 ? `Bonjour ! Je suis le cartable volant. On part en voyage ? Première escale : « ${cu.title} » ${cu.icon}`
-    : `Allez, on s’envole vers l’escale « ${cu.title} » ! Gagne les autocollants de l’unité ${cur} ${cu.icon}`;
-  const [cx, cy] = POS[cur - 1];
-  const path = "M" + POS.map(([x, y]) => `${x * 12} ${y * 6}`).join(" L");
+    : `Allez, on s’envole vers l’escale « ${cu.title} » ! Gagne les autocollants ${T(lv.id).de} ${cur} ${cu.icon}`;
+  const stops = stopsOf(lv.id), [cx, cy] = stops[cur - 1];
+  const path = "M" + stops.map(([x, y]) => `${x * 12} ${y * 6}`).join(" L");
   $("voyage").innerHTML = `<div class="vy-sky"><div class="vy-wrap">
     <div class="vy-hd">
-      <div><p class="vy-kick">🎒 Le voyage du cartable volant</p><h1>${esc(lv.name)} : 6 escales, 60 autocollants</h1>${levelChips(lv)}</div>
+      <div><p class="vy-kick">🎒 Le voyage du cartable volant</p><h1>${esc(lv.name)} : ${units.length} escales, ${units.length * 10} autocollants</h1>${levelChips(lv)}</div>
       ${stats(lv)}
     </div>
     <div class="vy-talk"><p class="vy-bubble">${esc(msg)}</p>
@@ -116,11 +123,11 @@ function renderMap(lv, units){
       <ol class="vy-stops">${units.map((x, i) => {
         const u = i + 1, open = isOpen(lv.id, u), c = countOf(lv.id, u);
         const cls = c >= 10 ? "done" : u === cur ? "cur" : open ? "open" : "lock";
-        const inner = `<span class="vy-b">${x.icon}${c >= 10 ? '<em class="vy-medal">🎓</em>' : ""}</span><b>Unité ${u}</b><small>${esc(x.title)}</small>
+        const inner = `<span class="vy-b">${x.icon}${c >= 10 ? '<em class="vy-medal">🎓</em>' : ""}</span><b>${T(lv.id).U} ${u}</b><small>${esc(x.title)}</small>
           <span class="vy-st">${open ? starRow(starsOf(lv.id, u)) : "🔒"}</span>${open ? `<span class="vy-n">${c}/10</span>` : ""}`;
-        return `<li class="vy-stop ${cls}" style="--x:${POS[i][0]}%;--y:${POS[i][1]}%">${open
-          ? `<a href="#voyage/${lv.id}/${u}" aria-label="Unité ${u}, ${esc(x.title)} : ${c} autocollants sur 10">${inner}</a>`
-          : `<span aria-label="Unité ${u}, ${esc(x.title)} : fermée. Gagne ${OPEN_AT} autocollants à l’unité ${u - 1}.">${inner}</span>`}
+        return `<li class="vy-stop ${cls}" style="--x:${stops[i][0]}%;--y:${stops[i][1]}%">${open
+          ? `<a href="#voyage/${lv.id}/${u}" aria-label="${T(lv.id).U} ${u}, ${esc(x.title)} : ${c} autocollants sur 10">${inner}</a>`
+          : `<span aria-label="${T(lv.id).U} ${u}, ${esc(x.title)} : fermée. Gagne ${OPEN_AT} autocollants ${T(lv.id).au} ${u - 1}.">${inner}</span>`}
           ${c >= 10 ? `<a class="vy-dlink" href="#voyage/${lv.id}/diplome/${u}">Mon diplôme</a>` : ""}</li>`;
       }).join("")}</ol>
       <div class="vy-cart" style="--x:${cx}%;--y:${cy}%;--dx:${cx < 25 ? "45%" : "-145%"}" aria-hidden="true"><img src="media/ui/cartable-aile-640.webp" alt="" width="640" height="454">${d ? `<span class="vy-rw">${REWARDS.slice(0, d).join("")}</span>` : ""}</div>
@@ -247,31 +254,74 @@ function playWords(lv, unit){
     paint();
   }
 
-  function end(){
-    bars.forEach(b => b.className = "d");
-    const c = countOf(lv.id, unit.n), full = c >= 10, st = starsOf(lv.id, unit.n);
-    const nextOpen = unit.n < 6 && isOpen(lv.id, unit.n + 1);
-    tone(true);
-    stage.innerHTML = `<div class="vy-end" role="status">
-      <h2>${full ? "🎓 Escale réussie !" : "Bravo !"}</h2>
-      <p>Tu as gagné ${won.length} autocollant${won.length > 1 ? "s" : ""} · ${c} / 10 pour l’unité ${unit.n}</p>
-      <div class="vy-won">${won.map((x, k) => `<span class="vy-sk${x.gold ? " gold" : ""}" style="--d:${k * .12}s"><em>${x.e}</em><b>${esc(label(x))}</b></span>`).join("")}</div>
-      <p class="vy-st big">${starRow(st)}</p>
-      <div class="vy-endbtns">
-        ${full ? `<a class="vy-go" href="#voyage/${lv.id}/diplome/${unit.n}">🎓 Mon diplôme</a>` : `<button class="vy-go" type="button" id="vyAgain">▶ Encore 5 mots</button>`}
-        <a class="vy-ghost" href="#voyage/${lv.id}/album/${unit.n}">📒 Mon album</a>
-        ${nextOpen ? `<a class="vy-ghost" href="#voyage/${lv.id}/${unit.n + 1}">Unité ${unit.n + 1} ▸</a>` : ""}
-        <a class="vy-ghost" href="#voyage/${lv.id}">🗺️ La carte</a>
-      </div></div>`;
-    $("vyAgain")?.addEventListener("click", () => playWords(lv, unit));
-    stage.querySelector(".vy-go")?.focus();
-  }
+  const end = () => finish(lv, unit, stage, bars, won, playWords);
   ask();
+}
+
+/* ---------- fin d’une partie ---------- */
+function finish(lv, unit, stage, bars, won, again){
+  bars.forEach(b => b.className = "d");
+  const c = countOf(lv.id, unit.n), full = c >= 10, st = starsOf(lv.id, unit.n);
+  const nextOpen = unit.n < count(lv.id) && isOpen(lv.id, unit.n + 1);
+  tone(true);
+  stage.innerHTML = `<div class="vy-end" role="status">
+    <h2>${full ? "🎓 Escale réussie !" : "Bravo !"}</h2>
+    <p>Tu as gagné ${won.length} autocollant${won.length > 1 ? "s" : ""} · ${c} / 10 ${T(lv.id).pour} ${unit.n}</p>
+    <div class="vy-won">${won.map((x, k) => `<span class="vy-sk${x.gold ? " gold" : ""}" style="--d:${k * .12}s"><em>${face(x)}</em><b>${esc(label(x))}</b></span>`).join("")}</div>
+    <p class="vy-st big">${starRow(st)}</p>
+    <div class="vy-endbtns">
+      ${full ? `<a class="vy-go" href="#voyage/${lv.id}/diplome/${unit.n}">🎓 Mon diplôme</a>` : `<button class="vy-go" type="button" id="vyAgain">▶ Encore 5 ${lv.stage ? "images" : "mots"}</button>`}
+      <a class="vy-ghost" href="#voyage/${lv.id}/album/${unit.n}">📒 Mon album</a>
+      ${nextOpen ? `<a class="vy-ghost" href="#voyage/${lv.id}/${unit.n + 1}">${T(lv.id).U} ${unit.n + 1} ▸</a>` : ""}
+      <a class="vy-ghost" href="#voyage/${lv.id}">🗺️ La carte</a>
+    </div></div>`;
+  $("vyAgain")?.addEventListener("click", () => again(lv, unit));
+  stage.querySelector(".vy-go")?.focus();
+}
+
+/* ---------- le jeu « Images magiques » (maternelle) : on écoute, on touche l’image ---------- */
+function playPictures(lv, unit){
+  document.title = "Images magiques · " + lv.name + " · L’Éclair du français";
+  const have = stickersOf(lv.id, unit.n), of = n => shuffle(unit.words.filter(x => (have[x.w] || 0) === n));
+  const words = [...of(0), ...of(1), ...of(2)].slice(0, ROUND), won = [], token = VY.token;
+  let i = 0, score = 0;
+  $("voyage").innerHTML = `<div class="vy-game"><div class="vy-wrap">
+    <div class="vy-bar"><a class="vy-back" href="#voyage/${lv.id}" aria-label="Revenir à la carte">←</a>
+      <div class="vy-ttl"><h1>✨ Images magiques</h1><small id="vyWhere"></small></div>
+      <div class="vy-prog" aria-hidden="true">${words.map(() => "<i></i>").join("")}</div>
+      <span class="vy-score" id="vyScore">⭐ 0</span></div>
+    <div class="vy-stage vy-pics" id="vyStage"></div></div></div>`;
+  const stage = $("vyStage"), bars = [...document.querySelectorAll(".vy-prog i")];
+  (function ask(){
+    if (token !== VY.token) return;
+    if (i >= words.length) return finish(lv, unit, stage, bars, won, playPictures);
+    const x = words[i], list = shuffle([x, ...window.eclair.petits.others(x, unit.words, lv.id === "ps" ? 2 : 3)]);
+    let errors = 0, locked = false;
+    bars.forEach((b, k) => b.className = k < i ? "d" : k === i ? "c" : "");
+    $("vyWhere").textContent = `${lv.name} · Projet ${unit.n} · ${unit.title} · Image ${i + 1} sur ${words.length}`;
+    const order = `Touche ${window.eclair.petits.low(x.w)}.`;
+    stage.innerHTML = `<button class="vy-ear" id="vySnd" type="button" aria-label="Écouter encore">🔊</button>
+      <p class="vy-order">${window.eclair.frVoice() ? "Écoute et touche la bonne image" : esc(order)}</p>
+      <div class="vy-choice n${list.length}">${list.map((o, k) => `<button type="button" data-k="${k}" aria-label="Image ${k + 1}"><img src="${esc(o.src)}" alt="" draggable="false"></button>`).join("")}</div>
+      <p class="vy-tip" id="vyTip" role="status"></p>`;
+    $("vySnd").onclick = () => say(order);
+    VY.timer = setTimeout(() => token === VY.token && say(order), 350);
+    stage.querySelectorAll(".vy-choice button").forEach(b => b.onclick = () => {
+      if (locked || b.classList.contains("ko")) return;
+      const o = list[+b.dataset.k]; clearTimeout(VY.timer);
+      if (o !== x){ errors++; b.classList.add("ko"); tone(false); $("vyTip").textContent = `Ça, c’est « ${o.w} ». Écoute encore.`; say(`Ça, c’est ${window.eclair.petits.low(o.w)}. ${order}`.replace(/c’est (des|les)/, "ce sont $1")); return; }
+      locked = true; b.classList.add("ok");
+      saveSticker(lv.id, unit.n, x.w, !errors); won.push({ ...x, gold: !errors }); score += errors ? 1 : 2;
+      $("vyScore").textContent = "⭐ " + score; tone(true); say(`Bravo ! ${x.w}.`);
+      $("vyTip").innerHTML = `Bravo ! Tu gagnes l’autocollant « ${esc(x.w)} » ${errors ? "" : "<b>doré</b> "}🎟️`;
+      VY.timer = setTimeout(() => { i++; ask(); }, 2100);
+    });
+  })();
 }
 
 /* ---------- l’album d’autocollants ---------- */
 function renderAlbum(lv, units, u){
-  u = Math.min(6, Math.max(1, u));
+  u = Math.min(units.length, Math.max(1, u));
   document.title = "Mon album d’autocollants · " + lv.name + " · L’Éclair du français";
   const unit = units[u - 1], have = stickersOf(lv.id, u), c = countOf(lv.id, u);
   $("voyage").innerHTML = `<div class="vy-paper"><div class="vy-wrap">
@@ -279,16 +329,16 @@ function renderAlbum(lv, units, u){
       <div class="vy-ttl"><h1>📒 Mon album d’autocollants</h1><small>${esc(lv.name)}</small></div>${stats(lv)}</div>
     ${levelChips(lv, "/album/" + u)}
     <div class="vy-album">
-      <div class="vy-ah"><h2>Unité ${u} · ${esc(unit.title)} ${unit.icon}</h2><span>${c} / 10${c >= 10 ? " · Unité complète !" : ""}</span></div>
-      <div class="vy-utabs" role="group" aria-label="Unités">${units.map((x, k) => `<a href="#voyage/${lv.id}/album/${k + 1}" class="${k + 1 === u ? "on" : ""}" ${k + 1 === u ? 'aria-current="true"' : ""}>Unité ${k + 1} <small>${countOf(lv.id, k + 1)}/10</small></a>`).join("")}</div>
+      <div class="vy-ah"><h2>${T(lv.id).U} ${u} · ${esc(unit.title)} ${unit.icon}</h2><span>${c} / 10${c >= 10 ? ` · ${T(lv.id).U} ${lv.stage ? "complet" : "complète"} !` : ""}</span></div>
+      <div class="vy-utabs" role="group" aria-label="${T(lv.id).U}s">${units.map((x, k) => `<a href="#voyage/${lv.id}/album/${k + 1}" class="${k + 1 === u ? "on" : ""}" ${k + 1 === u ? 'aria-current="true"' : ""}>${T(lv.id).U} ${k + 1} <small>${countOf(lv.id, k + 1)}/10</small></a>`).join("")}</div>
       <div class="vy-grid">${unit.words.map((x, k) => {
         const g = have[x.w];
-        return g ? `<button class="vy-sk${g === 2 ? " gold" : ""}" type="button" data-say="${esc(label(x))}" style="--r:${(k % 2 ? 1 : -1) * (1 + k % 3)}deg"><em>${x.e}</em><b>${esc(label(x))}</b></button>`
-          : `<span class="vy-sk e" style="--r:${(k % 2 ? 1 : -1) * (1 + k % 3)}deg"><em>${x.e}</em><b>???</b></span>`;
+        return g ? `<button class="vy-sk${g === 2 ? " gold" : ""}" type="button" data-say="${esc(label(x))}" style="--r:${(k % 2 ? 1 : -1) * (1 + k % 3)}deg"><em>${face(x)}</em><b>${esc(label(x))}</b></button>`
+          : `<span class="vy-sk e" style="--r:${(k % 2 ? 1 : -1) * (1 + k % 3)}deg"><em>${face(x)}</em><b>???</b></span>`;
       }).join("")}</div>
-      <p class="vy-legend"><b>★</b> Autocollant doré : mot écrit sans erreur et sans aide.</p>
+      <p class="vy-legend"><b>★</b> Autocollant doré : ${lv.stage ? "image trouvée du premier coup" : "mot écrit sans erreur et sans aide"}.</p>
       <div class="vy-endbtns">
-        ${isOpen(lv.id, u) ? `<a class="vy-go" href="#voyage/${lv.id}/${u}">✨ ${c >= 10 ? "Rejouer pour les autocollants dorés" : "Gagner des autocollants"}</a>` : `<span class="vy-lock">🔒 Gagne ${OPEN_AT} autocollants à l’unité ${u - 1} pour ouvrir cette escale.</span>`}
+        ${isOpen(lv.id, u) ? `<a class="vy-go" href="#voyage/${lv.id}/${u}">✨ ${c >= 10 ? "Rejouer pour les autocollants dorés" : "Gagner des autocollants"}</a>` : `<span class="vy-lock">🔒 Gagne ${OPEN_AT} autocollants ${T(lv.id).au} ${u - 1} pour ouvrir cette escale.</span>`}
         ${c >= 10 ? `<a class="vy-ghost" href="#voyage/${lv.id}/diplome/${u}">🎓 Mon diplôme</a>` : ""}
       </div>
     </div></div></div>`;
@@ -298,10 +348,10 @@ function renderAlbum(lv, units, u){
 /* ---------- le diplôme de fin d’unité ---------- */
 function renderDiploma(lv, units, u){
   const unit = units[u - 1], c = countOf(lv.id, u);
-  document.title = "Diplôme · Unité " + u + " · " + lv.name + " · L’Éclair du français";
+  document.title = "Diplôme · " + T(lv.id).U + " " + u + " · " + lv.name + " · L’Éclair du français";
   if (c < 10){
     $("voyage").innerHTML = `<div class="vy-paper"><div class="vy-wrap"><div class="vy-album vy-center">
-      <h2>🎓 Le diplôme de l’unité ${u}</h2><p>Gagne les 10 autocollants de l’unité ${u} (${esc(unit.title)}) pour recevoir ton diplôme. Tu en as ${c}.</p>
+      <h2>🎓 Le diplôme ${T(lv.id).de} ${u}</h2><p>Gagne les 10 autocollants ${T(lv.id).de} ${u} (${esc(unit.title)}) pour recevoir ton diplôme. Tu en as ${c}.</p>
       <div class="vy-endbtns">${isOpen(lv.id, u) ? `<a class="vy-go" href="#voyage/${lv.id}/${u}">✨ Jouer</a>` : ""}<a class="vy-ghost" href="#voyage/${lv.id}">🗺️ La carte</a></div></div></div></div>`;
     return;
   }
@@ -310,14 +360,14 @@ function renderDiploma(lv, units, u){
   const rw = REWARDS[Math.min(5, diplomas(lv.id) - 1)];
   $("voyage").innerHTML = `<div class="vy-paper"><div class="vy-wrap vy-dwrap">
     <div class="vy-bar light vy-noprint"><a class="vy-back" href="#voyage/${lv.id}" aria-label="Revenir à la carte">←</a>
-      <div class="vy-ttl"><h1>🎓 Mon diplôme</h1><small>${esc(lv.name)} · Unité ${u}</small></div></div>
+      <div class="vy-ttl"><h1>🎓 Mon diplôme</h1><small>${esc(lv.name)} · ${T(lv.id).U} ${u}</small></div></div>
     <div class="vy-dgrid">
       <div class="vy-dip"><div class="vy-inner">
         <small>L’ÉCLAIR DU FRANÇAIS</small><h2>Diplôme</h2>
-        <p>de fin de l’unité ${u} · ${esc(unit.title)}<br>décerné à</p>
+        <p>de fin ${T(lv.id).de} ${u} · ${esc(unit.title)}<br>décerné à</p>
         <div class="vy-nm" id="vyNm">${esc(name) || "&nbsp;"}</div>
-        <p>pour avoir écouté, lu et écrit les 10 mots de l’unité ${u}. Bravo, champion·ne !</p>
-        <div class="vy-row">${unit.words.map(x => `<span title="${esc(label(x))}">${x.e}</span>`).join("")}</div>
+        <p>pour avoir ${lv.stage ? "écouté et reconnu" : "écouté, lu et écrit"} les 10 mots ${T(lv.id).de} ${u}. Bravo, champion·ne !</p>
+        <div class="vy-row">${unit.words.map(x => `<span title="${esc(label(x))}">${face(x)}</span>`).join("")}</div>
         <div class="vy-row big">${"⭐".repeat(starsOf(lv.id, u))}</div>
         <div class="vy-seal"><img src="media/ui/cartable-aile-640.webp" alt="" width="640" height="454"><span>${esc(lv.name)} · ${esc(date)}<br>Signé : le cartable volant</span><div class="vy-m" aria-hidden="true">🎓</div></div>
       </div></div>
@@ -325,7 +375,7 @@ function renderDiploma(lv, units, u){
         <label class="vy-name">Ton prénom<input id="vyName" type="text" maxlength="30" autocomplete="given-name" value="${esc(name)}" placeholder="Écris ton prénom"></label>
         <div class="vy-btns"><button class="vy-go" type="button" id="vyPrint">🖨️ Imprimer</button><button class="vy-wa" type="button" id="vyShare">📲 Envoyer aux parents</button></div>
         <p class="vy-gift">🎁 Nouveau cadeau pour ton cartable : ${rw}</p>
-        <div class="vy-endbtns">${u < 6 ? `<a class="vy-ghost" href="#voyage/${lv.id}/${u + 1}">Escale suivante : unité ${u + 1} ▸</a>` : ""}<a class="vy-ghost" href="#voyage/${lv.id}/album/${u}">📒 Mon album</a></div>
+        <div class="vy-endbtns">${u < units.length ? `<a class="vy-ghost" href="#voyage/${lv.id}/${u + 1}">Escale suivante : ${T(lv.id).U.toLowerCase()} ${u + 1} ▸</a>` : ""}<a class="vy-ghost" href="#voyage/${lv.id}/album/${u}">📒 Mon album</a></div>
       </div>
     </div></div></div>`;
   const input = $("vyName");
@@ -333,7 +383,7 @@ function renderDiploma(lv, units, u){
   $("vyPrint").onclick = () => print();
   $("vyShare").onclick = async () => {
     const who = input.value.trim() || "Mon enfant";
-    const text = `🎓 ${who} a obtenu le diplôme de l’unité ${u} (${unit.title}) du manuel ${lv.name} sur L’Éclair du français ! ⭐`;
+    const text = `🎓 ${who} a obtenu le diplôme ${T(lv.id).de} ${u} (${unit.title}) ${lv.stage ? "de la" : "du manuel"} ${lv.name} sur L’Éclair du français ! ⭐`;
     const url = location.origin + location.pathname;
     if (navigator.share){ try { await navigator.share({ title: "Diplôme · L’Éclair du français", text, url }); return; } catch (e){ if (e?.name === "AbortError") return; } }
     open("https://wa.me/?text=" + encodeURIComponent(text + " " + url), "_blank", "noopener");

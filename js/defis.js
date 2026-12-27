@@ -1,4 +1,5 @@
 /* L’Éclair du français — « Les défis de l’éclair » : 4 jeux faits avec le contenu des manuels (CP → CE6).
+   En maternelle, les jeux se font avec les images des livres, sans rien à lire : js/petits.js.
    Les questions, les dialogues, les poésies et les chants viennent de data/<niveau>-activities.json. */
 "use strict";
 {
@@ -14,13 +15,15 @@ const DF_GAMES = [
   { id: "mot", name: "Le mot mystère", icon: "🔤", cls: "c4", src: "Mots des dialogues",
     text: "Un mot manque dans la phrase : remets ses lettres dans l’ordre." }
 ];
+/* maternelle : trois projets et d’autres jeux ; au primaire : six unités */
+const small = () => !!level(DF.lv)?.stage, last = () => small() ? 3 : 6, part = () => small() ? "Projet" : "Unité", games = () => small() ? window.eclair.petits.games : DF_GAMES;
 const dfStars = () => store.get("defis") || {};
 function dfSaveStars(game, n){
   const all = dfStars(), k = `${DF.lv}-${DF.u}-${game}`;
   if ((all[k] || 0) < n){ all[k] = n; store.set("defis", all); }
   window.eclair.trace?.("defis", k);
 }
-const dfStarOf = (game, lv = DF.lv, u = DF.u) => dfStars()[`${lv}-${u}-${game}`] || 0;
+const dfStarOf = (game, lv = DF.lv, u = DF.u) => game === "touche" ? (store.get(`imagier.${lv}-${u}`) ? 3 : 0) : dfStars()[`${lv}-${u}-${game}`] || 0;
 const dfTotal = () => Object.values(dfStars()).reduce((a, b) => a + b, 0);
 const shuffle = arr => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--){ const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const starsTxt = n => `<b>${"★".repeat(n)}</b><i>${"★".repeat(3 - n)}</i>`;
@@ -120,37 +123,38 @@ async function renderDefis(h){
   document.body.classList.add("in-defis");
   document.querySelector('.tabs a[href="#defis"]')?.setAttribute("aria-current", "page");
   const [, lvId, u, game] = h.split("/");
-  const last = store.get("last");
-  DF.lv = level(lvId)?.id || level(store.get("defisLv"))?.id || level(last?.level)?.id || window.eclair.levels.find(l => !l.url)?.id;
-  DF.u = Math.min(6, Math.max(1, +u || store.get("defisU") || 1));
+  const recent = store.get("last");
+  DF.lv = level(lvId)?.id || level(store.get("defisLv"))?.id || level(recent?.level)?.id || window.eclair.levels.find(l => !l.url)?.id;
+  DF.u = Math.min(last(), Math.max(1, +u || store.get("defisU") || 1));
   store.set("defisLv", DF.lv); store.set("defisU", DF.u);
   const lv = level(DF.lv);
   const token = ++DF.token;
-  DF.acts = await getJSON(lv.activities).catch(() => []);
+  DF.acts = small() ? [] : await getJSON(lv.activities).catch(() => []);
+  DF.words = small() ? (await getJSON(`data/${DF.lv}-imagier.json`).catch(() => null))?.[DF.u]?.words || [] : null;
   if (token !== DF.token) return;
   scrollTo({ top: 0, behavior: "instant" });
-  const g = DF_GAMES.find(x => x.id === game);
+  const g = games().find(x => x.id === game && !x.link);
   if (g){ document.title = g.name + " · " + lv.name + " · L’Éclair du français"; return playGame(g, lv); }
   document.title = "Les défis de l’éclair · L’Éclair du français";
   const el = $("defis");
-  const lvs = window.eclair.levels.filter(l => !l.url);
+  const lvs = window.eclair.allLevels.filter(l => !l.url);
   el.innerHTML = `<div class="df-wrap">
     <div class="df-hero">
       <div>
         <p class="df-kicker">⚡ Les défis de l’éclair</p>
-        <h1>Tu as fini l’unité ${DF.u} ?<br><em>Relève les défis !</em></h1>
-        <p class="df-lead">Des jeux faits avec les textes, les dialogues et les poésies de ton manuel, du CP au CE6.</p>
+        <h1>Tu as fini ${small() ? "le projet" : "l’unité"} ${DF.u} ?<br><em>Relève les défis !</em></h1>
+        <p class="df-lead">${small() ? "Des jeux à écouter, faits avec les images de tes livres. Rien à lire !" : "Des jeux faits avec les textes, les dialogues et les poésies de ton manuel."}</p>
         <div class="df-row" role="group" aria-label="Choisir le niveau">${lvs.map(l => `<a class="df-chip${l.id === DF.lv ? " on" : ""}" href="#defis/${l.id}/${DF.u}" ${l.id === DF.lv ? 'aria-current="true"' : ""}>${esc(l.name)}</a>`).join("")}</div>
-        <div class="df-row df-units" role="group" aria-label="Choisir l’unité">${[1, 2, 3, 4, 5, 6].map(n => {
-          const s = DF_GAMES.reduce((t, g) => t + dfStarOf(g.id, DF.lv, n), 0);
-          return `<a class="df-unit${n === DF.u ? " on" : ""}" href="#defis/${DF.lv}/${n}" ${n === DF.u ? 'aria-current="true"' : ""}>Unité ${n}${s ? `<small>★ ${s}</small>` : ""}</a>`;
+        <div class="df-row df-units" role="group" aria-label="${small() ? "Choisir le projet" : "Choisir l’unité"}">${Array.from({ length: last() }, (_, i) => i + 1).map(n => {
+          const s = games().reduce((t, g) => t + dfStarOf(g.id, DF.lv, n), 0);
+          return `<a class="df-unit${n === DF.u ? " on" : ""}" href="#defis/${DF.lv}/${n}" ${n === DF.u ? 'aria-current="true"' : ""}>${part()} ${n}${s ? `<small>★ ${s}</small>` : ""}</a>`;
         }).join("")}</div>
       </div>
       <div class="df-art"><img src="media/ui/cartable-aile-640.webp" alt="" width="640" height="454"><span class="df-total">⭐ ${dfTotal()} étoile${dfTotal() > 1 ? "s" : ""}</span></div>
     </div>
-    <div class="df-grid">${DF_GAMES.map(g => {
+    <div class="df-grid">${games().map(g => {
       const s = dfStarOf(g.id);
-      return `<a class="df-card ${g.cls}" href="#defis/${DF.lv}/${DF.u}/${g.id}">
+      return `<a class="df-card ${g.cls}" href="#${g.link ? g.link(DF.lv, DF.u) : `defis/${DF.lv}/${DF.u}/${g.id}`}">
         ${s ? "" : '<span class="df-new">À jouer</span>'}
         <span class="df-ico" aria-hidden="true">${g.icon}</span><h2>${esc(g.name)}</h2><p>${esc(g.text)}</p>
         <span class="df-src">${esc(g.src)}</span>
@@ -163,7 +167,7 @@ function gameShell(g, lv, hud){
   const el = $("defis");
   el.innerHTML = `<div class="df-wrap df-game g-${g.id}">
     <div class="df-top"><a class="df-back" href="#defis/${lv.id}/${DF.u}" aria-label="Revenir aux défis">←</a>
-      <div class="df-title"><h1>${g.icon} ${esc(g.name)}</h1><small>${esc(lv.name)} · Unité ${DF.u}</small></div>
+      <div class="df-title"><h1>${g.icon} ${esc(g.name)}</h1><small>${esc(lv.name)} · ${part()} ${DF.u}</small></div>
       <div class="df-hud" id="dfHud">${hud || ""}</div></div>
     <div id="dfStage"></div></div>`;
   return $("dfStage");
@@ -180,12 +184,13 @@ function finish(g, stage, score, total){
     <h2>${msg}</h2><p>${score} sur ${total}</p>
     <div class="df-endbtns"><button class="btn btn-gold" type="button" id="dfAgain">↻ Rejouer</button>
     <a class="btn df-ghost" href="#defis/${DF.lv}/${DF.u}">Autres défis</a>
-    ${DF.u < 6 ? `<a class="btn df-ghost" href="#defis/${DF.lv}/${DF.u + 1}/${g.id}">Unité ${DF.u + 1} ▸</a>` : ""}</div></div>`;
+    ${DF.u < last() ? `<a class="btn df-ghost" href="#defis/${DF.lv}/${DF.u + 1}/${g.id}">${part()} ${DF.u + 1} ▸</a>` : ""}</div></div>`;
   $("dfAgain").onclick = () => playGame(g, level(DF.lv));
   $("dfAgain").focus();
 }
 function playGame(g, lv){
   defisStop();
+  if (g.play) return g.play(gameShell(g, lv), DF.words, { lv, say: dfSay, tone: dfTone, finish: (score, total) => finish(g, $("dfStage"), score, total) });
   ({ course: gameCourse, qui: gameWho, poesie: gamePoem, mot: gameWord })[g.id](g, lv);
 }
 
