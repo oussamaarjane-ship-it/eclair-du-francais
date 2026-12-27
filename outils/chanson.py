@@ -8,7 +8,8 @@ import json, re, shutil, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-HORS_LIVRE = {"ps-u01-p004-chant", "ps-u02-p068-chant", "ps-u03-p132-chant", "ms-u01-p008-chant"}   # paroles absentes du livre : la page garde sa lecture
+# paroles absentes du livre : la page garde sa lecture ; place du bouton (x, y en % de la page) s’il gênerait en haut au milieu
+HORS_LIVRE = {"ps-u01-p004-chant": None, "ps-u02-p068-chant": None, "ps-u03-p132-chant": None, "ms-u01-p008-chant": [77, 11.5]}
 # lettres écrites comme elles se prononcent pour l’outil de musique : à remettre comme dans le livre avant l’ajout
 PHONETIQUE = {"gs-u02-p083-comptine", "gs-u02-p085-comptine", "gs-u03-p119-comptine"}
 
@@ -39,6 +40,8 @@ act = {"id": name, "level": lv, "unit": int(unit), "printedPage": page - book["s
        "art": {"src": f"media/{lv}/unites/u{book['n']}.webp", "w": 512, "h": 512, "alt": ""}}
 if name in HORS_LIVRE:
     act["extra"] = True
+    if HORS_LIVRE[name]:
+        act["at"] = HORS_LIVRE[name]
 path = ROOT / f"data/{lv}-activities.json"
 acts = [a for a in json.loads(path.read_text()) if a["id"] != name] + [act]
 path.write_text(json.dumps(sorted(acts, key=lambda a: (a["pdfPage"], a["id"])), ensure_ascii=False, separators=(",", ":")) + "\n")

@@ -133,7 +133,7 @@ function paper(n){
   const mots = S.toc?.books ? Object.values(S.imagier || {}).flatMap(p => p.words).filter(w => w.p === n).map(w => { const [x, y, a, b] = w.b; return `<button class="lv-mot" type="button" data-mot="${esc(w.w)}" style="left:${x * 100}%;top:${y * 100}%;width:${a * 100}%;height:${b * 100}%" aria-label="Écouter : ${esc(w.w)}"></button>`; }).join("") : "";
   const lesson = Object.entries(S.lessons || {}).find(([, l]) => l.page === n);
   const son = lesson ? `<a class="lv-play lv-lesson" href="#${S.lv.id}-lecon-${lesson[0]}" aria-label="Leçon interactive : ${esc(lesson[1].title)}" title="Leçon interactive : ${esc(lesson[1].title)}">[${esc(lesson[1].sound)}]</a>` : "";
-  const songs = E.page.acts.filter(a => a.pdfPage === n && a.extra).map(a => `<button class="lv-song" type="button" data-song="${a.id}" aria-label="Écouter la chanson : ${esc(a.title)}">${svg("chant")}Je chante</button>`).join("");
+  const songs = E.page.acts.filter(a => a.pdfPage === n && a.extra).map(a => `<button class="lv-song" type="button" data-song="${a.id}"${a.at ? ` style="left:${a.at[0]}%;top:${a.at[1]}%"` : ""} aria-label="Écouter la chanson : ${esc(a.title)}">${svg("chant")}Je chante</button>`).join("");
   return `<div class="lv-page" id="fp-${n}" data-p="${n}"><div class="fp-paper"${o ? ' data-canread="1"' : ""}><img src="${E.pageSrc(S.lv.id, n)}" alt="Page ${num(n)} du ${S.book ? "livre" : "manuel"} ${esc(S.lv.name)}" width="1001" height="1415" draggable="false" decoding="async">${zones}${spots}${mots}</div>${badge}${son}${songs}</div>`;
 }
 function draw(){
