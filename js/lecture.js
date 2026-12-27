@@ -70,7 +70,7 @@ async function open(lv, page){
   const oral = here.find(a => a.type === "oral" && a.dialogue?.length), poem = here.find(a => (a.type === "poesie" || a.type === "chant") && (a.lines || a.lyrics)?.length);
   let items;
   let pan = 0;
-  if (oral) items = oral.dialogue.map(d => { if (d.panel != null) pan = d.panel; const [kind, k] = E.castOf(oral, d.role); return { text: d.text, kind, k, who: d.role < 0 ? "Le conteur" : oral.roles[d.role], b: oral.hotspot, pic: oral.panels?.length > 1 ? oral.panels[pan]?.src : "" }; });
+  if (oral) items = oral.dialogue.map(d => { if (d.panel != null) pan = d.panel; const [kind, k] = E.castOf(oral, d.role); return { text: d.text, rec: d.audio, kind, k, who: d.role < 0 ? "Le conteur" : oral.roles[d.role], b: oral.hotspot, pic: oral.panels?.length > 1 ? oral.panels[pan]?.src : "" }; });
   else if (poem) items = (poem.lines || poem.lyrics).filter(Boolean).map(text => ({ text, kind: "reader", k: 0, b: poem.hotspot }));
   else items = (read[page] || []).slice().sort((x, y) => x.b[1] - y.b[1] || x.b[0] - y.b[0])
     .flatMap(z => (z.s ? [z.t] : E.sentences(z.t)).map(text => ({ text, say: z.s, kind: "reader", k: 0, b: z.b, d: z.d })));
@@ -153,9 +153,9 @@ function lit(on, sel){
 /* sel : ce qui s’allume. words : boutons à suivre un par un quand la voix donne la position du mot ; sinon tout le bloc reste allumé. */
 function speak(text, sel, { words, role } = {}){
   if (R.state === "rec") stopRec();
-  hush(); const t = token, it = G.items[G.i], u = E.utter(text, role ? it.kind : "reader", role ? it.k : 0, G.lv);
+  hush(); const t = token, it = G.items[G.i], u = E.utter(text, role ? it.kind : "reader", role ? it.k : 0, G.lv, role ? it.rec : undefined);
   if (!u) return msg("Aucune voix française sur cet appareil. Demande à un adulte de lire avec toi.");
-  if (!G.slow) u.rate = Math.min(1, u.rate * 1.3);
+  if (u.rec) u.rate = G.slow ? .85 : 1; else if (!G.slow) u.rate = Math.min(1, u.rate * 1.3);
   if (words){
     const starts = [...text.matchAll(/[A-Za-zÀ-ÿœŒ][A-Za-zÀ-ÿœŒ'’-]*/g)].map(m => m.index);
     if (starts.length === words.length) u.onboundary = e => {
@@ -166,7 +166,7 @@ function speak(text, sel, { words, role } = {}){
   }
   u.onend = () => { if (t === token) lit(false); };
   u.onerror = () => { if (t === token){ lit(false); msg("La voix est indisponible. Vérifie le son de l’appareil."); } };
-  msg(""); lit(true, sel); speechSynthesis.speak(u);
+  msg(""); lit(true, sel); E.speak(u);
 }
 const msg = t => { const m = q("#gdMsg"); if (m) m.textContent = t; };
 const playing = () => q(".gd-text")?.classList.contains("now") || !!q(".gd-text .now");

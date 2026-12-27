@@ -82,58 +82,71 @@
    {
     "role": -1,
     "text": "Image 1. Mila et Imam sont dans le salon avec Maman. Ils pensent à leur école.",
-    "panel": 0
+    "panel": 0,
+    "audio": "media/cp/voix/cp-u01-p012-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Maman, est-ce que nous pouvons aller à l’école demain ?"
+    "text": "Maman, est-ce que nous pouvons aller à l’école demain ?",
+    "audio": "media/cp/voix/cp-u01-p012-oral-01.mp3"
    },
    {
     "role": 2,
-    "text": "Oui, mes chéris. Demain, c’est la rentrée !"
+    "text": "Oui, mes chéris. Demain, c’est la rentrée !",
+    "audio": "media/cp/voix/cp-u01-p012-oral-02.mp3"
    },
    {
     "role": -1,
     "text": "Image 2. Mila imagine la maîtresse et les élèves devant la classe.",
-    "panel": 1
+    "panel": 1,
+    "audio": "media/cp/voix/cp-u01-p012-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Est-ce que je peux dire bonjour à la maîtresse ?"
+    "text": "Est-ce que je peux dire bonjour à la maîtresse ?",
+    "audio": "media/cp/voix/cp-u01-p012-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Bien sûr, Mila. Il faut toujours dire bonjour."
+    "text": "Bien sûr, Mila. Il faut toujours dire bonjour.",
+    "audio": "media/cp/voix/cp-u01-p012-oral-05.mp3"
    },
    {
     "role": -1,
     "text": "Image 3. Imam pense à son cartable rouge, à ses jouets et à son ballon.",
-    "panel": 2
+    "panel": 2,
+    "audio": "media/cp/voix/cp-u01-p012-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Maman, est-ce que je peux emporter mon ballon ?"
+    "text": "Maman, est-ce que je peux emporter mon ballon ?",
+    "audio": "media/cp/voix/cp-u01-p012-oral-07.mp3"
    },
    {
     "role": 2,
-    "text": "Non, Imam. Le ballon reste à la maison. Prends seulement ton cartable."
+    "text": "Non, Imam. Le ballon reste à la maison. Prends seulement ton cartable.",
+    "audio": "media/cp/voix/cp-u01-p012-oral-08.mp3"
    },
    {
     "role": -1,
     "text": "Image 4. Les enfants imaginent la classe : les élèves sont assis à leur table.",
-    "panel": 3
+    "panel": 3,
+    "audio": "media/cp/voix/cp-u01-p012-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Et en classe, est-ce que je peux m’asseoir près de Mila ?"
+    "text": "Et en classe, est-ce que je peux m’asseoir près de Mila ?",
+    "audio": "media/cp/voix/cp-u01-p012-oral-10.mp3"
    },
    {
     "role": 2,
-    "text": "Demande la permission à la maîtresse, Imam."
+    "text": "Demande la permission à la maîtresse, Imam.",
+    "audio": "media/cp/voix/cp-u01-p012-oral-11.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, Maman !"
+    "text": "Merci, Maman !",
+    "audio": "media/cp/voix/cp-u01-p012-oral-12.mp3"
    }
   ],
   "adaptation": true,
@@ -243,47 +256,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. C’est le premier jour d’école. Quatre enfants sont devant le tableau."
+    "text": "Image 1. C’est le premier jour d’école. Quatre enfants sont devant le tableau.",
+    "audio": "media/cp/voix/cp-u01-p020-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour ! Je m’appelle Mila. J’ai six ans."
+    "text": "Bonjour ! Je m’appelle Mila. J’ai six ans.",
+    "audio": "media/cp/voix/cp-u01-p020-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Moi, c’est Imam. Je suis nouveau dans cette école."
+    "text": "Moi, c’est Imam. Je suis nouveau dans cette école.",
+    "audio": "media/cp/voix/cp-u01-p020-oral-02.mp3"
    },
    {
     "role": 2,
-    "text": "Je m’appelle Lina. Et toi, comment tu t’appelles ?"
+    "text": "Je m’appelle Lina. Et toi, comment tu t’appelles ?",
+    "audio": "media/cp/voix/cp-u01-p020-oral-03.mp3"
    },
    {
     "role": 3,
-    "text": "Je m’appelle Sara. Je suis contente d’être ici !"
+    "text": "Je m’appelle Sara. Je suis contente d’être ici !",
+    "audio": "media/cp/voix/cp-u01-p020-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Les élèves sont assis à leur table. Sara lève la main."
+    "text": "Image 2. Les élèves sont assis à leur table. Sara lève la main.",
+    "audio": "media/cp/voix/cp-u01-p020-oral-05.mp3"
    },
    {
     "role": 3,
-    "text": "Imam, tu veux travailler avec nous ?"
+    "text": "Imam, tu veux travailler avec nous ?",
+    "audio": "media/cp/voix/cp-u01-p020-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Oui, avec plaisir !"
+    "text": "Oui, avec plaisir !",
+    "audio": "media/cp/voix/cp-u01-p020-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Imam est assis avec ses nouveaux amis. Mila le présente."
+    "text": "Image 3. Imam est assis avec ses nouveaux amis. Mila le présente.",
+    "audio": "media/cp/voix/cp-u01-p020-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Voici Imam, notre nouvel ami. Il est gentil."
+    "text": "Voici Imam, notre nouvel ami. Il est gentil.",
+    "audio": "media/cp/voix/cp-u01-p020-oral-09.mp3"
    },
    {
     "role": 2,
-    "text": "Bienvenue, Imam !"
+    "text": "Bienvenue, Imam !",
+    "audio": "media/cp/voix/cp-u01-p020-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -370,51 +394,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Sara et Mila portent une blouse blanche. Elles se disent bonjour."
+    "text": "Image 1. Sara et Mila portent une blouse blanche. Elles se disent bonjour.",
+    "audio": "media/cp/voix/cp-u01-p030-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, Mila ! Tu sais ce qu’on fait aujourd’hui ?"
+    "text": "Bonjour, Mila ! Tu sais ce qu’on fait aujourd’hui ?",
+    "audio": "media/cp/voix/cp-u01-p030-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Bonjour, Sara ! Je ne sais pas. On va demander à Imam."
+    "text": "Bonjour, Sara ! Je ne sais pas. On va demander à Imam.",
+    "audio": "media/cp/voix/cp-u01-p030-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Imam sort de la classe. Les filles l’attendent devant la porte."
+    "text": "Image 2. Imam sort de la classe. Les filles l’attendent devant la porte.",
+    "audio": "media/cp/voix/cp-u01-p030-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Imam, quel est le programme de la journée ?"
+    "text": "Imam, quel est le programme de la journée ?",
+    "audio": "media/cp/voix/cp-u01-p030-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "D’abord, on lit une histoire. Ensuite, on fait du dessin."
+    "text": "D’abord, on lit une histoire. Ensuite, on fait du dessin.",
+    "audio": "media/cp/voix/cp-u01-p030-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Et après le dessin ?"
+    "text": "Et après le dessin ?",
+    "audio": "media/cp/voix/cp-u01-p030-oral-06.mp3"
    },
    {
     "role": 2,
-    "text": "Après, c’est la récréation dans la cour !"
+    "text": "Après, c’est la récréation dans la cour !",
+    "audio": "media/cp/voix/cp-u01-p030-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Lina et ses amis voient un garçon tout seul dans le couloir."
+    "text": "Image 3. Lina et ses amis voient un garçon tout seul dans le couloir.",
+    "audio": "media/cp/voix/cp-u01-p030-oral-08.mp3"
    },
    {
     "role": 3,
-    "text": "Regardez ! Il y a un nouveau. Il s’appelle Naël."
+    "text": "Regardez ! Il y a un nouveau. Il s’appelle Naël.",
+    "audio": "media/cp/voix/cp-u01-p030-oral-09.mp3"
    },
    {
     "role": 4,
-    "text": "Bonjour ! Qu’est-ce que vous faites aujourd’hui ?"
+    "text": "Bonjour ! Qu’est-ce que vous faites aujourd’hui ?",
+    "audio": "media/cp/voix/cp-u01-p030-oral-10.mp3"
    },
    {
     "role": 2,
-    "text": "On lit, on dessine et on joue. Viens avec nous !"
+    "text": "On lit, on dessine et on joue. Viens avec nous !",
+    "audio": "media/cp/voix/cp-u01-p030-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -562,43 +598,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. À l’école, Imam saigne du nez. Il pleure et va à l’infirmerie."
+    "text": "Image 1. À l’école, Imam saigne du nez. Il pleure et va à l’infirmerie.",
+    "audio": "media/cp/voix/cp-u02-p044-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Aïe ! J’ai mal ! Mon nez saigne !"
+    "text": "Aïe ! J’ai mal ! Mon nez saigne !",
+    "audio": "media/cp/voix/cp-u02-p044-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. L’infirmière prend un mouchoir pour aider Imam."
+    "text": "Image 2. L’infirmière prend un mouchoir pour aider Imam.",
+    "audio": "media/cp/voix/cp-u02-p044-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "N’aie pas peur. Où as-tu mal ?"
+    "text": "N’aie pas peur. Où as-tu mal ?",
+    "audio": "media/cp/voix/cp-u02-p044-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "J’ai mal au nez. Je suis tombé dans la cour."
+    "text": "J’ai mal au nez. Je suis tombé dans la cour.",
+    "audio": "media/cp/voix/cp-u02-p044-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Penche un peu la tête en avant. Je mets ce mouchoir."
+    "text": "Penche un peu la tête en avant. Je mets ce mouchoir.",
+    "audio": "media/cp/voix/cp-u02-p044-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Imam est assis sur le lit. L’infirmière lui donne un verre d’eau."
+    "text": "Image 3. Imam est assis sur le lit. L’infirmière lui donne un verre d’eau.",
+    "audio": "media/cp/voix/cp-u02-p044-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Voilà, le sang s’arrête. Bois un peu d’eau."
+    "text": "Voilà, le sang s’arrête. Bois un peu d’eau.",
+    "audio": "media/cp/voix/cp-u02-p044-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, madame. J’ai moins mal maintenant."
+    "text": "Merci, madame. J’ai moins mal maintenant.",
+    "audio": "media/cp/voix/cp-u02-p044-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Repose-toi un peu, puis tu retournes en classe."
+    "text": "Repose-toi un peu, puis tu retournes en classe.",
+    "audio": "media/cp/voix/cp-u02-p044-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -681,47 +727,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Imam est malade. Il est dans son lit avec un pansement sur le nez. Maman et Papa viennent le voir."
+    "text": "Image 1. Imam est malade. Il est dans son lit avec un pansement sur le nez. Maman et Papa viennent le voir.",
+    "audio": "media/cp/voix/cp-u02-p052-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Comment vas-tu, mon chéri ?"
+    "text": "Comment vas-tu, mon chéri ?",
+    "audio": "media/cp/voix/cp-u02-p052-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "J’ai encore un peu mal, Maman."
+    "text": "J’ai encore un peu mal, Maman.",
+    "audio": "media/cp/voix/cp-u02-p052-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Papa est assis près d’Imam."
+    "text": "Image 2. Papa est assis près d’Imam.",
+    "audio": "media/cp/voix/cp-u02-p052-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Papa, je peux jouer avec la tablette ?"
+    "text": "Papa, je peux jouer avec la tablette ?",
+    "audio": "media/cp/voix/cp-u02-p052-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Non, Imam. Tu dois te reposer."
+    "text": "Non, Imam. Tu dois te reposer.",
+    "audio": "media/cp/voix/cp-u02-p052-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Et demain, je peux aller à l’école ?"
+    "text": "Et demain, je peux aller à l’école ?",
+    "audio": "media/cp/voix/cp-u02-p052-oral-06.mp3"
    },
    {
     "role": 2,
-    "text": "Non, pas demain. Tu restes à la maison jusqu’à ce que tu sois guéri."
+    "text": "Non, pas demain. Tu restes à la maison jusqu’à ce que tu sois guéri.",
+    "audio": "media/cp/voix/cp-u02-p052-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Maman apporte un plateau avec un fruit et un bol de soupe."
+    "text": "Image 3. Maman apporte un plateau avec un fruit et un bol de soupe.",
+    "audio": "media/cp/voix/cp-u02-p052-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Tiens, voici ta soupe et une pomme."
+    "text": "Tiens, voici ta soupe et une pomme.",
+    "audio": "media/cp/voix/cp-u02-p052-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, Maman !"
+    "text": "Merci, Maman !",
+    "audio": "media/cp/voix/cp-u02-p052-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -807,51 +864,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Dans la cuisine, Maman et Grand-mère préparent un bon repas. Imam et Mila goûtent le pain."
+    "text": "Image 1. Dans la cuisine, Maman et Grand-mère préparent un bon repas. Imam et Mila goûtent le pain.",
+    "audio": "media/cp/voix/cp-u02-p062-oral-00.mp3"
    },
    {
     "role": 2,
-    "text": "Imam, tu peux mettre la table, s’il te plaît ?"
+    "text": "Imam, tu peux mettre la table, s’il te plaît ?",
+    "audio": "media/cp/voix/cp-u02-p062-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Oui, Maman ! Je mets les assiettes et les verres."
+    "text": "Oui, Maman ! Je mets les assiettes et les verres.",
+    "audio": "media/cp/voix/cp-u02-p062-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Toute la famille est autour de la table. Il y a un gâteau et du jus."
+    "text": "Image 2. Toute la famille est autour de la table. Il y a un gâteau et du jus.",
+    "audio": "media/cp/voix/cp-u02-p062-oral-03.mp3"
    },
    {
     "role": 3,
-    "text": "Bravo, Imam ! La table est très belle."
+    "text": "Bravo, Imam ! La table est très belle.",
+    "audio": "media/cp/voix/cp-u02-p062-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "C’est toi qui as tout préparé ? Félicitations, mon fils !"
+    "text": "C’est toi qui as tout préparé ? Félicitations, mon fils !",
+    "audio": "media/cp/voix/cp-u02-p062-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, Papa ! Merci, Grand-mère !"
+    "text": "Merci, Papa ! Merci, Grand-mère !",
+    "audio": "media/cp/voix/cp-u02-p062-oral-06.mp3"
    },
    {
     "role": 4,
-    "text": "Et moi, j’ai aidé à faire le gâteau !"
+    "text": "Et moi, j’ai aidé à faire le gâteau !",
+    "audio": "media/cp/voix/cp-u02-p062-oral-07.mp3"
    },
    {
     "role": 2,
-    "text": "Bravo à vous deux, mes enfants."
+    "text": "Bravo à vous deux, mes enfants.",
+    "audio": "media/cp/voix/cp-u02-p062-oral-08.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Dans le salon, Imam remercie Papa."
+    "text": "Image 3. Dans le salon, Imam remercie Papa.",
+    "audio": "media/cp/voix/cp-u02-p062-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Merci, Papa, pour ce bon repas en famille."
+    "text": "Merci, Papa, pour ce bon repas en famille.",
+    "audio": "media/cp/voix/cp-u02-p062-oral-10.mp3"
    },
    {
     "role": 1,
-    "text": "C’est moi qui te remercie, Imam. Tu es un garçon serviable."
+    "text": "C’est moi qui te remercie, Imam. Tu es un garçon serviable.",
+    "audio": "media/cp/voix/cp-u02-p062-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -1012,47 +1081,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Mila et Imam sont à la ferme. La fermière leur montre une fleur. Un lapin et une poule sont dans l’herbe."
+    "text": "Image 1. Mila et Imam sont à la ferme. La fermière leur montre une fleur. Un lapin et une poule sont dans l’herbe.",
+    "audio": "media/cp/voix/cp-u03-p076-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Bonjour, madame ! Qu’est-ce que nous devons faire aujourd’hui ?"
+    "text": "Bonjour, madame ! Qu’est-ce que nous devons faire aujourd’hui ?",
+    "audio": "media/cp/voix/cp-u03-p076-oral-01.mp3"
    },
    {
     "role": 2,
-    "text": "Bonjour, les enfants ! Mila, tu vas donner à manger au lapin et à la poule."
+    "text": "Bonjour, les enfants ! Mila, tu vas donner à manger au lapin et à la poule.",
+    "audio": "media/cp/voix/cp-u03-p076-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Et moi, qu’est-ce que je dois faire ?"
+    "text": "Et moi, qu’est-ce que je dois faire ?",
+    "audio": "media/cp/voix/cp-u03-p076-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "Toi, Imam, tu vas t’occuper du cheval."
+    "text": "Toi, Imam, tu vas t’occuper du cheval.",
+    "audio": "media/cp/voix/cp-u03-p076-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Mila porte le petit chat dans ses bras. Elle marche avec la fermière vers la maison."
+    "text": "Image 2. Mila porte le petit chat dans ses bras. Elle marche avec la fermière vers la maison.",
+    "audio": "media/cp/voix/cp-u03-p076-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Le chat a faim. Où est-ce que je dois le mettre ?"
+    "text": "Le chat a faim. Où est-ce que je dois le mettre ?",
+    "audio": "media/cp/voix/cp-u03-p076-oral-06.mp3"
    },
    {
     "role": 2,
-    "text": "Mets-le dans la maison, près de son bol de lait."
+    "text": "Mets-le dans la maison, près de son bol de lait.",
+    "audio": "media/cp/voix/cp-u03-p076-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Imam tient le cheval. Le chat est sur la branche et l’âne mange dans son panier."
+    "text": "Image 3. Imam tient le cheval. Le chat est sur la branche et l’âne mange dans son panier.",
+    "audio": "media/cp/voix/cp-u03-p076-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "J’ai bien tenu le cheval. Que dois-je faire maintenant ?"
+    "text": "J’ai bien tenu le cheval. Que dois-je faire maintenant ?",
+    "audio": "media/cp/voix/cp-u03-p076-oral-09.mp3"
    },
    {
     "role": 2,
-    "text": "Bravo ! Maintenant, emmène-le boire à la rivière."
+    "text": "Bravo ! Maintenant, emmène-le boire à la rivière.",
+    "audio": "media/cp/voix/cp-u03-p076-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -1135,51 +1215,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Imam est dehors. Il a l’air inquiet. Il pense à son âne."
+    "text": "Image 1. Imam est dehors. Il a l’air inquiet. Il pense à son âne.",
+    "audio": "media/cp/voix/cp-u03-p084-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Où est mon âne ? Il n’est plus devant la maison !"
+    "text": "Où est mon âne ? Il n’est plus devant la maison !",
+    "audio": "media/cp/voix/cp-u03-p084-oral-01.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Imam entre dans la chambre. Il regarde partout."
+    "text": "Image 2. Imam entre dans la chambre. Il regarde partout.",
+    "audio": "media/cp/voix/cp-u03-p084-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Il n’est pas ici… Mais je cherche aussi sa corde !"
+    "text": "Il n’est pas ici… Mais je cherche aussi sa corde !",
+    "audio": "media/cp/voix/cp-u03-p084-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Imam soulève la couverture et les coussins. Mila arrive."
+    "text": "Image 3. Imam soulève la couverture et les coussins. Mila arrive.",
+    "audio": "media/cp/voix/cp-u03-p084-oral-04.mp3"
    },
    {
     "role": 1,
-    "text": "Imam, qu’est-ce que tu cherches ?"
+    "text": "Imam, qu’est-ce que tu cherches ?",
+    "audio": "media/cp/voix/cp-u03-p084-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Je cherche la corde de mon âne. Tu l’as vue ?"
+    "text": "Je cherche la corde de mon âne. Tu l’as vue ?",
+    "audio": "media/cp/voix/cp-u03-p084-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "As-tu regardé sous les coussins ?"
+    "text": "As-tu regardé sous les coussins ?",
+    "audio": "media/cp/voix/cp-u03-p084-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Oui, elle n’y est pas."
+    "text": "Oui, elle n’y est pas.",
+    "audio": "media/cp/voix/cp-u03-p084-oral-08.mp3"
    },
    {
     "role": -1,
-    "text": "Image 4. Les deux enfants sont dehors. Mila monte sur un rocher pour mieux voir."
+    "text": "Image 4. Les deux enfants sont dehors. Mila monte sur un rocher pour mieux voir.",
+    "audio": "media/cp/voix/cp-u03-p084-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Regarde là-bas ! Ton âne mange l’herbe derrière la maison !"
+    "text": "Regarde là-bas ! Ton âne mange l’herbe derrière la maison !",
+    "audio": "media/cp/voix/cp-u03-p084-oral-10.mp3"
    },
    {
     "role": 0,
-    "text": "Super ! Merci, Mila !"
+    "text": "Super ! Merci, Mila !",
+    "audio": "media/cp/voix/cp-u03-p084-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -1263,43 +1355,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Mila et Imam entrent dans la chambre. Le chat est couché. Son bol est renversé."
+    "text": "Image 1. Mila et Imam entrent dans la chambre. Le chat est couché. Son bol est renversé.",
+    "audio": "media/cp/voix/cp-u03-p094-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Imam, regarde le chat ! Il ne bouge pas."
+    "text": "Imam, regarde le chat ! Il ne bouge pas.",
+    "audio": "media/cp/voix/cp-u03-p094-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Il n’a pas mangé. Son bol est par terre."
+    "text": "Il n’a pas mangé. Son bol est par terre.",
+    "audio": "media/cp/voix/cp-u03-p094-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. La fermière arrive. Elle regarde le chat. Il est malade."
+    "text": "Image 2. La fermière arrive. Elle regarde le chat. Il est malade.",
+    "audio": "media/cp/voix/cp-u03-p094-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Aide-nous, s’il te plaît ! Notre chat est malade."
+    "text": "Aide-nous, s’il te plaît ! Notre chat est malade.",
+    "audio": "media/cp/voix/cp-u03-p094-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Oh, le pauvre ! Il est très fatigué."
+    "text": "Oh, le pauvre ! Il est très fatigué.",
+    "audio": "media/cp/voix/cp-u03-p094-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Mila pleure. La fermière téléphone au vétérinaire."
+    "text": "Image 3. Mila pleure. La fermière téléphone au vétérinaire.",
+    "audio": "media/cp/voix/cp-u03-p094-oral-06.mp3"
    },
    {
     "role": 2,
-    "text": "Allô, docteur ? Pouvez-vous nous aider ? Notre chat est malade."
+    "text": "Allô, docteur ? Pouvez-vous nous aider ? Notre chat est malade.",
+    "audio": "media/cp/voix/cp-u03-p094-oral-07.mp3"
    },
    {
     "role": 3,
-    "text": "Oui, bien sûr. Apportez-le à mon cabinet tout de suite."
+    "text": "Oui, bien sûr. Apportez-le à mon cabinet tout de suite.",
+    "audio": "media/cp/voix/cp-u03-p094-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Merci, docteur !"
+    "text": "Merci, docteur !",
+    "audio": "media/cp/voix/cp-u03-p094-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -1490,43 +1592,53 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. En classe, la maîtresse parle des microbes. Dans la bulle, on voit des mains qu’on lave avec du savon."
+    "text": "Image 1. En classe, la maîtresse parle des microbes. Dans la bulle, on voit des mains qu’on lave avec du savon.",
+    "audio": "media/cp/voix/cp-u04-p108-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Les enfants, avant le goûter, il faut se laver les mains."
+    "text": "Les enfants, avant le goûter, il faut se laver les mains.",
+    "audio": "media/cp/voix/cp-u04-p108-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Pourquoi, madame ?"
+    "text": "Pourquoi, madame ?",
+    "audio": "media/cp/voix/cp-u04-p108-oral-02.mp3"
    },
    {
     "role": 0,
-    "text": "Parce que sur nos mains, il y a des microbes. On ne les voit pas, mais ils peuvent nous rendre malades."
+    "text": "Parce que sur nos mains, il y a des microbes. On ne les voit pas, mais ils peuvent nous rendre malades.",
+    "audio": "media/cp/voix/cp-u04-p108-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "Il faut utiliser du savon, madame ?"
+    "text": "Il faut utiliser du savon, madame ?",
+    "audio": "media/cp/voix/cp-u04-p108-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Oui, Mila. Il faut frotter les mains avec du savon, puis les rincer à l’eau."
+    "text": "Oui, Mila. Il faut frotter les mains avec du savon, puis les rincer à l’eau.",
+    "audio": "media/cp/voix/cp-u04-p108-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Imam et Mila se lavent les mains au lavabo."
+    "text": "Image 2. Imam et Mila se lavent les mains au lavabo.",
+    "audio": "media/cp/voix/cp-u04-p108-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Regarde, Mila : je frotte bien entre les doigts."
+    "text": "Regarde, Mila : je frotte bien entre les doigts.",
+    "audio": "media/cp/voix/cp-u04-p108-oral-07.mp3"
    },
    {
     "role": 2,
-    "text": "Moi aussi ! Maintenant, il faut bien sécher nos mains."
+    "text": "Moi aussi ! Maintenant, il faut bien sécher nos mains.",
+    "audio": "media/cp/voix/cp-u04-p108-oral-08.mp3"
    },
    {
     "role": 0,
-    "text": "Bravo, les enfants ! Maintenant, vous pouvez goûter."
+    "text": "Bravo, les enfants ! Maintenant, vous pouvez goûter.",
+    "audio": "media/cp/voix/cp-u04-p108-oral-09.mp3"
    }
   ],
   "adaptation": true,
@@ -1610,39 +1722,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Le médecin est venu dans la classe. Il montre une affiche avec les bons aliments et le sport."
+    "text": "Image 1. Le médecin est venu dans la classe. Il montre une affiche avec les bons aliments et le sport.",
+    "audio": "media/cp/voix/cp-u04-p116-oral-00.mp3"
    },
    {
     "role": 2,
-    "text": "Bonjour, les enfants ! Aujourd’hui, nous parlons de la santé."
+    "text": "Bonjour, les enfants ! Aujourd’hui, nous parlons de la santé.",
+    "audio": "media/cp/voix/cp-u04-p116-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Docteur, quels aliments sont bons pour la santé ?"
+    "text": "Docteur, quels aliments sont bons pour la santé ?",
+    "audio": "media/cp/voix/cp-u04-p116-oral-02.mp3"
    },
    {
     "role": 2,
-    "text": "Les fruits, les légumes, le lait, le pain et l’eau."
+    "text": "Les fruits, les légumes, le lait, le pain et l’eau.",
+    "audio": "media/cp/voix/cp-u04-p116-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Imam lève la main et pose une question."
+    "text": "Image 2. Imam lève la main et pose une question.",
+    "audio": "media/cp/voix/cp-u04-p116-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Docteur, est-ce bien de manger les confiseries ?"
+    "text": "Docteur, est-ce bien de manger les confiseries ?",
+    "audio": "media/cp/voix/cp-u04-p116-oral-05.mp3"
    },
    {
     "role": 2,
-    "text": "Non, pas trop ! Les bonbons et les chips sont mauvais pour les dents et pour le corps."
+    "text": "Non, pas trop ! Les bonbons et les chips sont mauvais pour les dents et pour le corps.",
+    "audio": "media/cp/voix/cp-u04-p116-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "Et le sport, c’est important ?"
+    "text": "Et le sport, c’est important ?",
+    "audio": "media/cp/voix/cp-u04-p116-oral-07.mp3"
    },
    {
     "role": 2,
-    "text": "Oui, Mila. Il faut bouger tous les jours : courir, sauter, jouer au ballon."
+    "text": "Oui, Mila. Il faut bouger tous les jours : courir, sauter, jouer au ballon.",
+    "audio": "media/cp/voix/cp-u04-p116-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -1727,47 +1848,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Les enfants attendent chez le dentiste. Une fille a mal aux dents. Sur l’affiche, une dent sourit avec sa brosse."
+    "text": "Image 1. Les enfants attendent chez le dentiste. Une fille a mal aux dents. Sur l’affiche, une dent sourit avec sa brosse.",
+    "audio": "media/cp/voix/cp-u04-p126-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Mila, pourquoi notre amie porte un masque ?"
+    "text": "Mila, pourquoi notre amie porte un masque ?",
+    "audio": "media/cp/voix/cp-u04-p126-oral-01.mp3"
    },
    {
     "role": 1,
-    "text": "Elle a mal aux dents. Elle a mangé trop de bonbons."
+    "text": "Elle a mal aux dents. Elle a mangé trop de bonbons.",
+    "audio": "media/cp/voix/cp-u04-p126-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Le dentiste soigne une dent. L’affiche dit : « Protégez vos dents et gardez un beau sourire. »"
+    "text": "Image 2. Le dentiste soigne une dent. L’affiche dit : « Protégez vos dents et gardez un beau sourire. »",
+    "audio": "media/cp/voix/cp-u04-p126-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "Pour protéger vos dents, il faut les brosser trois fois par jour."
+    "text": "Pour protéger vos dents, il faut les brosser trois fois par jour.",
+    "audio": "media/cp/voix/cp-u04-p126-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Avec une brosse et du dentifrice ?"
+    "text": "Avec une brosse et du dentifrice ?",
+    "audio": "media/cp/voix/cp-u04-p126-oral-05.mp3"
    },
    {
     "role": 2,
-    "text": "Oui, et il faut aller chez le dentiste deux fois par an."
+    "text": "Oui, et il faut aller chez le dentiste deux fois par an.",
+    "audio": "media/cp/voix/cp-u04-p126-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Plus tard, le médecin parle encore aux enfants devant l’affiche."
+    "text": "Image 3. Plus tard, le médecin parle encore aux enfants devant l’affiche.",
+    "audio": "media/cp/voix/cp-u04-p126-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Par quoi on protège notre santé ?"
+    "text": "Par quoi on protège notre santé ?",
+    "audio": "media/cp/voix/cp-u04-p126-oral-08.mp3"
    },
    {
     "role": 3,
-    "text": "On mange bien, on fait du sport et on se brosse les dents."
+    "text": "On mange bien, on fait du sport et on se brosse les dents.",
+    "audio": "media/cp/voix/cp-u04-p126-oral-09.mp3"
    },
    {
     "role": 1,
-    "text": "Alors je ne mange plus trop de bonbons !"
+    "text": "Alors je ne mange plus trop de bonbons !",
+    "audio": "media/cp/voix/cp-u04-p126-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -1923,47 +2055,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Lina et Naël rencontrent deux grands garçons avec des sacs à dos. Ils partent en randonnée."
+    "text": "Image 1. Lina et Naël rencontrent deux grands garçons avec des sacs à dos. Ils partent en randonnée.",
+    "audio": "media/cp/voix/cp-u05-p140-oral-00.mp3"
    },
    {
     "role": 2,
-    "text": "Bonjour ! Nous allons faire une randonnée dans la forêt. Voulez-vous venir avec nous ?"
+    "text": "Bonjour ! Nous allons faire une randonnée dans la forêt. Voulez-vous venir avec nous ?",
+    "audio": "media/cp/voix/cp-u05-p140-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Oh oui ! Avec plaisir !"
+    "text": "Oh oui ! Avec plaisir !",
+    "audio": "media/cp/voix/cp-u05-p140-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Merci pour l’invitation ! J’accepte."
+    "text": "Merci pour l’invitation ! J’accepte.",
+    "audio": "media/cp/voix/cp-u05-p140-oral-03.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Le groupe arrive devant l’épicerie de Monsieur Brahim."
+    "text": "Image 2. Le groupe arrive devant l’épicerie de Monsieur Brahim.",
+    "audio": "media/cp/voix/cp-u05-p140-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Arrêtons-nous ici pour acheter notre pique-nique."
+    "text": "Arrêtons-nous ici pour acheter notre pique-nique.",
+    "audio": "media/cp/voix/cp-u05-p140-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Monsieur Brahim donne du pain et des fruits à Lina. Il pense aux papiers jetés dans l’herbe."
+    "text": "Image 3. Monsieur Brahim donne du pain et des fruits à Lina. Il pense aux papiers jetés dans l’herbe.",
+    "audio": "media/cp/voix/cp-u05-p140-oral-06.mp3"
    },
    {
     "role": 3,
-    "text": "Voilà votre pique-nique. Mais ne jetez pas les papiers dans la forêt !"
+    "text": "Voilà votre pique-nique. Mais ne jetez pas les papiers dans la forêt !",
+    "audio": "media/cp/voix/cp-u05-p140-oral-07.mp3"
    },
    {
     "role": 0,
-    "text": "Promis, monsieur ! Nous mettrons les papiers dans un sac."
+    "text": "Promis, monsieur ! Nous mettrons les papiers dans un sac.",
+    "audio": "media/cp/voix/cp-u05-p140-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Monsieur Brahim, voulez-vous pique-niquer avec nous dimanche ?"
+    "text": "Monsieur Brahim, voulez-vous pique-niquer avec nous dimanche ?",
+    "audio": "media/cp/voix/cp-u05-p140-oral-09.mp3"
    },
    {
     "role": 3,
-    "text": "Merci, c’est gentil ! J’accepte avec joie."
+    "text": "Merci, c’est gentil ! J’accepte avec joie.",
+    "audio": "media/cp/voix/cp-u05-p140-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -2049,47 +2192,58 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Le groupe marche sur un chemin, entre les champs. Un petit canal d’eau coule à côté."
+    "text": "Image 1. Le groupe marche sur un chemin, entre les champs. Un petit canal d’eau coule à côté.",
+    "audio": "media/cp/voix/cp-u05-p148-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Regardez ! L’eau coule dans le canal pour arroser les champs."
+    "text": "Regardez ! L’eau coule dans le canal pour arroser les champs.",
+    "audio": "media/cp/voix/cp-u05-p148-oral-01.mp3"
    },
    {
     "role": 3,
-    "text": "Oui. Les agriculteurs ont besoin de cette eau pour leurs légumes."
+    "text": "Oui. Les agriculteurs ont besoin de cette eau pour leurs légumes.",
+    "audio": "media/cp/voix/cp-u05-p148-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. La monitrice parle de l’eau. Dans la bulle, on voit un robinet qui coule."
+    "text": "Image 2. La monitrice parle de l’eau. Dans la bulle, on voit un robinet qui coule.",
+    "audio": "media/cp/voix/cp-u05-p148-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "À la maison aussi, il faut faire attention à l’eau. Il faut fermer le robinet !"
+    "text": "À la maison aussi, il faut faire attention à l’eau. Il faut fermer le robinet !",
+    "audio": "media/cp/voix/cp-u05-p148-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Pourquoi faut-il le fermer ?"
+    "text": "Pourquoi faut-il le fermer ?",
+    "audio": "media/cp/voix/cp-u05-p148-oral-05.mp3"
    },
    {
     "role": 2,
-    "text": "Parce que l’eau est précieuse. On ne doit pas la gaspiller."
+    "text": "Parce que l’eau est précieuse. On ne doit pas la gaspiller.",
+    "audio": "media/cp/voix/cp-u05-p148-oral-06.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Tout le monde s’arrête. Le moniteur montre les montagnes et les champs verts."
+    "text": "Image 3. Tout le monde s’arrête. Le moniteur montre les montagnes et les champs verts.",
+    "audio": "media/cp/voix/cp-u05-p148-oral-07.mp3"
    },
    {
     "role": 3,
-    "text": "Il faut aussi protéger la nature : on ne doit pas jeter de papiers par terre."
+    "text": "Il faut aussi protéger la nature : on ne doit pas jeter de papiers par terre.",
+    "audio": "media/cp/voix/cp-u05-p148-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "D’accord ! Il faut garder la nature propre."
+    "text": "D’accord ! Il faut garder la nature propre.",
+    "audio": "media/cp/voix/cp-u05-p148-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "C’est magnifique ici !"
+    "text": "C’est magnifique ici !",
+    "audio": "media/cp/voix/cp-u05-p148-oral-10.mp3"
    }
   ],
   "adaptation": true,
@@ -2174,51 +2328,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Au bord de la rivière, le moniteur pêche avec une canne. Lina et Naël le regardent."
+    "text": "Image 1. Au bord de la rivière, le moniteur pêche avec une canne. Lina et Naël le regardent.",
+    "audio": "media/cp/voix/cp-u05-p158-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Qu’est-ce que tu fais ?"
+    "text": "Qu’est-ce que tu fais ?",
+    "audio": "media/cp/voix/cp-u05-p158-oral-01.mp3"
    },
    {
     "role": 2,
-    "text": "Je pêche. Tu veux apprendre ?"
+    "text": "Je pêche. Tu veux apprendre ?",
+    "audio": "media/cp/voix/cp-u05-p158-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Oui ! Comment est-ce qu’on fait ?"
+    "text": "Oui ! Comment est-ce qu’on fait ?",
+    "audio": "media/cp/voix/cp-u05-p158-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "D’abord, on lance le fil dans l’eau. Ensuite, on attend sans faire de bruit."
+    "text": "D’abord, on lance le fil dans l’eau. Ensuite, on attend sans faire de bruit.",
+    "audio": "media/cp/voix/cp-u05-p158-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Un poisson saute hors de l’eau. Le fil de la canne bouge."
+    "text": "Image 2. Un poisson saute hors de l’eau. Le fil de la canne bouge.",
+    "audio": "media/cp/voix/cp-u05-p158-oral-05.mp3"
    },
    {
     "role": 0,
-    "text": "Regarde, un poisson a mordu !"
+    "text": "Regarde, un poisson a mordu !",
+    "audio": "media/cp/voix/cp-u05-p158-oral-06.mp3"
    },
    {
     "role": 2,
-    "text": "Maintenant, on tire doucement la canne."
+    "text": "Maintenant, on tire doucement la canne.",
+    "audio": "media/cp/voix/cp-u05-p158-oral-07.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Oh ! Un grand oiseau, un héron, attrape le poisson et s’envole !"
+    "text": "Image 3. Oh ! Un grand oiseau, un héron, attrape le poisson et s’envole !",
+    "audio": "media/cp/voix/cp-u05-p158-oral-08.mp3"
    },
    {
     "role": 1,
-    "text": "Oh non ! L’oiseau a pris notre poisson !"
+    "text": "Oh non ! L’oiseau a pris notre poisson !",
+    "audio": "media/cp/voix/cp-u05-p158-oral-09.mp3"
    },
    {
     "role": 0,
-    "text": "Il pêche mieux que nous !"
+    "text": "Il pêche mieux que nous !",
+    "audio": "media/cp/voix/cp-u05-p158-oral-10.mp3"
    },
    {
     "role": 2,
-    "text": "Ce n’est pas grave. On recommence. Il faut être patient pour pêcher."
+    "text": "Ce n’est pas grave. On recommence. Il faut être patient pour pêcher.",
+    "audio": "media/cp/voix/cp-u05-p158-oral-11.mp3"
    }
   ],
   "adaptation": true,
@@ -2399,39 +2565,48 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. C’est la fin de l’année. Mila pense à ses vacances à Agadir. On voit une belle plage pleine de monde."
+    "text": "Image 1. C’est la fin de l’année. Mila pense à ses vacances à Agadir. On voit une belle plage pleine de monde.",
+    "audio": "media/cp/voix/cp-u06-p172-oral-00.mp3"
    },
    {
     "role": 1,
-    "text": "Mila, où vas-tu passer tes vacances ?"
+    "text": "Mila, où vas-tu passer tes vacances ?",
+    "audio": "media/cp/voix/cp-u06-p172-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Je vais à Agadir, avec ma famille. Il y a une grande plage."
+    "text": "Je vais à Agadir, avec ma famille. Il y a une grande plage.",
+    "audio": "media/cp/voix/cp-u06-p172-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Qu’est-ce que tu vas faire là-bas ?"
+    "text": "Qu’est-ce que tu vas faire là-bas ?",
+    "audio": "media/cp/voix/cp-u06-p172-oral-03.mp3"
    },
    {
     "role": 0,
-    "text": "Je vais nager, faire des châteaux de sable et jouer au ballon."
+    "text": "Je vais nager, faire des châteaux de sable et jouer au ballon.",
+    "audio": "media/cp/voix/cp-u06-p172-oral-04.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. À la plage, Imam se repose sur sa serviette. Mila fait voler un cerf-volant. Un homme fait de la planche à voile."
+    "text": "Image 2. À la plage, Imam se repose sur sa serviette. Mila fait voler un cerf-volant. Un homme fait de la planche à voile.",
+    "audio": "media/cp/voix/cp-u06-p172-oral-05.mp3"
    },
    {
     "role": 1,
-    "text": "Ton cerf-volant vole très haut !"
+    "text": "Ton cerf-volant vole très haut !",
+    "audio": "media/cp/voix/cp-u06-p172-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Oui ! Et regarde, le monsieur fait de la planche à voile."
+    "text": "Oui ! Et regarde, le monsieur fait de la planche à voile.",
+    "audio": "media/cp/voix/cp-u06-p172-oral-07.mp3"
    },
    {
     "role": 1,
-    "text": "Ce sont de belles vacances !"
+    "text": "Ce sont de belles vacances !",
+    "audio": "media/cp/voix/cp-u06-p172-oral-08.mp3"
    }
   ],
   "adaptation": true,
@@ -2515,35 +2690,43 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. Voici une oasis dans le désert. Il y a des dunes de sable, des palmiers et un lac."
+    "text": "Image 1. Voici une oasis dans le désert. Il y a des dunes de sable, des palmiers et un lac.",
+    "audio": "media/cp/voix/cp-u06-p180-oral-00.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. La famille arrive au bord du lac. Les enfants regardent le paysage."
+    "text": "Image 2. La famille arrive au bord du lac. Les enfants regardent le paysage.",
+    "audio": "media/cp/voix/cp-u06-p180-oral-01.mp3"
    },
    {
     "role": 0,
-    "text": "Oh, que c’est beau ! Je n’ai jamais vu un paysage comme ça !"
+    "text": "Oh, que c’est beau ! Je n’ai jamais vu un paysage comme ça !",
+    "audio": "media/cp/voix/cp-u06-p180-oral-02.mp3"
    },
    {
     "role": 1,
-    "text": "Regarde les dunes ! Elles sont immenses !"
+    "text": "Regarde les dunes ! Elles sont immenses !",
+    "audio": "media/cp/voix/cp-u06-p180-oral-03.mp3"
    },
    {
     "role": 2,
-    "text": "C’est une oasis. Il y a de l’eau et des palmiers au milieu du désert."
+    "text": "C’est une oasis. Il y a de l’eau et des palmiers au milieu du désert.",
+    "audio": "media/cp/voix/cp-u06-p180-oral-04.mp3"
    },
    {
     "role": 0,
-    "text": "Que l’eau est bleue ! Quelle merveille !"
+    "text": "Que l’eau est bleue ! Quelle merveille !",
+    "audio": "media/cp/voix/cp-u06-p180-oral-05.mp3"
    },
    {
     "role": 3,
-    "text": "Et le soleil se couche sur les dunes. C’est magnifique."
+    "text": "Et le soleil se couche sur les dunes. C’est magnifique.",
+    "audio": "media/cp/voix/cp-u06-p180-oral-06.mp3"
    },
    {
     "role": 1,
-    "text": "J’adore le désert !"
+    "text": "J’adore le désert !",
+    "audio": "media/cp/voix/cp-u06-p180-oral-07.mp3"
    }
   ],
   "adaptation": true,
@@ -2629,51 +2812,63 @@
   "dialogue": [
    {
     "role": -1,
-    "text": "Image 1. La famille prend le petit-déjeuner dans la cuisine. Papa lit le journal."
+    "text": "Image 1. La famille prend le petit-déjeuner dans la cuisine. Papa lit le journal.",
+    "audio": "media/cp/voix/cp-u06-p190-oral-00.mp3"
    },
    {
     "role": 0,
-    "text": "Papa, est-ce que nous pouvons partir à la plage pendant les vacances ?"
+    "text": "Papa, est-ce que nous pouvons partir à la plage pendant les vacances ?",
+    "audio": "media/cp/voix/cp-u06-p190-oral-01.mp3"
    },
    {
     "role": 2,
-    "text": "Oui, ma chérie. Nous partons samedi."
+    "text": "Oui, ma chérie. Nous partons samedi.",
+    "audio": "media/cp/voix/cp-u06-p190-oral-02.mp3"
    },
    {
     "role": -1,
-    "text": "Image 2. Imam pense à son ballon de football."
+    "text": "Image 2. Imam pense à son ballon de football.",
+    "audio": "media/cp/voix/cp-u06-p190-oral-03.mp3"
    },
    {
     "role": 1,
-    "text": "Papa, est-ce que je peux emporter mon ballon ?"
+    "text": "Papa, est-ce que je peux emporter mon ballon ?",
+    "audio": "media/cp/voix/cp-u06-p190-oral-04.mp3"
    },
    {
     "role": 2,
-    "text": "Oui, tu peux."
+    "text": "Oui, tu peux.",
+    "audio": "media/cp/voix/cp-u06-p190-oral-05.mp3"
    },
    {
     "role": -1,
-    "text": "Image 3. Mila pense à son seau et à sa pelle."
+    "text": "Image 3. Mila pense à son seau et à sa pelle.",
+    "audio": "media/cp/voix/cp-u06-p190-oral-06.mp3"
    },
    {
     "role": 0,
-    "text": "Et moi, est-ce que je peux prendre mon seau et ma pelle ?"
+    "text": "Et moi, est-ce que je peux prendre mon seau et ma pelle ?",
+    "audio": "media/cp/voix/cp-u06-p190-oral-07.mp3"
    },
    {
     "role": 3,
-    "text": "Bien sûr, Mila. Tu vas faire de beaux châteaux de sable !"
+    "text": "Bien sûr, Mila. Tu vas faire de beaux châteaux de sable !",
+    "audio": "media/cp/voix/cp-u06-p190-oral-08.mp3"
    },
    {
     "role": -1,
-    "text": "Image 4. C’est le jour du départ. Les valises, le parasol et les chaises sont prêts devant la voiture."
+    "text": "Image 4. C’est le jour du départ. Les valises, le parasol et les chaises sont prêts devant la voiture.",
+    "audio": "media/cp/voix/cp-u06-p190-oral-09.mp3"
    },
    {
     "role": 3,
-    "text": "Tout est prêt ! On peut partir."
+    "text": "Tout est prêt ! On peut partir.",
+    "audio": "media/cp/voix/cp-u06-p190-oral-10.mp3"
    },
    {
     "role": 1,
-    "text": "Vive les vacances !"
+    "text": "Vive les vacances !",
+    "audio": "media/cp/voix/cp-u06-p190-oral-11.mp3"
    }
   ],
   "adaptation": true,

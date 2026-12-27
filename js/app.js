@@ -240,7 +240,7 @@ Object.assign(window.eclair,{
   printedOf:(toc,n)=>toc?.books?n-(toc.books.find(b=>n>=b.start&&n<=b.end)?.start||1)+1:n-(toc?.printedOffset||0)+(toc?.printedShift&&n>=toc.printedShift.from?toc.printedShift.by:0),
   reduceMotion,pageSrc,thumbSrc,audio,parseVTT,
   loadTrack:(id,src)=>loadTrack(id,src),
-  utter:(...x)=>utter(...x),castOf:(a,r)=>castOf(a,r),sentences:t=>sentences(t),
+  utter:(...x)=>utter(...x),speak:u=>speak(u),castOf:(a,r)=>castOf(a,r),sentences:t=>sentences(t),
   quiet(){stopAudio();hideMini();sayClose();stopSpeech()},
   /* une page du manuel, pour le livre ouvert (js/livre.js) */
   page:{get acts(){return R.acts},offer:n=>offerOf(n),readable:n=>readable(n),play:n=>{if(n!==R.page)R.page=n;return playPage(n)},
@@ -799,11 +799,11 @@ function sayRun(i,token){
   $("sWho").textContent=it.who;$("sLine").textContent=it.text;
   hotRoot().querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
   if(it.zone)hotRoot().querySelector(`.hot[data-id="${it.zone}"]`)?.classList.add("reading");
-  const u=utter(it.text,it.kind,it.k,sayLv);
+  const u=utter(it.text,it.kind,it.k,sayLv,it.rec);
   if(!u){$("sLine").textContent="Active une voix française sur ton appareil pour écouter.";sayState(false);return}
   u.onend=()=>{if(token===voiceSession)setTimeout(()=>sayRun(i+1,token),it.pause??280)};
   u.onerror=()=>{if(token===voiceSession)sayState(false)};
-  speechSynthesis.speak(u);
+  speak(u);
 }
 function sayStart(items,{title,href,hot,lv}){
   stopAudio();hideMini();stopSpeech();
@@ -825,7 +825,7 @@ $("sClose").onclick=()=>{const h=sayHot;sayClose();hotRoot().querySelector(`.hot
 addEventListener("hashchange",sayClose);
 function sayDialogue(a){
   if(sayHot===a.id&&!sayBar.hidden){$("sPlay").click();return}
-  const items=a.dialogue.map(({role,text})=>{const [kind,k]=castOf(a,role);return{text,kind,k,who:role<0?"Le conteur":a.roles[role]}});
+  const items=a.dialogue.map(({role,text,audio:rec})=>{const [kind,k]=castOf(a,role);return{text,kind,k,rec,who:role<0?"Le conteur":a.roles[role]}});
   sayStart(items,{title:a.title,href:"#"+a.id,hot:a.id,lv:a.level});
 }
 /* Texte d’une zone de lecture, découpé en phrases. */
@@ -1265,7 +1265,31 @@ function castOf(a,role){
   return[kind,c.slice(0,role).filter(x=>x===kind).length];
 }
 const BASE={reader:[1,.72],girl:[1.9,1.13],boy:[1.32,.97],woman:[.95,.92],oldwoman:[.75,.82],man:[.5,.9],oldman:[.42,.82]};
-function utter(text,kind,k,lvId){
+/* rec : fichier de la réplique enregistrée (dialogues du CP) ; sans lui, c’est la voix de l’appareil qui lit. */
+function utter(text,kind,k,lvId,rec){
+  const tts=deviceUtter(text,kind,k,lvId);
+  return rec?{text,rec,tts,rate:1}:tts;
+}
+/* Un seul lecteur pour toutes les répliques : sur iPhone, le son reste autorisé après le premier appui. */
+const clip=new Audio();clip.preload="auto";
+let clipNow=null;
+function stopClip(){clipNow=null;clip.pause()}
+function speak(u){
+  if(!u.rec){speechSynthesis.speak(u);return}
+  clipNow=u;
+  /* fichier absent ou réseau coupé : la voix de l’appareil prend le relais */
+  const fail=()=>{
+    if(clipNow!==u)return;
+    clipNow=null;
+    if(!u.tts){u.onerror?.({});return}
+    u.tts.onend=u.onend;u.tts.onerror=u.onerror;speechSynthesis.speak(u.tts);
+  };
+  clip.onended=()=>{if(clipNow===u){clipNow=null;u.onend?.({})}};
+  clip.onerror=fail;
+  clip.src=u.rec;clip.defaultPlaybackRate=clip.playbackRate=u.rate;
+  clip.play().catch(fail);
+}
+function deviceUtter(text,kind,k,lvId){
   if(!window.SpeechSynthesisUtterance||!window.speechSynthesis)return null;
   /* sans liste de voix (certains téléphones la donnent tard), on demande quand même le français */
   const cv=castVoice(kind,k)||{v:null,pitch:(BASE[kind]||[.98,.9])[0],rate:(BASE[kind]||[.98,.9])[1]};
@@ -1280,7 +1304,7 @@ function utter(text,kind,k,lvId){
 /* Dialogues et questions complémentaires. */
 let voiceSession = 0;
 function stopSpeech(){
-  voiceSession++;
+  voiceSession++;stopClip();
   window.speechSynthesis?.cancel();
 }
 function renderOral(a,lv,el){
@@ -1313,10 +1337,10 @@ function renderOral(a,lv,el){
   let speaking=false,waiting=-1;
   const refresh=()=>{
     if(!all.isConnected)return;
-    const ok=!!window.speechSynthesis&&!!window.SpeechSynthesisUtterance;
+    const recorded=a.dialogue.every(d=>d.audio),ok=recorded||!!window.speechSynthesis&&!!window.SpeechSynthesisUtterance;
     all.hidden=!ok;
     lines.forEach(b=>b.disabled=!ok);
-    info.textContent=ok?"Touche une réplique pour la réécouter.":"Lis la scène à voix haute. Pour l’écouter, active une voix française sur ton appareil.";
+    info.textContent=ok?"Touche une réplique pour la réécouter."+(recorded?" Voix de synthèse.":""):"Lis la scène à voix haute. Pour l’écouter, active une voix française sur ton appareil.";
   };
   refresh();
   window.speechSynthesis?.addEventListener?.("voiceschanged",refresh);
@@ -1329,10 +1353,10 @@ function renderOral(a,lv,el){
     el.querySelectorAll(".panel").forEach(b=>b.classList.remove("speaking"));
     refresh();
   }
-  function speak(i,chain,token){
+  function speakLine(i,chain,token){
     if(token!==voiceSession||!all.isConnected)return;
     if(i===lines.length){reset();return}
-    const {role,text,panel}=a.dialogue[i];
+    const {role,text,panel,audio:rec}=a.dialogue[i];
     lines.forEach((b,j)=>b.classList.toggle("current",i===j));
     if($("pfBar")){$("pfBar").style.width=((i+1)/lines.length*100)+"%";$("pfCount").textContent=(i+1)+" / "+lines.length;$("pfNow").textContent=role<0?"Le conteur raconte…":a.roles[role]+" parle…"}
     if(panel!==undefined)el.querySelectorAll(".panel").forEach((b,j)=>b.classList.toggle("speaking",j===panel));
@@ -1342,24 +1366,24 @@ function renderOral(a,lv,el){
       info.textContent="À toi, "+a.roles[role]+" ! Lis la phrase puis appuie sur Continuer.";
       return;
     }
-    const [kind,k]=castOf(a,role),u=utter(text,kind,k,lv.id);
+    const [kind,k]=castOf(a,role),u=utter(text,kind,k,lv.id,rec);
     if(!u){reset();return}
     speaking=true;all.classList.add("on");
     info.textContent=role<0?"Le conteur raconte.":a.roles[role]+" parle.";
-    u.onend=()=>{if(token!==voiceSession)return;if(chain)setTimeout(()=>speak(i+1,true,token),290);else reset()};
+    u.onend=()=>{if(token!==voiceSession)return;if(chain)setTimeout(()=>speakLine(i+1,true,token),290);else reset()};
     u.onerror=()=>{if(token===voiceSession){reset();info.textContent="La voix est indisponible. Lis le dialogue à voix haute."}};
-    window.speechSynthesis.speak(u);
+    speak(u);
   }
   part.onchange=()=>{
     reset();
     lines.forEach((b,i)=>b.classList.toggle("mine",a.dialogue[i].role===+part.value));
   };
   all.onclick=()=>{
-    if(waiting!==-1){const next=waiting+1;waiting=-1;speak(next,true,voiceSession);return}
+    if(waiting!==-1){const next=waiting+1;waiting=-1;speakLine(next,true,voiceSession);return}
     if(speaking){reset();return}
-    reset();speak(0,true,voiceSession);
+    reset();speakLine(0,true,voiceSession);
   };
-  lines.forEach((b,i)=>b.onclick=()=>{reset();speak(i,false,voiceSession)});
+  lines.forEach((b,i)=>b.onclick=()=>{reset();speakLine(i,false,voiceSession)});
   quizBox(a,$("training"),reset);
 }
 function renderQuiz(a,lv,el){

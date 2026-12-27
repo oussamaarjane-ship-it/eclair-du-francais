@@ -5,7 +5,9 @@ const OUT = process.env.OUT || "";
 let failed = 0;
 function ok(cond, name, detail = ""){ if (!cond) failed++; console.log((cond ? "✓ " : "✗ ") + name + (cond || detail === "" ? "" : " → " + JSON.stringify(detail))); }
 async function open(browser, opts = {}){
-  const ctx = await browser.newContext({ viewport: { width: 1366, height: 768 }, ...opts, code: undefined });
+  const ctx = await browser.newContext({ viewport: { width: 1366, height: 768 }, ...opts, code: undefined, voix: undefined });
+  /* les répliques enregistrées sont coupées : la voix simulée prend le relais ; outils/tests/voix.js les teste avec { voix: true } */
+  if (!opts.voix) await ctx.route("**/media/*/voix/**", r => r.abort());
   const page = await ctx.newPage(); page.setDefaultTimeout(6000); page.errors = [];
   page.on("pageerror", e => page.errors.push(e.message));
   await page.addInitScript(code => { if (code) try { sessionStorage.setItem("eclair.acces", "1azpyg4"); } catch {}
