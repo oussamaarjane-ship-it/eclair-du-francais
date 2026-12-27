@@ -2,7 +2,7 @@
 """Lit une page de cahier CE1 à CE6 : rangées de mots, pointillés, cases à cocher, points à relier, cellules vides.
 Usage : python3 outils/cahier/lire.py cahier.pdf [page ...]   (affiche les rangées numérotées, pour écrire le corrigé)
 Un pointillé ou une cellule vide = un champ {n} ; une case = [n] ; un point à relier = o ; ¦ = grand blanc ; * = consigne en couleur."""
-import re, sys
+import re, sys, unicodedata
 import pdfplumber
 mid = lambda b: (b[1] + b[3]) / 2
 def uniq(L, d=2.5):
@@ -40,7 +40,7 @@ class Page:
         for y, r in rows:
             r.sort(key=lambda c: c[1]); w = []
             def fl():
-                if w: b = [min(c[1] for c in w), min(c[2] for c in w), max(c[3] for c in w), max(c[4] for c in w)]; toks.append(['m', ''.join(c[0] for c in w), b, w[0][5], w[0][6], w[0][8], y]); w.clear()
+                if w: b = [min(c[1] for c in w), min(c[2] for c in w), max(c[3] for c in w), max(c[4] for c in w)]; toks.append(['m', unicodedata.normalize('NFC', ''.join(c[0] for c in w)), b, w[0][5], w[0][6], w[0][8], y]); w.clear()
             for c in r:
                 if w and (c[1] - w[-1][3] > max(1.6, .13 * c[8]) or c[0] in '►•☑' or w[-1][0] in '►•☑' or c[6] != w[-1][6] and c[1] - w[-1][3] > .5): fl()
                 w.append(c)
@@ -49,7 +49,7 @@ class Page:
         T = []; dots = []
         for t in toks:
             m = re.fullmatch(r'(.*?[^.…]|)([.…]{4,}|…+|[.…]*…[.…]+|\.{3}(?=[a-zà-ÿ]))(.*)', t[1])
-            if m and (len(m[2]) > 3 or '…' in m[2] and not (m[2] == '…' and t[1].endswith('…') and not (t[1] == '…' and any(u[1][0] == '-' and abs(u[6] - t[6]) < 3 and 0 < u[2][0] - t[2][2] < 9 for u in toks))) or m[2] == '...' and m[3][:1].isalpha()):
+            if m and not (m[1][-1:] == '[' and m[3][:1] == ']' or any(abs(u[6] - t[6]) < 3 and u[1][-1:] == '[' and 0 <= t[2][0] - u[2][2] < 5 for u in toks) and any(abs(u[6] - t[6]) < 3 and u[1][:1] == ']' and 0 <= u[2][0] - t[2][2] < 5 for u in toks)) and (len(m[2]) > 3 or '…' in m[2] and not (m[2] == '…' and t[1].endswith('…') and not (t[1] == '…' and any(u[1][0] == '-' and abs(u[6] - t[6]) < 3 and 0 < u[2][0] - t[2][2] < 9 for u in toks))) or m[2] == '...' and m[3][:1].isalpha()):
                 b = t[2]; n0 = len(t[1]); k1 = b[0] + (b[2] - b[0]) * len(m[1]) / n0; k2 = b[0] + (b[2] - b[0]) * (len(m[1]) + len(m[2])) / n0
                 if m[1]: T.append(['m', m[1], [b[0], b[1], k1, b[3]], *t[3:]])
                 dots.append((k1, t[6] + 1, k2, t[6] + 1))
@@ -107,6 +107,15 @@ class Page:
                     if last: last['fin'] = False
                     row.append(('m', e[1], e[2], e[3], e[4], e[5]))
             if row: s.rows.append(row)
+def deco(P, t):
+    """mot souligné (u), barré (s) ou en gras (b)"""
+    b = t[2]; w = b[2] - b[0]
+    for l in P.sol:
+        if l[0] < b[0] + 4 and l[2] > b[2] - 4 or min(l[2], b[2]) - max(l[0], b[0]) > .75 * w:
+            if l[2] - l[0] < 420 and w > 3 and not any(abs(l[1] - q[1]) < 1.5 or abs(l[1] - q[3]) < 1.5 for q in P.box if q[0] < b[2] and q[2] > b[0]) and sum(abs(v[0] - l[0]) < 2 and v[1] < l[1] + 2 and v[3] > l[1] - 2 for v in P.ver) == 0:
+                if b[3] - 4.6 < l[1] < b[3] + 1.5: return 'u'
+                if b[1] + 5 < l[1] < b[3] - 4.7: return 's'
+    return 'b' if t[3] and not col(t[4]) else ''
 def col(c):
     """vrai si l'encre n'est ni noire ni grise"""
     return len(c) == 4 and max(c[:3]) > .35 or len(c) == 3 and max(c) - min(c) > .25
@@ -117,7 +126,7 @@ def text(P):
         for t in r:
             b = t[2] if t[0] in 'mc' else t[1] if t[0] == 'o' else t[1]['l'][0]
             if x is not None and b[0] - x > 26: s += ' ¦'
-            if t[0] == 'm': s += ('' if not s else ' ') + t[1]; n += 1; cc += t[3] and col(t[4])
+            if t[0] == 'm': g = deco(P, t); s += ('' if not s else ' ') + dict(u='_%s_', s='~%s~', b='^%s^').get(g, '%s') % t[1]; n += 1; cc += t[3] and col(t[4])
             elif t[0] == 'f': s += ' {%d%s%s}' % (t[1]['i'], '' if t[1]['k'] == 'd' else 'v', 'x%d' % len(t[1]['l']) if len(t[1]['l']) > 1 else '')
             elif t[0] == 'c': s += ' [%d]' % t[1]
             else: s += ' o'

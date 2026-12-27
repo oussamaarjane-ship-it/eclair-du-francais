@@ -12,13 +12,15 @@ Corrigé, page par page (les numéros sont ceux des rangées affichées par lire
   s mots | mots          classer dans les colonnes      d  dessiner      o  réponses posées sur l'image de la page
   q  une réponse libre sous chaque question ; v  texte à lire, phrase par phrase ; f mots  mots cachés ; z  recopier dans l'espace blanc ; j  ignorer les formes dessinées
   lc  relier, dessins à droite ;  + LxH x,y x,y  cellules ajoutées ;  B : morceaux dans un petit cadre
-  N : une case à écrire après chaque rangée ;  X x0 x1 : une colonne de la page ;  §1 §2 §3 : 1er, 2e, 3e groupe ;  !mot : mot qu'on ne touche pas
+  O : propositions a- b- c- (numéros dans l'ordre) ;  L et S : !12 rangée qu'on ne touche pas ;  x 3? : cellule au choix
+  champs : !! enlevé sans trace ;  ^verbe : phrase du dessus, parenthèse remplacée ;  *Texte : majuscules exigées ;  §d §i §e §p types de phrases
+  N : une case à écrire devant chaque rangée ;  E : un champ au bout de chaque rangée ;  X x0 x1 : une colonne de la page ;  §1 §2 §3 : 1er, 2e, 3e groupe ;  !mot : mot qu'on ne touche pas
   @a-b                   rangées où l'on touche ;  n : sans images ;  ! 12 faux => juste : texte mal lu (faux = * : toute la rangée)"""
 import io, json, os, re, subprocess, sys
 import pdfplumber
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lire
-from lire import Page, col, mid
+from lire import Page, col, deco, mid
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); K = .80752
 U = lambda r: [round(v / K, 1) for v in r]
 wh = lambda b: [b[0], b[1], b[2] - b[0], b[3] - b[1]]
@@ -50,20 +52,23 @@ def join(l):
     return s
 def stretch(r): bs = [box(t) for t in r]; return uni(bs)
 
+class Row(list):
+    """rangée qui garde son numéro"""
+    def __init__(s, l, n): super().__init__(l); s.n = n
 class Ex:
     def __init__(s, P, a, z, c0, spec, tag):
-        s.P, s.tag, s.items, s.o = P, tag, [], {}; rows = P.rows[a:z]; s.a = a; s.z = z
+        s.P, s.tag, s.items, s.o = P, tag, [], {}; rows = [Row(r, a + i) for i, r in enumerate(P.rows[a:z])]; s.a = a; s.z = z
         ov = {}; m = re.search(r'c"([^"]*)"', spec); c = m and m[1]; spec = re.sub(r'c"[^"]*"', '', spec)
         for g in filter(None, (q.strip() for q in re.split(r'(?:^|\s)#(?:\s|$)', spec))):
-            m = re.match(r'(w|k\?|k|x\?|x|t[esbrc]+[PLSB(]?|lc|l|s|d|o|n|i|g|j|z|q|v|f|F|N|b|C|Q|X|\+|@)(?=\s|\d|$)\s*(.*)$', g)
+            m = re.match(r'(w|k\?|k|x\?|x|t[esbrc]+[PLSBO(]?|lc|l|s|d|o|n|i|g|j|z|q|v|f|F|N|E|b|C|Q|X|\+|@)(?=\s|\d|$)\s*(.*)$', g)
             if not m: err.append(f'{tag} : « {g} » ?'); continue
             ov[m[1]] = m[2]
         s.ov = ov; n = c0
-        if 'X' in ov: x0, x1 = map(float, ov['X'].split()); rows = [q for q in ([t for t in r if x0 < (box(t)[0] + box(t)[2]) / 2 < x1] for r in rows) if q]
+        if 'X' in ov: x0, x1 = map(float, ov['X'].split()); rows = [q for q in (Row([t for t in r if x0 < (box(t)[0] + box(t)[2]) / 2 < x1], r.n) for r in rows) if q]
         if n is None:
             n = 1
             while n < len(rows) and s.star(rows[n]) and not any(t[0] != 'm' for t in rows[n - 1] + rows[n]) and stretch(rows[n - 1])[2] > 455 and not re.match(r'^([•►]|\d+\s*[-.)]|[a-z]\s*[-.)]|-)', rows[n][0][1] + ' ') and rows[n][0][2][1] - rows[n - 1][0][2][1] < 30: n += 1
-        if 'l' not in ov and 'lc' not in ov: rows = [q for q in ([t for t in r if t[0] in ('mf' if 'j' in ov or 'z' in ov else 'mfc')] for r in rows)]
+        if 'l' not in ov and 'lc' not in ov: rows = [Row([t for t in r if t[0] in ('mf' if 'j' in ov or 'z' in ov else 'mfc')], r.n) for r in rows]
         head = rows[:n]; s.body = rows[n:]; s.first = a + n
         if 'q' in ov and not s.body: s.body = head; s.first = a
         s.body = list(s.body)
@@ -91,6 +96,10 @@ class Ex:
                     if min(a[2], b[2]) - max(a[0], b[0]) > 2 and min(a[3], b[3]) - max(a[1], b[1]) > 2: L[j] = uni([a, b]); L.pop(i); go = True; break
                 if go: break
         return [b for b in L if b[2] - b[0] > 14 and b[3] - b[1] > 14 and b[2] - b[0] < 560]
+    def nums(s):
+        o = []
+        for r in s.body: o.append((getattr(r, 'n', o[-1][0] if o else s.a), r))
+        return o
     def add(s, it): s.items.append(it); return len(s.items) - 1
     def field(s, f):
         if f['i'] in s.fi: return s.fi[f['i']]
@@ -110,7 +119,7 @@ class Ex:
         if 'f' in ov: return s.find(ov['f'])
         if 'v' in ov:
             o.update(kind='read')
-            for n, l in s.paras([(s.first + i, r) for i, r in enumerate(s.body)]):
+            for n, l in s.paras(s.nums()):
                 l = [t for t in l if t[0] == 'm'] 
                 if l and re.search(r'\w', join(l)): s.add(dict(k='line', h=fr(grow(uni([t[2] for t in l]), 3, 1)), s=re.sub(r'\s+', ' ', join(l)).strip()))
             if s.im: o['pic'] = fr(uni(s.im))
@@ -119,38 +128,38 @@ class Ex:
             s.map = {}; o['kind'] = 'draw'; s.im = []; s.blocks()
             if ov['d']: o['zone'] = fr([float(x) for x in ov['d'].split()])
             return
-        if 'b' in ov: s.body = [[('f', dict(k='v', l=[t[2]], i=600 + t[1])) if t[0] == 'c' else t for t in r] for r in s.body]; s.fields = [t[1] for r in s.body for t in r if t[0] == 'f']
+        if 'b' in ov: s.body = [Row([('f', dict(k='v', l=[t[2]], i=600 + t[1])) if t[0] == 'c' else t for t in r], r.n) for r in s.body]; s.fields = [t[1] for r in s.body for t in r if t[0] == 'f']
         if 'C' in ov: o['tc'] = [dict(bleu='#8ec5ff', jaune='#ffd84d', rouge='#ff9a9a', vert='#8fe3a8', rose='#ffb3d9', orange='#ffbf7a', violet='#cbb2ff', gris='#c9ced6', marron='#d9b18c', noir='#9aa3b2')[c] for c in ov['C'].split()]
         if 'F' in ov:
             nb = []; al = s.P.rows
             for n in map(int, ov['F'].split()):
-                y0 = max(box(t)[3] for t in al[n]) + 3; y1 = min([box(t)[1] for t in al[n + 1]] if n + 1 < len(al) else [738]) - 3; q = [('f', dict(k='v', l=[(64, y0, 572, max(y1, y0 + 20))], i=700 + n))]; nb.append((n - s.first, q))
+                y0 = max(box(t)[3] for t in al[n]) + 3; y1 = min([box(t)[1] for t in al[n + 1]] if n + 1 < len(al) else [738]) - 3; q = [('f', dict(k='v', l=[(64, y0, 572, max(y1, y0 + 20))], i=700 + n))]; nb.append((max([i for i, (m, _) in enumerate(s.nums()) if m <= n] or [-1]), q))
             for k, q in sorted(nb, reverse=True): s.body.insert(max(0, k + 1), q)
             s.bot = max([s.bot] + [q[0][1]['l'][0][3] + 3 for _, q in nb]); o['zone'] = fr([60, s.top, 577, s.bot]); s.fields = [t[1] for r in s.body for t in r if t[0] == 'f']
         if 'q' in ov:
-            nb = []; rs = [(s.first + i, r) for i, r in enumerate(s.body)]
+            nb = []; rs = s.nums()
             for k, (n, l) in enumerate(s.paras(rs)):
                 if s.star(l) and len(rs) > 1 and not re.search(r'\?', join([t for t in l if t[0] == 'm'])) or not any(t[0] == 'm' for t in l): nb.append(l); continue
                 b = uni([box(t) for t in l]); nx = [stretch([t for t in r if t[0] == 'm'] or r)[1] for _, r in rs if stretch(r)[1] > b[3] - 2] + ([stretch(s.P.rows[s.z])[1]] if s.z < len(s.P.rows) else [738]); y1 = min(nx) - 3; nb.append(l); nb.append([('f', dict(k='v', l=[(64, b[3] + 3, 572, y1)], i=700 + k) if y1 - b[3] > 26 else dict(k='q', l=[b], i=700 + k))])
             s.body = nb; s.fields = [t[1] for r in nb for t in r if t[0] == 'f']
         if '+' in ov:
             sz, *xy = ov['+'].split(); w, h = map(float, sz.split('x')); nw = [('f', dict(k='v', l=[(float(p.split(',')[0]), float(p.split(',')[1]), float(p.split(',')[0]) + w, float(p.split(',')[1]) + h)], i=800 + k)) for k, p in enumerate(xy)]; s.body[-1] = s.body[-1] + nw if 'o' in ov and not ov['o'] else s.body[-1]
-            if ov.get('o'): s.body[int(ov['o'].split('-')[1]) - s.first] += nw
+            if ov.get('o'): next(r for n, r in s.nums() if n == int(ov['o'].split('-')[1])).extend(nw)
             s.fields = [t[1] for r in s.body for t in r if t[0] == 'f']
-        if 'N' in ov:
-            for k, q in enumerate(x for x in s.body if any(t[0] == 'm' for t in x)): b = stretch(q); q.insert(0, ('f', dict(k='v', l=[(b[2] + 6, b[1] - 3, b[2] + 34, b[3] + 3)], i=850 + k)))
+        if 'N' in ov or 'E' in ov:
+            for k, q in enumerate(x for x in s.body if any(t[0] == 'm' for t in x)): b = stretch(q); q.insert(0 if 'N' in ov else len(q), ('f', dict(k='v' if 'N' in ov else 'd', l=[(b[2] + 6, b[1] - 3, b[2] + 34, b[3] + 3) if 'N' in ov else (b[2] + 6, b[3] - 2, max(b[2] + 40, 300), b[3] - 2)], i=850 + k, fin=1)))
             s.fields = [t[1] for r in s.body for t in r if t[0] == 'f']
         if 'l' in ov or 'lc' in ov: return s.link(ov.get('l') or ov['lc'])
         if 's' in ov: return s.sort(ov['s'])
         o['kind'] = 'mix'; s.map = {}   # id(token) -> index d'item
         """cellules à cocher"""
         if 'x' in ov or 'x?' in ov:
-            good = set(map(int, (ov.get('x') or '').split())); s.cellx = {}; dv = 'd' if not any(f['k'] == 'v' for f in s.fields) else 'v'
+            mou = {int(a[:-1]) for a in (ov.get('x') or '').split() if a[-1] == '?'}; good = {int(a) for a in (ov.get('x') or '').split() if a[-1] != '?'}; s.cellx = {}; dv = 'd' if not any(f['k'] == 'v' for f in s.fields) else 'v'
             for r in s.body:
                 for t in r:
                     if t[0] == 'f' and t[1]['k'] == dv:
                         b = t[1]['l'][0] if dv == 'v' else box(t); q = min(b[2] - b[0], b[3] - b[1]) - 5; cx, cy = (b[0] + b[2]) / 2, mid(b)
-                        s.fi[t[1]['i']] = s.add(dict(k='tap', h=fr(b), m=fr([cx - q / 1.6, cy - q / 2, cx + q / 1.6, cy + q / 2]), s='', v=-1 if 'x?' in ov else int(t[1]['i'] in good), x=1))
+                        s.fi[t[1]['i']] = s.add(dict(k='tap', h=fr(b), m=fr([cx - q / 1.6, cy - q / 2, cx + q / 1.6, cy + q / 2]), s='', v=-1 if 'x?' in ov or t[1]['i'] in mou else int(t[1]['i'] in good), x=1))
             for g in good:
                 if g not in s.fi: err.append(f'{s.tag} : pas de cellule {g}')
         """cases à cocher"""
@@ -195,21 +204,30 @@ class Ex:
                 p = q[0]; a = m[2]
             if p >= len(F): err.append(f'{s.tag} : trop de réponses ({len(A)} pour {len(F)} champs)'); break
             it = s.items[s.fi[F[p]['i']]]; p += 1
-            if a == '!': it['k'] = 'no'; continue
+            if a[0:1] == '!': it['k'] = 'no'; it.update({'q': 1} if a == '!!' else {}); continue
             if a in ('_', ''): continue
             if a[0] == '~': it['e'] = a[1:].strip()
+            elif a[0] == '^': it['ok'] = [s.phrase(F[p - 1], a[1:].strip()), a[1:].strip()]
+            elif a[0] == '*': it['ok'] = [a[1:].strip()]; it['cs'] = 1
             else:
                 if a[0] == '&': it['u'] = 1; a = a[1:]
                 it['ok'] = [x.strip() for x in re.split(r'(?<!\d)/|/(?!\d)', a)]
         if A != ['_'] and A and not re.match(r'\d+=', A[0]) and p < len(F) and not any('=' in a for a in A): err.append(f'{s.tag} : {p} réponses pour {len(F)} champs')
         if not s.items: err.append(f'{s.tag} : rien à faire')
+    def phrase(s, f, v):
+        """phrase du dessus, le verbe entre parenthèses remplacé par v"""
+        i = next(i for i, r in enumerate(s.body) if any(t[0] == 'f' and t[1] is f for t in r)); w = [t for t in s.body[i][:next(j for j, t in enumerate(s.body[i]) if t[0] == 'f' and t[1] is f)] if t[0] == 'm']
+        while i and '(' not in join(w): i -= 1; w = [t for t in s.body[i] if t[0] == 'm'] + w
+        t = re.sub(r'^([•►o-]|[a-z0-9]+\s*[-.)]+)\s*', '', join(w)); u = re.sub(r'\s*\([^)]*\)\s*', f' {v} ', t).strip()
+        if '(' not in t: err.append(f'{s.tag} : pas de verbe entre parenthèses pour « {v} »')
+        u = re.sub(r"'\s+", "'", re.sub(r'\s+([.,-])', r'\1', u)); return u[0].upper() + u[1:]
     def taps(s, T, spec):
         """mots, morceaux ou phrases à toucher"""
-        modes = [MARK[c] for c in re.sub('[PLSB(]', '', T[1:])]; unit = T[-1] if T[-1] in 'PLSB(' else 'M'; s.o['m'] = modes
+        modes = [MARK[c] for c in re.sub('[PLSBO(]', '', T[1:])]; unit = T[-1] if T[-1] in 'PLSBO(' else 'M'; s.o['m'] = modes
         spec = spec.strip(); rg = None; m = re.match(r'@(\d+)-(\d+)\s*(.*)$', spec)
         if m: rg = (int(m[1]), int(m[2])); spec = m[3]
         good = [[g.strip() for g in q.split(';') if g.strip()] for q in spec.split('|')]; free = spec == '?'; cache = [norm(g[1:].replace('_', ' ')) for q in good for g in q if g[0] == '!']; good = [[g for g in q if g[0] != '!'] for q in good]
-        rows = [(s.first + i, r) for i, r in enumerate(s.body) if (rg[0] <= s.first + i <= rg[1] if rg else 1)]; found = set(); seen = {}
+        rows = [(n, r) for n, r in s.nums() if (rg[0] <= n <= rg[1] if rg else 1)]; found = set(); seen = {}
         for _, r in rows:
             for t in r:
                 if t[0] == 'm' and cache and norm(t[1]) in cache: s.map[id(t)] = -1
@@ -240,8 +258,20 @@ class Ex:
                         if q and seen[k] != int(q): hit = hit or -1; continue
                         found.add(x); return c + 1
             return 0
+        if unit == 'O':
+            k = 0; G = {int(y) for g in good for x in g for y in x.split()}
+            for _, l in s.paras(rows):
+                p = []
+                for t in l:
+                    if t[0] == 'm' and re.match(r'^[a-h]\s?[-–).]', t[1]): p.append([t])
+                    elif p and t[0] == 'm': p[-1].append(t)
+                for q in p:
+                    k += 1; q = q[1:] if re.fullmatch(r'[a-h]\s?[-–).]+', q[0][1]) else q
+                    if q: mk(q, int(k in G))
+            if G and max(G) > k: err.append(f'{s.tag} : {k} propositions seulement')
+            return
         if unit in 'LS':
-            G = {x: c + 1 for c, g in enumerate(good) for y in g for x in y.split()} if not free else {}; ps = []
+            G = {x: c + 1 for c, g in enumerate(good) for y in g for x in y.split() if x[0] != '!'} if not free else {}; non = {x[1:] for x in spec.split() if x[0] == '!'}; ps = []
             for n0, l in s.paras(rows):
                 p = [[]]
                 for i, t in enumerate(l):
@@ -251,9 +281,9 @@ class Ex:
             for n0, l in ps:
                 l = [t for t in l if t[0] == 'm' and id(t) not in s.map]
                 while l and re.fullmatch(r'[•►☑■o-]|(\d+|[a-zA-Z])\s*[-.)°]+|[-.)°]', l[0][1]): l = l[1:]
-                if l and re.search(r'\w', join(l)): mk(l, G.get(n0, 0))
+                if l and re.search(r'\w', join(l)) and n0 not in non: mk(l, G.get(n0, 0))
             for g in G:
-                if g not in [n for n, _ in ps]: err.append(f'{s.tag} : pas de phrase {g}')
+                if g not in [n for n, _ in ps]: err.append(f'{s.tag} : pas de phrase {g} parmi {" ".join(n for n, _ in ps)}')
             return
         if unit in 'PB(':
             sb = [b for b in s.P.petit if b[2] - b[0] < 190 and b[3] - b[1] < 42] if unit == 'B' else []; dans = lambda t: any(b[0] - 1 < (t[2][0] + t[2][2]) / 2 < b[2] + 1 and b[1] < mid(t[2]) < b[3] for b in sb)
@@ -322,6 +352,7 @@ class Ex:
             if isinstance(x, str) and out and isinstance(out[-1], str): out[-1] += x
             else: out.append(x)
         while l and l[0][0] == 'm' and l[0][1] in '•►o■▪': l = l[1:]
+        m = [t for t in l if t[0] == 'm' and re.search(r'\w', t[1])]; gras = s.star(l) or all(t[3] for t in m) and len(m) != 1
         for i, t in enumerate(l):
             sp = '' if not out or len(t) > 6 and t[6] else ' '
             if t[0] == 'o': continue
@@ -329,8 +360,9 @@ class Ex:
             ix = s.map.get(id(t))
             if ix == -1: continue
             if ix is not None: put(sp) if sp else 0; put(ix); continue
-            put(sp + t[1])
-        return [x for x in out if x != '']
+            g = deco(s.P, t); g = '' if g == 'b' and gras else g
+            put(sp + ('\2\3\4'['bus'.index(g)] + t[1] + '\5' if g else t[1]))
+        return [re.sub('\5( ?)\2', r'\1', re.sub('\5( ?)\3', r'\1', re.sub('\5( ?)\4', r'\1', x))) if isinstance(x, str) else x for x in out if x != '']
     def segs(s, r):
         out = [[]]
         for t in r:
@@ -338,7 +370,7 @@ class Ex:
             out[-1].append(t)
         return out
     def blocks(s):
-        B = []; rows = [(s.first + i, r) for i, r in enumerate(s.body)]; s.o['B'] = B; im = list(s.im); ov = s.ov
+        B = []; rows = s.nums(); s.o['B'] = B; im = list(s.im); ov = s.ov
         if 'o' in ov:
             """réponses posées sur l'image"""
             r0 = ov['o'].split('-') if ov['o'] else None; inn = [(n, r) for n, r in rows if not r0 or int(r0[0]) <= n <= int(r0[1])]; fs = [t[1] for _, r in inn for t in r if t[0] == 'f']; tp = [t for _, r in inn for t in r if id(t) in s.map]
@@ -432,7 +464,7 @@ class Ex:
             for q in b if isinstance(b, list) else []:
                 if isinstance(q, list):
                     if q and any(isinstance(x, str) for x in q) or any(type(x) is int for x in q):
-                        t = ''.join(x if isinstance(x, str) else '…' for x in q if not isinstance(x, list))
+                        t = re.sub('[\2-\5]', '', ''.join(x if isinstance(x, str) else '…' for x in q if not isinstance(x, list)))
                         for x in q:
                             if type(x) is int and 0 <= x < len(s.items) and s.items[x]['k'] == 'in' and re.search(r'\w', t): s.items[x]['s'] = t[:120]
                     walk(q)
@@ -521,7 +553,7 @@ class Ex:
 def corrige(lv):
     h, P = {}, {}; cur = None
     for l in open(f'{R}/outils/cahier/{lv}.txt', encoding='utf8'):
-        l = l.rstrip('\n').replace('§1', '1er/1er groupe/1').replace('§2', '2e/2ème/2nd/2e groupe/2ème groupe/2').replace('§3', '3e/3ème/3e groupe/3ème groupe/3')
+        l = l.rstrip('\n').replace('§d', 'déclarative/phrase déclarative/déclaratif').replace('§i', 'interrogative/phrase interrogative/interrogatif').replace('§e', 'exclamative/phrase exclamative/exclamatif').replace('§p', 'impérative/phrase impérative/injonctive/phrase injonctive/impératif/injonctif').replace('§1', '1er/1er groupe/1').replace('§2', '2e/2ème/2nd/2e groupe/2ème groupe/2').replace('§3', '3e/3ème/3e groupe/3ème groupe/3')
         if not l.strip() or l.startswith('//'): continue
         if l[0] == '=': m = re.match(r'=(\d+)\s*(.*)', l); cur = P.setdefault(int(m[1]), dict(t=m[2], ex=[], fix=[])); continue
         if cur is None: k, v = l.split('=', 1); h[k.strip()] = v.strip(); continue
@@ -530,6 +562,11 @@ def corrige(lv):
         if not m: sys.exit(f'{lv} : ligne « {l} » ?')
         cur['ex'].append((int(m[1]), m[2] and int(m[2]), m[3]))
     return h, P
+def mots(t, b, z):
+    """texte corrigé remis dans la page, mot par mot"""
+    o = []; k = 0
+    for w in t.split(' '): o.append(('m', w, [b[0] + (b[2] - b[0]) * k / len(t), b[1], b[0] + (b[2] - b[0]) * (k + len(w)) / len(t), b[3]], *z)); k += len(w) + 1
+    return o
 def titre(doc, n):
     c = [c for c in doc.pages[n - 1].chars if 44 < c['top'] < 80 and 150 < c['x0'] < 357]; c.sort(key=lambda c: c['x0']); return re.sub(r'\s+', ' ', ''.join(c['text'] for c in c)).strip()
 if __name__ == '__main__':
@@ -540,9 +577,9 @@ if __name__ == '__main__':
         P = Page(doc, n)
         for r, a, b in C[n]['fix']:
             ok = 0
-            if a == '*': q = [t for t in P.rows[r] if t[0] == 'm']; P.rows[r] = [('m', b, uni([t[2] for t in q]), *q[0][3:])] + [t for t in P.rows[r] if t[0] != 'm']; continue
+            if a == '*': q = [t for t in P.rows[r] if t[0] == 'm']; P.rows[r] = sorted(mots(b, uni([t[2] for t in q]), q[-1][3:]) + [t for t in P.rows[r] if t[0] != 'm'], key=lambda t: box(t)[0]); continue
             for i, x in enumerate(P.rows[r]):
-                if x[0] == 'm' and a in x[1]: P.rows[r][i] = (x[0], x[1].replace(a, b), *x[2:]); ok = 1; break
+                if x[0] == 'm' and a in x[1]: P.rows[r][i:i + 1] = mots(x[1].replace(a, b), x[2], x[3:]); ok = 1; break
             if not ok: err.append(f'p{n} : correction « {a} » introuvable')
         cut(P.rows); ex = C[n]['ex']; pg = dict(n=n, t=ti, ex=[])
         for i, (a, c0, sp) in enumerate(ex):

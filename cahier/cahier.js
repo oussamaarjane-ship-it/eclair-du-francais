@@ -147,14 +147,15 @@ function show() {
 }
 /* cahiers CE1 à CE6 : le texte de l’exercice réécrit en grand, avec ses champs et ses mots à toucher */
 function texte(e, one, add) {
-  const wrap = add("tx", []), W = i => { const L = e.items[i].l; return L.reduce((a, l) => a + l[2] - l[0], 0); }, vals = l => l.map(x => typeof x === "string" ? x : e.items[x].k === "in" ? es().a[x] || "…" : e.items[x].s).join("").replace(/\s+/g, " ").replace(/^[•►\s-]+/, "");
-  const el = i => { const it = e.items[i]; if (it.k === "no") return node("span", "", "…");
+  const wrap = add("tx", []), W = i => { const L = e.items[i].l; return L.reduce((a, l) => a + l[2] - l[0], 0); }, vals = l => l.map(x => typeof x === "string" ? x : e.items[x].k === "in" ? es().a[x] || "…" : e.items[x].s).join("").replace(/[\x02-\x05]/g, "").replace(/\s+/g, " ").replace(/^[•►\s-]+/, "");
+  const el = i => { const it = e.items[i]; if (it.k === "no") return node("span", "", it.q ? "" : "…");
     if (it.k === "in") { const w = it.l.length ? W(i) : 700, long = Math.max(0, ...(it.ok || []).map(o => o.length)), big = it.l.length > 1 || w > 330 || long > 26, f = node(big ? "textarea" : "input", "fld" + (big ? " big" : "")); if (big) f.rows = Math.min(10, Math.max(it.l.length || 2, small.matches && w > 330 ? 2 : 1)); else { f.type = "text"; f.style.setProperty("--w", Math.min(26, Math.max(3, Math.round(w / 9), long + 1)) + "ch"); }
       f.maxLength = Math.max(8, long + 12, Math.round(w / CW * 1.3)); f.spellcheck = false; f.autocomplete = "off"; f.setAttribute("autocapitalize", "off"); f.setAttribute("aria-label", it.s ? "Réponse : " + it.s : "Réponse"); f.dataset.f = i; f.value = es().a[i] || "";
       f.oninput = () => { const x = es(); if (f.value.trim()) x.a[i] = f.value; else delete x.a[i]; if (x.bad) x.bad = x.bad.filter(b => b !== i); delete x.miss; f.classList.remove("bad", "miss"); st().date ||= today(); paint(); }; f.onchange = () => { log(i); save(); };
       f.onkeydown = ev => { if (ev.key === "Enter" && !big) { ev.preventDefault(); const l = [...wrap.querySelectorAll(".fld")]; (l[l.indexOf(f) + 1] || $("go")).focus(); } }; return f; }
     const b = node("button", "tk" + (it.x ? " x" : ""), (it.x ? '<i aria-hidden="true"></i>' : "") + (it.s && !it.nu ? `<span>${nb(it.s)}</span>` : "")); b.type = "button"; b.dataset.k = i; b.setAttribute("aria-label", it.s || "Case"); return b; };
-  const line = (l, tag = "div", cls = "") => { const d = node(tag, cls); l.forEach(x => d.append(typeof x === "string" ? node("span", "", nb(x)) : el(x))); return d; };
+  const mef = x => nb(x).replace(/[\x02-\x05]/g, c => ["<b>", "<u>", "<s>", ""][c.charCodeAt() - 2] || "\x05").replace(/<([bus])>([^\x05]*)\x05/g, "<$1>$2</$1>");
+  const line = (l, tag = "div", cls = "") => { const d = node(tag, cls); l.forEach(x => d.append(typeof x === "string" ? node("span", "", mef(x)) : el(x))); return d; };
   const lire = (d, l) => { const t = l.filter(x => typeof x === "string").join(" "); if ((t.match(/[a-zà-ÿœ]{2,}/gi) || []).length < 3) return d; const b = node("button", "ec", spk); b.type = "button"; b.setAttribute("aria-label", "Écouter"); b.onclick = () => say(vals(l).split(/(?<=[.!?…]) /).slice(0, 40), b); d.prepend(b); d.classList.add("av"); return d; };
   const pic = R => { const f = one(R); f.style.width = `min(100%,${Math.min(R[2] * 1.15, 200 * R[2] / R[3])}px)`; return f; };
   const cell = c => { const d = line(c, "td"); return d; };
@@ -175,8 +176,8 @@ function texte(e, one, add) {
 }
 function touche(i, b) { const e = ex(), it = e.items[i], x = es(), n = modes(e, it).length; if (it.s) say(it.s, b); if (x.done || x.bad) return; const v = ((x.a[i] || 0) + 1) % (n + 1); if (v) x.a[i] = v; else delete x.a[i]; changed(i); }
 /* réponse tapée : majuscules, espaces et ponctuation finale ne comptent pas, les accents oui */
-const net = t => (/[a-zà-ÿœ0-9]/i.test(t) ? t.replace(/[.,;:«»"“”]/g, " ") : t).toLowerCase().replace(/[’‘`´]/g, "'").replace(/œ/g, "oe").replace(/\s*([.,;:!?()«»"“”-])\s*/g, "$1").replace(/[.;:,]+$/, "").replace(/\s+/g, " ").trim();
-const juste = (e, x, i) => { const it = e.items[i], v = net(x.a[i] || ""); return it.ok.some(o => net(o) === v || o === (x.a[i] || "").trim()) && !(it.u && e.items.some((o, j) => j < i && o.u && String(o.ok) === String(it.ok) && net(x.a[j] || "") === v)); };
+const NET = t => (/[a-zà-ÿœ0-9]/i.test(t) ? t.replace(/[.,;:«»"“”]/g, " ") : t).toLowerCase().replace(/[’‘`´]/g, "'").replace(/œ/g, "oe").replace(/\s*([.,;:!?()«»"“”-])\s*/g, "$1").replace(/[.;:,]+$/, "").replace(/\s+/g, " ").trim();
+const juste = (e, x, i) => { const it = e.items[i], net = it.cs ? t => t.replace(/[’‘`´]/g, "'").replace(/\s*([.,;:!?()«»-])\s*/g, "$1").replace(/[.;:,]+$/, "").replace(/\s+/g, " ").trim() : NET, v = net(x.a[i] || ""); return it.ok.some(o => net(o) === v || o === (x.a[i] || "").trim()) && !(it.u && e.items.some((o, j) => j < i && o.u && String(o.ok) === String(it.ok) && net(x.a[j] || "") === v)); };
 function montre() { const e = ex(), x = es(); delete x.bad; delete x.miss; clearTimeout(timer); x.a = {}; e.items.forEach((it, i) => { if (it.k === "in") { if (it.ok) { const p = it.u ? e.items.filter((o, j) => j < i && o.u && String(o.ok) === String(it.ok)).length : 0; x.a[i] = it.ok[p] || it.ok[0]; } } else if (it.k === "tap") { if (it.v > 0) x.a[i] = it.v; } else if (it.to?.length) x.a[i] = it.to[0]; });
   x.done = true; x.vu = 1; log(-1, "oui"); refresh(); save(); note("Voici les réponses. Lis-les bien, puis recommence tout seul."); }
 

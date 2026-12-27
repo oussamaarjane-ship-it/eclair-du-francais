@@ -1,0 +1,442 @@
+nom=CM1, cahier 1
+unites=1 La rentrée scolaire 8-41 ; 2 La vie en société 42-75 ; 3 La ville et la campagne 76-111
+=8
+1 k? # w _
+7 w _
+=9
+0 w _
+4 w _
+=10
+1 w _
+17 w _
+=11
+0 .
+1+4 ts ami#1 ; son ; respecte ; a ; content ; jetés ; élève ; est ; ami#2 ; elle # w ~Aicha, Fatima et Amine sont des amis très proches. Ils sont dans la même école. Les trois amis respectent bien leur maîtresse. Ils participent aussi à la décoration et la propreté de leur salle, mais aujourd’hui les trois amis ne sont pas contents. Ils trouvent beaucoup de saletés jetées par terre. Ils se demandent « Pourquoi les enfants ne mettent pas ces choses dans la poubelle ? ». Aicha et Fatima voudraient donc sensibiliser les élèves à ce mauvais comportement et leur expliquer comment faire pour garder la salle propre. Les deux amies prépareront pour ce faire un exposé et elles vont bientôt le présenter. Elles discuteront alors la question avec la maîtresse. Celle-ci sera toute satisfaite de leur initiative.
+=12
+0 w _
+=13
+0 w _
+=14
+1 w _
+=15
+0 w ~Tout d’abord, les élèves lèvent le drapeau. Ils peuvent également chanter l’hymne national. Ensuite, ils saluent leurs professeurs. Enfin, ils font quelques exercices de gymnastique.
+6 te( d’une_part ; car # w ~Pour saluer son professeur, l’enfant devrait d’une part s’incliner devant lui, d’autre part lui offrir un bouquet de fleurs car celui-ci est digne de respect.
+10 .
+11 te classes ; des ; enseignants ; élèves ; les ; écoliers ; doivent ; leurs ; professeurs ; eux-mêmes ; s’inclinent
+15 w _
+=16
+0 .
+2+2 teO 2
+8 trO 1
+=17
+0 .
+3 w mari ; boucher ; bonne ; dîner
+14 .
+15 teO 3 5 8
+=18
+1 w §d ; §e ; §i ; §p
+6 E # w !/. ; . ; ? ; !/.
+11 w §i ; §d ; §e
+19 w As-tu un bureau dans ta chambre ?/Tu as un bureau dans ta chambre ? ; Ta mère travaille-t-elle à l’hôpital ?/Ta mère travaille à l’hôpital ?
+24 w ~Viendras-tu après l’école ? ; ~Pourquoi ris-tu ? ; ~Où habites-tu ?
+=19
+1 teP Sortir ; Hurler ; Rêver ; Penser ; Offrir ; Plonger ; Chérir ; Partager
+4 s garder ; rentrer | réunir ; fleurir ; finir | aller ; venir ; Voir ; faire ; répondre ; partir
+11 te cache ; lève ; trompe#2 ; souris#1 ; fait # w cacher ; lever ; tromper ; sourire, faire/sourire/sourire et faire/sourire - faire
+16 w ~jouer, 1er groupe ; ~nourrir, 2e groupe ; ~se lever, 1er groupe - prendre, 3e groupe ; ~partir, 3e groupe
+21 w Finir le travail demandé/Finir ; Mettre le couvert/Mettre ; Attraper le ballon/Attraper
+=20
+! 5 * => • Des petits curieux • Les savoureux poireaux • De nouveaux chevaux • Des airs marocains
+1 w ~Des vieux lions - Des papas impatients - Des voyageurs inconnus - Des ours bruns - Des loups noirs
+4 w ~Un petit curieux - Le savoureux poireau - Un nouveau cheval - Un air marocain
+7 w Les touristes curieux ; Ces paysans ; des orangers ; Les journaux ; des numéros spéciaux ; Les jeux ; Mes grands frères ; des conseils amicaux
+18 w Mes petites sœurs ; des livres merveilleux ; Mes amis ; des cadeaux originaux ; Les professeurs ; ces jeux dangereux
+=21
+1 w nom/nom commun/nom féminin/nom commun féminin ; nom/nom commun/nom masculin/nom commun masculin ; verbe ; adjectif/adjectif qualificatif
+4 x 4 7 9 10? 11? 12
+11 w _
+13 w _
+15 w _
+17 w ~parfaire, soigner ; ~fébrile
+19 w ~bâcler ; ~dégeler, liquéfier
+21 w ~Fiévreuse : qui a de la fièvre. Figue : fruit du figuier, sucré, violet ou vert.
+=22
+1 k? # w _
+5 w _
+=23
+0 w _
+5 w _
+=24
+1+2 teO 2 4 8 11
+=25
+0 c"Dictée négociée : j’écris le texte." w _
+=26
+1 w _
+=27
+1 w _
+5 x?
+10 w _
+=28
+3 v
+19 .
+20 w _
+22 x 2 3? 4? 6 7 10 11 13
+=29
+3+4 c"Lis ce texte silencieusement, puis relis-le à haute voix en respectant les pauses : / courte, // plus longue." v
+11 .
+12 c"Repère les groupes de souffle, puis lis le texte à haute voix." v
+=30
+1 w négative/négatif ; affirmative/affirmatif ; négative/négatif ; négative/négatif
+6 te ne ; jamais ; pas ; n’y ; plus ; ni
+11 w Je ne préfère pas l’autre chemise. ; Les enfants ne jouent jamais ensemble./Les enfants ne jouent pas toujours ensemble./Les enfants ne jouent pas ensemble. ; ~Mon frère ne joue ni du piano ni de la guitare.
+15 w ~Non, je ne mange pas à la maison le midi. ; ~Non, je ne pars pas en vacances. ; ~Non, je n’ai pas terminé mes devoirs.
+19 w ~je ne veux pas faire de vélo. ; ~je ne préfère pas aller au cinéma. ; ~je ne viendrai pas jouer avec vous.
+=31
+3 teP Saluer ; commencer ; jeter ; encourager ; nettoyer ; jouer
+6 w ^commencent ; ^sont ; As-tu envie de travailler ?/As ; Je suis d’accord pour jouer avec toi./suis
+15 w ~Khalid est un artisan du village. Il travaille à la ferme avec son père. Il fabrique des objets en feuilles végétales : bracelets, colliers, paniers. Les femmes réalisent des tapis. Elles les destinent à leur usage personnel.
+=32
+1 w ~une commerçante, une amie, une cousine, une débutante, une enseignante
+4 w ~une boulangère, une pâtissière, une institutrice, une aviatrice, une pharmacienne, une lionne, une chanteuse, une footballeuse, une comtesse, une tigresse
+8 teP un aviateur ; un poissonnier ; un nageur # w ~une chanteuse, une danseuse, une aviatrice, une joueuse, une coiffeuse ; ~une collégienne, une gardienne, une musicienne, une magicienne, une poissonnière ; ~une agricultrice, une actrice, une collaboratrice, une navigatrice, une nageuse
+15 w une poule/poule ; une femme/femme ; une reine/reine ; une dame/dame/madame/une madame ; une jument/jument ; une sœur/sœur
+19 w ~Les vendeuses et les commerçantes se retrouvent sur la place. Elles rencontrent les villageoises qui conduisent leurs troupeaux de chèvres et de vaches. L’institutrice et la docteure viennent aussi se mêler aux habitantes.
+=33
+1 w ~chat, chatte, chaton / chaleur, chaud, réchauffer, chauffer / chanteuse, chanter, chanson
+5 tbP obtenir ; solide ; unir
+9 w couleur ; culture ; seul
+17+2 w vrai ; _ ; faux ; ~terrain, terrestre ; vrai ; _
+22 w natation ; nageur
+=34
+! 23 * => - Ouf, ma maman à moi n’a pas fait trop d’histoires, mais elle a été dure à faire lever ce matin !
+0 .
+1 c"Je lis le texte : Ce matin, c’est la rentrée" v
+26 .
+=35
+0 .
+1 w _
+12 w 3 ; 1 ; 4 ; 2
+=36
+! 17 toujours.Alors, => toujours. Alors,
+1 w §d ; §i ; §p ; §e
+6 w ~Est-ce que les enfants sont bien soulagés ? ; ~Pauline est enthousiaste. ; Mets tes vêtements ! ; ~Que c’est dur !
+15 tsS 16d
+18 w Tu ne dors plus./Tu ne dors pas encore./Tu ne dors pas. ; Pauline n’arrive jamais à l’heure./Pauline n’arrive pas toujours à l’heure./Pauline n’arrive pas à l’heure. ; ~La dame ne retrouve pas son sac et ses clés.
+=37
+1 ts bondit ; enfile ; prend
+3 w bondir ; §2 ; enfiler ; §1 ; prendre ; §3
+8 w a sommeil/Elle a sommeil ; êtes à l’heure/Vous êtes à l’heure ; semblent soulagés/Ils semblent soulagés ; rentre seul à la maison/rentre seule à la maison/Je rentre seul à la maison/Je rentre seule à la maison
+13 w ~C’est dimanche. Toute la famille est au salon. La maman n’a rien à faire. Le père ne travaille pas. Les enfants n’arrivent pas à dormir.
+=38
+1+0 c"Lis le texte, puis relève les groupes nominaux (GN)." w ~la grille, l’école, la cloche ; ~leurs petites filles, leurs petits garçons, les enfants, les bras
+8 w Des enfants malheureux ; Des routes dangereuses ; Des coups fatals
+12 w institutrice ; vendeuse ; tante ; voisine
+17 w chanteuses préférées ; conductrices prudentes
+=39
+1+0 c"Lis le texte, puis réponds aux questions." w ~« enfile » est un verbe. ; !! ; ~« prête » est un adjectif. ; ~Enfiler : mettre un vêtement. ; _
+14 w ~écolier ; ~scolaire ; ~scolarité ; ~amitié ; ~amical ; ~amicalement ; ~grandir ; ~grandeur ; ~agrandir
+18 w rond ; léger ; sang ; feuille ; pluie ; nom ; chaud/chauff ; rang/ranger
+=40
+0 q
+=41
+0+2 c"Reconstitue ce petit texte avec les signes de ponctuation et les mots de la liste." w ? ; ./! ; fouille ; . ; sous ; ./! ; ? ; perdu ; ? ; crayon ; ?/! ; étonnement ; ./! ; ./!
+11 w ~Où est-il passé ? ; ~Il n’est pas dans la trousse.
+14+2 c"Recopie ces phrases en ajoutant les verbes qui manquent, puis trouve leurs infinitifs." w !! ; sont ; être ; regardons/cherchons/fouillons ; regarder/chercher/fouiller ; avez ; avoir
+19 w grande ; maîtresse
+22 w les bureaux/bureaux ; les esprits/esprits
+=42
+1 k? # w _
+5 w _
+=43
+0 w _
+5 w _
+=44
+1 w _
+18 w _
+=45
+! 16 * => s’interroges, cherche dans sa mémoire mais ne se souvient pas avoir emmené un quelconque
+! 17 * => animal de cette race dans sa tanière. Brusquement, Faraj, excédé, prend son air méchant
+! 18 * => et léve la patte pour écrazer l’intrus. Il s’apprêtent à le faire quand il entend le pousin pépier :
+0 .
+1+4 ts ÉHÉRITIER ; n’as ; animaus ; oreille ; redrese ; sont ; s’esouffle ; s’interroges ; léve ; écrazer ; s’apprêtent ; pousin # w ~Un héritier inattendu. Faraj le lion n’a pas d’héritier. Il devient de plus en plus hostile. L’ensemble des animaux de la savane tremble de peur. Quand tout à coup…
+=46
+0 w _
+=47
+0 w _
+=48
+1 w _
+=49
+0 w ~Dès que le réveil sonne, Nadia se lève. Elle va ensuite dans la cuisine prendre un bon petit-déjeuner pour être en forme. Puis, après cela, elle retourne dans sa chambre. Là, elle tient son journal intime. Enfin, elle s’habille et part à l’école.
+7 .
+8+0 c"Lis le texte, coche la bonne case et entoure dans le texte le mot qui le prouve." k 0 # te @9-15 ravi
+=50
+0 .
+3 tsL 6 7 10
+11 .
+12 w ~1 ; ~1 ; ~Trouver le contraire du mot en gras. ; ~un dictionnaire ; ~2 ; ~2 ; ~Corriger les erreurs, puis récrire le texte. ; ~mon cahier ; ~3 ; ~2 ; ~Relever les déterminants, puis les classer. ; _ ; ~4 ; ~1 ; ~Entourer la bonne réponse. ; ~mon livret d’activités ; ~5 ; ~1 ; ~Mesurer le côté du carré. ; ~une règle ; _ ; _ ; _ ; _
+=51
+1+2 X 319 577 c"Quatre phrases ont été effacées. Entoure celle qui convient dans chaque liste." # teL 3 15 19 29
+1+2 X 60 319 c"Lis le texte, puis écris les phrases à leur place." # w ~est rouge, bleu et jaune, avec d’affreuses grosses dents. ; !! ; !! ; !! ; ~il doit prendre sa torche électrique ; !! ; !! ; ~Et il crie toujours, très, très fort ; !! ; !! ; ~Ils ont mal aux oreilles, à la tête. ; !! ; !!
+=52
+1 ts La_journée ; Cinq_aventuriers ; Ils ; ces_gens ; Un_jeune_aventurier
+5 ts La_forêt ; Le_bâton ; Les_fruits ; Des_aventuriers # w Elle ; Il ; Ils ; Ils
+10 w groupe nominal/GN/un groupe nominal ; groupe nominal/GN/un groupe nominal ; pronom/un pronom
+14 c"Souligne le sujet de chaque phrase." ts @17-20 Vous ; Maman ; Ton_frère_et_ta_sœur ; Tu
+21 w Mes camarades ; Vous ; Nous ; La vendeuse
+27 w ~La montagne ; ~on ; Je ; Tu ; ~Karim
+=53
+3 ts réfléchit ; franchissent ; réussissent
+7 w ^atterrit ; ^attendrissent ; ^remplit ; ^bondissent ; ^vieillit ; ^démolissent ; ^fournit ; ^réussissons
+24 w ~L’écureuil se nourrit de noisettes. Il monte dans les arbres en courant. Il bondit de branche en branche. Il est très propre et commence sa toilette par le bout de son nez. En général, les écureuils choisissent le même territoire. Ils déménagent si la nourriture manque.
+=54
+1 s un professeur ; une adresse | le sac | la trace ; la cigale | la leçon ; le reçu | la science ; la piscine | l’opération ; la nation | dix ; six
+13 w s ; s ; ss ; s ; sc ; s ; ss ; s ; s ; ss
+16 w c ; c ; ç ; c ; ç ; c ; x ; c ; t ; sc
+19 w c ; s ; ç ; c ; c ; ss ; c ; c ; c ; s ; ç ; ç ; c ; t ; c ; s ; ss
+=55
+1 tbP triste ; montrer ; Courage ; normal
+6 w ~usés ; ~grand ; ~forte, énorme ; ~vides
+9 w lave ; adresse ; jouons ; bâtissent ; pratiquez
+16 w ~jouer ; ~réfléchir ; ~envoie, jette ; ~navire, paquebot ; ~frappe, tape ; ~volé / fâché
+23 w ~la laide, l’horrible / éliminer ; ~cherchent dans ; ~essaient / parviennent
+=56
+1 k? # w _
+5 w _
+=57
+0 w _
+6 w _
+=58
+1 teL 5 8 12 15 19 !2 !6 !10 !14 !18
+=59
+0 c"Dictée négociée : j’écris le texte." w _
+=60
+1 k? # w _
+=61
+0+0 c"Lis, puis imagine la suite." w _
+=62
+3 v
+31 w _
+33 tsO 2 6 7
+=63
+! 22 * => Le handicap n’empêche pas de faire du sport, il existe par exemple les jeux paralympiques.
+3+2 c"Lis le texte en respectant les groupes de souffle : / pause courte, // pause plus longue." v
+11 .
+12+2 c"Repère les groupes de souffle, puis lis le texte à haute voix." v
+=64
+1 w ~une tomate, le Rif, une sœur, une carte, un pantalon, Karim, la France
+4 s camarade ; nuit ; bois ; chapeau | Aziza ; Driss ; Taza ; Méditerranée ; France
+16 c"Souligne les noms communs et entoure les noms propres." tse sœur ; sac ; place ; visite ; cousine | Marrakech ; Koutoubia ; Jemaa-el-Fna ; Fatima
+19 w *Adnane et Farid ne cessent de faire des bêtises. ; *J’ai passé mes vacances d’été à l’hôtel Rosimo. ; *Le Sebou est un fleuve qui se jette près de Mehdia.
+26 w ~Mon ami est très gentil. ; ~Cette ville est célèbre. ; ~Le policier poursuit les bandits.
+30 w _
+=65
+3 ts recopie ; n’écoutent ; boit ; nourrissent # w recopier, écouter/écouter, recopier/recopier - écouter ; nourrir ; boire
+8 w ^faisons ; ^tient ; ^sortent ; ^vas ; ^disons ; ^veux ; ^font
+23 w Vous grandissez vite en ce moment./Vous grandissez ; Vous obéissez à votre maître./Vous obéissez à leur maître./Vous obéissez ; Vous prenez la fuite./Vous prenez ; Vous réalisez un beau dessin./Vous réalisez
+28 l 2,4 1 5,7 6 3
+=66
+2+2 w ~Il a entendu un bruit étrange. ; ~Ils avaient abandonné leurs enfants. ; ~Il a perdu ses chemins. ; ~Les parents étaient partis dans les bois des environs.
+12 te( on ; et ; sont ; à
+16 w a ; a ; a ; à ; est ; à ; et ; a ; est ; à ; à
+22 w ont ; ont ; sont ; son ; on
+26 w ~Après l’école, je vais à la maison. ; ~Les parents des enfants sont partis. ; _
+=67
+1 w 3 ; 4 ; 1 ; 2
+12 w ~barrière d’un jardin ; ~ensemble de cases à remplir
+18 c"Entoure les deux phrases où « grimpe » veut dire « escalader », souligne les deux où il veut dire « monter en pente »." tesS 19 20 | 19b 20b
+21 w _
+25+2 w _
+=68
+0 .
+1 c"Je lis le texte : Charlie et la chocolaterie" v
+30 .
+=69
+0 .
+1 w _
+13 N # w 5 ; 2 ; 1 ; 3 ; 4
+=70
+1+2 ts Charlie ; La_neige ; La_famille ; Bucket # w &Charlie/Bucket ; &La neige/La famille ; &Charlie/Bucket ; &La neige/La famille
+13 w Ils tournent lentement dans un ciel froid./Ils ; Ils se rapprochent en silence dans leur lit./Ils ; Elle est bien trop pauvre./Elle
+20 ts Cette_grande_ville ; Ce_personnage ; Ce_joueur ; Cet_écrivain # w ~Tanger se situe au nord du Maroc. ; ~Ibn Battûta est un grand aventurier. ; ~Kylian est né en France. ; ~Tahar Ben Jelloun est très célèbre.
+29+2 c"Souligne tous les noms propres et entoure tous les noms communs." tse Mehdi ; Rabat ; Hassan ; Témara | été ; sœur ; enfants ; tour ; jardin
+=71
+1 w devient ; sentent ; entre ; doivent ; souffre
+6 w ~Je finis mon travail. ; ~Ils partent en voyage. ; ~Tu viens avec nous. ; ~Nous choisissons un livre.
+11 w partons ; rencontrons ; dit ; prenez ; écrivez ; pose ; répondons ; attendent
+18+2 w fais ; Partir ; Nous ; dites ; vont ; Savoir ; Nous ; prends ; vient ; Sortir ; Vous ; ouvrons
+=72
+1 w s ; c ; c ; c ; s ; c ; s ; sc ; s ; s ; s ; c ; c ; s ; sc ; c
+7 te( basse ; coussins ; dessert ; poissons
+11 te( à#1 ; à#2 ; son#1 ; et#1 ; à#3 ; sont#2 ; a#4 ; est#2 ; on
+15+2 w est ; à ; et ; est ; Son ; ont
+19 w ~Il a faim. ; ~Il va à l’école. ; ~Ils ont froid.
+=73
+1 F 4 # w ~En été, les Esquimaux vivent dans des habitations de pierre. Ils redescendent à l’abri des bois quand le long hiver apparaît. Ils voyagent sur des traîneaux tirés par des chiens.
+5 teP Des armoires ; Des portes ; Chauffer ; Facile
+10 w 2 ; 1 ; 3
+17 w _
+20 w temps
+=74
+0 q
+=75
+0 .
+1 c"Je lis le texte : Un effrayant événement" v
+12 teP Une femme
+14 teP Au présent
+16+3 w un garçon/un enfant/un petit garçon ; un camion ; garçon/petit garçon/fils ; Le conducteur/Le chauffeur ; Il ; Il ; il ; le camion ; inquiet ; Le camion ; le petit garçon/le garçon ; Il
+=76
+1 k? # w _
+5 w _
+=77
+0 w _
+5 w _
+=78
+1 w _
+18 w _
+=79
+1+5 ts fais ; Cet ; a ; arbre#1 ; travaille ; est#1 ; sont ; Tout ; se#3 ; choisi ; il#2 # w ~Halima fait tout pour contenter son mari. Cette jeune femme se réveille tôt et prépare le petit déjeuner à son époux qui doit aller travailler au champ qui n’est pas éloigné. Lorsque l’homme disparaît derrière les arbres de la ferme du voisin, Halima reprend son travail. Comme d’habitude, elle s’occupe de sa maison et prépare le déjeuner. Quand le soleil marque midi, elle porte à manger à son époux. Sur son chemin, elle rencontre des bergers et des fermiers. Elle les salue. Tout le monde se connaît dans ce village. Dès que l’homme l’aperçoit s’approcher du champ, il choisit une place sous l’ombre d’un arbre là où ils vont déjeuner ensemble. Quel couple parfait !
+=80
+0 w _
+=81
+0 w _
+=82
+1 w _
+=83
+1+2 w b ; d ; a ; c ; e
+10 te( Un_jour ; Mais ; et#1 ; Donc#2 ; et#2 ; car ; Cependant#1 ; et#3 ; Alors#2
+15 .
+16 w ~Son frère. ; Katy/C’est Katy ; ~Le fils à qui le papa parle. ; ~Khalil et ses amis.
+=84
+0 .
+3 v
+16 .
+17 b # w 17 ; 6 ; 4 ; 18 ; 14 ; 7 ; 13 ; 12 ; 1 ; 3 ; 8 ; 15 ; 11 ; 2 ; 16 ; 10 ; 5 ; 9
+=85
+2 te( fils#1 ; fils#2 ; le_chat ; courageux ; héritage ; avait ; son_cou ; pieds # w fils ; fils ; le chat ; courageux ; héritage ; avait
+21 tb largement ; des ; heureux ; avec ; feuille ; soleil
+=86
+1+2 tser Le ; la ; l’école | Mes ; ma | Ce
+6+2 w ~articles, masculin, pluriel ; ~déterminant démonstratif, féminin, singulier ; ~déterminant possessif, masculin, pluriel ; ~article, masculin, singulier ; ~déterminant démonstratif, masculin, singulier
+14 w la ; La ; une ; des ; l’ ; les
+18 w ~Mon ; ~mes ; ~Ma ; ~son ; ~mes ; mon ; ta
+24 w Cet ; ce ; cette ; ce ; ces
+30 w sa/la/une ; la/une ; son ; Ce/Un ; ses/des ; le/un/son ; son/l’
+=87
+1 w ~pouvoir (peux), vouloir (veux) ; venir ; tenir ; dire ; faire ; voir
+8 w il/elle ; il/elle ; nous ; nous ; vous ; je ; je ; Tu ; il ; Ils/Elles
+16 w peuvent ; fait ; tiens ; allons
+21 w vont/viennent ; viennent/vont ; deviennent ; revoit ; dites ; peut ; veut
+28 w ~Je veux / Nous voulons ; ~Tu dis / Vous dites ; ~Elle vient / Ils viennent ; ~Je peux / Nous pouvons
+=88
+1 w ses ; ces ; ces ; C’est ; s’est ; ces
+8 w C’est ; s’est ; s’est ; s’est ; C’est ; C’est
+13 w Ces ; ses ; ces ; ses ; ses/ces ; Ces ; ses/ces
+20 w s’est ; s’est ; s’est ; s’est ; C’est ; s’est ; C’est ; s’est
+=89
+2+1 tbP Important ; Décorer ; Incendie ; Refuser
+7+2 l 3 4 1 2
+17 w devenir ; parvenir ; prévenir ; revenir ; convenir ; survenir
+25 w téléchargement ; récitation ; nettoyage ; transformation ; achat
+=90
+1 k? # w _
+5 w _
+=91
+0 w _
+5 w _
+=92
+1+3 w ~Titre général : La circulation, un défi pour les villes. Premier paragraphe : La circulation : un problème en ville. ; Des automobilistes parfois irrespectueux/3 ; Des solutions existent/1
+=93
+0 c"Dictée négociée : j’écris le texte." w _
+=94
+1 w _
+=95
+0+0 c"Lis chaque passage, puis réponds." w _
+=96
+2+2 v
+19 .
+20 w _
+21 x 1 3 6 7 10 11 14
+=97
+2+2 c"Lis ce texte silencieusement, puis relis-le à haute voix en respectant les pauses : / courte, // plus longue." v
+9 .
+10+2 c"Repère les groupes de souffle, puis lis le texte à haute voix." v
+=98
+1 x 0 3 4 7 8 10 12
+10 tsr une_bonne_salade ; une_tarte_aux_prunes ; les_fonds_marins | des_deux_brigands ; de_son_voyage_en_France
+16 w ~d’herbe ; ~la viande ; ~la leçon ; ~des élèves
+21 w ~une histoire ; ~une table ; ~le zèbre
+26 w ~à Ilham ; ~au ballon ; ~de son petit frère
+=99
+! 22 Sediriger: => Se diriger :
+1 c"Souligne les verbes pronominaux avec leur pronom." ts me_lève ; m’habille ; s’assoient ; se_mettent ; se_plaignent ; se_chamaillent
+5 w ^nous levons ; ^vous perdez ; ^se calment ; Te réveilles-tu de bonne heure ?/Te réveilles ; ^m’approche
+16 w ~Nous nous réveillons dès sept heures et demie. Nous nous levons et nous prenons notre petit-déjeuner. Nous nous lavons le visage et les mains et nous partons à l’école. En classe, nous nous asseyons sur notre banc et les leçons commencent.
+21 w _
+=100
+1 w euil ; euille ; euil ; euil
+6 w aille ; ail ; aille ; aille ; ail
+12 w eil ; eille ; eil ; eille ; eil
+18+2 c"Retrouve dans la grille les mots qui contiennent « eil », « eille », « ail » ou « aille »." f abeille ; rail ; paille ; oeil ; reveil
+29 w _
+=101
+1 l 3 4 2 1
+6 w il ; dés ; ir ; im ; in ; mal
+9+2 o 11-16 # w M ; A ; G ; R ; I ; R ; A ; R ; I ; V ; E ; R ; I ; L ; E ; G ; A ; L ; S ; O ; M ; R ; E ; O ; U ; R ; I ; R ; N ; O ; U ; V ; E ; A ; maison
+18 X 309 577 c"Retrouve dans la grille le contraire de : augmentation, calme, jeune, absent, noir et empêcher." # f diminution ; agité ; agé ; présent ; blanc ; permettre
+18 X 60 309 c"Écris le contraire de chaque mot (aide-toi de la grille)." # w bas ; ~connu ; présent ; jour ; âgé/vieux ; ~ignorer ; muet ; permettre ; blanc ; agité/agitée/nerveux ; légère ; diminution
+33+2 w ~pollution
+=102
+0 .
+1 c"Je lis le texte : Un Casablancais nous parle de sa ville" v
+16 .
+17 v
+=103
+0 .
+1 w _
+=104
+1 ts Les ; le ; Mon ; un ; Notre ; plusieurs ; Mes
+7 w son ; vos ; leur ; ses ; nos
+13 w ces ; Cette ; Ce ; cet
+18 tcc les_hirondelles ; le_plaisir_de_la_vie ; son_manteau | de_son_enfance ; à_ma_grand-mère # C bleu vert
+23 w ~leurs devoirs ; ~de la voiture ; ~une maison ; ~leurs amis ; ~de son voyage ; ~mon cahier ; ~de moi
+=105
+1 te( dit ; mets ; peuvent ; faites ; sait ; pouvons
+8 w peut ; faites ; dites ; viens ; tiennent ; voulons
+15 w s’ ; me ; nous ; vous ; s’ ; s’ ; te
+23 w m’en vais ; se tient ; te protèges ; nous disons ; vous soutenez ; se battent
+=106
+1 w C’est ; s’est ; s’est ; ses ; s’est ; s’est ; ces ; ces ; C’est ; ses
+8 w ~Il range ses affaires. C’est mon vélo.
+10 w un/le/ce ; un/l’ ; une/la/cette ; un/l’ ; une/la/cette ; un/le/ce ; une/l’ ; une/la/cette
+13 w ail ; euille ; eille ; euil ; aille ; eil
+20 w un vitrail/vitrail/le vitrail ; un travail/travail/le travail ; une tenaille/tenaille/la tenaille ; un rail/rail/le rail
+=107
+1 l 3 6 1 4 2 5
+8 q # w ~Nous savons comment il s’appelle. ; ~Quelques personnes sont absentes aujourd’hui. ; ~Le guide nous permet de parler à voix haute. ; ~On s’attend à une forte diminution des prix.
+13+2 w désobéissant ; parapluie ; irrespect/non-respect ; ensoleillé
+19 w transformation ; transformer ; ~remplissage ; remplir ; bavardage ; bavard/bavarde ; central/centrale ; centrer
+=108
+0 q
+=109
+0 w ~plus de pollution, plus de bruit, plus de stress. Il y a peu de coins de verdure qui sont petits.
+5+2 te( c’est ; viennent ; familles ; se # w ~En ville, c’est bruyant à cause de la circulation. Les seuls coins de verdure sont les parcs. Les gens y viennent en compagnie de leurs familles. Ils se reposent ici, et respirent un air pur.
+11 w ~En ville, c’est bruyant à cause de la circulation. Le seul coin de verdure est le jardin public. Papa y vient en compagnie de sa famille. Il se repose ici, et respire un air pur.
+14 w ~circulation (radical : circul)
+=110
+0 w n/la lettre n
+4 .
+5 w café au lait/le café au lait/du café au lait
+11 .
+12 w bateau/un bateau/le bateau
+16 .
+18 w calme ; drôle ; ancien ; beau ; splendide
+24 .
+=111
+0+4 w ~but, moto, lit, beau, table, mal, bol, îlot
+5 .
+6 w maison ; robe
+9 .
+11+3 o 16-19 # w c ; a ; m ; p ; a ; g ; n ; e ; b ; a ; l ; a ; d ; e
+20 .
+21 E # w la clé est sous le pot
+23 .
