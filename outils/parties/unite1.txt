@@ -1,0 +1,110 @@
+@10
+1-3 | Projet | 1-3=Réaliser un album sur les règles de la classe.
+5 | Je découvre mon projet | 8+11+14=Faire son travail personnel; 9+13=Bien se tenir; 10+12+15=S'appliquer dans son travail; 16+17+21=Être poli; 18+19+22=Être respectueux; 20+23=Ne pas se bagarrer; 24+25+29=Être souriant; 26+28+30=Bien écouter; 27+31+32=Arriver à l'heure
+[180 860 389 882] | Je réalise mon projet | 35+36=Réalise un album sur les règles de vie de ta classe.; 38=Cherche des images.; 40+41=Décris-les oralement.; [118 962 323 981]=Organise bien ton album.; [393 962 666 981]=Prépare-toi pour la présentation.
+@11
+1 | J'améliore mon projet | 2+3=Tu peux utiliser les images suivantes pour améliorer ton projet.; 4=Moi, j'adore. La maîtresse déteste.; [1155 165 1457 345]=Qu'on oublie de faire son cahier.; [837 256 997 418]=Se chamailler.; [1012 285 1170 447]=des élèves en classe; [830 470 1120 630]=Qu'on traîne pour finir un exercice.; [1290 337 1453 502]=un élève dessine au tableau; [1130 468 1300 640]=deux garçons à table
+13 | Je partage mon projet | 17=Je présente oralement mon album devant mes camarades.; 19=Je construis des phrases courtes et correctes.; 21=J'articule bien.; 23+24=J'écoute attentivement les présentations de mes camarades.; 26=Je pose des questions.
+@13
+2 | Je produis | 4=un cartable; 5=un crayon; 3+7=des crayons de couleur; 6=une règle; 8=une gomme; 11=un livre; 12=une plume; 10=un taille-crayon; 13=un stylo; 15=l'école; 18=un bureau et une chaise; 24=un tableau; 19-22+[477 803 588 830]=des craies
+@14
+~ | La lettre a | 2,4,7,5=/a/
+9 | J'entends | 11=Imam; [955 372 1078 482]=Mila; 12=papa; 13=mamie; 14=un lama
+16 | J'entends, je vois | 17,18,20,21=/a/; 22=Imam; 23=/a/; 24=Mila; 25,27=Voici Imam.; 26,28=Voici Mila.
+@15
+1 | Je comprends | 2=Mila; [578 158 640 188]=Mila; 7=l'école; 8-11=Mila est à l'école.; 13+14=Imam est à l'école.; 17=Voici Mila et Imam.; 15=Imam; 16=Mila
+19 | Je retiens | 25,26=Mila/Imam
+<20 | Mots outils | 23,24,27,28=voici/à/est/et
+@16
+~ | La lettre m | 2,3,5,6=/m/
+7 | J'entends | [838 243 998 329]=une moto; 9=une gomme; 10=un lama; [1326 228 1440 345]=une tomate
+12 | J'entends, je vois | 13-15=/m/; 17=mamie; 19=/m/; 18=Imam; 20=Mamie; 21=Imam; 22=Mamie; [1243 650 1460 737]=Imam
+24 | Je combine | 29=/m/; 30=/a/; 31=ma; 37=/a/; [940 922 966 948]=/m/; 38=am
+25 | Je lis | 26,27,32,33,34,35=ma/am/mamie/mimi/ami/mamima; 40=C'est mamie.; 39=mamie
+@17
+1 | Je comprends | 2=mamie; 4=Mamie; 6=la classe; 7+8=Mila a un cartable rose.; 9=Elle est à l'école.; 10=Imam a un cartable bleu.; 11-13=Il est à l'école.; 14+15=Imam a une gomme.; 16+17=Il a une gomme.; 18+19=Mila a une plume.; 20+21=Elle a une plume.
+23 | Je retiens | 25,26,33=Mila/Imam/mamie
+<24 | Mots outils | 27,28,30,31,32=elle/il/un/c'est/une
+@18
+2 | Je m'entraîne | 3-5=Mila a un cartable rose.; 6+7=Imam a un cartable bleu.; 10+8=Imam est à l'école.; 11+9=Mila est à l'école.
+13 | Je construis | 14=une gomme; 18=un cartable rose; 19=un cartable bleu; 27=mamie; 29=Imam; 28=Mila; 15-17=elle/c'est/et; 20,21=elle/a; 22-26=un/une/à/voici/il
+31 | J'apprends | 32+33=C'est une gomme.; 34+35=C'est un cartable.; 36+37=C'est une plume.; 38+39=C'est une trousse.
+@19
+1 | Je dis | 2-14=maman/mamie/Imam/Mila/papa/une tomate/une trousse/un cartable/un lama/une gomme/une plume/une moto/l'école
+15 | Je lis des mots | 16-18=Mila/Imam/mamie
+19 | Je lis des mots outils | 20-28=c'est/est/et/il/elle/à/un/une/voici
+@21
+2 | Je produis | 3,4=Lulu/Imam; 5,6,7=Mila/Mia/Imam
+@22
+~ | La lettre i | 3,5,7,9=/i/
+10 | J'entends | 13=un stylo; [247 220 396 348]=un livre; 14=des ciseaux; 11+15=une calculatrice
+17 | J'entends, je vois | 18,19,21,22=/i/; 23+24=Imam a un ami.; 26=Mamy a une amie.; 25,27=/i/; 28=Imam a un ami.; 29=Mamy a une amie.; 30=Imam a un ami.; 31=Mamy a une amie.
+33 | Je combine | 39=/m/; 40=/i/; 41=mi; 46=/i/; [163 935 192 962]=/m/; 47=im
+35 | Je lis | 36,37,42,43,44=mi/im/amami/mimami/amima; 49=Voici un ammi.; 48=un ammi
+@23
+1 | Je comprends | 2,3=un ammi/ammi; 5=la cour de l'école; 6=Mila est l'amie de Mia.; 7=Mia est son amie.; 8=Imam et Mila sont les amis de Mia.; 9=Ils sont des amis.
+11 | Je retiens | 13,14,19,20=ami/Mia/ammi/Imam
+<12 | Mots outils | 16,17,18,21,22,23=de/des/son/sont/ils/les
+@24
+~ | La lettre l | 2-5=/l/
+6 | J'entends | 9=un tableau; 10=un livre; 11=un stylo; 7+12=une calculatrice
+14 | J'entends, je vois | 15,16,18,19=/l/; 20=Imam lit.; 21=Mila a un lilas.; 22=/l/; 23=Imam lit.; 24=Mila a un lilas.; 25=Imam lit.; 26=Mila a un lilas.
+28 | Je combine | 32=/l/; 33=/i/; 34=li; 44=/i/; 40=/l/; 41=il; 48=/l/; 49=/a/; 50=la; 53=/a/; 54=/l/; 55=al
+30 | Je lis | 35-38=li/la/il/al; 42,43,45=lalila/lilali/lalilali; 51=Voici un lilas.; 46=un lilas
+@25
+1 | Je comprends | 2,7=un lilas/lilas; 11=la bibliothèque; 12=Imam est avec Mila.; 13+14=Imam lit : « Le lilas de Mila est sur le lit d'Imam ».
+16 | Je retiens | 18-21=lit/lilas/Mila/Imam; 26,27=ammi/ami
+<17 | Mots outils | 23-25=le/avec/sur
+@26
+2 | Je m'entraîne | 3+4=Voici un lit.; 5+6=C'est le lit d'Imam.; 7=C'est son lit.; 9=Voici un lilas.; 10+11=C'est le lilas de Mila.; 12=C'est son lilas.; 8=un lilas sur un lit
+14 | Je construis | 15=un lit; 16=un lilas; 17=Mila; 37=un ami; 38=Imam; 39=un ammi; [275 542 298 560]=ce; 19-22=sont/son/sur/c'est; 23-25=est/et/elle; 26=a; 29-33=le/les/un/une/à; 35,36=voici/il
+41 | J'apprends | 42=C'est le lilas de Mila.; 43=C'est son lilas.; 44=C'est le lit d'Imam.; 45=C'est son lit.
+@27
+1 | Je dis | 2-5=un stylo/un lit/l'école/un cartable; 6+9=une calculatrice; 10=une plume; 7=un lilas; 8=un lama; 11=papa; 12=un tableau; 13=un livre; 14=des ciseaux
+15 | Je lis des mots | 16-25=Amal/Ali/lit/lilas/Mali/lama/Mila/Imam/ami/ammi
+26 | Je lis des mots outils | 27-43=sont/le/les/de/est/et/il/des/elle/sur/à/un/son/avec/une/voici/ils
+@28
+3 | Je lis des syllabes et des pseudo-mots | 4-15=ma/la/li/mi/al/il/mimi/lili/lala/mami/milali/limila
+16 | Je lis des mots | 17-28=Mila/Imam/Mia/Amal/Ali/lilas/lit/lama/ami/ammi/amie/Mali
+29 | Je lis des mots outils | 30-48=sont/son/est/sur/et/avec/voici/le/de/les/a/des/il/elle/ils/un/une/c'est/à
+49 | Je lis des phrases | 50=C'est Mila. Elle est avec son amie Amal.; 51=Mila et Amal sont des amies.; 52+53=Voici Imam. Il lit : « le lilas est sur le lit ».; 54=Imam et Ali sont des amis.; 55=Le lilas de Mila est sur le lit d'Imam.; 56=Voici un lama.; 57=C'est un lilas.; 58+59=Voici un ammi.
+@29
+1 | Je construis | 2=des amies; 3=un lit; 4=Mia; 5=un ami; 7=un lilas; 40=Mila; 41=Imam; 44=des amis; 45=un lama; 42+46=Ali; 8-10=de/des/sur; [1202 418 1248 440]=avec; 16,17,18,19,20=son/sont/le/les/voici; 25-29=à/c'est/un/est/une; 35-38=et/il/ils/elle
+@31
+2 | Je produis | 6=Imam; 7=Lulu; 4=une salopette; 3=un tee-shirt; 5=une robe; 8=un pantalon rouge; 9=une veste rouge; 10=un manteau bleu; 11=un short vert; 12=le jour et la nuit; 13=une horloge; 14=Imam s'habille; 17=un lit; 15=Imam va à l'école; 16=Imam écrit
+@32
+~ | La lettre u | 2-5=/u/
+6 | J'entends | [824 238 965 322]=des lunettes; [975 238 1181 324]=une voiture; 7=une tulipe; 8=la lune
+10 | J'entends, je vois | 11,12,13,14=/u/; 15=Lulu; 16=une plume; 17=/u/; 20=C'est Lulu.; 18+19=Lulu a une plume.; [817 660 1037 750]=C'est Lulu.; 21=Lulu a une plume.
+23 | Je combine | 26=/l/; 32=/u/; 27=lu; 36=/m/; 37=/u/; 38=mu
+25 | Je lis | 28,29,30,33,34=lumima/lumimi/lumumi/lumimu/mumima; 40+41=Voici Lulu l'amie de Mila.; 39=Lulu
+@33
+1 | Je comprends | 2,3=Lulu; 4=Imam lit un livre.; 6=Imam a lu : « Lulu est l'amie de Mila ».; 7+8=Mila a une plume.; 9-11=La plume est sous le lit.; 12=Amal et Mila sont en voiture.
+14 | Je retiens | 17-20=Imam/Mila/Lulu/amie
+<15 | Mots outils | 21-23=sous/en/la
+@34
+~ | La lettre p | 2,4,8,7=/p/
+9 | J'entends | 11-14=un pull/une plume/une tulipe/un chapeau
+16 | J'entends, je vois | 17,18,20,21=/p/; 22=un pull; 23=Lulu a une plume.; 24=/p/; [840 596 1010 624]=C'est un pull.; 25=Lulu a une plume.; [817 627 1033 714]=C'est un pull.; 27=Lulu a une plume.
+28 | Je combine | 35=/p/; 36=/a/; 37=pa; 46=/p/; 47=/u/; 48=pu; 52=/p/; 53=/i/; 54=pi
+30 | Je lis | 31,32,33,38,39=papipu/pumili/palumi/pilamu/mapimu; 40-44=plat/pile/palme/pie/papy; 49=Voilà le pull de papa.; 50=Papa lit.; 55=C'est la pile de Mila.
+@35
+1 | Je comprends | 2,3=papa; 4=la chambre de Mila; 7=Le pull de papa est sur le lit.; 8=Mila le plie.; 9=Elle plie aussi le pull de Palma.
+11 | Je retiens | 14-18=pile/plie/plat/pull/papa; 22-24=palme/plume/Palma
+<12 | Mots outils | 20,21=voilà/aussi
+@36
+2 | Je m'entraîne | 3=C'est la pile de Mila.; 4+5=C'est le plat d'Amal.; 6=C'est la plume de papy.; 7=C'est le pull de Palma.
+9 | Je construis | 10=une plume; 11=une pile; 12=une tarte; 18=un plat; 22=Palma; 32=un pull; 34=Mila; 35=papa; 33=Imam; 13-16=de/des/les/la; 19-21=c'est/est/et; 23-26=elle/sont/le/aussi; 27-31=un/une/à/voici/il
+37 | J'apprends | 38-41=une plume/un plat/des plumes/des plats
+@37
+1 | Je dis | 2-5=un pull/une pile/une voiture/une plume; 6=un plat; 7=une tulipe; 8=un chapeau; 9=une plume; 10=un lilas; 11=un lit; 12=papa; 13=la lune; 14=des lunettes
+15 | Je lis des mots | 16-25=pull/pile/papa/papy/mamy/plat/Lulu/pie/plume/palme
+26 | Je lis des mots outils | 27-44=voilà/voici/ils/la/sont/aussi/son/en/le/les/un/une/de/des/sur/elle/il/avec
+@38
+>7 | Les lettres | 0-3=/a/,/m/,/i/,/l/; 6=/u/; 7=/p/
+8 | Je lis des syllabes et des pseudo-mots | 12-27=ma/lu/pi/la/mi/pu/mu/li/pa/lamimu/pipapu/milalu/pupapi/lulilu/lalilu/papipu
+28 | Je lis des mots | 32-54=plume/lilas/lit/papa/papy/palme/plat/mamy/ami/lama/pile/pull/Lulu/Ali/Mila/Imam/Amal/amie/pie/plie/ammi/amis/Palma
+55 | Je lis des mots outils | 59-81=voilà/voici/ils/la/sont/aussi/son/en/le/les/un/une/de/des/sur/elle/il/avec/à/est/c'est/et/sous
+82 | Je lis des phrases | 86-99=C'est Imam./Mila et Amal sont des amies./Voici le lit d'Imam./Imam et Ali sont des amis./C'est Mila./Voici la pile de Mila./Le lilas de Mila est sur le lit d'Imam./C'est Amal./Voici Imam. Il lit./C'est le plat d'Amal./C'est la plume de papy./C'est le pull de Palma./Voilà un lilas./Imam lit avec Mila.; 100=C'est une pie.
+@39
+1 | Je construis | 2=un ami; 3=un lit; 4=une plume; 5=une pile; 6+8=Ali; 7=un plat; 30=un lama; 33=papa; 42+44=Palma; 43=une tarte; 45=Imam; 46=un pull; 47=un lilas; 48=une palme; 10-12=de/c'est/avec; [450 436 484 458]=elle; 13-17=aussi/sur/la/à/un; 23-26=une/des/voici/il; 34-37=voilà/sont/en/ils; [275 586 295 606]=le; 39-41=les/est/son; [464 586 483 606]=et

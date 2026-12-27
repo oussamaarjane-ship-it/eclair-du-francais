@@ -244,6 +244,8 @@ Object.assign(window.eclair,{
   quiet(){stopAudio();hideMini();sayClose();stopSpeech()},
   /* une page du manuel, pour le livre ouvert (js/livre.js) */
   page:{get acts(){return R.acts},offer:n=>offerOf(n),readable:n=>readable(n),play:n=>{if(n!==R.page)R.page=n;return playPage(n)},song:id=>{const a=R.acts.find(a=>a.id===id);if(a)miniToggle(a)},
+    /* une partie de la page (js/livre.js) : le même bouton met en pause et reprend */
+    say:(items,o)=>{if(sayHot===o.hot&&!sayBar.hidden){$("sPlay").click();return}sayStart(items,o)},
     go(n){sayClose();try{history.replaceState(null,"","#"+R.lv+"-p"+pad3(n));route()}catch{location.hash=R.lv+"-p"+pad3(n)}}},
   reader:{
     get lv(){return R.lv},get page(){return R.page},
@@ -799,8 +801,13 @@ function sayRun(i,token){
   sayI=i;const it=sayItems[i];
   $("sWho").textContent=it.who;$("sLine").textContent=it.text;
   hotRoot().querySelectorAll(".hot.reading").forEach(b=>b.classList.remove("reading"));
+<<<<<<< HEAD
   if(it.zone)hotRoot().querySelector(`.hot[data-id="${it.zone}"]`)?.classList.add("reading");
   const u=utter(it.text,it.kind,it.k,sayLv,it.rec);
+=======
+  const z=it.zone&&hotRoot().querySelector(`.hot[data-id="${it.zone}"]`);if(z){z.classList.add("reading");it.mark?.(z)}
+  const u=utter(it.text,it.kind,it.k,sayLv);
+>>>>>>> origin/main
   if(!u){$("sLine").textContent="Active une voix française sur ton appareil pour écouter.";sayState(false);return}
   u.onend=()=>{if(token===voiceSession)setTimeout(()=>sayRun(i+1,token),it.pause??280)};
   u.onerror=()=>{if(token===voiceSession)sayState(false)};
