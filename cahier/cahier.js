@@ -5,17 +5,24 @@
 const $ = i => document.getElementById(i), P = [25.9, 25.9, 737.4, 947.8], NS = "http://www.w3.org/2000/svg";
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), pick = o => JSON.parse(JSON.stringify(o));
 const spk = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M4 9.5v5h3.5L12.5 19V5L7.5 9.5z"/><path d="M15.5 9.200a4 4 0 0 1 0 5.600M18.200 6.800a7.5 7.5 0 0 1 0 10.400"/></svg>';
-const LV = (new URLSearchParams(location.search).get("n") || "cp").replace(/[^\w-]/g, ""), [NIV, TOME] = LV.split("-"), MED = `../media/${NIV}/cahier${TOME ? "-" + TOME : ""}/`;
-let D; try { const r = await fetch(`../data/cahiers/${LV}.json`); if (!r.ok) throw 0; D = await r.json(); } catch { $("msg").textContent = "Le cahier ne s’ouvre pas. Vérifie la connexion, puis recharge la page."; return; }
-const PAGES = D.pages, img = n => `${MED}p${String(n).padStart(3, "0")}.webp`, unitOf = p => D.unites.find(u => p.n >= u.de && p.n <= u.a), stickers = p => D.autocollants[unitOf(p).n - 1] || [], VOIX = D.dv ? "../media/" + D.dv : MED + "voix/";
-$("brand").href = "../index.html#" + NIV; $("niv").textContent = D.nom; document.title = `Mon cahier d’activités ${D.nom} – L’Éclair du français`;
+/* un cahier en deux tomes (CE1 à CE6) : data/cahiers/ce1.json donne la liste, les six unités se suivent ;
+   chaque page garde son numéro imprimé, son image et sa mémoire ; adresse du 2e tome : cahier/?n=ce1#2-8 */
+const [LV, TOME] = (new URLSearchParams(location.search).get("n") || "cp").replace(/[^\w-]/g, "").split("-");
+if (TOME) return location.replace(`?n=${LV}#${TOME > 1 ? TOME + "-" : ""}${location.hash.slice(1) || 8}`);   // ancienne adresse d’un tome
+const lit = async i => { const r = await fetch(`../data/cahiers/${i}.json`); if (!r.ok) throw 0; return r.json(); };
+let D; try { D = await lit(LV); const T = D.tomes || [LV], L = D.tomes ? await Promise.all(T.map(lit)) : [D];
+  L.forEach((d, k) => { const [n, t] = T[k].split("-"), o = { k, med: `../media/${n}/cahier${t ? "-" + t : ""}/` }; d.unites.forEach(u => u.k = k); d.pages.forEach(p => Object.assign(p, o, { id: (k ? k + 1 + "-" : "") + p.n, key: `eclair.cahier.${T[k]}.${p.n}` })); });
+  if (D.tomes) D = { ...L[0], nom: D.nom, tomes: T, unites: L.flatMap(d => d.unites), pages: L.flatMap(d => d.pages), voix: Object.assign({}, ...L.map(d => d.voix)) };
+} catch { $("msg").textContent = "Le cahier ne s’ouvre pas. Vérifie la connexion, puis recharge la page."; return; }
+const PAGES = D.pages, img = (n, med = PAGES[0].med) => `${med}p${String(n).padStart(3, "0")}.webp`, inUnit = (p, u) => p.k === u.k && p.n >= u.de && p.n <= u.a, unitOf = p => D.unites.find(u => inUnit(p, u)), stickers = p => D.autocollants[unitOf(p).n - 1] || [], VOIX = D.dv ? "../media/" + D.dv : PAGES[0].med + "voix/";
+$("brand").href = "../index.html#" + LV; $("niv").textContent = D.nom; document.title = `Mon cahier d’activités ${D.nom} – L’Éclair du français`;
 PAGES.forEach(p => p.ex.forEach(e => { if (e.kind === "find") e.rowsTxt.forEach((r, y) => [...r].forEach((l, x) => e.items.push({ k: "cell", h: [e.R[0] + x * e.R[2] / e.cols, e.R[1] + y * e.R[3] / e.rowsTxt.length, e.R[2] / e.cols, e.R[3] / e.rowsTxt.length], name: l, x, y }))); }));
 
 /* ---------- mémoire : une entrée par page, sur l’appareil seulement ---------- */
-const KEY = `eclair.cahier.${LV}.`, fresh = p => ({ log: [], ex: p.ex.map(e => ({ a: /draw|find/.test(e.kind) ? [] : {}, done: false, tries: 0 })) });
+const ICI = `eclair.cahier.${LV}.ici`, fresh = p => ({ log: [], ex: p.ex.map(e => ({ a: /draw|find/.test(e.kind) ? [] : {}, done: false, tries: 0 })) });
 const small = matchMedia("(max-width:899px)"), mem = {}, S = { pi: 0, ei: 0 };
-const state = i => mem[i] ||= (() => { try { const s = JSON.parse(localStorage.getItem(KEY + PAGES[i].n)); if (s?.ex?.length === PAGES[i].ex.length) return s; } catch {} return fresh(PAGES[i]); })();
-const save = () => { try { const s = st(); if (s.log.length) localStorage.setItem(KEY + pg().n, JSON.stringify(s)); localStorage.setItem(KEY + "ici", pg().n); } catch {} };
+const state = i => mem[i] ||= (() => { try { const s = JSON.parse(localStorage.getItem(PAGES[i].key)); if (s?.ex?.length === PAGES[i].ex.length) return s; } catch {} return fresh(PAGES[i]); })();
+const save = () => { try { const s = st(); if (s.log.length) localStorage.setItem(pg().key, JSON.stringify(s)); localStorage.setItem(ICI, pg().id); } catch {} };
 const pg = () => PAGES[S.pi], ex = () => pg().ex[S.ei], st = () => state(S.pi), es = () => st().ex[S.ei];
 const log = (i, v) => { st().log.push({ t: Date.now(), e: S.ei, i, v, a: ex().kind === "draw" ? 0 : pick(es().a) }); };
 
@@ -45,7 +52,7 @@ const end2 = (a, b) => b.d2 && Math.abs(b.d2[0] - a.d[0]) < Math.abs(b.d[0] - a.
 function frame(pi, R, { eis, film, letters, tall = 1, zone, free, only } = {}) {
   const p = PAGES[pi], f = document.createElement("div"); f.className = "fr" + (free ? " free" : ""); f.R = R; f.style.setProperty("--g", R[2]);
   f.style.aspectRatio = R[2] + "/" + R[3] * tall;
-  if (letters) f.classList.add("gridl"); else { f.style.backgroundImage = `url(${img(p.n)})`; f.style.backgroundSize = P[2] / R[2] * 100 + "% " + P[3] / R[3] * 100 + "%";
+  if (letters) f.classList.add("gridl"); else { f.style.backgroundImage = `url(${img(p.n, p.med)})`; f.style.backgroundSize = P[2] / R[2] * 100 + "% " + P[3] / R[3] * 100 + "%";
     const pos = (o, s, S0, S1) => S1 - s ? (o - S0) / (S1 - s) * 100 : 0; f.style.backgroundPosition = pos(R[0], R[2], P[0], P[2]) + "% " + pos(R[1], R[3], P[1], P[3]) + "%"; }
   const pc = (r, Q) => `left:${(r[0] - Q[0]) / Q[2] * 100}%;top:${(r[1] - Q[1]) / Q[3] * 100}%;width:${r[2] / Q[2] * 100}%;height:${r[3] / Q[3] * 100}%`;
   f.els = [];
@@ -120,8 +127,8 @@ const libre = e => e.kind === "mix" && !e.items.some(i => i.ok || i.v > 0);
 const node = (tag, cls, html) => { const d = document.createElement(tag); if (cls) d.className = cls; if (html != null) d.innerHTML = html; return d; };
 function show() {
   clearTimeout(timer); const p = pg(), e = ex(), pi = S.pi, ei = S.ei; live = []; setSel(null);
-  $("num").innerHTML = `Page ${p.n}<small>${esc(p.t)}</small>`; $("prev").disabled = !pi; $("next").disabled = pi === PAGES.length - 1;
-  if (location.hash !== "#" + p.n) history.replaceState(null, "", "#" + p.n);
+  $("num").innerHTML = `Page ${p.n}<small>${D.tomes ? `Unité ${unitOf(p).n} · ` : ""}${esc(p.t)}</small>`; $("prev").disabled = !pi; $("next").disabled = pi === PAGES.length - 1;
+  if (location.hash !== "#" + p.id) history.replaceState(null, "", "#" + p.id);
   $("steps").innerHTML = p.ex.map((_, i) => `<button type="button" data-e="${i}" aria-label="Exercice ${i + 1}"></button>`).join(""); $("cons").innerHTML = nb(e.c);
   const F = frame(pi, P, { zone: 1 }); $("page").replaceChildren(F); live.push(F);
   const body = $("body"), put = (cls, kids, n) => { const d = node("div", cls); if (n) d.style.cssText = n; d.append(...kids); kids.forEach(k => k.paint && live.push(k)); return d; }, add = (...a) => { const d = put(...a); body.append(d); return d; }; body.replaceChildren(); body.sync = null; body.className = "b-" + e.kind;
@@ -144,7 +151,7 @@ function show() {
     const a = node("form", "addt", '<input id="word" maxlength="24" placeholder="Écris un mot…" aria-label="Écris un mot" autocomplete="off"><button class="ghost" type="submit">Coller</button>'); body.append(a);
     a.onsubmit = ev => { ev.preventDefault(); const v = $("word").value.trim(); if (!v) return; es().a.push({ k: "t", t: v, c: tool.c, x: z[0] + z[2] / 2, y: z[1] + 95 + es().a.length % 5 * 120 }); $("word").value = ""; $("word").blur(); changed(-1); note("Glisse ton mot où tu veux."); }; pads(f); tools(); }
   note(es().done ? "C’est déjà réussi. Bravo !" : e.kind === "draw" && small.matches ? "Dessine, colle des images, écris des mots." : HINT[e.kind] || "Touche pour répondre.", es().done ? "bravo" : "salut");
-  refresh(); save(); fit(); $("panel").scrollTop = 0; if (PAGES[pi + 1]) new Image().src = img(PAGES[pi + 1].n);
+  refresh(); save(); fit(); $("panel").scrollTop = 0; if (PAGES[pi + 1]) new Image().src = img(PAGES[pi + 1].n, PAGES[pi + 1].med);
 }
 /* cahiers CE1 à CE6 : le texte de l’exercice réécrit en grand, avec ses champs et ses mots à toucher */
 function texte(e, one, add) {
@@ -324,7 +331,7 @@ const shut = () => { clearInterval(ftimer); $("film").hidden = $("toc").hidden =
 function toc() {
   const stat = i => { const s = state(i).ex, n = s.filter(x => x.done).length; return n === s.length ? "all" : n ? "some" : ""; }, all = PAGES.map((_, i) => stat(i));
   $("tsum").textContent = `${all.filter(x => x === "all").length} page${all.filter(x => x === "all").length > 1 ? "s" : ""} allumée${all.filter(x => x === "all").length > 1 ? "s" : ""} sur ${PAGES.length}`;
-  $("tlist").innerHTML = D.unites.map(u => `<section><h2>Unité ${u.n}<small>${esc(u.t)}</small></h2><div>${PAGES.map((p, i) => p.n < u.de || p.n > u.a ? "" : `<button type="button" data-p="${i}" class="${all[i]}" ${i === S.pi ? 'aria-current="page"' : ""} aria-label="Page ${p.n}, ${esc(p.t)}${all[i] === "all" ? ", allumée" : ""}"><b>${p.n}</b><small>${esc(p.s || p.t)}</small></button>`).join("")}</div></section>`).join("");
+  $("tlist").innerHTML = D.unites.map(u => `<section><h2>Unité ${u.n}<small>${esc(u.t)}</small></h2><div>${PAGES.map((p, i) => !inUnit(p, u) ? "" : `<button type="button" data-p="${i}" class="${all[i]}" ${i === S.pi ? 'aria-current="page"' : ""} aria-label="Page ${p.n}, ${esc(p.t)}${all[i] === "all" ? ", allumée" : ""}"><b>${p.n}</b><small>${esc(p.s || p.t)}</small></button>`).join("")}</div></section>`).join("");
   $("toc").hidden = false; $("tlist").querySelector("[aria-current]").scrollIntoView({ block: "center" }); $("tx").focus();
 }
 
@@ -340,7 +347,7 @@ $("undo").onclick = () => { const x = es(), k = ex().kind, d = k === "draw"; cle
 $("page").onclick = ev => { if (!small.matches) return; const q = pt(live[0], ev), i = pg().ex.findIndex(e => q[1] < e.zone[1] + e.zone[3]); go(S.pi, i < 0 ? pg().ex.length - 1 : i); scrollTo({ top: 0, behavior: "smooth" }); };
 small.addEventListener("change", show); let rz = 0, ww = innerWidth; addEventListener("resize", () => { if (small.matches && ww === innerWidth) return; ww = innerWidth; clearTimeout(rz); rz = setTimeout(fit, 120); });
 $("fx").onclick = shut; $("freplay").onclick = film; addEventListener("keydown", e => { if (e.key === "Escape") shut(); });
-const fromHash = () => PAGES.findIndex(p => p.n === +location.hash.slice(1)); addEventListener("hashchange", () => { const i = fromHash(); if (i >= 0 && i !== S.pi) openPage(i); });
+const fromHash = () => PAGES.findIndex(p => p.id === location.hash.slice(1)); addEventListener("hashchange", () => { const i = fromHash(); if (i >= 0 && i !== S.pi) openPage(i); });
 document.fonts?.ready.then(() => fit());
-let i0 = fromHash(); if (i0 < 0) try { i0 = PAGES.findIndex(p => p.n === +localStorage.getItem(KEY + "ici")); } catch {} openPage(Math.max(0, i0));
+let i0 = fromHash(); if (i0 < 0) try { i0 = PAGES.findIndex(p => p.id === localStorage.getItem(ICI)); } catch {} openPage(Math.max(0, i0));
 })();

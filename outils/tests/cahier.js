@@ -7,9 +7,9 @@ const ONLY = process.env.PAGES?.split(",").map(Number), D = JSON.parse(fs.readFi
   const b = await chromium.launch(), p = await open(b, mobile ? { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true } : {}); const bad = [], small = []; let done = 0;
   const at = async sel => { const l = typeof sel === "string" ? p.locator(sel) : sel; await l.scrollIntoViewIfNeeded(); const r = await l.boundingBox(); return [r.x + r.width / 2, r.y + r.height / 2]; };
   const drag = async (a, z) => { await p.mouse.move(...a); await p.mouse.down(); await p.mouse.move((a[0] + z[0]) / 2, (a[1] + z[1]) / 2, { steps: 2 }); await p.mouse.move(...z, { steps: 2 }); await p.mouse.up(); };
-  await p.goto(`${BASE}cahier/?n=${LV}`); await p.waitForSelector("#steps button");
+  await p.goto(`${BASE}cahier/?n=${LV.split("-")[0]}`); await p.waitForSelector("#steps button");
   for (const [k, g] of D.pages.entries()) { if (ONLY ? !ONLY.includes(g.n) : k % parts !== part) continue;
-    await p.evaluate(n => { location.hash = n; }, g.n); await p.waitForFunction(n => document.querySelector("#num").textContent.startsWith("Page " + n), g.n);
+    await p.evaluate(n => { location.hash = n; }, (/-2$/.test(LV) ? "2-" : "") + g.n); await p.waitForFunction(([n, u]) => { const t = document.querySelector("#num").textContent; return t.startsWith("Page " + n) && (!u || t.includes("Unité " + u)); }, [g.n, LV.includes("-") && D.unites.find(u => g.n >= u.de && g.n <= u.a).n]);
     for (const [i, e] of g.ex.entries()) { const id = `p${g.n} ex${i + 1} ${e.kind}`;
       try {
         await p.click(`#steps button:nth-child(${i + 1})`);
