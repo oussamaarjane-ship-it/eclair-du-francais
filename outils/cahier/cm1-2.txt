@@ -19,6 +19,7 @@ unites=4 Droits et devoirs de l’enfant 8-41 ; 5 L’environnement 42-75 ; 6 Le
 =14
 1 w _
 =15
+! 0 enAfrique? => en Afrique ?
 ! 26 * => horribles et d’une violence terrible. Enlevé et vendu comme esclave dans une ferme, Amadou
 0 w D ; A ; B ; E ; C
 18 .
@@ -49,6 +50,7 @@ unites=4 Droits et devoirs de l’enfant 8-41 ; 5 L’environnement 42-75 ; 6 Le
 30 w La cuisinière a préparé un délicieux gâteau. ; Antoine et moi avons choisi de quitter ce pays./Nous avons choisi de quitter ce pays.
 33 w ~Le chat a sursauté. ; ~Elle a demandé un livre. ; ~Il a pâli de peur. ; ~J’ai choisi un cadeau.
 =20
+! 5 * => 2- Écris, entre parenthèses, le mot qui te permet de trouver la lettre muette que tu écriras :
 1 c"Entoure les noms et les adjectifs qui se terminent par une consonne muette." te grand ; jus ; accord ; L’enseignant ; compétent ; mieux
 5 w l ; t ; gentille ; droite ; t ; inquiète ; s ; t ; reposer/reposant/reposante ; alphabétique/alphabétiser ; t ; documentaire/documenter/documentation
 10 w acheter/acheteur/acheteuse ; partir/départir/partie/départager ; nette/nettement/nettoyer/netteté/nettoyage ; assise ; lente/lentement/lenteur ; jeter/jetable/jetée

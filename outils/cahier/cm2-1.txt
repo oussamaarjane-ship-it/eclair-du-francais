@@ -395,6 +395,7 @@ unites=1 Histoire du Maroc 8-41 ; 2 Métiers et professions 42-75 ; 3 Santé et 
 19 w ^prit ; ^exigea ; ^fit ; J’eus beaucoup de mal à avaler cet aliment étrange./eus/j’eus
 28 w ~Cette fois Alice attendit patiemment qu’il lui plût de reprendre la parole. Au bout d’une ou deux minutes, la Chenille retira le narguilé de sa bouche, bâilla une ou deux fois, et se secoua. Puis, elle descendit du champignon et s’éloigna dans l’herbe en rampant […] pensa Alice. […] dit la Chenille […] après quoi, elle disparut.
 =106
+! 24 parenthèses.Accorde-le => parenthèses. Accorde-le
 1 w On ; on n’ ; on ; On ; On ; on ; on ; On ; On n’ ; On n’
 10 w on n’ ; On n’ ; On ; On ; on ; On ; on ; On ; On
 18 w travaillant ; Brisant ; Provoquant ; convergeant

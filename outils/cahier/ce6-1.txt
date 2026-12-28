@@ -7,7 +7,8 @@ unites=1 Le Maroc, pays de la pluralité 8-41 ; 2 L’art, la créativité 42-75
 0 w _
 4 w _
 =10
-1 w ! ; ~les terres ; ~un être pluriel ; ~les échanges commerciaux ; ~l’ouverture du Maroc sur le monde
+! 6 * => ● Que remplace « que » dans « échanges commerciaux que le pays a entretenus avec ses voisins » ?
+1 w !! ; ~les terres ; ~un être pluriel ; ~les échanges commerciaux ; ~l’ouverture du Maroc sur le monde
 10 w contrôleur/il est contrôleur/il contrôle/contrôler ; vétérinaire/elle est vétérinaire/elle soigne/soigner ; chauffeur de taxi/il est chauffeur de taxi/conduire/il conduit/chauffeur/taximan
 18 w ~Une fille : « réveillée », « levée ». ; ~« en tremblant », « le cœur qui battait très fort » ; ~La joie, puis la tristesse.
 =11

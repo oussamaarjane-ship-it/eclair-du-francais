@@ -96,6 +96,9 @@ unites=4 La sécurité routière 8-41 ; 5 La citoyenneté 42-75 ; 6 Voyage et lo
 35 w en ; y ; y ; en ; Y
 41 w Ils/Elles ; Nous ; Tu ; tu ; le ; je ; m’ ; j’
 =31
+! 37 Je(être) => Je (être)
+! 37 journaliste.Je(voyager) => journaliste. Je (voyager)
+! 37 danslemondeentieràlarecherche => dans le monde entier à la recherche
 1 w serait ; préparerions ; créerais ; arrêteraient ; voyageraient ; m’inquiéterais
 8 w respecteraient les règles de la sécurité routière. ; ne payeraient pas les amendes./ne paieraient pas les amendes. ; de sécurité protégeraient l’automobiliste en cas de collision./de sécurité protégeraient les automobilistes en cas de collision. ; éviterions la conduite nocturne.
 17+1 w pourrai ; pouvaient ; pourrions ; appellerons ; appelait ; appelleraient ; finiras ; finissiez ; finirais ; comprendront ; comprenais ; comprendraient

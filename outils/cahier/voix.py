@@ -17,6 +17,8 @@ LET = dict(COD='cé o dé', COI='cé o i', CC='cé cé', CCL='cé cé elle', CCT
 def dit_gr(t):
     """la même chose pour les cahiers CE1 à CE6"""
     if t.lower() in NOM: return NOM[t.lower()].capitalize() + '.'
+    if re.match(r'[bcdfgptv][rl]$', t.lower()): return t.lower() + 'eu'
+    if t.startswith('J’écris ce que j’entends :'): return 'J’écris ce que j’entends.'
     t = re.sub(r'\[ ?(\.\.\.|…) ?\]', ' ', t); t = re.sub(r'\[(\w+) ?\]', lambda m: {'s': 'seu', 'k': 'queue', 'z': 'zeu', 'g': 'gueu', 'e': 'é', 'te': 'té', 'tje': 'tié', 'j': 'yeu'}.get(m[1], m[1]), t)
     t = re.sub(r'\b1er\b', 'premier', t); t = re.sub(r'\b1ère\b', 'première', t); t = re.sub(r'\b(\d)e\b', lambda m: {'2': 'deuxième', '3': 'troisième', '4': 'quatrième', '5': 'cinquième'}.get(m[1], m[1]), t)
     t = re.sub(r'\b[A-Z]{2,4}\b', lambda m: LET.get(m[0], m[0]), t); t = re.sub(r'\b[A-ZÀ-Ý]{3,}\b', lambda m: m[0].lower(), t)

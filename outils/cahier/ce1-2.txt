@@ -348,7 +348,7 @@ unites=4 Mon environnement, mon avenir 8-39 ; 5 Ma santé, mon trésor 40-71 ; 6
 10 w Zaynab est arrivée trop tôt. ; Mes clefs sont sous le fauteuil. ; Parle plus fort ! ; Je me brosse les dents après le repas. ; Mourad a beaucoup de jouets dans sa chambre. ; Elle habite près de la gare.
 18 w _
 =102
-0 c"Tu as participé à un voyage organisé que tu as beaucoup aimé. Raconte à tes camarades comment s’est passé le voyage. Quels sites as-tu visités ? Qu’est-ce que tu as admiré le plus ?" q
+0 c"Tu as participé à un voyage organisé que tu as beaucoup aimé. Raconte à tes camarades comment s’est passé le voyage. Quels sites as-tu visités ? Qu’est-ce que tu as admiré le plus ?" Q Raconte ton voyage.
 =103
 0 w _
 =105
