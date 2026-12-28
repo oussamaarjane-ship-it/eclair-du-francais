@@ -10,7 +10,6 @@ const { $, esc, store, getJSON, show, level } = window.eclair;
 const VY = { lv: null, data: null, token: 0, timer: 0 };
 const ROUND = 5, OPEN_AT = 5;                      // 5 mots par partie ; l’escale suivante s’ouvre après 5 autocollants
 const REWARDS = ["⭐", "🎀", "🌈", "🪽", "👑", "🚀"];  // ce que le cartable gagne à chaque diplôme
-const POS = [[10, 68], [32, 50], [52, 68], [71, 40], [89, 54], [80, 12]];   // escales sur la carte (en %)
 
 /* ---------- progression ---------- */
 const prog = () => store.get("voyage") || {};
@@ -28,7 +27,9 @@ const isOpen = (lv, u) => teacher() || u === 1 || countOf(lv, u - 1) >= OPEN_AT;
 const small = lv => !!level(lv)?.stage, count = lv => VY.data?.[lv]?.length || 6, all = lv => Array.from({ length: count(lv) }, (_, i) => i + 1);
 const T = lv => small(lv) ? { U: "Projet", de: "du projet", le: "le projet", au: "au projet", pour: "pour le projet" } : { U: "Unité", de: "de l’unité", le: "l’unité", au: "à l’unité", pour: "pour l’unité" };
 const pic = src => `<img src="${esc(src)}" alt="" draggable="false">`, face = x => x.src ? pic(x.src) : x.e, stopFace = u => u.photo ? pic(u.photo) : u.icon;
-const stopsOf = lv => count(lv) === 3 ? [POS[0], [43, 40], POS[4]] : POS;
+/* la ligne du train : les gares, en % de la carte (css/decors.css) */
+const GARES = [[8, 40], [25, 58], [42, 40], [59, 58], [76, 40], [92, 58]];
+const stopsOf = lv => count(lv) === 3 ? [GARES[0], [50, 58], GARES[5]] : GARES;
 const diplomas = lv => all(lv).filter(u => countOf(lv, u) >= 10).length;
 const current = lv => { for (const u of all(lv)) if (countOf(lv, u) < 10 && isOpen(lv, u)) return u; return count(lv); };
 const starRow = n => `<b>${"★".repeat(n)}</b><i>${"★".repeat(3 - n)}</i>`;
@@ -111,7 +112,7 @@ function renderMap(lv, units){
     : `Allez, on s’envole vers l’escale « ${cu.title} » ! Gagne les autocollants ${T(lv.id).de} ${cur}.`;
   const stops = stopsOf(lv.id), [cx, cy] = stops[cur - 1];
   const path = "M" + stops.map(([x, y]) => `${x * 12} ${y * 6}`).join(" L");
-  $("voyage").innerHTML = `<div class="vy-sky"><div class="vy-wrap">
+  $("voyage").innerHTML = `<div class="vy-sky vy-train"><div class="vy-wrap">
     <div class="vy-hd">
       <div><p class="vy-kick">🎒 Le voyage du cartable volant</p><h1>${esc(lv.name)} : ${units.length} escales, ${units.length * 10} autocollants</h1>${levelChips(lv)}</div>
       ${stats(lv)}
@@ -120,7 +121,6 @@ function renderMap(lv, units){
       <a class="vy-go" href="#voyage/${lv.id}/${cur}">▶ ${done || cur > 1 ? "Continuer le voyage" : "Commencer le voyage"}</a>
       <a class="vy-ghost" href="#voyage/${lv.id}/album/${cur}">📒 Mon album</a></div>
     <div class="vy-map">
-      <i class="vy-cloud" style="left:6%;top:6%;width:120px;height:38px"></i><i class="vy-cloud" style="left:44%;top:10%;width:160px;height:46px"></i><i class="vy-cloud" style="left:60%;top:86%;width:110px;height:34px"></i>
       <svg class="vy-path" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true"><path d="${path}"/></svg>
       <ol class="vy-stops">${units.map((x, i) => {
         const u = i + 1, open = isOpen(lv.id, u), c = countOf(lv.id, u);

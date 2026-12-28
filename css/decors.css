@@ -1,0 +1,85 @@
+/* Les décors de trois rubriques : le train (Voyage), les îles (Défis), le cartable (Je m’entraîne). Après bibliotheque.css. */
+
+/* ---------- Voyage : la ligne du train, une gare par unité ---------- */
+.vy-train{background:#0f7f8c url(../media/ui/voyage-train.webp) 72% 0/cover no-repeat}
+.vy-train .vy-kick{color:#8a4b00}
+.vy-train .vy-stop b,.vy-train .vy-stop small{color:var(--vn)}
+.vy-train .vy-foot{background:#fffffff0;border-radius:16px;padding:8px 18px}
+@media(min-width:761px){
+ .vy-train .vy-wrap{max-width:none;min-height:max(56.3vw,calc(100dvh - 72px));box-sizing:border-box;padding:20px 2.4vw 18px;display:flex;flex-direction:column}
+ .vy-train .vy-hd,.vy-train .vy-talk{width:clamp(350px,32vw,520px);box-sizing:border-box;background:#fffffff0;padding:16px 20px;margin:0}
+ .vy-train .vy-hd{border-radius:22px 22px 0 0;padding-bottom:0;display:block}
+ .vy-train .vy-talk{border-radius:0 0 22px 22px;padding-top:12px;gap:10px;box-shadow:0 20px 34px -22px #06303a}
+ .vy-train .vy-hd h1{font-size:clamp(21px,2vw,30px)}
+ .vy-train .vy-lvs a{padding:7px 11px;font-size:14px;background:#e9f1fd;box-shadow:none}.vy-train .vy-lvs a.on{background:var(--vb)}
+ .vy-train .vy-stats{margin-top:12px;gap:4px 14px}.vy-train .vy-stats>*{padding:0;background:none;box-shadow:none;font-size:15px}
+ .vy-train .vy-bubble{flex:1 1 100%;background:#eaf3ff;box-shadow:none;padding:11px 14px;font-size:16px}
+ .vy-train .vy-talk>a{flex:1 1 auto;padding:0 14px;font-size:16px}.vy-train .vy-ghost{background:#e9f1fd}
+ .vy-train .vy-map{aspect-ratio:auto;max-height:none;height:236px;margin:auto 0 0;padding-top:16px}
+ .vy-train .vy-stop b{width:max-content;max-width:150px;margin:14px auto 0;padding:5px 12px 0;border-radius:12px 12px 0 0;background:#fff}
+ .vy-train .vy-stop small{width:max-content;max-width:150px;margin:-1px auto 0;padding:2px 12px 6px;border-radius:12px;background:#fff}
+ .vy-train .vy-stop.lock .vy-b{opacity:1;filter:grayscale(.75)}
+ .vy-train .vy-stop .vy-st{position:absolute;top:-12px;left:50%;translate:-50%;background:#fff;border-radius:99px;padding:3px 9px;font-size:14px;line-height:1.1;box-shadow:0 3px 8px -3px #06303a}
+ .vy-train .vy-n{margin-top:4px}
+ .vy-train .vy-cart{width:clamp(96px,9vw,130px)}
+ .vy-train .vy-foot{margin-top:12px}
+}
+@media(max-width:760px){
+ .vy-train{background:linear-gradient(#0000 48vw,#bfe6ea 58vw,#dff1ef) no-repeat,url(../media/ui/voyage-train.webp) 86% 0/auto 62vw no-repeat,#dff1ef}
+ .vy-train .vy-wrap{padding-top:56vw}
+}
+
+/* ---------- Défis : une île par unité, puis les jeux ---------- */
+#defis{position:relative}
+.df-iles{position:relative;max-width:none;padding-inline:3vw;background:linear-gradient(#0000 44vw,#065a86 56.2vw) no-repeat,url(../media/ui/defis-iles.webp) 0 0/100% auto no-repeat,#065a86;min-height:calc(100dvh - 72px);box-sizing:border-box}
+.df-iles .df-hero{display:block}
+.df-iles .df-kicker,.df-iles h1,.df-iles .df-lead{text-shadow:0 2px 10px #03304d,0 0 3px #03304d}
+.df-iles .df-chip{background:#043f63d9}.df-iles .df-chip.on{background:var(--dfg)}
+.df-iles .df-art{position:absolute;right:3vw;top:22px}.df-iles .df-art img{display:none}.df-iles .df-total{position:static;background:#043f63d9;display:inline-block}
+.df-iles .df-unit{background:#fff;color:#0a2f63;box-shadow:0 6px 14px -5px #02263f}.df-iles .df-unit.on{background:var(--dfg);color:var(--dfn)}.df-iles .df-unit small{color:#8a4b00}
+.df-iles .c1{background:#ffd15c}.df-iles .df-grid{position:relative}
+@media(min-width:761px){
+ .df-iles{padding-top:20px}
+ .df-iles .df-hero{height:calc(41.5vw - 20px)}
+ .df-iles h1{font-size:clamp(26px,3vw,46px)}.df-iles h1 em{margin-left:.3em}.df-iles h1 br,.df-iles .df-lead{display:none}
+ .df-iles .df-row{margin-top:12px}
+ .df-iles .df-units{position:absolute;inset:0 0 auto;height:56.3vw;margin:0;display:block;pointer-events:none}
+ .df-iles .df-unit{position:absolute;left:var(--l);top:var(--t);width:19vw;height:25.5vw;translate:-50% -100%;padding:0;align-items:flex-end;justify-content:center;background:none!important;box-shadow:none;pointer-events:auto;border-radius:40%}
+ .df-iles .df-unit>span{display:flex;gap:6px;align-items:center;padding:9px 20px;border-radius:99px;background:#fff;box-shadow:0 7px 16px -5px #02263f;font-size:clamp(15px,1.35vw,20px);transition:transform .15s}
+ .df-iles .df-unit:hover>span{transform:translateY(-3px)}
+ .df-iles .df-unit.on>span{background:var(--dfg);box-shadow:0 0 0 4px #fff,0 9px 18px -4px #02263f}
+ .df-iles .df-unit:nth-child(1){--l:10.7%;--t:72.5%}.df-iles .df-unit:nth-child(2){--l:26%;--t:49.5%}.df-iles .df-unit:nth-child(3){--l:41%;--t:72%}
+ .df-iles .df-unit:nth-child(4){--l:57%;--t:49.5%}.df-iles .df-unit:nth-child(5){--l:73.2%;--t:70%}.df-iles .df-unit:nth-child(6){--l:90%;--t:51%}
+ .df-iles .df-grid{margin-top:1.6vw;gap:14px}
+ .df-iles .df-card{min-height:178px;padding:15px 16px;border-radius:20px}
+ .df-iles .df-ico{position:absolute;font-size:32px}.df-iles .df-card h2{margin:4px 0 12px 46px;padding-right:62px;font-size:19px;min-height:2.2em}.df-iles .df-new{top:12px;right:12px;padding:2px 8px;font-size:11px}
+ .df-iles .df-card p{font-size:14.5px}.df-iles .df-src{margin-top:8px}.df-iles .df-meta{padding-top:8px}
+}
+@media(max-width:760px){
+ .df-iles{padding:50vw 14px 40px;background:linear-gradient(#0000 40vw,#065a86 56vw) no-repeat,url(../media/ui/defis-iles.webp) 22% 0/auto 62vw no-repeat,#065a86}
+ .df-iles .df-art{top:12px;right:14px}
+}
+
+/* ---------- Je m’entraîne : un cahier dans le cartable ---------- */
+body.only-work,.only-work #home{background:#123f43}
+.only-work #workshop{position:relative;width:100%;max-width:none;margin:0;box-sizing:border-box;min-height:47vw;padding:clamp(40px,4.6vw,86px) clamp(22px,14vw,300px) clamp(60px,6.4vw,110px) clamp(48px,17vw,340px);
+ background:url(../media/ui/cartable-haut.webp) 0 0/100% auto no-repeat,url(../media/ui/cartable-milieu.webp) 0 44.38vw/100% auto repeat-y}
+.only-work #workshop::before{content:"";position:absolute;inset:clamp(18px,2.4vw,46px) clamp(8px,10.5vw,240px) -2vw clamp(8px,11.5vw,250px);border-radius:16px 16px 0 0;box-shadow:0 14px 40px -8px #001e22cc,0 0 0 1px #0002;
+ background:linear-gradient(90deg,#0000 calc(3.6vw + 22px),#ef9a9a calc(3.6vw + 22px) calc(3.6vw + 24px),#0000 0),repeating-linear-gradient(#0000 0 33px,#d8e6f6 33px 34px),#fffefa}
+.only-work #workshop::after{content:"";position:absolute;top:clamp(40px,4.4vw,84px);bottom:0;left:calc(clamp(8px,11.5vw,250px) - 14px);width:34px;background:radial-gradient(circle at 27px 17px,#37474f 0 5px,#0000 5.6px),linear-gradient(#0000 12px,#eef1f3 12px 14px,#8d989e 14px 17px,#56636a 17px 19px,#0000 19px) 0 0/27px 38px repeat-y;background-size:34px 38px,27px 38px;background-repeat:repeat-y}
+.only-work #workshop>*{position:relative;z-index:1}
+.only-work #workshop .band-head{justify-content:flex-start}
+.only-work #workshop .filters{justify-content:flex-start;margin-left:0}
+.only-work #workList{gap:14px}
+.only-work .workItem{border-color:#cddaf0;box-shadow:0 5px 12px -7px #1c3c6e66}
+.only-work .foot{position:relative;z-index:2;margin:0;border:0;padding:clamp(34px,4.6vw,90px) 16px 34px;color:#fff;font-weight:600;min-height:11.7vw;box-sizing:border-box;box-shadow:0 -12px 18px -10px #001e2299;
+ background:url(../media/ui/cartable-poche.webp) 0 0/100% 100% no-repeat}
+.only-work .foot :is(a,button){color:#fff!important}
+@media(max-width:1100px){.only-work #workList{grid-template-columns:1fr 1fr}}
+@media(max-width:740px){
+ .only-work #workshop{padding:46px 20px 50px 48px;background-size:240% auto;background-position:0 0,0 106vw}
+ .only-work #workshop::before{inset:26px 8px -10px 12px;background:repeating-linear-gradient(#0000 0 33px,#d8e6f6 33px 34px),#fffefa}
+ .only-work #workshop::after{left:0;top:40px}
+ .only-work #workList{grid-template-columns:1fr}
+ .only-work .foot{padding-top:58px;background-size:240% 100%}
+}
