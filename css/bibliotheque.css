@@ -203,3 +203,15 @@ body:not(.only-work) #home > .foot :is(a, button) { color: #0c1838; }
   #levels.band::after { top: calc(100% - 4.6vw); background: url("../media/ui/bibliotheque-sol-mobile.webp") 50% 0 / 100.5vw auto no-repeat, linear-gradient(#0000 300px, #a57a57 300px); }
 }
 @media (forced-colors:active) { #levels.band::after { display: none; } }
+
+/* Petite section : un livre par projet. Le projet 1 devant, les autres dépassent à droite avec leur numéro. */
+#levels #levelGrid .lib-pile { --pas: 1.5vw; position: relative; flex: none; display: flex; align-self: flex-end; padding-right: calc(2 * var(--pas)); }
+#levels #levelGrid .lib-pile img { position: relative; z-index: 3; }
+#levels #levelGrid .lib-pile img + img { position: absolute; z-index: 2; bottom: 0; left: var(--pas); }
+#levels #levelGrid .lib-pile img + img + img { z-index: 1; left: calc(2 * var(--pas)); }
+#levels #levelGrid .lib-pile + .lib-txt { width: 6.9vw; margin-left: -.35vw; }
+@media (max-width: 1120px) { #levels #levelGrid .lib-pile + .lib-txt { width: 8vw; } }
+@media (max-width: 740px) {
+  #levels #levelGrid .lib-pile { --pas: 2vw; align-self: center; }
+  #levels #levelGrid .lib-pile + .lib-txt { width: auto; margin-left: 0; }
+}

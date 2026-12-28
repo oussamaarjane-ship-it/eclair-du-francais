@@ -291,9 +291,10 @@ async function renderHome(){
 }
 
 /* ---------- Bibliothèque : six manuels, un seul geste ---------- */
+const libImg = src => `<img src="${esc(src)}" alt="" width="480" height="679" loading="lazy" decoding="async">`;   // l.projets : un livre par projet, en pile
 function renderLibrary(){
   $("levelGrid").innerHTML = LEVELS.map(l => `<a class="lib-card" href="${esc(levelHref(l))}" style="--c:${esc(l.color||"#2457f0")}">
-      <img src="${esc(l.cover)}" alt="" width="480" height="679" loading="lazy" decoding="async">
+      ${l.projets?`<span class="lib-pile">${[l.cover,...l.projets].map(libImg).join("")}</span>`:libImg(l.cover)}
       <span class="lib-txt"><b>${esc(l.name)}</b><span>${esc(l.grade)}</span></span>
     </a>`).join("");
 }
