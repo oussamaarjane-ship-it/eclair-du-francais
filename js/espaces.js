@@ -164,15 +164,16 @@ async function collection(){
 }
 
 /* ---------- Cahier d’activités : les cahiers interactifs, unité par unité ----------
-   levels.json, « cahiers » : un ou deux cahiers par niveau ; unites = [numéro, titre, première page] ; fin = dernière page. */
+   levels.json, « cahier » : un cahier par niveau, une ligne par unité : [numéro, titre, première page, dernière page, tome]. */
 async function cahiers(lv0){
   open("Cahier d’activités");
-  const L = E.allLevels.filter(l => l.cahiers), ici = c => { try { return +localStorage.getItem(`eclair.cahier.${c.id}.ici`) || 0; } catch { return 0; } };
-  const tuiles = (l, c) => c.unites.map(([n, t, p], i) => `<li><a href="cahier/?n=${c.id}#${p}"><span class="ca-page"><img src="media/${l.id}/cahier${c.id.slice(l.id.length)}/p${pad3(p + 3)}.webp" alt="" loading="lazy"></span><span class="ca-t"><small>Unité ${n}</small><b>${esc(t)}</b><em>Pages ${p} à ${(c.unites[i + 1]?.[2] || c.fin + 1) - 1}</em></span></a></li>`).join("");
+  const L = E.allLevels.filter(l => l.cahier), adresse = (l, [, , p, , t]) => `cahier/?n=${l.id}#${t > 1 ? t + "-" : ""}${p}`, deux = l => l.cahier.at(-1)[4] > 1;
+  const ici = l => { try { const [p, t] = (localStorage.getItem(`eclair.cahier.${l.id}.ici`) || "").split("-").reverse(); if (!+p) return ""; const u = deux(l) && l.cahier.find(u => u[4] === +(t || 1) && p >= u[2] && p <= u[3]); return `Reprendre ${u ? `unité ${u[0]}, ` : ""}page ${p}`; } catch { return ""; } };
+  const tuile = (l, u) => `<li><a href="${adresse(l, u)}"><span class="ca-page"><img src="media/${l.id}/cahier${deux(l) ? "-" + u[4] : ""}/p${pad3(u[2] + 3)}.webp" alt="" loading="lazy"></span><span class="ca-t"><small>Unité ${u[0]}</small><b>${esc(u[1])}</b><em>${u[3] - u[2] + 1} pages</em></span></a></li>`;
   el.innerHTML = `<div class="es lv-ui">${barre}<main class="es-in"><header class="es-head"><h1>Cahier d’activités</h1><p>Choisis ton niveau et ton unité, puis fais les exercices directement sur la page.</p>
       <nav class="ca-nav" aria-label="Niveaux">${L.map(l => `<a href="#cahiers-${l.id}" data-lv="${l.id}">${esc(l.name)}</a>`).join("")}</nav></header>
-    ${L.map(l => `<section class="ca-lv" id="ca-${l.id}"><h2 class="es-h">${esc(l.name)} <small>${esc(l.grade)}</small></h2>${l.cahiers.map((c, k) => `<div class="ca-head"><h3>${l.cahiers.length > 1 ? `Cahier ${k + 1} <small>Unités ${c.unites[0][0]} à ${c.unites.at(-1)[0]}</small>` : `<small>Unités ${c.unites[0][0]} à ${c.unites.at(-1)[0]}</small>`}</h3><a class="es-go" href="cahier/?n=${c.id}">${ici(c) ? "Reprendre page " + ici(c) : "Commencer"}</a></div>
-      <ul class="ca-units">${tuiles(l, c)}</ul>`).join("")}</section>`).join("")}</main></div>`;
+    ${L.map(l => `<section class="ca-lv" id="ca-${l.id}"><div class="ca-head"><h2 class="es-h">${esc(l.name)} <small>${esc(l.grade)}</small></h2><a class="es-go" href="cahier/?n=${l.id}">${ici(l) || "Commencer"}</a></div>
+      <ul class="ca-units">${l.cahier.map(u => tuile(l, u)).join("")}</ul></section>`).join("")}</main></div>`;
   const vers = (id, doux) => $("ca-" + id)?.scrollIntoView({ behavior: doux && !E.reduceMotion ? "smooth" : "instant" });
   el.querySelector(".ca-nav").onclick = e => { const a = e.target.closest("a"); if (!a) return; e.preventDefault(); history.replaceState(history.state, "", a.getAttribute("href")); vers(a.dataset.lv, true); };
   if (lv0) requestAnimationFrame(() => vers(lv0));
