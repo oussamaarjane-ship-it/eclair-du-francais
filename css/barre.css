@@ -20,3 +20,12 @@ body:is(.in-voyage,.in-defis),body:is(.in-voyage,.in-defis) *{overflow-anchor:no
  .tabs{order:0;justify-self:stretch;display:grid;grid-template-columns:repeat(3,1fr)}.tabs a{min-height:42px;padding:0 3px;gap:6px;font-size:clamp(12.5px,3.85vw,16px)}.tabs .ico,.tabs .tab-defis .ico{display:block;width:clamp(15px,4.8vw,20px);height:clamp(15px,4.8vw,20px)}
  .top-nav{order:0;justify-content:space-between;gap:2px}.top-nav a{width:clamp(31px,9.7vw,46px);height:clamp(31px,9.7vw,46px);font-size:clamp(11.5px,3.35vw,15px)}}
 @media(prefers-reduced-motion:reduce){.top-nav a{transition:none}}
+/* Le ciel de l’accueil continue dans la barre : couleurs relevées sur la première ligne de atlas.webp, mêmes cadrages que .landscape (edition.css). */
+.top{background:linear-gradient(90deg,#0042d6 0%,#0142d3 8.333%,#0046d6 16.67%,#004bda 25%,#0050dd 33.33%,#0157e2 41.67%,#025ee7 50%,#0664eb 58.33%,#0a6aed 66.67%,#106fee 75%,#2576ee 83.33%,#5c8aea 91.67%,#86a9ee 100%) 50%/max(100%,1284px) 100% no-repeat;border:0;box-shadow:none}
+header.lv-top{background:#004bd6 linear-gradient(90deg,#0045ca,#0050d6 35%,#0068e2);border-bottom:0}
+.top .brand,.lv-top .lv-brand,.lv-top .lv-home{color:#fff}.top .brand em,.lv-top .lv-brand em{color:#ffd64a}
+.top .top-nav a{border-color:#fff}.top .top-nav a:is(:hover,[aria-current=page]){border-color:#fff;background:var(--n)}
+.lv-top .lv-home:hover{background:#ffffff2e}.lv-top i{background:#ffffff66}.lv-top .lv-badge,.lv-top .lv-badge:hover{background:#fff;color:#0a3fae}
+:is(.brand,.top-nav a,.lv-brand,.lv-home,.lv-badge):focus-visible{outline:3px solid #ffd64a;outline-offset:2px}
+@media(max-width:1000px){.top{background-size:1191px 100%;background-position:78%}}
+@media(max-width:740px){.top{background:#0146de}}
