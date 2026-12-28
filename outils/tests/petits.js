@@ -40,7 +40,8 @@ const SIZES = { ordinateur: { viewport: { width: 1366, height: 768 } }, petit: {
     if (n === "ordinateur"){ await p.waitForSelector(".df-end"); ok(/4 sur 5/.test(await p.textContent(".df-end")), T("Le petit train : 4 sur 5 après une erreur")); }
 
     await go(`voyage/${LV}`); await p.waitForSelector(".vy-stop"); ok(await p.locator(".vy-stop").count() === 3 && await p.locator(".vy-lvs a").count() === 9 && await wide(), T("Voyage : 3 escales, 9 niveaux"));
-    words = all[1].words; await go(`voyage/${LV}/1`);
+    const photos = await p.evaluate(async l => (await (await fetch("data/voyage-photos.json")).json())[l].mots, LV);
+    words = all[1].words.map(x => ({ ...x, src: photos[x.w]?.[0] })); await go(`voyage/${LV}/1`);
     for (let g = 0; g < (n === "ordinateur" ? 2 : 1); g++){ if (g) await p.click("#vyAgain");
       for (let i = 0; i < 5; i++){ await p.waitForFunction(i => new RegExp(`Image ${i + 1} `).test(document.querySelector("#vyWhere")?.textContent) && !document.querySelector(".vy-choice .ok") && __said.some(t => /^Touche /.test(t)), i); if (!i) ok(await wide(), T("Images magiques"));
         const w = (await said()).filter(t => /^Touche /.test(t)).pop().slice(7, -1); const srcs = words.filter(x => x.w.toLowerCase() === w.toLowerCase()).map(x => x.src), k = await p.locator(".vy-choice img").evaluateAll((l, s) => l.findIndex(x => s.includes(x.getAttribute("src"))), srcs); await p.locator(".vy-choice button").nth(k).click(); }
