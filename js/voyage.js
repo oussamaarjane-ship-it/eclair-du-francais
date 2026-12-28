@@ -112,7 +112,7 @@ function renderMap(lv, units){
     : `Allez, on s’envole vers l’escale « ${cu.title} » ! Gagne les autocollants ${T(lv.id).de} ${cur}.`;
   const stops = stopsOf(lv.id), [cx, cy] = stops[cur - 1];
   const path = "M" + stops.map(([x, y]) => `${x * 12} ${y * 6}`).join(" L");
-  $("voyage").innerHTML = `<div class="vy-sky vy-train"><div class="vy-wrap">
+  $("voyage").innerHTML = `<div class="vy-sky vy-train"><a class="retour" href="#" aria-label="Revenir au menu principal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>Menu</a><div class="vy-wrap">
     <div class="vy-hd">
       <div><p class="vy-kick">🎒 Le voyage du cartable volant</p><h1>${esc(lv.name)} : ${units.length} escales, ${units.length * 10} autocollants</h1>${levelChips(lv)}</div>
       ${stats(lv)}

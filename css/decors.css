@@ -111,3 +111,11 @@ body.only-work,.only-work #home{background:#123f43}
 .gp-shelf a:focus-visible{outline:3px solid #1d4fc4;outline-offset:-4px}
 @media(max-width:740px){.gp-shelf{gap:16px 12px}.gp-shelf li{flex-basis:calc(50% - 6px);max-width:200px}.gp-card b{font-size:22px}}
 .gp-card small{text-wrap:balance}
+/* Place du bouton « ‹ Menu » (barre.css) dans chaque rubrique */
+@media(max-width:1500px){.retour+.es-in{padding-top:70px}}
+.es:has(.gp-shelf)>.retour{margin-top:36px}
+.only-work #workshop>.retour{position:absolute;top:0;z-index:5}
+@media(max-width:1250px){.only-work #workshop{padding-top:104px}.only-work #workshop::before{top:70px}.only-work #workshop::after{top:88px}}
+.df-iles>.retour{top:0}
+@media(min-width:761px){.vy-train .vy-wrap{padding-top:70px}.df-iles .df-kicker{padding-left:112px;line-height:44px;margin-top:-6px}}
+@media(max-width:899px){.retour+.bb-head{padding-top:72px}.es:has(.gp-shelf)>.retour+.es-in{padding-top:92px}}

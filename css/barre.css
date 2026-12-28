@@ -29,3 +29,8 @@ header.lv-top{background:#004bd6 linear-gradient(90deg,#0045ca,#0050d6 35%,#0068
 :is(.brand,.top-nav a,.lv-brand,.lv-home,.lv-badge):focus-visible{outline:3px solid #ffd64a;outline-offset:2px}
 @media(max-width:1000px){.top{background-size:1191px 100%;background-position:78%}}
 @media(max-width:740px){.top{background:#0146de}}
+/* « ‹ Menu » : le même petit bouton, en haut à gauche de chaque rubrique, ramène au menu principal. */
+.retour{position:absolute;z-index:5;left:max(14px,2vw);margin-top:14px;display:inline-flex;align-items:center;gap:5px;height:44px;padding:0 18px 0 11px;box-sizing:border-box;border-radius:99px;background:#fff;color:#0a3bb0!important;font-weight:800;font-size:17px;line-height:1;text-decoration:none;text-shadow:none;box-shadow:0 5px 14px -5px #02263f99}
+.retour svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.retour:hover{background:#ffd64a}.retour:focus-visible{outline:3px solid #ffd64a;outline-offset:2px}
+@media print{.retour{display:none}}

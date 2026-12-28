@@ -138,7 +138,7 @@ async function renderDefis(h){
   document.title = "Les défis de l’éclair · L’Éclair du français";
   const el = $("defis");
   const lvs = window.eclair.allLevels.filter(l => !l.url);
-  el.innerHTML = `<div class="df-wrap df-iles">
+  el.innerHTML = `<div class="df-wrap df-iles"><a class="retour" href="#" aria-label="Revenir au menu principal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>Menu</a>
     <div class="df-hero">
       <div>
         <p class="df-kicker">⚡ Les défis de l’éclair</p>

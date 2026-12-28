@@ -15,7 +15,7 @@ async function shelf(){
   P.open("Guides pédagogiques");
   const card = l => { const g = all[l.id], pos = +store.get("guide." + l.id) || 0; return `<li><a class="gp-card" href="#guide-${l.id}${pos > 1 ? "-p" + pad3(pos) : ""}"><img src="media/ui/guides/${l.id}.webp" width="420" height="${Math.round(420 / g.ratio)}" alt=""><span><b>${esc(l.name)}</b><small>${esc(l.grade)}</small><em>${pos > 1 ? "Reprendre page " + pos : g.pages + " pages"}</em></span></a><a class="gp-dl" href="${mo(l.id)}" download="guide-eclair-${l.id}.pdf" aria-label="Télécharger le guide ${esc(l.name)}">${DOWN}PDF</a></li>`; };
   const row = (t, f) => { const ls = E.allLevels.filter(l => all[l.id] && f(l)); return ls.length ? `<h2 class="es-h">${t}</h2><ul class="gp-shelf">${ls.map(card).join("")}</ul>` : ""; };
-  el.innerHTML = `<div class="es lv-ui">${P.barre}<main class="es-in"><header class="es-head"><h1>Guides pédagogiques</h1><p>Pour les enseignants : le déroulement des séances, jour par jour, avec les pages du manuel.</p></header>
+  el.innerHTML = `<div class="es lv-ui">${P.barre}<a class="retour" href="#" aria-label="Revenir au menu principal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>Menu</a><main class="es-in"><header class="es-head"><h1>Guides pédagogiques</h1><p>Pour les enseignants : le déroulement des séances, jour par jour, avec les pages du manuel.</p></header>
     ${row("Maternelle", l => l.stage)}${row("Primaire", l => !l.stage)}<p class="gp-more"><a class="es-btn" href="#enseignants">Espace enseignants</a></p></main></div>`;
 }
 
