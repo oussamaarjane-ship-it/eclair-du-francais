@@ -115,7 +115,9 @@ class Ex:
         if 'Q' in ov:
             o['kind'] = 'mix'; o['B'] = []
             for q in ov['Q'].split('|'):
-                q, _, a = q.partition('='); o['B'] += [['p', [q.strip()]], ['p', [s.add(dict(k='in', h=fr([64, s.top, 572, s.bot]), l=[], s=q.strip(), **({'ok': [x.strip() for x in a.split('/')]} if a.strip() else {})))]]]
+                q, _, a = q.partition('='); q = q.strip(); a = a.strip(); ok = [x.strip() for x in a.split('/')]; court = a and a[0] != '~' and max(map(len, ok)) < 10
+                n = s.add(dict(k='in', h=fr([64, s.top, 64 + 90, s.top + 18] if court else [64, s.top, 572, s.bot]), l=[], s=q, **(dict(e=a[1:].strip()) if a[:1] == '~' else dict(ok=ok) if a else {})))
+                o['B'] += [['p', [q, n]]] if court else [['p', [q]], ['p', [n]]]
             return
         if 'f' in ov: return s.find(ov['f'])
         if 'v' in ov:
@@ -605,16 +607,23 @@ if __name__ == '__main__':
         out.append(pg)
     print(lv, len(err), 'problèmes'); print('\n'.join(err))
     us = [re.match(r'(\d) (.*?) (\d+)-(\d+)$', u.strip()) for u in h['unites'].split(' ; ')]; vx = f'{R}/media/ui/cahier-voix/liste.json'; vx = json.load(open(vx)) if os.path.exists(vx) else {}
-    tx = {e['c'] for p in out for e in p['ex']} | {i['s'] for p in out for e in p['ex'] for i in e['items'] if i.get('s')} | set(vx.get('*', []))
-    d = dict(nom=h['nom'], dv='ui/cahier-voix/', unites=[dict(n=int(u[1]), t=u[2], de=int(u[3]), a=int(u[4])) for u in us], autocollants=[], voix={t: v for t, v in vx.items() if t in tx}, pages=out)
     for g in out:
         for e in g['ex']:
-            for b in e.get('B') or []:
+            B = e.get('B') or []; e['c'] = re.sub(r'\b(\d+) (er|ère)\b', r'\1\2', re.sub(r'\b(\d+) ème\b', r'\1e', e['c'])).strip()
+            e['c'] = re.sub(r'(?<=[a-z])- (?=(le|la|les|moi|toi|en|y)\b)', '-', e['c'])
+            m = re.match(r'(\d)\w* jet$', e['c'])
+            if m: e['c'] = ['J’écris mon premier jet.', 'J’écris mon deuxième jet : je corrige et je recopie au propre.'][m[1] == '2']
+            if re.match(r'Consigne :?$', e['c'] + ' ') or e['c'] == 'Consigne :':
+                if B and B[0][0] == 'p' and isinstance(B[0][1][0], str): e['c'] = B[0][1].pop(0).replace('ali- ments', 'aliments').strip(); B[:1] = [B[0]] if B[0][1] else []
+            B[:] = [b for b in B if not (b[0] == 'p' and [str(x).strip(' .') for x in b[1]] == ['Je m’évalue'])]
+            for b in B:
                 if b[0] == 'p' and len(b[1]) > 1 and isinstance(b[1][0], str) and b[1][0].strip() == 'Vrai Faux': b[1].pop(0)
             for i, b in enumerate(e.get('B') or []):
                 im = []; c = b
                 while c[0] == 's': im.append(c[1]); c = c[2]
                 if len(im) > 1: e['B'][i:i + 1] = [['g', [[r, []] for r in sorted(im, key=lambda r: (round(r[1] / 60), r[0]))]], c]
+    tx = {e['c'] for p in out for e in p['ex']} | {i['s'] for p in out for e in p['ex'] for i in e['items'] if i.get('s')} | set(vx.get('*', []))
+    d = dict(nom=h['nom'], dv='ui/cahier-voix/', unites=[dict(n=int(u[1]), t=u[2], de=int(u[3]), a=int(u[4])) for u in us], autocollants=[], voix={t: v for t, v in vx.items() if t in tx}, pages=out)
     f = f'{R}/data/cahiers/{lv}.json' if not only else '/tmp/a/essai.json'; json.dump(d, open(f, 'w'), ensure_ascii=False, separators=(',', ':')); print(f, len(out), 'pages', sum(len(p['ex']) for p in out), 'exercices', os.path.getsize(f) // 1000, 'Ko')
     if '--pages' in sys.argv:
         from PIL import Image

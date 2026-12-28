@@ -359,7 +359,7 @@ unites=4 Mon environnement, mon avenir 8-39 ; 5 Ma santé, mon trésor 40-71 ; 6
 =106
 2 X 60 322 c"Je lis à haute voix :" # v
 2 X 322 577 c"Lis attentivement le texte suivant." # v
-18+0 c"Replace les événements dans l’ordre chronologique : écris leur rang, de 1 à 6." N # w 1 ; 6 ; 5 ; 3 ; 4 ; 2
+18+0 c"Replace les événements dans l’ordre chronologique : écris leur rang, de 1 à 6." Q Thomas fait ses devoirs. = 1 | Visite de l’orphelinat. = 6 | Thomas prépare une fiche de lecture. = 5 | Thomas donne les devoirs au professeur. = 3 | Les amis de Thomas viennent voir le match. = 4 | Thomas demande à ses amis de venir chez lui. = 2
 24 .
 =107
 ! 0 ..e => e

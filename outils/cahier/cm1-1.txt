@@ -27,7 +27,7 @@ unites=1 La rentrée scolaire 8-41 ; 2 La vie en société 42-75 ; 3 La ville et
 =16
 0 .
 2+2 teO 2
-8 trO 1
+8 c"Exercice 2 : retrouve la consigne que l’élève a respectée." trO 1
 =17
 0 .
 3 w mari ; boucher ; bonne ; dîner
@@ -230,7 +230,7 @@ unites=1 La rentrée scolaire 8-41 ; 2 La vie en société 42-75 ; 3 La ville et
 26 w ~Mon ami est très gentil. ; ~Cette ville est célèbre. ; ~Le policier poursuit les bandits.
 30 w _
 =65
-3 ts recopie ; n’écoutent ; boit ; nourrissent # w recopier, écouter/écouter, recopier/recopier - écouter ; nourrir ; boire
+3 c"Trouve le verbe de chaque phrase, puis écris son infinitif et son groupe :" Q Fatima recopie ses exercices. = recopier, 1er groupe/recopier 1er groupe/recopier, 1er/recopier 1er/recopier | Les élèves n’écoutent pas toujours la maîtresse. = écouter, 1er groupe/écouter 1er groupe/écouter, 1er/écouter 1er/écouter | Le matin, Zohra boit du thé. = boire, 3e groupe/boire 3e groupe/boire, 3e/boire 3e/boire, 3ème groupe/boire | Les oiseaux nourrissent leurs petits. = nourrir, 2e groupe/nourrir 2e groupe/nourrir, 2e/nourrir 2e/nourrir, 2ème groupe/nourrir
 8 w ^faisons ; ^tient ; ^sortent ; ^vas ; ^disons ; ^veux ; ^font
 23 w Vous grandissez vite en ce moment./Vous grandissez ; Vous obéissez à votre maître./Vous obéissez à leur maître./Vous obéissez ; Vous prenez la fuite./Vous prenez ; Vous réalisez un beau dessin./Vous réalisez
 28 l 2,4 1 5,7 6 3
@@ -253,7 +253,7 @@ unites=1 La rentrée scolaire 8-41 ; 2 La vie en société 42-75 ; 3 La ville et
 =69
 0 .
 1 w _
-13 N # w 5 ; 2 ; 1 ; 3 ; 4
+13 Q La famille commence à mourir de faim. = 5 | La faim de Charlie s’accentue avec le froid. = 2 | Le froid est épouvantable et toute la famille est glacée. = 1 | La pauvreté de toute la famille augmente avec le chômage du père. = 3 | Les repas deviennent maigres jour après jour. = 4
 =70
 1+2 ts Charlie ; La_neige ; La_famille ; Bucket # w &Charlie/Bucket ; &La neige/La famille ; &Charlie/Bucket ; &La neige/La famille
 13 w Ils tournent lentement dans un ciel froid./Ils ; Ils se rapprochent en silence dans leur lit./Ils ; Elle est bien trop pauvre./Elle

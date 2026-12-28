@@ -22,7 +22,7 @@ unites=1 Histoire du Maroc 8-41 ; 2 Métiers et professions 42-75 ; 3 Santé et 
 24 k?
 =15
 0 c"Je lis le texte." v
-5 N # w 4 ; 2 ; 3 ; 1
+5 Q On appelle à la sauvegarde de ce patrimoine en voie de disparition. = 4 | Le guerrab recevait une ou plusieurs pièces de monnaie des passants. = 2 | Le guerrab vit en difficulté. = 3 | Le guerrab désaltérait la soif des passants. = 1
 10 .
 11+0 c"Lis la lettre : qui l’a écrite ? Entoure dans le texte ce qui justifie ta réponse." te @11-17 enivrée ; encouragée # k 0
 =16
@@ -151,7 +151,7 @@ unites=1 Histoire du Maroc 8-41 ; 2 Métiers et professions 42-75 ; 3 Santé et 
 15+0 c"Lis le dialogue. Qui parle ? Coche la bonne réponse, puis entoure dans le texte ce qui la justifie." te @15-19 heureux ; animée ; captivée ; intriguée # k 2
 =50
 0 .
-2+3 N # w 4 ; 3 ; 2 ; 1 ; 5 ; 6
+2+3 Q Je cherche l’explication des mots difficiles dans le dictionnaire. = 4 | Je relis le texte pour le comprendre davantage. = 3 | J’identifie le nom de l’auteur en bas du texte. = 2 | J’effectue une première lecture du texte. = 1 | Je repère les personnages. = 5 | Je dégage les idées principales du texte et je les formule dans des phrases. = 6
 11+2 w ~Barre l’intrus dans chaque liste. ; ~Écris l’intrus de chaque liste.
 24+2 k 1
 =51

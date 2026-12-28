@@ -51,7 +51,7 @@ unites=1 Le Maroc, pays de la pluralité 8-41 ; 2 L’art, la créativité 42-75
 1 w ~bracelet - braconnier - brailler - branche - brancher - brandir - bras - brasero - brave - brigade - brique - broche - brouette - bruit - brume - brun
 5 w ~froid ; ~chimpanzé ; ~lait ; ~locomotive ; ~mécanique
 11+2 w _
-20+2 c"Entoure les mots en gras qui sont bien entre leurs deux mots repères :" te oculaire ; révision
+20+2 Q obtempérer - œuvre. Le mot « oculaire » est-il dans la bonne page ? = oui | aplatir - appréciation. Le mot « apprécier » est-il dans la bonne page ? = non | révérence - richard. Le mot « révision » est-il dans la bonne page ? = oui | truelle - type. Le mot « typique » est-il dans la bonne page ? = non
 =22
 1 k? # w _
 5 w _
@@ -82,7 +82,7 @@ unites=1 Le Maroc, pays de la pluralité 8-41 ; 2 L’art, la créativité 42-75
 14 .
 15 c"Trouve où il manque des points et des virgules, puis lis le texte à voix haute." v
 20 .
-21 x?
+21+0 c"Relis les deux textes à haute voix. Ton voisin écrit vrai ou faux :" Q Je m’arrête et je baisse la voix aux points. =  | Je marque avec la voix les (?) et les (!). =  | Je fais les liaisons. =  | Je marque le ton. =  | J’articule pour être compris. =  | Je change ma voix en fonction des personnages. =  | Je change le ton en fonction de la situation. =  | Je parle assez fort pour être entendu. =  | Je lève les yeux régulièrement pour regarder le public. =  | Je garde l’attention du public. = 
 =30
 2 w Chante-t-il tout le temps ?/Est-ce qu’il chante tout le temps ?/Il chante tout le temps ? ; Font-elles le grand ménage ?/Est-ce qu’elles font le grand ménage ?/Elles font le grand ménage ? ; Ramassez-vous des coquillages ?/Est-ce que vous ramassez des coquillages ?/Vous ramassez des coquillages ? ; Vont-ils se balader ?/Est-ce qu’ils vont se balader ?/Ils vont se balader ? ; Explorons-nous le coin ?/Est-ce que nous explorons le coin ?/Nous explorons le coin ?
 13 w ! ; Est-ce que le cartable est lourd ? ; Est-ce qu’il vient lui rendre visite ? ; Est-ce que le chien est sur la terrasse ? ; Est-ce que les touristes comprennent l’arabe marocain ? ; Est-ce qu’elle achète un souvenir ?

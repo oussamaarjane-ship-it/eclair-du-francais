@@ -8,7 +8,7 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 12 tcP ?
 =9
 1 c"J’écris ce que j’entends : bl - cl - fl - gl" w cl ; bl ; gl ; fl
-2 w planète ; cartable ; bicyclette
+2 w planète ; cartable ; bicyclette # o
 8 te( plage ; sable ; les flaques ; planche ; glisser ; vrai ; brosse ; dentifrice
 =10
 0 w bl ; br ; fr ; gr
@@ -18,7 +18,7 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 =11
 0 w cr ; br ; dr ; fl
 2 .
-3 w clé ; glace ; flûte
+3 w clé ; glace ; flûte # o
 9 w ~Mercredi, promené, pré, frère ; ~cartable, livre, règle, crayon
 =12
 0 w je colorie ; je coche ; je relie ; j’entoure ; j’écris ; je colle
@@ -50,7 +50,7 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 9 teB elle ; branche ; ettes ; ette # o
 =19
 0 w ette ; erre ; esse ; x
-2 w antenne ; boxeur ; soixante ; selle
+2 w antenne ; boxeur ; soixante ; selle # o
 8 w adresse ; antenne ; verre ; texte
 =20
 0 k 1 3 4 6
@@ -65,9 +65,9 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 0 z # w ~Nous sommes à l’école. Il est dix heures. C’est la récréation. Dans la cour, les fillettes jouent à la marelle. Les garçons jouent à cache-cache.
 5 w _
 =24
-0 w geo ; gu ; gi
+0 w geo ; gu ; gi # o
 2 .
-3 w pigeon ; géométrie
+3 w pigeon ; géométrie # o
 7 w g ; g ; gu ; ge
 11 tcP tigre ; nageoire ; guidon
 =25
@@ -82,7 +82,7 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 =27
 0 .
 1 c"J’écris le mot qui correspond à l’image :" w station ; garage ; gâteau ; bracelet
-3 w fromage ; galette ; balançoire
+3 w fromage ; galette ; balançoire # o
 9 w ~Samira, vase, fragiles ; ~Jalal, mangé, gorge
 =28
 0 c"J’écris mon prénom, puis celui de mon camarade." w _ ; _
@@ -108,7 +108,7 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 =34
 0 w illon ; ien ; iller ; ille
 2 .
-3 teP cuillère ; magicien ; récréation
+3 teP cuillère ; magicien ; récréation # o
 12 tcB Le magicien ; le lion ; juillet ; portail # o
 =35
 0 .
@@ -136,14 +136,14 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 14 q
 16 q
 =42
-0 te cr ; ette#1 ; elle#2 ; fr#2
+0 te cr ; ette#1 ; elle#2 ; fr#2 # o
 2 w terre ; guêpe ; cartable ; tasse
 5 w citrouille ; orange ; taxi ; rouge
 8 j # w Les oiseaux volent dans le ciel.
 =43
 0 w fr ; br ; t ; s ; cr ; ss
 2 w elle ; gu ; g ; erre ; ette
-4 w taxi ; boxeur ; mangue ; balançoire
+4 w taxi ; boxeur ; mangue ; balançoire # o
 7 w Il explique l’exercice à son camarade.
 =44
 1 F 3 # k?
@@ -217,7 +217,7 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 =66
 2 teP une maison ; diviser ; une musique
 6 c"Je touche les mots où j’entends [s]." teP tapis ; boisson ; citron ; sardine ; adresse ; farce ; poste ; tasse ; leçon ; poisson
-10 w ! ; poisson ; cinq ; rose ; vase/fleurs ; zèbre
+10 w ! ; poisson ; cinq ; rose ; vase/fleurs ; zèbre # o
 13 s respecter | classe | place ; leçon | punition | maison | zèbre
 =67
 2 w balai - banc - barrière - bateau - boule ; danse - dé - dire - domino - dune
@@ -265,7 +265,7 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 4 F 5 7
 =79
 0 c"J’écris ce que remplace chaque mot." w _
-13 w ~sur un terrain de football (au stade) ; ~dans la chambre ; ~dans une voiture
+13+2 Q Où se passe cette scène ? Monsieur Thomas donne ses directives aux joueurs pour rajouter un deuxième but. = ~sur un terrain de football (au stade) | Où se passe cette scène ? J’ai éteint la lumière avant de poser ma tête sur l’oreiller. = ~dans la chambre | Où se passe cette scène ? Il fait le signal, regarde dans le rétroviseur avant de s’engager dans la rue d’Ibn Rochd. = ~dans une voiture
 =80
 0+2 c"J’écris mon premier jet." F 1
 =81
@@ -301,8 +301,8 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 13 w ~une courgette - des oignons - une pomme de terre - des artichauts ; ~le football - le rugby - la natation - le patinage ; ~un crayon - des ciseaux - une règle - une gomme
 23 tbP moulin ; banane
 =90
-1 F 3 # k?
-4 w _
+1 c"Avant de lire : vrai ou faux ?" F 3 # k?
+4 c"J’ai apprécié ou je n’ai pas apprécié : j’explique pourquoi." w _
 =91
 0 z # w ~Le hérisson fait exprès de tomber dans les pommes ! Ainsi, il les transperce avec ses piquants et ne se fatigue pas à les transporter jusqu’à son nid.
 7 c"J’écris le texte dicté." w _
@@ -322,7 +322,7 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 16 teL 19 20
 =97
 2 s joue ; mangez ; rêve ; travailles ; dessine | sentir ; grandir ; arriver ; sortir ; laver
-8 w ~prends, va, aime, va ; ~prendre, aller, aimer, aller
+8 Q Tu prends soin des animaux. = prends, prendre/prends - prendre/prends prendre/prendre | Elle va chez le vétérinaire. = va, aller/va - aller/va aller/aller | Bassim aime donner à manger aux poussins. = aime, aimer/aime - aimer/aime aimer/aimer | Leila va récupérer le cheval et le mettre à l’abri de la pluie. = va, aller/va - aller/va aller/aller
 15 w _
 =98
 2 w ~lampe, bombe, tombe, emmène, temps, tambour, pompe
@@ -350,7 +350,7 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 =103
 1 ts accueille ; continue ; cesse ; est ; Porte-t-elle ; va
 7 te sortir ; voyager ; faire ; préparer
-12 w ~visiter, partir, écouter
+12 Q Les enfants ont visité le zoo. = visiter | Les enfants partiront chez leur grand-père. = partir | Les enfants écoutent le conte de leur grand-mère. = écouter
 17 w _
 20 te( résoudre ; préparer ; participer ; faire
 =104

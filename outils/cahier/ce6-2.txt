@@ -25,13 +25,13 @@ unites=4 À la sueur de mon front 8-41 ; 5 Santé génésique 42-75 ; 6 Vacances
 1+0 c"Lis le texte et coche la bonne réponse. Puis colorie en gris l’indice pour Malou, en vert pour Lovi et en bleu pour Liouri." k 1 2 4 # tccc @2-3 surprise | jaloux | copain # C gris vert bleu
 10+0 c"Lis le texte et coche la bonne réponse. Puis colorie en gris l’indice pour Kotiat, en vert pour Rossi et en bleu pour Filou." k 6 8 11 # tccc @11-15 Blessé | inquiet | épouse # C gris vert bleu
 =16
-2+2 w Souligne ; Souligne ; encadre ; Colorie ; numérote ; Encadre ; Trace ; ! ; Utilise ; barre
+2+2 c"Écris le verbe qui manque. Regarde le travail fait par les élèves sur la page. Verbes : barre, colorie, encadre, numérote, souligne, trace, utilise" Q … les déterminants dans cette phrase. = Souligne | … le dernier mot de la phrase. = Souligne | … le premier mot de la phrase. = Encadre | … le carré. = Colorie | … les figures de la gauche vers la droite. = Numérote | … dans la liste deux villes dont les noms commencent par I. = Encadre | … un triangle. = Trace | … un dictionnaire ou un livre de géographie. = Utilise | … uniquement les villes qui ne sont pas marocaines. = Barre
 19 w ~Souligne l’intrus. ; ~Classe les mots dans le tableau : adjectifs ou verbes.
 =17
 1 w appelle ; étais ; avais ; voulais ; devenir/être ; médecins/docteurs ; être/devenir ; aimait ; préparer/cuisiner/faire ; ~des tartes ; découvert/vu ; pourquoi ; celles ; défendre/protéger/aider ; devenir/être ; pompier ; étais ; fois ; sauver ; passion ; peintre/artiste ; devenu ; petits/enfants/jeunes
 18 w vente ; ~démarcher, rencontrer ; commercial ; commence ; intéressés ; besoins ; convaincre ; durer/prendre ; occupe/charge ; commerciaux/lui ; service
 =18
-1 w ~hier soir, au printemps, pendant les vacances, dans trois jours, tous les matins ; ~dans le jardin, à la piscine, par-dessus le toit, sur le terrain, vers le capitaine
+1 c"Trouve le complément circonstanciel de chaque phrase et dis si c’est un CCT ou un CCL." Q Ma tante est arrivée hier soir. = ~hier soir : CCT | Au printemps, les fleurs apparaissent dans le jardin. = ~au printemps : CCT, dans le jardin : CCL | Pendant les vacances, je vais beaucoup me reposer. = ~pendant les vacances : CCT | Nous irons à la piscine dans trois jours. = ~à la piscine : CCL, dans trois jours : CCT | Tous les matins, le chat saute par-dessus le toit et sort. = ~tous les matins : CCT, par-dessus le toit : CCL | Les joueurs entrent sur le terrain et se dirigent vers le capitaine. = ~sur le terrain : CCL, vers le capitaine : CCL
 11+2 ts demain ; Dans_la_salle_d’attente ; sur_la_table_du_salon ; Au-dessus_de_la_Normandie ; facilement # w temps ; lieu ; lieu ; lieu ; manière
 18 w ~À trois heures ; ~au cinéma ; ~avec sa petite lampe ; ~Au bout de quelques instants ; ~Dans la salle ; ~très studieusement ; _ ; _ ; _
 28 w ~dans son lit. ; ~avec joie. ; ~avant de répondre. ; ~pendant la fête.
