@@ -163,20 +163,20 @@ async function collection(){
   el.querySelector("[data-go]").onclick = e => { e.preventDefault(); $("coContact").scrollIntoView({ behavior: E.reduceMotion ? "instant" : "smooth" }); };
 }
 
-/* ---------- Cahier d’activités : les cahiers interactifs, unité par unité ----------
-   levels.json, « cahier » : un cahier par niveau, une ligne par unité : [numéro, titre, première page, dernière page, tome]. */
+/* ---------- Cahier d’activités : une étagère de cahiers (#cahiers), puis les unités du cahier (#cahiers-ce1) ----------
+   levels.json, « cahier » : un cahier par niveau, une ligne par unité : [numéro, titre, première page, dernière page, tome].
+   Couvertures : media/covers/cahier-<niveau>.webp (600 x 770). */
 async function cahiers(lv0){
-  open("Cahier d’activités");
-  const L = E.allLevels.filter(l => l.cahier), adresse = (l, [, , p, , t]) => `cahier/?n=${l.id}#${t > 1 ? t + "-" : ""}${p}`, deux = l => l.cahier.at(-1)[4] > 1;
-  const ici = l => { try { const [p, t] = (localStorage.getItem(`eclair.cahier.${l.id}.ici`) || "").split("-").reverse(); if (!+p) return ""; const u = deux(l) && l.cahier.find(u => u[4] === +(t || 1) && p >= u[2] && p <= u[3]); return `Reprendre ${u ? `unité ${u[0]}, ` : ""}page ${p}`; } catch { return ""; } };
-  const tuile = (l, u) => `<li><a href="${adresse(l, u)}"><span class="ca-page"><img src="media/${l.id}/cahier${deux(l) ? "-" + u[4] : ""}/p${pad3(u[2] + 3)}.webp" alt="" loading="lazy"></span><span class="ca-t"><small>Unité ${u[0]}</small><b>${esc(u[1])}</b><em>${u[3] - u[2] + 1} pages</em></span></a></li>`;
-  el.innerHTML = `<div class="es lv-ui">${barre}<main class="es-in"><header class="es-head"><h1>Cahier d’activités</h1><p>Choisis ton niveau et ton unité, puis fais les exercices directement sur la page.</p>
-      <nav class="ca-nav" aria-label="Niveaux">${L.map(l => `<a href="#cahiers-${l.id}" data-lv="${l.id}">${esc(l.name)}</a>`).join("")}</nav></header>
-    ${L.map(l => `<section class="ca-lv" id="ca-${l.id}"><div class="ca-head"><h2 class="es-h">${esc(l.name)} <small>${esc(l.grade)}</small></h2><a class="es-go" href="cahier/?n=${l.id}">${ici(l) || "Commencer"}</a></div>
-      <ul class="ca-units">${l.cahier.map(u => tuile(l, u)).join("")}</ul></section>`).join("")}</main></div>`;
-  const vers = (id, doux) => $("ca-" + id)?.scrollIntoView({ behavior: doux && !E.reduceMotion ? "smooth" : "instant" });
-  el.querySelector(".ca-nav").onclick = e => { const a = e.target.closest("a"); if (!a) return; e.preventDefault(); history.replaceState(history.state, "", a.getAttribute("href")); vers(a.dataset.lv, true); };
-  if (lv0) requestAnimationFrame(() => vers(lv0));
+  const L = E.allLevels.filter(l => l.cahier), un = L.find(l => l.id === lv0), { svg, topBar, COLORS } = E.livre;
+  open(un ? `Cahier d’activités ${un.name}` : "Cahier d’activités");
+  const ici = l => { try { const [p, t] = (localStorage.getItem(`eclair.cahier.${l.id}.ici`) || "").split("-").reverse(); if (!+p) return ""; const u = l.cahier.at(-1)[4] > 1 && l.cahier.find(u => u[4] === +(t || 1) && p >= u[2] && p <= u[3]); return `Reprendre ${u ? `unité ${u[0]}, ` : ""}page ${p}`; } catch { return ""; } };
+  const livre = l => `<div class="bb-cell"><a class="bb-book ca-book" style="--c:${esc(l.color)}" href="#cahiers-${l.id}" aria-label="Cahier d’activités ${esc(l.name)}"><span class="bb-art"><img src="media/covers/cahier-${l.id}.webp" alt="" width="600" height="770"></span></a><b class="ca-nom">${esc(l.name)}</b></div>`;
+  const unite = (l, [n, t, p, , tome], i) => `<div class="bb-cell"><a class="bb-book ca-unite" style="--c:${COLORS[i % 6]}" href="cahier/?n=${l.id}#${tome > 1 ? tome + "-" : ""}${p}" aria-label="Unité ${n} : ${esc(t)}"><span class="bb-art"><img src="media/${l.id}/unites/u${n}.webp" alt="" width="512" height="512"></span><span class="bb-n" aria-hidden="true">${n}</span><b class="bb-t" aria-hidden="true">${esc(t)}</b></a></div>`;
+  el.innerHTML = un
+    ? `<div class="bb lv-ui">${topBar(un)}<div class="bb-in"><div class="bb-head ca-un"><a class="bb-back" href="#cahiers">${svg("back")}Les cahiers</a><h1>Mon cahier d’activités</h1><div class="bb-acts"><a class="bb-go" href="cahier/?n=${un.id}">${svg("crayon")}${ici(un) || "Commencer"}</a></div></div>
+      <div class="bb-shelves">${un.cahier.map((u, i) => unite(un, u, i)).join("")}</div></div></div>`
+    : `<div class="bb lv-ui">${barre}<div class="bb-in"><div class="bb-head ca-tete"><h1>Cahiers d’activités</h1><p>Touche ton cahier pour l’ouvrir.</p></div>
+      <div class="bb-shelves ca-livres">${L.map(livre).join("")}</div></div></div>`;
 }
 
 /* le code et l’habillage servent aussi à la rubrique des guides (js/guides.js) */

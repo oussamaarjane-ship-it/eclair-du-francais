@@ -276,7 +276,7 @@ function gestures(){
 }
 
 E.livre = {
-  svg, topBar, crumb, see, lessons: () => S.lessons,
+  svg, topBar, crumb, see, COLORS, lessons: () => S.lessons,
   /* maternelle : les livres du niveau, puis « Mon imagier » */
   books(lv, toc, pos, imagier){
     document.body.classList.add("cp-ui"); const at = toc.books.find(b => pos >= b.start && pos <= b.end), projects = Object.entries(imagier), free = (3 - toc.books.length % 3) % 3;
