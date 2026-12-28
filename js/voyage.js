@@ -1,7 +1,8 @@
 /* L’Éclair du français — « Le voyage du cartable volant »
    Une carte de 6 escales (une par unité), le jeu « Lettres magiques », l’album d’autocollants
    (en maternelle : 3 escales, une par projet, et le jeu « Images magiques » avec les images des livres)
-   et le diplôme de fin d’unité. Les mots de chaque unité sont dans data/voyage.json.
+   et le diplôme de fin d’unité. Les mots de chaque unité sont dans data/voyage.json,
+   les photos dans media/voyage/ (maternelle, auteurs et licences : data/voyage-photos.json).
    La progression reste sur l’appareil (localStorage). */
 "use strict";
 {
@@ -26,7 +27,7 @@ const isOpen = (lv, u) => teacher() || u === 1 || countOf(lv, u - 1) >= OPEN_AT;
 /* maternelle : trois projets, au primaire : six unités */
 const small = lv => !!level(lv)?.stage, count = lv => VY.data?.[lv]?.length || 6, all = lv => Array.from({ length: count(lv) }, (_, i) => i + 1);
 const T = lv => small(lv) ? { U: "Projet", de: "du projet", le: "le projet", au: "au projet", pour: "pour le projet" } : { U: "Unité", de: "de l’unité", le: "l’unité", au: "à l’unité", pour: "pour l’unité" };
-const face = x => x.src ? `<img src="${esc(x.src)}" alt="" draggable="false">` : x.e;
+const pic = src => `<img src="${esc(src)}" alt="" draggable="false">`, face = x => x.src ? pic(x.src) : x.e, stopFace = u => u.photo ? pic(u.photo) : u.icon;
 const stopsOf = lv => count(lv) === 3 ? [POS[0], [43, 40], POS[4]] : POS;
 const diplomas = lv => all(lv).filter(u => countOf(lv, u) >= 10).length;
 const current = lv => { for (const u of all(lv)) if (countOf(lv, u) < 10 && isOpen(lv, u)) return u; return count(lv); };
@@ -75,6 +76,7 @@ async function renderVoyage(h){
   if (small(VY.lv) && VY.data && !VY.data[VY.lv]){ const w = await window.eclair.petits.voyage(VY.lv).catch(() => null); if (w) VY.data[VY.lv] = w; }
   if (token !== VY.token) return;
   scrollTo({ top: 0, behavior: "instant" });
+  if (lvId === "photos") return renderCredits(token);
   const lv = level(VY.lv), units = VY.data?.[VY.lv];
   if (!units){ $("voyage").innerHTML = `<div class="vy-wrap"><p class="vy-panel">Le voyage arrive bientôt pour ce niveau.</p></div>`; return; }
   if (a === "album") return renderAlbum(lv, units, +b || current(lv.id));
@@ -104,9 +106,9 @@ function renderMap(lv, units){
   const cur = current(lv.id), cu = units[cur - 1], d = diplomas(lv.id);
   const done = countOf(lv.id, cur);
   const msg = d === units.length ? "Bravo ! Tu as terminé tout le voyage. Ton cartable est le roi du ciel 👑"
-    : done ? `On continue l’escale « ${cu.title} » ! Encore ${10 - done} autocollant${10 - done > 1 ? "s" : ""} pour ton diplôme ${cu.icon}`
-    : cur === 1 ? `Bonjour ! Je suis le cartable volant. On part en voyage ? Première escale : « ${cu.title} » ${cu.icon}`
-    : `Allez, on s’envole vers l’escale « ${cu.title} » ! Gagne les autocollants ${T(lv.id).de} ${cur} ${cu.icon}`;
+    : done ? `On continue l’escale « ${cu.title} » ! Encore ${10 - done} autocollant${10 - done > 1 ? "s" : ""} pour ton diplôme.`
+    : cur === 1 ? `Bonjour ! Je suis le cartable volant. On part en voyage ? Première escale : « ${cu.title} ».`
+    : `Allez, on s’envole vers l’escale « ${cu.title} » ! Gagne les autocollants ${T(lv.id).de} ${cur}.`;
   const stops = stopsOf(lv.id), [cx, cy] = stops[cur - 1];
   const path = "M" + stops.map(([x, y]) => `${x * 12} ${y * 6}`).join(" L");
   $("voyage").innerHTML = `<div class="vy-sky"><div class="vy-wrap">
@@ -123,7 +125,7 @@ function renderMap(lv, units){
       <ol class="vy-stops">${units.map((x, i) => {
         const u = i + 1, open = isOpen(lv.id, u), c = countOf(lv.id, u);
         const cls = c >= 10 ? "done" : u === cur ? "cur" : open ? "open" : "lock";
-        const inner = `<span class="vy-b">${x.icon}${c >= 10 ? '<em class="vy-medal">🎓</em>' : ""}</span><b>${T(lv.id).U} ${u}</b><small>${esc(x.title)}</small>
+        const inner = `<span class="vy-b">${stopFace(x)}${c >= 10 ? '<em class="vy-medal">🎓</em>' : ""}</span><b>${T(lv.id).U} ${u}</b><small>${esc(x.title)}</small>
           <span class="vy-st">${open ? starRow(starsOf(lv.id, u)) : "🔒"}</span>${open ? `<span class="vy-n">${c}/10</span>` : ""}`;
         return `<li class="vy-stop ${cls}" style="--x:${stops[i][0]}%;--y:${stops[i][1]}%">${open
           ? `<a href="#voyage/${lv.id}/${u}" aria-label="${T(lv.id).U} ${u}, ${esc(x.title)} : ${c} autocollants sur 10">${inner}</a>`
@@ -135,6 +137,7 @@ function renderMap(lv, units){
     <div class="vy-foot">
       <p>${d ? `🎁 Ton cartable a gagné : ${REWARDS.slice(0, d).join(" ")}` : "🎁 À chaque diplôme, ton cartable gagne un cadeau."}</p>
       <label class="vy-teach"><input type="checkbox" id="vyTeach" ${teacher() ? "checked" : ""}> Mode enseignant : ouvrir toutes les escales</label>
+      <a class="vy-credit" href="#voyage/photos">Crédits des photos</a>
     </div>
   </div></div>`;
   $("vyTeach").onchange = e => { store.set("voyageOpen", e.target.checked); renderMap(lv, units); };
@@ -171,7 +174,7 @@ function playWords(lv, unit){
     for (let k = 0; k < decoys; k++) pool.push(abc[Math.random() * abc.length | 0]);
     const tiles = shuffle(pool.map((c, k) => ({ c, k })));
     let typed = [], errors = 0, helped = false, locked = false;
-    stage.innerHTML = `<div class="vy-card"><div class="vy-pic"><span class="vy-emo" aria-hidden="true">${x.e}</span><span>Qu’est-ce que c’est ?</span></div>
+    stage.innerHTML = `<div class="vy-card"><div class="vy-pic"><span class="vy-emo" aria-hidden="true">${face(x)}</span><span>Qu’est-ce que c’est ?</span></div>
         <button class="vy-snd" id="vySnd" type="button" aria-label="Écouter le mot">🔊</button></div>
       <div class="vy-play">
         <p class="vy-art">${esc(x.a.trim() || "")}${model ? ` <span class="vy-model" aria-label="Modèle : ${esc(x.w)}">${esc(x.w)}</span>` : ""}</p>
@@ -329,7 +332,7 @@ function renderAlbum(lv, units, u){
       <div class="vy-ttl"><h1>📒 Mon album d’autocollants</h1><small>${esc(lv.name)}</small></div>${stats(lv)}</div>
     ${levelChips(lv, "/album/" + u)}
     <div class="vy-album">
-      <div class="vy-ah"><h2>${T(lv.id).U} ${u} · ${esc(unit.title)} ${unit.icon}</h2><span>${c} / 10${c >= 10 ? ` · ${T(lv.id).U} ${lv.stage ? "complet" : "complète"} !` : ""}</span></div>
+      <div class="vy-ah"><h2>${T(lv.id).U} ${u} · ${esc(unit.title)}</h2><span>${c} / 10${c >= 10 ? ` · ${T(lv.id).U} ${lv.stage ? "complet" : "complète"} !` : ""}</span></div>
       <div class="vy-utabs" role="group" aria-label="${T(lv.id).U}s">${units.map((x, k) => `<a href="#voyage/${lv.id}/album/${k + 1}" class="${k + 1 === u ? "on" : ""}" ${k + 1 === u ? 'aria-current="true"' : ""}>${T(lv.id).U} ${k + 1} <small>${countOf(lv.id, k + 1)}/10</small></a>`).join("")}</div>
       <div class="vy-grid">${unit.words.map((x, k) => {
         const g = have[x.w];
@@ -343,6 +346,18 @@ function renderAlbum(lv, units, u){
       </div>
     </div></div></div>`;
   $("voyage").querySelectorAll("[data-say]").forEach(b => b.onclick = () => say(b.dataset.say));
+}
+
+/* ---------- auteurs et licences des photos (la licence demande de les citer) ---------- */
+async function renderCredits(token){
+  document.title = "Crédits des photos · L’Éclair du français";
+  const all = (await getJSON("data/voyage-photos.json").catch(() => null))?.credits || {};
+  if (token !== VY.token) return;
+  $("voyage").innerHTML = `<div class="vy-paper"><div class="vy-wrap">
+    <div class="vy-bar light"><a class="vy-back" href="#voyage/${VY.lv}" aria-label="Revenir à la carte">←</a><div class="vy-ttl"><h1>Crédits des photos</h1><small>Le voyage du cartable volant</small></div></div>
+    <p class="vy-legend">Les photos liées à Flickr sont sous licence <a href="https://creativecommons.org/licenses/by/2.0/deed.fr" target="_blank" rel="noopener">Creative Commons Attribution 2.0</a> (collection Open Images). Elles ont été recadrées et réduites ; une flèche a été ajoutée sur deux d’entre elles. Les autres viennent des manuels de L’Éclair du français.</p>
+    <ul class="vy-credits">${Object.entries(all).map(([k, [who, url, title]]) => `<li><img src="media/voyage/${esc(k)}.webp" alt="" loading="lazy" width="56" height="56"><span>${title ? `<i>${esc(title)}</i><br>` : ""}${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(who)}</a>` : esc(who)}</span></li>`).join("")}</ul>
+  </div></div>`;
 }
 
 /* ---------- le diplôme de fin d’unité ---------- */

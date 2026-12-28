@@ -159,6 +159,15 @@
 .vy-gift{margin:0;font-weight:800;color:var(--vm);font-size:17px}
 .vy-side .vy-endbtns{justify-content:flex-start;margin-top:0}
 
+/* vraies photos */
+.vy-pic:has(img){padding:12px 12px 44px;aspect-ratio:auto}
+.vy-emo:has(img){width:100%;margin:0}.vy-emo img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px}
+.vy-b>img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.vy-foot .vy-credit{font-size:13px;color:var(--vm);text-decoration:underline!important}
+.vy-credits{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.vy-credits li{display:flex;gap:10px;align-items:center;font:600 13px/1.35 var(--round);color:var(--vm);background:#fff;border-radius:12px;padding:8px;overflow-wrap:anywhere}
+.vy-credits img{border-radius:8px;flex:none}.vy-credits span{min-width:0}
+
 @media (max-width:760px){
  .vy-promo{grid-template-columns:90px 1fr;padding:14px 16px;gap:12px}
  .vy-promo img{width:90px}
@@ -183,6 +192,7 @@
  .vy-card{flex-direction:row;justify-content:center}
  .vy-pic{width:150px;border-radius:22px}
  .vy-emo{font-size:76px;margin-bottom:18px}
+ .vy-pic:has(img){width:min(56vw,230px);padding:8px 8px 30px}
  .vy-pic>span:last-child{font-size:12px;bottom:8px}
  .vy-prog{order:3;flex-basis:100%;max-width:none}
  .vy-ttl h1{font-size:20px}

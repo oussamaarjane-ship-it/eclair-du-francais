@@ -85,11 +85,11 @@ const games = [
   { id: "train", name: "Le petit train", icon: "🚂", cls: "c4", src: "Images des livres", text: "Écoute les mots, puis touche les images dans le même ordre.", play: train }
 ];
 
-/* ---------- Voyage : 10 autocollants par projet, pris dans l’imagier du projet ---------- */
+/* ---------- Voyage : 10 autocollants par projet, pris dans l’imagier du projet, avec une vraie photo (near : photos trop proches pour être proposées ensemble) ---------- */
 const ICONS = { ps: ["👨‍👩‍👧", "🧼", "🐔"], ms: ["🍎", "🏠", "🏙️"], gs: ["🏫", "🌾", "🚀"] };
 async function voyage(id){
-  const all = await getJSON(`data/${id}-imagier.json`);
-  return Object.entries(all).map(([k, p]) => ({ n: +k, title: p.title, icon: ICONS[id][k - 1], words: Array.from({ length: 10 }, (_, i) => { const w = p.words[Math.floor(i * p.words.length / 10)]; return { w: w.w, a: "", src: w.src, g: w.g }; }) }));
+  const [all, photos] = await Promise.all([getJSON(`data/${id}-imagier.json`), getJSON("data/voyage-photos.json").catch(() => ({}))]), ph = photos[id];
+  return Object.entries(all).map(([k, p]) => ({ n: +k, title: p.title, icon: ICONS[id][k - 1], photo: ph?.escales[k - 1], words: Array.from({ length: 10 }, (_, i) => { const w = p.words[Math.floor(i * p.words.length / 10)]; const [src, near] = ph?.mots[w.w] || [w.src]; return { w: w.w, a: "", src, g: near ? [...w.g || [], near] : w.g }; }) }));
 }
 
 /* ---------- « Je m’entraîne » ---------- */
