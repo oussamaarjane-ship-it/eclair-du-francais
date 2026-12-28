@@ -20,6 +20,7 @@
   "toc": "data/ms-toc.json",
   "activities": "data/ms-activities.json",
   "cover": "media/covers/ms.webp",
+  "projets": ["media/covers/ms-2.webp", "media/covers/ms-3.webp", "media/covers/ms-4.webp"],
   "color": "#e8609a",
   "read": "data/ms-read.json",
   "stage": "maternelle"
