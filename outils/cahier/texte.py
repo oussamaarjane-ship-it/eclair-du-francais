@@ -616,6 +616,7 @@ if __name__ == '__main__':
             if re.match(r'Consigne :?$', e['c'] + ' ') or e['c'] == 'Consigne :':
                 if B and B[0][0] == 'p' and isinstance(B[0][1][0], str): e['c'] = B[0][1].pop(0).replace('ali- ments', 'aliments').strip(); B[:1] = [B[0]] if B[0][1] else []
             B[:] = [b for b in B if not (b[0] == 'p' and [str(x).strip(' .') for x in b[1]] == ['Je m’évalue'])]
+            while len(B) > 1 and B[-1][0] in 'ph' and len(B[-1][1]) == 1 and isinstance(B[-1][1][0], str) and re.match(r'(Exercice \d|Dans ma tête|Dans le texte|Je m’applique)\W*$', B[-1][1][0].strip()): B.pop()
             for b in B:
                 if b[0] == 'p' and len(b[1]) > 1 and isinstance(b[1][0], str) and b[1][0].strip() == 'Vrai Faux': b[1].pop(0)
             for i, b in enumerate(e.get('B') or []):
@@ -629,7 +630,8 @@ if __name__ == '__main__':
         from PIL import Image
         from concurrent.futures import ThreadPoolExecutor
         m = f'{R}/media/{lv[:-2]}/cahier-{lv[-1]}'; os.makedirs(m, exist_ok=True)
+        d = 180 if lv[:3] == 'ce1' else 150; r = lambda v: str(round(v * d / 180))   # CE1 : images découpées et agrandies, donc plus fines
         def image(n):
-            q = subprocess.run(['pdftocairo', '-png', '-singlefile', '-r', '180', '-f', str(n), '-l', str(n), '-x', '52', '-y', '52', '-W', '1489', '-H', '1913', pdf, '-'], capture_output=True).stdout
+            q = subprocess.run(['pdftocairo', '-png', '-singlefile', '-r', str(d), '-f', str(n), '-l', str(n), '-x', r(52), '-y', r(52), '-W', r(1489), '-H', r(1913), pdf, '-'], capture_output=True).stdout
             Image.open(io.BytesIO(q)).convert('RGB').save(f'{m}/p{n:03d}.webp', quality=70, method=6)
         with ThreadPoolExecutor(4) as t: list(t.map(image, [p['n'] for p in out]))

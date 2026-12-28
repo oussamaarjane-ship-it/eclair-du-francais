@@ -37,6 +37,7 @@ let ac; function zap(good) { try { ac ||= new (window.AudioContext || webkitAudi
 let live = [];
 const RING = '<path pathLength="1" d="M52 5C24 1 3 20 3 50s22 46 49 45 46-20 45-47S76 2 44 7"/>', CROSS = '<path pathLength="1" d="M8 10 92 90"/><path pathLength="1" d="M91 8 9 93"/>';
 const MK = { ring: RING, cross: CROSS, line: '<path pathLength="1" d="M0 97 100 97"/>', bar: '<path pathLength="1" d="M-2 58 102 46"/>', box: '<path pathLength="1" d="M0 0H100V100H0Z"/>', color: '<rect width="100" height="100" rx="12"/>' }, TEINTES = ["#ffb71b", "#4fd6a8", "#5b9df9", "#ff8ac0"];
+const haut = f => { if (f.tagName !== "TEXTAREA" || !f.isConnected) return; const d = f.scrollHeight - f.clientHeight; if (d > 3) f.style.height = f.offsetHeight + d + 2 + "px"; };   // la case grandit avec la réponse
 const modes = (e, it) => it.x ? ["cross"] : e.m || ["cross"];
 const mark = e => e.kind === "cross" ? CROSS : e.kind === "color" ? '<rect x="2" y="2" width="96" height="96" rx="12"/>' : RING;
 const inside = (r, R) => { const x = r[0] + r[2] / 2, y = r[1] + r[3] / 2; return x > R[0] && x < R[0] + R[2] && y > R[1] && y < R[1] + R[3]; };
@@ -151,8 +152,8 @@ function texte(e, one, add) {
   const el = i => { const it = e.items[i]; if (it.k === "no") return node("span", "", it.q ? "" : "…");
     if (it.k === "in") { const w = it.l.length ? W(i) : 700, long = Math.max(0, ...(it.ok || []).map(o => o.length)), big = it.l.length > 1 || w > 330 || long > 26, f = node(big ? "textarea" : "input", "fld" + (big ? " big" : "")); if (big) f.rows = Math.min(10, Math.max(it.l.length || 2, small.matches && w > 330 ? 2 : 1)); else { f.type = "text"; f.style.setProperty("--w", Math.min(26, Math.max(3, Math.round(w / 9), long + 1)) + "ch"); }
       f.maxLength = Math.max(8, long + 12, Math.round(w / CW * 1.3)); f.spellcheck = false; f.autocomplete = "off"; f.setAttribute("autocapitalize", "off"); f.setAttribute("aria-label", it.s ? "Réponse : " + it.s : "Réponse"); f.dataset.f = i; f.value = es().a[i] || "";
-      f.oninput = () => { const x = es(); if (f.value.trim()) x.a[i] = f.value; else delete x.a[i]; if (x.bad) { x.bad = x.bad.filter(b => b !== i); if (!x.bad.length) delete x.bad; } delete x.miss; f.classList.remove("bad", "miss"); st().date ||= today(); paint(); }; f.onchange = () => { log(i); save(); };
-      f.onkeydown = ev => { if (ev.key === "Enter" && !big) { ev.preventDefault(); const l = [...wrap.querySelectorAll(".fld")]; (l[l.indexOf(f) + 1] || $("go")).focus(); } }; return f; }
+      f.oninput = () => { haut(f); const x = es(); if (f.value.trim()) x.a[i] = f.value; else delete x.a[i]; if (x.bad) { x.bad = x.bad.filter(b => b !== i); if (!x.bad.length) delete x.bad; } delete x.miss; f.classList.remove("bad", "miss"); st().date ||= today(); paint(); }; f.onchange = () => { log(i); save(); };
+      f.onkeydown = ev => { if (ev.key === "Enter" && !big) { ev.preventDefault(); const l = [...wrap.querySelectorAll(".fld")]; (l[l.indexOf(f) + 1] || $("go")).focus(); } }; if (big) requestAnimationFrame(() => haut(f)); return f; }
     const b = node("button", "tk" + (it.x ? " x" : ""), (it.x ? '<i aria-hidden="true"></i>' : "") + (it.s && !it.nu ? `<span>${nb(it.s)}</span>` : "")); b.type = "button"; b.dataset.k = i; b.setAttribute("aria-label", it.s || "Case"); return b; };
   const mef = x => nb(x).replace(/[\x02-\x05]/g, c => ["<b>", "<u>", "<s>", ""][c.charCodeAt() - 2] || "\x05").replace(/<([bus])>([^\x05]*)\x05/g, "<$1>$2</$1>");
   const line = (l, tag = "div", cls = "") => { const d = node(tag, cls); l.forEach(x => d.append(typeof x === "string" ? node("span", "", mef(x)) : el(x))); return d; };

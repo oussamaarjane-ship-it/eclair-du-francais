@@ -101,9 +101,11 @@
 .es-lock button{width:100%;min-height:52px;margin-top:14px;border:0;border-radius:99px;background:#ffc53d;color:#07123a;box-shadow:0 5px 0 #e99a00;font:800 19px/1 var(--round);cursor:pointer}
 .es-lock output{display:block;min-height:24px;margin-top:16px;color:#ffb4a2;font-weight:700}.es-lock a{display:inline-block;padding:12px;color:#fff}
 /* Cahier d’activités */
-.ca-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin-bottom:14px}.ca-head .es-h{margin:0}.ca-head small{font-size:.66em;font-weight:600;color:#48618f;margin-left:6px}.ca-lv+.ca-lv{margin-top:40px}
+.ca-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin-bottom:14px}.ca-head .es-h{margin:0}.ca-head small{font-size:.66em;font-weight:600;color:#48618f;margin-left:6px}.ca-lv+.ca-lv{margin-top:48px}.ca-lv{scroll-margin-top:90px}
+.ca-lv>.es-h{margin:0 0 6px}.ca-lv>.es-h small{font-size:.66em;font-weight:600;color:#48618f;margin-left:6px}.ca-head h3{margin:0;font-size:22px;color:#031f5c}.ca-head h3 small{font-size:17px;margin-left:6px}.ca-units+.ca-head{margin-top:30px}
+.ca-nav{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 30px}.ca-nav a{min-width:64px;min-height:48px;display:grid;place-items:center;padding:0 18px;border-radius:14px;background:#0f5fd8;color:#fff;font-weight:800;font-size:18px}.ca-nav a:hover{background:#0a4ab0}
 .ca-units{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .ca-units a{display:block;background:#fff;border:1px solid #d5e4f8;border-radius:18px;overflow:hidden}.ca-units a:hover{border-color:#7fa8ea}
 .ca-page{display:block;height:clamp(150px,17vw,220px);overflow:hidden;border-bottom:1px solid #e4edf8;background:#fff}.ca-page img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
 .ca-t{display:grid;gap:2px;padding:12px 18px 15px}.ca-t small{font-size:15px;font-weight:700;color:#0f5fd8}.ca-t b{font-size:clamp(19px,1.9vw,24px);line-height:1.15;color:#031f5c}.ca-t em{font-style:normal;font-size:16px;color:#48618f}
-@media(max-width:740px){.ca-units{grid-template-columns:1fr 1fr;gap:12px}.ca-t{padding:10px 12px 12px}.ca-page{height:34vw}}
+@media(max-width:740px){.ca-head{flex-wrap:nowrap}.ca-head h3 small{display:block;margin:0}.ca-head .es-go{padding:0 16px;min-width:0;flex:none}.ca-nav{gap:8px}.ca-nav a{min-width:56px;padding:0 10px}.ca-units{grid-template-columns:1fr 1fr;gap:12px}.ca-t{padding:10px 12px 12px}.ca-page{height:34vw}}

@@ -85,7 +85,7 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 3 w fromage ; galette ; balançoire # o
 9 w ~Samira, vase, fragiles ; ~Jalal, mangé, gorge
 =28
-0 c"J’écris mon prénom, puis celui de mon camarade." w _ ; _
+0 c"J’écris mon prénom, puis celui de mon camarade." Q Écris ton prénom. | Écris le prénom de ton camarade.
 7+2 c"Je dessine dans le cadre." d 172 262 400 505
 =29
 0 w Préparez vos bagages, nous partons en voyage./Nous partons en voyage, préparez vos bagages. ; Elle attend avec impatience dans la station./Elle attend dans la station avec impatience. ; Le médecin fait le diagnostic, le patient n’a pas de risque.
@@ -346,7 +346,7 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 1 tesS 3 4 | 2 4b
 5 w Les fourmis ne s’entraident pas entre elles. ; Le hérisson a des piquants. ; Le caméléon ne change pas de couleur.
 10 w Le chien garde les bêtes. ; Il faut dormir dans la classe./Il faut toujours dormir dans la classe. ; Je mange des piments forts./Je mange encore des piments forts.
-17 w _
+17 Q Phrase affirmative | Phrase négative | Phrase exclamative | Phrase impérative
 =103
 1 ts accueille ; continue ; cesse ; est ; Porte-t-elle ; va
 7 te sortir ; voyager ; faire ; préparer

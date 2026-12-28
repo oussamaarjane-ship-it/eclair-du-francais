@@ -80,7 +80,7 @@ for d in sorted(set(T[t] for t in redo) if redo else set(T.values()), key=nom)[i
     for tr in range(10 if redo else 5 if court and not GR else 3):
         y = re.sub(r'Imam\b', ['Imame', 'Imam', 'Imâm'][tr % 3], d)
         if ' ' not in d: y = [y.capitalize().rstrip('.') + '.', y.rstrip('.') + '.', y.rstrip('.') + ' !'][tr % 3]
-        x, sr = gen.say(tts, 'maitresse', y, 16, [.95, .88, 1][tr % 3] if GR else [.88, .8, .95][tr % 3]); h = entend(x, sr); q = difflib.SequenceMatcher(None, phon(d), phon(h)).ratio()
+        x, sr = gen.say(tts, 'maitresse', y, 10 if GR else 16, [.95, .88, 1][tr % 3] if GR else [.88, .8, .95][tr % 3]); h = entend(x, sr); q = difflib.SequenceMatcher(None, phon(d), phon(h)).ratio()
         if best is None or q > best[0]: best = (q, h, x, sr)
         if q >= (.9 if GR else .97): break
     q, h, x, sr = best; w = f'/tmp/cahier-{os.getpid()}.wav'; sf.write(w, x * .9 / np.abs(x).max(), sr)

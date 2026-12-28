@@ -14,8 +14,9 @@ Rien ici n’est nécessaire pour faire marcher le site.
 | `code-enseignants.js` | empreinte du code de l’Espace enseignants, à mettre dans `js/config.js` |
 | `chanson.py` | ajoute une chanson de maternelle (son, paroles, page) |
 | `professeur-dessin.py` | les trois images du Professeur Éclair |
-| `cahier/construire.py`, `cahier/cp.py` | cahier d’activités interactif (`cahier/?n=cp`) : `cp.py` = contenu et corrigé, `construire.py cp cahier.pdf --pages` = `data/cahiers/cp.json` et images ; un nouveau cahier = un nouveau fichier de contenu et `"cahier": true` dans `data/levels.json` |
-| `cahier/voix.py` | voix de synthèse du cahier (`--liste` à la fin, puis relancer `construire.py`) |
+| `cahier/construire.py`, `cahier/cp.py` | cahier d’activités interactif (`cahier/?n=cp`) : `cp.py` = contenu et corrigé, `construire.py cp cahier.pdf --pages` = `data/cahiers/cp.json` et images ; les cahiers d’un niveau sont déclarés dans `"cahiers"` de `data/levels.json` |
+| `cahier/texte.py`, `cahier/lire.py`, `cahier/<niveau>-<1 ou 2>.txt` | cahiers CE1, CM1, CM2, CE6 (deux par niveau, `cahier/?n=ce1-1`) : le `.txt` = corrigé (syntaxe en tête de `texte.py`), `texte.py ce1-1 cahier.pdf --pages` = `data/cahiers/ce1-1.json` et images. Corriger une réponse = changer le `.txt`, relancer `texte.py`, publier |
+| `cahier/voix.py` | voix de synthèse du cahier (`--liste` à la fin, puis relancer `construire.py`) ; `voix.py ce1-ce6` = consignes des 8 cahiers CE1 à CE6 et mots du CE1, dans `media/ui/cahier-voix` (puis relancer `texte.py`) |
 | `preparer-lancement.py`, `LANCEMENT.md` | changement d’adresse, sur une copie |
 
 Après une modification de `data/`, `css/`, `js/`, `media/` ou `pages/` :
@@ -43,7 +44,7 @@ node outils/tests/guides.js     # guides pédagogiques : code, étagère, lectur
 node outils/tests/espaces.js   # bilan, fiches et corrigés, espace enseignants, collection
 CODE=… node outils/tests/acces.js  # le code n’est écrit nulle part dans le dépôt
 NIVEAU=ce1 node outils/tests/niveaux.js   # cp, ce1, ce2, cm1, cm2, ce6
-FORMAT=mobile PART=0/4 node outils/tests/cahier.js  # tous les exercices du cahier (ordi ou mobile, 4 parts en parallèle)
+NIVEAU=ce1-1 FORMAT=mobile PART=0/4 node outils/tests/cahier.js  # tous les exercices du cahier (ordi ou mobile, 4 parts en parallèle)
 NIVEAU=ps node outils/tests/petits.js     # ps, ms, gs
 ```
 

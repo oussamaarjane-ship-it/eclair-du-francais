@@ -25,14 +25,17 @@ const go = async (p, h) => { await p.goto(BASE + "#" + h); await p.waitForTimeou
   }
   ok(!wrong.length, `corrigés justes sur ${sheets} fiches`, wrong.slice(0, 4)); ok(!tall.length, "chaque fiche tient sur une page A4", tall);
   await go(p, "cm1-fiche-1-1"); const pdf = (await p.pdf({ preferCSSPageSize: true })).toString("latin1"); ok((pdf.match(/\/Type\s*\/Page\b/g) || []).length === 1, "impression : une seule page");
-  await go(p, "niveaux"); await p.click('.tabs a[href="#cahiers"]'); await p.waitForSelector(".ca-units a"); ok(await p.locator(".ca-units a").count() === 6, "« Cahier d’activités » dans la barre du haut : six unités");
-  await p.locator(".ca-units a").nth(2).click(); await p.waitForURL(/cahier\/\?n=cp#42$/); await p.waitForTimeout(600); ok(await p.evaluate(() => localStorage.getItem("eclair.cahier.cp.ici")) === "42", "le cahier s’ouvre à la page 42"); await p.goBack(); await p.waitForSelector(".ca-units a"); ok(/page 42/.test(await p.innerText(".ca-head .es-go")), "« Reprendre page 42 »");
+  await go(p, "niveaux"); await p.click('.tabs a[href="#cahiers"]'); await p.waitForSelector(".ca-units a"); ok(await p.locator(".ca-units a").count() === 30 && await p.locator(".ca-head .es-go").count() === 9, "« Cahier d’activités » dans la barre du haut : 9 cahiers, 30 unités");
+  { const l = await p.$$eval(".ca-units a, .ca-head a", x => x.map(a => a.href)), im = await p.$$eval(".ca-units img", x => x.map(i => i.src)), mal = []; for (const u of new Set([...l.map(h => h.replace(/cahier\/\?n=([\w-]+).*/, "data/cahiers/$1.json")), ...im])) if (!(await p.request.get(u)).ok()) mal.push(u); ok(!mal.length, "chaque unité a son cahier et son image", mal); }
+  await go(p, "cahiers-cm2"); await p.waitForTimeout(400); ok(await p.evaluate(() => Math.abs(document.getElementById("ca-cm2").getBoundingClientRect().top) < 160), "#cahiers-cm2 descend au CM2");
+  await go(p, "niveaux"); await p.click('.tabs a[href="#cahiers"]'); await p.waitForSelector(".ca-units a");
+  await p.locator(".ca-units a").nth(2).click(); await p.waitForURL(/cahier\/\?n=cp#42$/); await p.waitForTimeout(600); ok(await p.evaluate(() => localStorage.getItem("eclair.cahier.cp.ici")) === "42", "le cahier s’ouvre à la page 42"); await p.goBack(); await p.waitForSelector(".ca-units a"); ok(/page 42/.test(await p.locator(".ca-head .es-go").first().innerText()), "« Reprendre page 42 »");
   await go(p, "enseignants/ce1/3"); ok(await p.locator(".es-files .es-card").count() === 3 && await p.locator("[data-classe]:visible").count() > 5, "espace enseignants CE1, unité 3");
   await p.locator(".es-list [data-classe]").first().click(); await p.waitForSelector("body.in-classe"); ok(true, "projeter une leçon"); await p.goBack(); await p.waitForTimeout(300); ok(/enseignants\/ce1\/3$/.test(p.url()) && await p.isVisible(".es-list"), "retour à l’espace enseignants");
   await p.locator(".es-list [data-partage]").first().click(); await p.waitForTimeout(300); ok(await p.locator("svg[aria-label^='QR']").count() === 1, "QR code d’une leçon");
   await go(p, "collection"); ok(await p.locator(".co-books a").count() === 9 && await p.getAttribute(".co-tel a", "href") === "tel:+212522440744", "neuf niveaux et contact");
   const m = await open(b, { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }), wide = []; await m.addInitScript(k => { try { sessionStorage.setItem("eclair.profs", k); } catch {} }, K);
-  for (const h of ["collection", "enseignants/cm2/6", "cm1-bilan-1", "cm1-fiche-1-1", "cp-p030", "cm1-p044"]){ await go(m, h); if (await m.evaluate(() => document.documentElement.scrollWidth > innerWidth)) wide.push(h); }
+  for (const h of ["collection", "cahiers", "enseignants/cm2/6", "cm1-bilan-1", "cm1-fiche-1-1", "cp-p030", "cm1-p044"]){ await go(m, h); if (await m.evaluate(() => document.documentElement.scrollWidth > innerWidth)) wide.push(h); }
   ok(!wide.length, "téléphone : rien ne déborde", wide); ok(!bad.length && !p.errors.length && !m.errors.length, "aucune erreur", [...bad, ...p.errors, ...m.errors]);
   await end(b);
 })();

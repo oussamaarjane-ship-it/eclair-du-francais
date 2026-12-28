@@ -45,7 +45,9 @@
   "cover": "media/covers/cp.webp",
   "color": "#2fb36b",
   "read": "data/cp-read.json",
-  "cahier": [6, 24, 42, 60, 78, 96, 113]
+  "cahiers": [
+   {"id": "cp", "unites": [[1, "Vive la rentrée !", 6], [2, "Ma famille, mon soutien", 24], [3, "Nos amis, les animaux", 42], [4, "Ma santé, mon trésor", 60], [5, "Mon environnement, mon avenir", 78], [6, "Vive les vacances !", 96]], "fin": 112}
+  ]
  },
  {
   "id": "ce1",
@@ -56,7 +58,11 @@
   "activities": "data/ce1-activities.json",
   "cover": "media/covers/ce1.webp",
   "color": "#f08a24",
-  "read": "data/ce1-read.json"
+  "read": "data/ce1-read.json",
+  "cahiers": [
+   {"id": "ce1-1", "unites": [[1, "Vive la rentrée !", 8], [2, "Ma famille, mon soutien", 44], [3, "Nos amis, les animaux", 76]], "fin": 107},
+   {"id": "ce1-2", "unites": [[4, "Mon environnement, mon avenir", 8], [5, "Ma santé, mon trésor", 40], [6, "Les voyages", 72]], "fin": 107}
+  ]
  },
  {
   "id": "ce2",
@@ -78,7 +84,11 @@
   "activities": "data/cm1-activities.json",
   "cover": "media/covers/cm1.webp",
   "color": "#14a3c7",
-  "read": "data/cm1-read.json"
+  "read": "data/cm1-read.json",
+  "cahiers": [
+   {"id": "cm1-1", "unites": [[1, "La rentrée scolaire", 8], [2, "La vie en société", 42], [3, "La ville et la campagne", 76]], "fin": 111},
+   {"id": "cm1-2", "unites": [[4, "Droits et devoirs de l’enfant", 8], [5, "L’environnement", 42], [6, "Les voyages", 76]], "fin": 111}
+  ]
  },
  {
   "id": "cm2",
@@ -89,7 +99,11 @@
   "activities": "data/cm2-activities.json",
   "cover": "media/covers/cm2.webp",
   "color": "#8a5cd6",
-  "read": "data/cm2-read.json"
+  "read": "data/cm2-read.json",
+  "cahiers": [
+   {"id": "cm2-1", "unites": [[1, "Histoire du Maroc", 8], [2, "Métiers et professions", 42], [3, "Santé et bien-être", 76]], "fin": 111},
+   {"id": "cm2-2", "unites": [[4, "La sécurité routière", 8], [5, "La citoyenneté", 42], [6, "Voyage et loisirs", 76]], "fin": 111}
+  ]
  },
  {
   "id": "ce6",
@@ -100,6 +114,10 @@
   "activities": "data/ce6-activities.json",
   "cover": "media/covers/ce6.webp",
   "color": "#d9483b",
-  "read": "data/ce6-read.json"
+  "read": "data/ce6-read.json",
+  "cahiers": [
+   {"id": "ce6-1", "unites": [[1, "Le Maroc, pays de la pluralité", 8], [2, "L’art, la créativité", 42], [3, "Notre santé, notre trésor", 76]], "fin": 111},
+   {"id": "ce6-2", "unites": [[4, "À la sueur de mon front", 8], [5, "Santé génésique", 42], [6, "Vacances et voyages", 76]], "fin": 111}
+  ]
  }
 ]

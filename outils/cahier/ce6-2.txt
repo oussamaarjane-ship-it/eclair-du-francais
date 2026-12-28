@@ -121,7 +121,7 @@ unites=4 À la sueur de mon front 8-41 ; 5 Santé génésique 42-75 ; 6 Vacances
 7 w un accent/accent/l’accent ; bas/un rabais/rabais ; froid/le froid ; plomb/le plomb/un plomb ; matelas/un matelas/le matelas ; tricot/un tricot/le tricot
 11 w t ; s ; t ; t ; s ; d ; t ; t
 16 w Des travaux matinaux. ; Des combats navals. ; Des cheveux roux. ; Des bambous creux. ; Des jeux brutaux. ; Des journaux sérieux.
-20 w bercails ; chandails ; éventails ; attirails ; baux ; poitrails ; coraux ; soupiraux ; travaux
+20 Q un bercail : des … = bercails/des bercails | un chandail : des … = chandails/des chandails | un éventail : des … = éventails/des éventails | un attirail : des … = attirails/des attirails | un bail : des … = baux/des baux | un poitrail : des … = poitrails/des poitrails | un corail : des … = coraux/des coraux | un soupirail : des … = soupiraux/des soupiraux | un travail : des … = travaux/des travaux
 26 w travaux/ses travaux/Il a terminé tous ses travaux. ; vitraux/des vitraux/L’artisan fabrique des vitraux très demandés. ; détails/les petits détails/Elle m’a raconté même les petits détails. ; coraux/les coraux/Les coraux brillent au fond de la mer. ; portails/les portails/Les portails n’ont pas résisté au vent fort. ; vantaux/les vantaux/Les vantaux de la porte grincent. ; autorails/des autorails/Cette usine fabrique des autorails. ; émaux/ces émaux/Ces émaux sont très anciens.
 =39
 1 tb réduire ; malade ; présent ; adulte ; soulier ; illustre

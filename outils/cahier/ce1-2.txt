@@ -225,7 +225,7 @@ unites=4 Mon environnement, mon avenir 8-39 ; 5 Ma santé, mon trésor 40-71 ; 6
 22 w _
 =68
 1 te( sont#1 ; ont ; son#2 ; sont#3
-5 x 0 3 5 7
+5 c"Ces phrases sont-elles bien orthographiées ? Écris oui ou non." Q Ils sont très forts pour jouer ce match. = oui | Je te dirai sont secret si tu me promets de le garder. = non | Camille et Imane son mes meilleures amies. = non | Ils son capables de courir une longue distance. = non
 15 w ~Je te dirai son secret si tu me promets de le garder. Camille et Imane sont mes meilleures amies. Ils sont capables de courir une longue distance.
 =69
 1 w ~frapper, taper ; ~gagner contre, vaincre ; ~taper pour enlever la poussière ; ~emporter ; ~manger ; ~écrire

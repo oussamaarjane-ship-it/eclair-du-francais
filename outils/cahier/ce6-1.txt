@@ -182,7 +182,7 @@ unites=1 Le Maroc, pays de la pluralité 8-41 ; 2 L’art, la créativité 42-75
 1 w ~Mon père travaille. ; ~J’ai une paire de chaussures. ; ~L’escargot est lent. ; ~Ce fleuve est long.
 6 w sang ; cent ; sans ; sent
 11 w vert ; ver ; verre ; vers ; vair
-17 w ~J’ai cours à huit heures. ; ~Ce pantalon est court. ; ~Je joue dans la cour.
+17 Q cours = ~J’ai cours à huit heures. | court = ~Ce pantalon est court. | cour = ~Je joue dans la cour. | courre = ~Il aime la chasse à courre.
 23 w coup/coût/coups/un coup ; conte/comte/un conte/un comte ; champ/champs/un champ ; ère/aire/erre/une aire/hère
 =56
 1 k? # w _
@@ -318,7 +318,7 @@ unites=1 Le Maroc, pays de la pluralité 8-41 ; 2 L’art, la créativité 42-75
 ! 26 * => .
 1 te hospitalisé ; vacciné ; tétanos ; caries ; clinique ; patient ; malade ; diabète ; propreté ; sommeil ; infirmier
 5 w ~pharmacien ; ~pharmaceutique ; ~pharmacologie ; ~dentiste ; ~dentaire ; ~dentifrice ; ~hospitalier ; ~hospitaliser ; ~hospitalisation ; ~médecin ; ~médicament ; ~médecine
-10 w ~hôpital, clinique, CHU, centre de santé, dispensaire ; ~diarrhée, fièvre, maux de tête, vomissement, toux ; ~rougeole, grippe, diabète, cancer, SIDA ; ~cardiologue, anesthésiste, infirmier, radiologue, pédiatre
+10 c"Classe les mots : diarrhée, fièvre, hôpital, cardiologue, maux de tête, rougeole, grippe, vomissement, clinique, diabète, anesthésiste, infirmier, CHU, toux, centre de santé, radiologue, dispensaire, cancer, SIDA, pédiatre." Q Lieux et établissements = ~hôpital, clinique, CHU, centre de santé, dispensaire | Symptômes = ~diarrhée, fièvre, maux de tête, vomissement, toux | Maladies = ~rougeole, grippe, diabète, cancer, SIDA | Personnel soignant = ~cardiologue, anesthésiste, infirmier, radiologue, pédiatre
 22 l 9 3 8 1 2 7 4 5 6
 =90
 1 k? # w _

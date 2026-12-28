@@ -173,7 +173,7 @@ unites=1 La rentrée scolaire 8-41 ; 2 La vie en société 42-75 ; 3 La ville et
 0 .
 3 tsL 6 7 10
 11 .
-12 w ~1 ; ~1 ; ~Trouver le contraire du mot en gras. ; ~un dictionnaire ; ~2 ; ~2 ; ~Corriger les erreurs, puis récrire le texte. ; ~mon cahier ; ~3 ; ~2 ; ~Relever les déterminants, puis les classer. ; _ ; ~4 ; ~1 ; ~Entourer la bonne réponse. ; ~mon livret d’activités ; ~5 ; ~1 ; ~Mesurer le côté du carré. ; ~une règle ; _ ; _ ; _ ; _
+12 c"Lis chaque consigne, puis écris : ce que je dois faire, le nombre de choses à faire, le matériel dont j’ai besoin." Q 1. En t’aidant du dictionnaire, trouve le contraire du mot en gras. = ~trouver le contraire du mot en gras ; 1 chose à faire ; un dictionnaire | 2. Dans ton cahier, récris ce texte après que tu auras corrigé les erreurs. = ~corriger les erreurs, puis récrire le texte ; 2 choses à faire ; mon cahier | 3. Classe les déterminants que tu relèveras dans ces phrases. = ~relever les déterminants, puis les classer ; 2 choses à faire ; les phrases | 4. Sur ton livret d’activités, entoure la bonne réponse : vrai ou faux ? = ~entourer la bonne réponse ; 1 chose à faire ; mon livret d’activités | 5. Mesure avec une règle le côté de ce carré. = ~mesurer le côté du carré ; 1 chose à faire ; une règle
 =51
 1+2 X 319 577 c"Quatre phrases ont été effacées. Entoure celle qui convient dans chaque liste." # teL 3 15 19 29
 1+2 X 60 319 c"Lis le texte, puis écris les phrases à leur place." # w ~est rouge, bleu et jaune, avec d’affreuses grosses dents. ; !! ; !! ; !! ; ~il doit prendre sa torche électrique ; !! ; !! ; ~Et il crie toujours, très, très fort ; !! ; !! ; ~Ils ont mal aux oreilles, à la tête. ; !! ; !!
@@ -383,7 +383,7 @@ unites=1 La rentrée scolaire 8-41 ; 2 La vie en société 42-75 ; 3 La ville et
 6 w il ; dés ; ir ; im ; in ; mal
 9+2 w x # Q Grossir (7 lettres) = maigrir | Partir (7 lettres) = arriver | Légal (7 lettres) = illégal | Clair (6 lettres) = sombre | Fermer (6 lettres) = ouvrir | Ancien (7 lettres) = nouveau | Le mot mystère (une lettre dans chaque mot, de haut en bas) = maison
 18 X 309 577 c"Retrouve dans la grille le contraire de : augmentation, calme, jeune, absent, noir et empêcher." # f diminution ; agité ; agé ; présent ; blanc ; permettre
-18 X 60 309 c"Écris le contraire de chaque mot (aide-toi de la grille)." # w bas ; ~connu ; présent ; jour ; âgé/vieux ; ~ignorer ; muet ; permettre ; blanc ; agité/agitée/nerveux ; légère ; diminution
+18 X 60 309 c"Écris le contraire de chaque mot (aide-toi de la grille)." # Q haut = bas | inconnu = ~connu | absent = présent | nuit = jour | jeune = âgé/vieux | savoir = ~ignorer | parlant = muet | empêcher = permettre | noir = blanc | calme = agité/agitée/nerveux | lourde = légère | augmentation = diminution
 33+2 w ~pollution
 =102
 0 .
