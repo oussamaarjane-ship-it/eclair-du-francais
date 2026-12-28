@@ -131,7 +131,7 @@ async function profs(lvId, unit){
   store.set("prof.classe", [lv.id, unit]); open("Espace enseignants", lv.id);
   const u = toc.units.find(x => x.n === unit), name = unitTitle(themes, lv.id, unit), rows = u.entries.filter(e => NOMS[e.kind]);
   const files = [...chunks(ls).map((g, i) => ({ key: i + 1, t: "Fiche d’exercices " + (i + 1), d: [...new Set(g.map(l => l.skill))].join(", ") })), { key: "bilan", t: "Bilan de l’unité", d: `${pick(ls).length} questions notées` }];
-  el.innerHTML = `<div class="es lv-ui">${barre}<main class="es-in"><header class="es-head"><h1>Espace enseignants</h1><p>Choisissez le niveau et l’unité : les fiches, les corrigés et les supports à projeter sont prêts.</p></header>
+  el.innerHTML = `<div class="es lv-ui">${barre}<a class="retour" href="#" aria-label="Revenir au menu principal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>Menu</a><main class="es-in"><header class="es-head"><h1>Espace enseignants</h1><p>Choisissez le niveau et l’unité : les fiches, les corrigés et les supports à projeter sont prêts.</p></header>
     <nav class="es-pick" aria-label="Niveau">${E.levels.map(l => `<a href="#enseignants/${l.id}/${unit}"${l === lv ? ' aria-current="true"' : ""}>${esc(l.name)}</a>`).join("")}</nav>
     <nav class="es-pick es-units" aria-label="Unité">${toc.units.map(x => `<a href="#enseignants/${lv.id}/${x.n}"${x.n === unit ? ' aria-current="true"' : ""}><b>${x.n}</b><span>${esc(unitTitle(themes, lv.id, x.n))}</span></a>`).join("")}</nav>
     ${guide ? `<a class="es-guide" href="#guide-${lv.id}-p${pad3(guide.weeks[unit - 1][0])}"><img src="media/ui/guides/${lv.id}.webp" width="420" height="${Math.round(420 / guide.ratio)}" alt=""><span><b>Guide pédagogique ${esc(lv.name)}</b><small>Le déroulement de l’unité ${unit}, semaine par semaine</small></span></a>` : ""}
@@ -153,7 +153,7 @@ async function collection(){
   const lists = (await Promise.all(E.levels.map(l => getJSON(l.activities).catch(() => [])))).flat(); if (!here("collection")) return;
   const n = f => lists.filter(f).length; open("La collection");
   const shelf = (t, ls) => `<h3>${t}</h3><div class="co-books">${ls.map(l => `<a href="#${l.id}"><img src="${esc(l.cover)}" alt="" width="480" height="679" loading="lazy"><b>${esc(l.name)}</b><span>${esc(l.grade)}</span><small>${LIVRES[l.id] || ""}</small></a>`).join("")}</div>`;
-  el.innerHTML = `<div class="es lv-ui">${barre}<main class="es-in co"><header class="co-head"><div><h1>La collection L’Éclair du français</h1><p>Une méthode de français pour l’école, de la petite section à la 6e année du primaire.</p><a class="es-go" href="#co-contact" data-go="coContact">Nous contacter</a></div>
+  el.innerHTML = `<div class="es lv-ui">${barre}<a class="retour" href="#" aria-label="Revenir au menu principal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>Menu</a><main class="es-in co"><header class="co-head"><div><h1>La collection L’Éclair du français</h1><p>Une méthode de français pour l’école, de la petite section à la 6e année du primaire.</p><a class="es-go" href="#co-contact" data-go="coContact">Nous contacter</a></div>
       <img src="media/ui/collection.webp" width="1200" height="640" alt="Les couvertures des manuels de la collection"></header>
     <section><h2>Les manuels</h2>${shelf("Maternelle", E.allLevels.filter(l => l.stage))}${shelf("Primaire", E.levels)}</section>
     <section><h2>La méthode</h2><div class="co-m">${METHODE.map(([t, d]) => `<div><h3>${t}</h3><p>${d}</p></div>`).join("")}</div></section>
@@ -175,7 +175,7 @@ async function cahiers(lv0){
   el.innerHTML = un
     ? `<div class="bb lv-ui">${topBar(un)}<div class="bb-in"><div class="bb-head ca-un"><a class="bb-back" href="#cahiers">${svg("back")}Les cahiers</a><h1>Mon cahier d’activités</h1><div class="bb-acts"><a class="bb-go" href="cahier/?n=${un.id}">${svg("crayon")}${ici(un) || "Commencer"}</a></div></div>
       <div class="bb-shelves">${un.cahier.map((u, i) => unite(un, u, i)).join("")}</div></div></div>`
-    : `<div class="bb lv-ui">${barre}<div class="bb-in"><div class="bb-head ca-tete"><h1>Cahiers d’activités</h1><p>Touche ton cahier pour l’ouvrir.</p></div>
+    : `<div class="bb lv-ui">${barre}<div class="bb-in"><a class="retour" href="#" aria-label="Revenir au menu principal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>Menu</a><div class="bb-head ca-tete"><h1>Cahiers d’activités</h1><p>Touche ton cahier pour l’ouvrir.</p></div>
       <div class="bb-shelves ca-livres">${L.map(livre).join("")}</div></div></div>`;
 }
 
