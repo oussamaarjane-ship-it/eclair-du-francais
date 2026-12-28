@@ -1,0 +1,442 @@
+nom=CM2, cahier 2
+unites=4 La sécurité routière 8-41 ; 5 La citoyenneté 42-75 ; 6 Voyage et loisirs 76-111
+=8
+1 k? # w _
+6 w _
+=9
+0 w _
+5 w _
+=10
+1 w ~les charges maximales ; ~le comportement de l’usager de la route ; ~la qualité du véhicule ; ~les prises de risque et les erreurs humaines ; ~la mortalité routière ; ~l’usager de la route
+14 w la peur/peur ; la paresse/paresse ; la jalousie/jalousie ; la colère/colère/la tristesse/tristesse ; la joie/joie
+=11
+0 .
+2+2 ts siècl ; seul ; était#1 ; ser ; n’étai ; libr ; leurs#1 ; leurs#2 ; n’avai ; leurs#3 ; caban ; séch ; peti ; chèvr ; !leurs#4 # w ~Au XIIIe siècle, seuls le boulanger et le meunier du village étaient des hommes libres. Mais les serfs, eux, n’étaient pas libres. Il leur était interdit de quitter le domaine, ou de se marier sans l’autorisation du seigneur. Il leur était interdit de pêcher dans les ruisseaux ou de chasser dans la forêt. Ils n’avaient, pour toute possession, que leur cabane de boue séchée et leurs petits lopins de terre, parfois un bœuf ou une vache, deux ou trois chèvres ou moutons, peut-être quelques volailles.
+=12
+0 w _
+=13
+0 w _
+=14
+1 w 4 ; 1 ; 3 ; 2
+6+2 w ~L’intervention, dès les premières minutes, est essentielle. ; ~Une course contre la montre s’engage.
+10+2 w ~Non. « C’est loin d’être le cas partout. »
+13 x 8 10 11 13
+21 w ~les motocyclistes ; ~les chauffeurs ; ~les ambulanciers ; ~les conducteurs de voitures
+24 k 3
+28 w ~Il réagit mieux en cas d’accident. ; ~Il conduit plus calmement.
+31 w ~l’obtention ou non d’un brevet de secourisme
+=15
+0+2 w 5 ; 4 ; 2 ; 1 ; 3 ; 6
+23 .
+27+0 c"Qui parle dans ce texte ? Coche la bonne réponse, justifie, puis change le genre." k 0 # w ~« Passionné » et « formé » sont au masculin. ; ~Passionnée par l’urgence…, je me suis formée…
+=16
+0 .
+2+1 w I ; R/O ; R/O ; O ; R ; O/R ; I ; O ; I ; I ; I ; O ; O/R ; O/R ; O/R ; R/O ; I ; I ; R ; I ; R ; I
+=17
+0 .
+2+1 w signalisation ; code ; couleurs ; signaler/prévenir ; fournir ; usagers ; prévenir ; proche ; servent ; obligation/interdiction ; interdiction/obligation ; indication ; direction ; blanc ; temporaire ; indication
+21 w ~Chaussée glissante ; ~Passage pour piétons ; ~Panneau de direction ; ~Travaux ; !! ; !! ; !! ; !!
+=18
+1 c"Souligne les adjectifs démonstratifs et entoure les pronoms démonstratifs :" tse Ce#1 ; Cet ; Ce#2 ; Ces | celui ; celui-là#1 ; celui-ci ; ceux ; ceux-ci ; ceux-là ; celui-là#2
+8 w le tien/Mon permis de conduire est neuf, le tien est ancien. ; les siens/Ces papiers sont les miens, où sont les siens ? ; la nôtre/Votre acrobatie est plus périlleuse que la nôtre. ; le sien/Mon casque est léger, le sien est lourd. ; les vôtres/Nos conducteurs sont plus responsables que les vôtres.
+19 w les siennes ; le tien ; le mien ; les miens
+24 w ceux ; celles ; celui ; celles
+29 w celui-là ; ceux-ci ; celle-là ; ceux-ci ; ceux-là
+35 w les nôtres ; les vôtres ; le tien ; la sienne ; la tienne ; la nôtre ; le sien ; les miens ; le vôtre ; les nôtres
+=19
+1 w Couche-toi ; Souvenez-vous ; Vas ; Ne faites pas ; Couche-toi ; Ayez ; Mangeons ; Reposons-nous
+10 w Appliquons-nous ; Regardons ; Partons ; Mettons ; Applaudissons ; Ne jouons pas ; Ne gaspillons pas ; Félicitons
+19 w ~se divertir, 2e groupe ; ~rejoindre, 3e groupe ; ~être, 3e groupe ; ~avoir, 3e groupe ; ~venir, 3e groupe ; ~lire, 3e groupe, et résumer, 1er groupe ; ~se taire, 3e groupe, et cesser, 1er groupe
+27 w un conseil/conseil/un ordre/ordre/une consigne/consigne ; un ordre/ordre/une consigne/consigne/un conseil/conseil ; une interdiction/interdiction ; un conseil/conseil/un ordre/ordre/une consigne/consigne
+=20
+1 w leurs ; leurs ; leurs ; leurs ; leurs ; leurs ; leurs ; leur ; leur ; leur ; leurs ; Leurs ; leur
+13 w leur ; leurs ; leurs ; Leur ; leur ; leurs ; leur ; Leurs ; leur ; leur ; leur ; Leur ; Leur ; leurs ; Leurs ; leur ; leurs ; leurs
+24 w Ma ; ma ; ma ; m’a ; m’as ; Ma ; m’a ; m’a ; m’as
+33 w Ma ; Ma ; ma ; m’a ; ma ; m’as ; m’as ; m’as ; m’as ; Ma ; ma ; m’a ; Ma ; m’a ; Ma ; ma
+=21
+1 w automne ; démarrer ; pomme ; stationner ; fleur ; bûche/bois ; garçon ; rose ; prudent/prudente ; menuisier
+7 w lisible ; mangeable ; buvable ; admissible ; utilisable ; corrigible/corrigeable ; prévisible
+15 w coloriage ; écriture ; distribution ; expédition ; conquête/conquérant ; installation ; construction ; admiration/admirateur ; transcription ; atterrissage
+21 w imparfait ; désobéir ; incomplet ; malhonnête ; illégal ; anormal ; dégonfler ; irrégulier
+26 w mal-traiter/mal traiter/mal + traiter/mal - traiter/mal- traiter/mal, traiter ; co-habiter/co habiter/co + habiter/co - habiter/co- habiter/co, habiter ; in-correction/in correction/in + correction/in - correction/in- correction/in, correction ; hyper-tendu/hyper tendu/hyper + tendu/hyper - tendu/hyper- tendu/hyper, tendu ; hypo-tension/hypo tension/hypo + tension/hypo - tension/hypo- tension/hypo, tension ; extra-terrestre/extra terrestre/extra + terrestre/extra - terrestre/extra- terrestre/extra, terrestre ; anti-âge/anti âge/anti + âge/anti - âge/anti- âge/anti, âge ; intra-veineux/intra veineux/intra + veineux/intra - veineux/intra- veineux/intra, veineux ; sur-doué/sur doué/sur + doué/sur - doué/sur- doué/sur, doué ; para-scolaire/para scolaire/para + scolaire/para - scolaire/para- scolaire/para, scolaire
+32 w ir-remplaçable/ir remplaçable/ir + remplaçable/ir - remplaçable/ir- remplaçable/ir, remplaçable ; ir-respirable/ir respirable/ir + respirable/ir - respirable/ir- respirable/ir, respirable ; ~pas de préfixe ; im-prévisible/im prévisible/im + prévisible/im - prévisible/im- prévisible/im, prévisible ; in-croyable/in croyable/in + croyable/in - croyable/in- croyable/in, croyable ; il-légal/il légal/il + légal/il - légal/il- légal/il, légal ; ~pas de préfixe ; a-normal/a normal/a + normal/a - normal/a- normal/a, normal ; in-actif/in actif/in + actif/in - actif/in- actif/in, actif ; ~an - archie ; re-faire/re faire/re + faire/re - faire/re- faire/re, faire ; omni-présent/omni présent/omni + présent/omni - présent/omni- présent/omni, présent ; dés-organisé/dés organisé/dés + organisé/dés - organisé/dés- organisé/dés, organisé ; mé-connaître/mé connaître/mé + connaître/mé - connaître/mé- connaître/mé, connaître/mé-connaitre/mé connaitre/mé + connaitre/mé - connaitre/mé- connaitre/mé, connaitre
+=22
+1 k? # w _
+5 w _
+=23
+0 w _
+5 w _
+=24
+1 w ~Dans les transports, on attend l’arrêt et on laisse d’abord descendre les passagers. ; ~À l’école, chacun est prudent pour ne pas se blesser ni blesser les autres. ; ~Réussir n’autorise pas à se moquer de ceux qui ont moins bien réussi.
+=25
+0 c"Dictée négociée : j’écris le texte." w _
+=26
+1+0 c"« La distraction au volant » : entoure la situation qui convient au texte." teL 4 ; !1 ; !5
+6 l 1 2 2 1 2 1
+13 w ~quitter la route des yeux ; ~regarder la route ; ~lâcher le volant ; ~tenir le volant ; ~penser à autre chose ; ~se concentrer sur la conduite
+19 k 0 # w ~Non, car c’est la conversation qui distrait le conducteur.
+25 te( accru ; atténue ; évoluer ; parasite
+=27
+0 .
+1+0 c"Lis le début de l’histoire, puis imagine ce qui s’est passé après :" w _
+6+0 c"Imagine la suite du dialogue entre Farid et son ami :" w _
+=28
+2+2 v
+27 .
+30+0 c"Entoure le phénomène dont parle ce texte :" teL 32 ; !30
+33+0 c"Réponds aux questions :" w ~Les jeunes de 25 à 35 ans. ; ~On a installé des feux de circulation au sol. ; ~Des voies piétonnes réservées aux utilisateurs de smartphones.
+=29
+1+2 c"Lis ce texte à voix haute. Attention, la ponctuation manque : à toi de marquer les pauses !" v
+11+2 c"Prépare la lecture de ce dialogue : trouve où vont les « . », les « ? », les « ! » et les « , »." v
+27+2 x?
+=30
+1+2 w Ils/Ils sont tentés par un circuit organisé qui aura lieu ce week-end. ; Vous/Vous devrez fixer des séances de conduite au centre-ville. ; Elle/Elle aimerait bien faire du vélo avec ses frères. ; Ils/Ils adorent monter à moto et parcourir de longues distances. ; Nous/Nous nous sommes rendus chez le garagiste pour récupérer ma moto.
+13 w Ce panneau les avertit d’une route sinueuse et dangereuse. ; La radio les annonce pour prévenir les utilisateurs de la route./La radio en annonce pour prévenir les utilisateurs de la route. ; On le construit dans la région pour rendre les déplacements plus rapides./On en construit un dans la région pour rendre les déplacements plus rapides. ; Tu la souscris aujourd’hui même ?/Tu en souscris une aujourd’hui même ? ; Je l’invite à m’accompagner pour une randonnée à vélo.
+24 w Tu t’adresses à lui pour dédommagement. ; On lui adresse une convocation car il a causé des dommages à un automobiliste. ; Le code de la route leur indique leurs droits et leurs devoirs. ; Tu en informes tes parents ! ; ~Chaque fois que tu veux accélérer, rappelle-toi d’eux.
+35 w en ; y ; y ; en ; Y
+41 w Ils/Elles ; Nous ; Tu ; tu ; le ; je ; m’ ; j’
+=31
+1 w serait ; préparerions ; créerais ; arrêteraient ; voyageraient ; m’inquiéterais
+8 w respecteraient les règles de la sécurité routière. ; ne payeraient pas les amendes./ne paieraient pas les amendes. ; de sécurité protégeraient l’automobiliste en cas de collision./de sécurité protégeraient les automobilistes en cas de collision. ; éviterions la conduite nocturne.
+17+1 w pourrai ; pouvaient ; pourrions ; appellerons ; appelait ; appelleraient ; finiras ; finissiez ; finirais ; comprendront ; comprenais ; comprendraient
+23 w semblera ; partirons ; assisteriez ; permettrait ; deviendra/deviendrait
+29 w ferions ; achèterait ; auriez ; franchirait ; pourrions ; voudriez
+36 w serais ; voyagerais ; m’accompagnerait ; publierais ; feraient ; serions ; verrions ; rentrerais ; penserais ; serait
+=32
+2 x 1 3 4 6 8 10 13
+17+2 w Une séance d’entraînement est proposée aux amateurs des véhicules nautiques. ; Un champion international participe à ce rallye. ; La commune lance un travail d’entretien des artères principales de la ville. ; J’ai déniché une roue de bicyclette toute neuve dans une brocante. ; Des voitures ordinaires ne peuvent pas rouler dans un espace sablonneux.
+28+0 c"Relie chaque « des » à sa nature :" l 1 2 1 1 2 2 1
+36 w Il demande à son assureur des indemnités pour les jours de travail qu’il a perdus à cause de l’accident./des indemnités ; Des gilets de protection évitent des chocs violents mais un airbag, c’est encore mieux./Des gilets de protection évitent des chocs violents mais des airbags, c’est encore mieux. ; Ce sont des infractions qui exigent le retrait des points. ; Des camions sont passés par là, ils transportent du granit. ; Des amortisseurs usés provoquent des cognements en tournant ou en ralentissant.
+=33
+1 l 2 7 3 5 4 6 1
+9+2 w mène/Cette cellule mène une enquête pour révéler les causes de cet accident. ; accompagne/Ce père accompagne ses enfants pour qu’ils soient petit à petit autonomes. ; transmet ; pilote/Celui qui pilote ce véhicule a tendance à trop freiner. ; gère
+20 l 6 3 1 7 4 2 5
+28+2 w descendent ; démolit ; baissé/chuté ; baisse
+34 teP proposer ; virage ; Lucide ; maintenir ; Perte ; protection
+=34
+0 c"Je lis le texte : Alex, 25 ans, paraplégique après un accident de moto" v
+30 .
+=35
+0 .
+1+0 c"Réponds aux questions sur l’histoire d’Alex." k 2 5 6 10 # w ~Alex. ; ~Il a 25 ans. ; ~Il est paraplégique : il se déplace en fauteuil roulant. ; ~Cheville cassée, décollement de la carotide et fracture vertébrale. ; ~Si on les heurte, on peut devenir tétraplégique. ; ~Il y a de l’huile, la moto peut glisser. ; ~D’être prudentes, ou de rouler sur un circuit. ; ~Non. Il fait du ski, du kayak, du basket et du tir à l’arc.
+=36
+1 w celles ; celui ; celles ; celles
+7 w Ma chambre est plus spacieuse que la leur./la leur ; Mon chien est gentil. Le leur est enragé./le leur ; Mes manteaux sont fourrés. Les leurs sont en laine./les leurs ; Tes dents sont propres. Les leurs sont non brossées./les leurs
+16 w la tienne ; le mien ; les vôtres ; les leurs ; le nôtre/les nôtres
+22 w Ils ont arrêté un chauffard qui a pris la fuite./Ils ; Il respecte scrupuleusement la signalisation routière./Il ; Nous suivons actuellement un cours de conduite./Nous
+29 w Je le porte pour être visible la nuit./J’en porte un pour être visible la nuit. ; Ils les appellent pour les transporter au plus vite à l’hôpital. ; Ces adolescents les conduisent à une vitesse extrême. Ceci est dangereux !/Ces adolescents les conduisent à une vitesse extrême.
+36 w Il lui apprend à monter à vélo. ; Je lui recommande un mécanicien compétent. ; J’y pense.
+=37
+1+2 ts bousculez ; Mets ; Respecte ; Demande ; N’utilisons ; Apprenez ; !Ne ; !vous ; !pas#1 ; !pas#2 # w se bousculer/bousculer ; §1 ; mettre ; §3 ; respecter ; §1 ; demander ; §1 ; utiliser ; §1 ; apprendre ; §3
+9 w Éloigne-toi ; Assurez-vous ; Rappelons-nous ; Donnez-vous ; Aidons-nous ; Attache ; Éteins ; Respectez
+19 w une interdiction/interdiction/un conseil/conseil ; un ordre/ordre/une consigne/consigne/un conseil/conseil ; une interdiction/interdiction/un conseil/conseil ; une interdiction/interdiction/un conseil/conseil ; une interdiction/interdiction/un conseil/conseil ; un conseil/conseil/un ordre/ordre/une consigne/consigne ; un conseil/conseil/un ordre/ordre/une consigne/consigne
+27 w devrais ; traverseraient ; ordonnerait ; me promènerais ; vous arrêteriez ; stationnerait ; s’arrêterait ; ne devrions pas ; féliciterait ; m’inscrirais
+38 w réussirait ; diminuerait ; aura ; fera ; serait retardé/serait pas retardé ; apprendrais ; appellerait ; réagit/réagira/réagirait
+=38
+1 w leurs ; leur ; leur ; leurs ; leurs ; leurs ; leur ; leurs ; leurs ; leur ; leur
+12 w ma ; ma ; m’a ; m’a ; m’a ; Ma ; m’a ; ma ; ma ; Ma ; m’a ; Ma ; m’a ; ma
+23 w Un drapeau flottant un peu partout célèbre la journée mondiale de la sécurité routière. ; J’ai aidé un piéton malvoyant à traverser le boulevard. ; J’achèterai un outil de dépannage pour m’en servir en cas de panne. ; Une voix s’élève appelant au secours.
+32+2 w article indéfini/indéfini/un article indéfini ; article défini contracté/défini contracté/un article défini contracté/article contracté ; article défini contracté/défini contracté/un article défini contracté/article contracté ; article indéfini/indéfini/un article indéfini ; article indéfini/indéfini/un article indéfini
+44 w Un spationaute annonce un voyage sans précédent vers une nouvelle planète. ; ~Le chef du chauffeur lui indique le trajet à suivre. ; Un passager qui était dans cet autocar affirme que le conducteur avait percuté un obstacle avant de perdre le contrôle du véhicule.
+=39
+1+2 w déposerait ; exposeraient ; superposerait/disposerait/déposerait ; disposerions
+7 w exploration/l’exploration ; distribution/la distribution ; préparation/la préparation ; démolition/la démolition
+12 w jaunir ; grossir ; durcir ; noircir ; vieillir
+18 w ~péril, menace, risque, alerte ; ~sécurité, protection, paix, assurance ; ~se conformer, obéir, suivre ; ~braver, enfreindre, transgresser
+27 w Je traverserai les frontières dans deux heures environ./traverserai ; Un citoyen digne ne devrait jamais transgresser la loi./transgresser
+33 w Le train arrive vers Casablanca au bout de chaque heure./arrive/Le train arrive de Casablanca au bout de chaque heure. ; L’avion atterrit à 10 heures 15 minutes./atterrit
+=40
+0 q
+=41
+2 c"Souligne les pronoms possessifs et entoure les pronoms démonstratifs :" tse La_tienne ; Les_miens | Celle-là ; celui-là ; Ceux-ci ; ceux-là ; Celles-ci ; celles
+11 ts commettrais ; diminuerait ; serait ; vérifierait ; rédigerait ; devrais ; protégerait
+20+2 w ~impossible, irresponsable ; ~conducteur, routier ; ~dégonflé, illégitime ; ~prudemment, passage ; ~anormal, anachronie ; ~cycliste, circulation ; ~infraction, dérapé ; ~règlement, punition, chauffard
+30 w Leurs ; leur ; leur/leurs ; Ma ; m’a ; ma ; ma ; ma ; m’as ; ma ; t’a
+=42
+1 k? # w _
+6 w _
+=43
+0 w _
+5 w _
+=44
+1 w ~nous tous, les êtres humains ; ~les êtres humains ; ~le code de la route ; ~les règles ; ~ces règles ; ~certaines règles ; ~d’autres règles
+17+0 c"Lis le texte, puis réponds aux questions." w ~Des règles de vie de l’école et de la classe. ; ~en préparant, en l’accueillant, en aidant, en participant
+=45
+0 .
+2+3 ts a#1 ; inscris ; a#2 ; fait#2 ; économise ; au ; lettre ; planté ; protégé # w ~Faire attention à la planète est une affaire de tous les jours. En tant que citoyen responsable engagé pour une cause, je me suis inscrit à une association et j’ai fait des gestes pour réduire mon impact écologique, j’en fais autant que possible. Je prends les transports en commun, j’emprunte les escaliers dans mon immeuble pour économiser l’ascenseur, j’utilise les différents bacs de tri, j’ai mis un autocollant « stop pub » sur la boîte aux lettres pour réduire le gâchis de papier, j’éteins la lumière en sortant de la pièce, je reste peu de temps sous la douche, j’ai participé à un événement contre la pollution en ramassant un maximum de déchets dans les rues du quartier et maintenant, je suis membre d’une association qui s’engage à planter des arbres et à mieux les protéger.
+=46
+0 w _
+=47
+0 w _
+=48
+2 x 1 3 4 7 8
+9+0 c"Relie chaque mot à sa définition :" l 5 4,7 1,3 2,6
+18 w ~gaspiller, polluer ; ~l’eau, l’électricité, les matières premières ; ~les déchets, les emballages
+22 w ~Éteindre la lumière en sortant. ; ~Écrire sur les deux côtés de la feuille. ; ~Utiliser les poubelles de tri. ; ~Acheter en vrac, avec son panier. ; ~Fermer le robinet, prendre une douche. ; ~Acheter seulement ce dont on a besoin.
+29 k 2 3 5
+=49
+0 w Avant de ; d’abord ; car ; De même ; pour ne pas ; quand ; mais ; d’une part ; d’autre part ; Au moment des ; il est vrai que ; pourtant ; de manière à ; Ainsi
+15 .
+26 k 3 # w ~entourées devient entourés, amenées devient amenés
+=50
+0 .
+3 c"Souligne les verbes qui donnent une consigne dans ce texte :" ts ramassez ; emportez-les ; regardez ; creusez ; enterrez-y ; laissez # w !
+14 w ~a ; ~1 ; ~fermer ; ~rien ; ~b ; ~2 ; ~éteindre, fermer ; ~rien ; ~c ; ~3 ; ~remplir, prendre, attendre ; ~un stylo ; ~d ; ~3 ; ~éteindre, ramasser, mettre ; ~de l’eau, un sac ; ~e ; ~1 ; ~répartir ; ~les produits ; ~f ; ~3 ; ~balayer, trier, placer ; ~un balai, des poubelles ; ~g ; ~2 ; ~laver, aérer ; ~un seau, de l’eau ; ~h ; ~1 ; ~sauver ; ~des bandages
+=51
+0 .
+2+2 w ~île ; ~animaux ; ~petits ; ~méchants ; ~féroce ; ~le roi ; ~Ça suffit ; ~d’ordre ; ~chef ; ~animaux ; ~commande ; ~décide ; ~s’écria ; ~cocotier ; ~malin ; ~rapide ; ~attention ; ~Voter ; ~voter ; ~choisir ; ~cou ; ~urne ; ~sous-chef ; ~troisième
+=52
+1 c"Souligne les phrases simples et entoure les phrases complexes :" tseL 2 ; 4 ; 6 ; 7 | 3 ; 5
+8 w 2 C/2, C/2 - C/2C/C ; 2 C/2, C/2 - C/2C/C ; 2 C/2, C/2 - C/2C/C ; 3 J/3, J/3 - J/3J/J ; 2 C/2, C/2 - C/2C/C ; 2 C/2, C/2 - C/2C/C
+15+2 tse que_nous_avions_réservées ; qu’on_nous_a_offertes ; dont_je_t’ai_parlé ; qui_nous_a_beaucoup_plu ; où_l’on_voit_des_peintures_préhistoriques | places ; fleurs ; roman#1 ; excursion ; grotte
+22+2 c"Souligne les verbes conjugués et indique le nombre de phrases complexes :" ts disparaît ; s’obscurcit ; approche ; gronde ; zèbrent ; s’abat ; ploient ; souffle ; redevint ; ressortent ; est#1 ; est_gorgée # w 5/cinq
+28 w 5/cinq ; 3/trois
+36+2 c"Entoure les conjonctions de coordination :" te et ; car ; mais
+42 w ! ; ~a froid ; ~que je suis seul à voir ; ~pour qu’elle gagne ; ~parce qu’il a faim
+=53
+1 te j’aurai_eu ; serai_allé ; aurez_fini ; j’aurai_compris ; serai_parti ; auras_peint
+6 w partirons ; sera rentré ; serviront ; fermera ; sera tombée ; fera ; aura terminé ; peindra ; aura reçu ; auront terminé ; quitteront
+17 w aurons fini ; donnerons ; s’occupera ; aura reçu ; auront nettoyé ; valoriseront ; défendra/aura défendu ; convaincra/aura convaincu
+26 w auront vu ; auront terminé ; sera arrivée ; aurons eu ; aura posé ; auront fait ; seront partis
+33 c"Colorie en bleu l’action qui aura lieu en premier, et en vert celle qui aura lieu en second :" tcc serez_attachés ; seras_rentré ; auras ; aura_cessé ; serez_arrivés | partirons#1 ; mangeront ; pourras_voter ; partirons#2 ; prendrez # C bleu vert
+39 te aura#1 ; sera#2 ; aura#3 ; auront#1 ; seront#2 ; auront#3 ; aura#4
+=54
+1 w a ; à ; à ; a ; a ; à ; à ; a ; à ; à ; a ; à ; a ; à ; à ; à ; a ; à ; a ; à ; a ; a ; a ; à ; a
+16 w est ; et ; est ; et ; et ; est ; et ; et ; et ; est ; est ; et ; est ; et ; est ; est ; et ; est ; et ; est ; et
+30 w sont ; son ; sont ; Son ; son ; sont ; son ; sont ; Son ; sont ; Son ; sont ; Son ; sont ; sont ; Son ; sont ; Son ; sont
+41 w Ce ; se ; se ; se ; ce ; Ce ; s’/se ; ce ; ceux ; Ce ; ceux ; Ce ; se ; ce ; se ; Ce ; se ; ce ; ce
+=55
+1 w aussi/moins/plus ; que ; aussi/moins/plus ; que ; le meilleur ; le plus ; aussi/moins/plus ; que ; aussi/moins/plus ; que ; comme ; aussi/moins/plus ; que ; aussi/moins/plus ; que ; aussi/moins/plus ; que ; autant/plus/moins ; que ; plus ; autant/plus/moins ; que ; meilleur
+17+2 w S/supériorité ; E/égalité ; I/infériorité ; S/supériorité ; S/supériorité ; I/infériorité ; I/infériorité ; S/supériorité ; E/égalité ; S/supériorité ; E/égalité ; S/supériorité ; I/infériorité ; S/supériorité ; E/égalité
+34 w ~Mon ami nage aussi bien qu’un poisson. ; ~Cette femme est aussi douce qu’une colombe. ; ~Il est aussi rusé qu’un renard. ; ~Il est immobile, tel une carpe. ; ~Mon voisin est aussi fort qu’un lion. ; ~Le poète ressemble au flambeau de l’humanité. ; ~Le troubadour chante aussi bien qu’un rossignol.
+=56
+1 k? # w _
+5 w _
+=57
+0 w _
+4 w _
+=58
+1 w ~À 16 ans, le narrateur a participé à la Marche verte. ; ~La tour Hassan, monument de Rabat, sera restaurée le mois prochain. ; ~La culture marocaine est riche et multiculturelle.
+=59
+0 c"Dictée négociée : j’écris le texte." w _
+=60
+2+0 c"Réponds aux questions sur l’eau." k 1 5 # w ~Non, elle est surtout dans les glaciers et sous la terre. ; ~les êtres humains ; ~les animaux ; ~les plantes
+15 l 3 1 2
+19 w ~non ; ~Bon geste, je continue. ; ~oui ; ~Récupérer l’eau de pluie. ; ~non ; ~Bon geste, je continue. ; ~oui ; ~Une chasse à double vitesse. ; ~oui ; ~Prendre une douche rapide. ; ~oui ; ~Consommer juste ce qu’il faut. ; ~oui ; ~Boire l’eau du robinet. ; ~oui ; ~Économiser l’eau.
+29 w ~l’agriculture, l’industrie ; ~se brosser les dents, boire
+32+2 w ~Dès le plus jeune âge, car l’eau est précieuse et rare.
+=61
+0+0 c"Lis, puis imagine l’acte héroïque pour lequel Ahmed Chakroun a été félicité :" w _
+4 w _
+=62
+3+0 c"Je lis le texte (extrait des Misérables, de Victor Hugo)" v
+42 .
+44+0 c"Réponds aux questions." w Cosette/Elle s’appelle Cosette ; Huit ans/8 ans/Elle a huit ans/Elle a 8 ans ; ~Avec madame Thénardier. ; ~Un inconnu, car il lui demande son nom et son âge.
+=63
+1 w ~Quelle journée admirable ! J’ai passé toute la matinée étendu sur l’herbe, devant ma maison, sous l’énorme platane qui la couvre, l’abrite et l’ombrage tout entière. J’aime ce pays, et j’aime y vivre parce que j’y ai mes racines, ces profondes et délicates racines, qui attachent un homme à la terre où sont nés et morts ses aïeux, qui l’attachent à ce qu’on pense et à ce qu’on mange, aux usages comme aux nourritures, aux locutions locales, aux intonations des paysans, aux odeurs du sol, des villages et de l’air lui-même. J’aime ma maison où j’ai grandi. De mes fenêtres, je vois la Seine qui coule, le long de mon jardin, derrière la route, presque chez moi, la grande et large Seine, qui va de Rouen au Havre, couverte de bateaux qui passent.
+15 x?
+=64
+1 l 5 1 6 2 7 3 4
+9 te qui_aura_lieu_entre_le_15_et_le_18_juillet ; qui_ne_respectent_pas_les_mesures_de_prévention ; que_des_projets_en_cours_offriront_des_emplois_aux_jeunes_de_la_région ; que_les_personnes_qui_voyagent_aient_un_passe_vaccinal ; que_l’on_retire_ce_médicament_du_marché ; que_l’éducation_aux_valeurs_commence_dès_l’enfance # w relative/subordonnée relative/R ; relative/subordonnée relative/R ; complétive/subordonnée complétive/C ; complétive/subordonnée complétive/C ; complétive/subordonnée complétive/C ; complétive/subordonnée complétive/C
+22 w ~tu fais ; ~vient d’arriver ; ~le médecin prescrit ; ~nous jouons ; ~tu parles ; ~traverse la ville
+29+2 w Cet espace vert que tu vois au loin est une réserve naturelle. ; La région où je m’installe est calme et propre./La région dans laquelle je m’installe est calme et propre. ; L’association qui inaugure un centre d’accompagnement s’occupe des autistes./L’association qui s’occupe des autistes inaugure un centre d’accompagnement. ; Le projet dont nous exposons le plan vise à recycler 70 % des déchets de la ville. ; L’homme qui a construit une école avec internat est un grand agriculteur. ; ~Dans les grandes villes où s’affichent les signes de richesse et d’aisance, se trouve le plus de misère morale.
+=65
+1 ts vient_d’intervenir ; viens_de_commettre ; viennent_de_semer ; venait_de_recevoir ; venons_de_déposer ; viennent_de_me_rendre
+8 w ^vient d’installer ; ^viens de bénéficier ; ^vient de quitter ; ^viens d’assister ; ^viens de déguster ; ^vient de signer
+21 w Une commission spéciale vient de contrôler les produits de ce marché./vient de contrôler ; Ces plages viennent d’être nettoyées pour accueillir les estivants./viennent d’être nettoyées ; Des touristes viennent de quitter cette auberge qui se situe au seuil du désert./viennent de quitter ; On vient de lancer des investigations pour déterminer les causes de l’incendie./vient de lancer ; Ce drame écologique vient de perturber la vie de la population de cette région d’habitude sereine./vient de perturber ; Quelle bêtise viens-tu encore de commettre ?/Quelle bêtise viens-tu de commettre encore ?/viens-tu de commettre
+34 w Quand nous arrivâmes, ils venaient de partir./venaient de partir ; Une alarme venait de se déclencher et les supporters s’affolaient pour quitter le stade./venait de se déclencher/vient de se déclencher ; Tu viens de frôler une mort certaine en ayant traversé ce pont./viens de frôler ; Le pays venait de vivre une vague de chaleur trois jours avant que tu ne sois arrivé./venait de vivre ; Quand l’alarme se déclencha, les malfrats venaient de quitter les lieux./venaient de quitter ; On venait à peine d’évacuer ces anciennes demeures quand elles se sont effondrées./venait à peine d’évacuer/venait d’évacuer/vient d’évacuer
+=66
+1 c"Réécris ces mots en mettant les accents qui manquent :" E # w ~marché, dépôt, température, événement, cheminée, verdâtre, pêcheur, médecin, couturière ; ~étiquette, effrayé, célébrer, fière, écolière, bûcheron, colère, guêpe, lâcheté, aussitôt
+4 w flamme ; cervelle ; griffe ; pousser ; pierre ; briller ; souffler ; anneau ; appuyer ; poissonnier ; personne ; perroquet
+9 te pédestre ; randonnée ; terrien ; Citoyenneté ; Sautiller ; étrangement
+13+2 w ~La capitale de la Chine souffre d’une double pollution. La situation s’aggrave de plus en plus. Pékin, qui est frappée ce lundi par une spectaculaire tempête de sable, se trouve aussi enveloppée dans un épais brouillard jaunâtre, conséquence de la pollution d’origine humaine. La combinaison des deux phénomènes produit un cocktail dangereux pour la santé et réduit la visibilité à quelques centaines de mètres. Les bâtiments emblématiques de la ville sont difficilement visibles. La municipalité a suspendu toutes les activités sportives en extérieur dans les établissements scolaires et a conseillé aux personnes souffrant de problèmes respiratoires de ne pas sortir de chez elles.
+24 w ~trace de saleté ; ~jolie ; ~travail à faire ; ~cri du mouton ; ~enlève la peau d’un fruit ; ~une île grecque ; ~outil pour creuser ; ~sommet, ou ce que le coq a sur la tête
+=67
+1 w verbe intransitif ; nom féminin ; féminin ; suffixe ; synonyme ; adjectif ; verbe pronominal ; adverbe
+6 l 3 5 4 6 1 2
+13 te Mmes ; M#1 ; S._A._R ; Mlle ; Prof ; Me
+20 w ~Un instituteur explique la leçon. ; ~Je prends le métropolitain. ; ~Il travaille dans un laboratoire. ; ~Le médecin regarde la radiographie. ; ~J’allume le ventilateur. ; ~Je lis un hebdomadaire. ; ~C’est un professionnel du football.
+29 w Il me faudra graver ce CD pour en garder plusieurs copies./Il me faudra graver ce CD-ROM pour en garder plusieurs copies./CD ; Il a acheté une moto pour se rendre à son travail./moto ; Elle pratique la gym pour rendre son corps souple et léger./gym ; Je partirai en colo quand j’aurai 12 ans./Je partirai en colo de vacances quand j’aurai 12 ans./colo ; Vous aurez besoin de deux photos pour votre dossier d’inscription./photos ; Les SDF souffrent davantage en hiver./SDF
+=68
+0 c"Je lis le texte : Des jardins-forêts plantés en plein cœur de ville" v
+34 .
+=69
+0 .
+1+0 c"Réponds aux questions sur les jardins-forêts." k 1 3 6 # w ~Planter des jardins-forêts en ville. ; ~L’association « Réseau des Semeurs de jardins ». ; ~Dans le quartier Malbosc, à Montpellier. ; ~le soleil ; ~l’ombre ; ~les eaux de pluie ; ~les vents ; ~les températures ; ~la qualité du terrain ; ~« c’est un véritable casse-tête » ; &oiseaux/insectes/vers de terre ; &oiseaux/insectes/vers de terre ; &oiseaux/insectes/vers de terre ; ~Ils sont fruitiers. ; ~Les passants pourront manger les fruits. ; ~Un ver, car les produits chimiques sont interdits. ; ~Six parcelles ont été créées en 2020.
+=70
+1 w ~1 - 2 ; ~3 - 5 ; ~4 ; ~6 - 7
+12 c"Souligne les verbes conjugués :" ts reprend ; se_dirige ; aimons ; est#1 ; arrivée ; l’a ; appelée ; est#2 ; venue ; est#3 ; est#4
+19 c"Souligne les phrases complexes :" tsL 20 ; 21 ; 25
+27 ts que_je_viens_de_visiter ; qui_couvre_cet_espace ; que_leurs_enfants_bénéficient_d’activités_parascolaires ; qu’on_vient_d’évacuer ; qu’il_est_responsable_de_la_panne ; qui_a_provoqué_l’accident # E # w relative/subordonnée relative/R ; relative/subordonnée relative/R ; complétive/subordonnée complétive/C ; relative/subordonnée relative/R ; ~complétive, puis relative
+33 w ~donne de l’huile ; ~tu as planté ; ~j’habite ; ~tu parles ; ~borde l’océan
+39 w ~je réussisse. ; ~je pense à vous. ; ~l’on te dérange. ; ~il pleuve demain. ; ~nous gagnerons.
+=71
+1 w auront organisé ; me serai rendu/me serai rendue ; aurons édifié ; auront grignoté ; se seront pressés ; auront réclamé ; se seront rassemblés ; auront planté
+11+2 w auront fini ; éteindront ; auront été recouvertes/auront recouvert/seront recouvertes ; paraîtront/paraitront ; aura reçu ; se hâtera ; aurez beaucoup travaillé ; prendrez ; remercieront ; auras fait
+22 k 2 4
+28 ts vient_d’annoncer ; viens_de_découvrir ; venait_de_recevoir ; viens_de_commettre ; vient_de_pleuvoir
+35 w venez de démolir ; venons de démontrer ; viennent de s’installer ; vient de lancer ; vient d’interdire
+41 w ~Je viens de finir mes devoirs. ; ~Le train vient de partir.
+=72
+1 w à ; à ; à ; a ; à ; à ; a ; à ; a ; a ; à ; à ; à ; à
+8 w Ce ; se ; ce/son ; se ; Ce ; ce ; se ; ceux ; se ; ce ; Ce ; se
+15 w et ; est ; et ; es ; est ; et ; est ; est ; et ; est ; est ; et ; es
+22 w Son ; sont ; Son ; son ; Son ; son ; son ; sont ; son ; sont ; Son
+29 c"Réécris chaque phrase en ajoutant les accents qui manquent :" E # w Derrière ce mur, tu trouveras un arbre à fruits mûrs et délicieux. ; Je suis sûr que j’ai déposé le dossier sur cette étagère. ; Depuis tout jeune, je m’habituais à faire le jeûne. ; Notre produit n’est pas comme le vôtre. Chacun a ses propriétés. ; L’étendue de cette forêt en fait la plus géante dans le pays.
+35 w accoster/Ce navire n’est pas autorisé à accoster. ; ~affole, réussir ; jette/Ne jette un objet que s’il ne sert plus à rien ! ; ~Débrouille, apporter, cette, personne ; atterrir/Un brouillard très épais empêche l’avion d’atterrir.
+41 w Matin ; Erre ; Mâtin ; Ère ; Cote ; Boite ; Côte ; Boîte
+=73
+1+2 w aussi/moins/plus ; que ; aussi/moins/plus ; que ; aussi/moins/plus ; que ; le meilleur/un meilleur ; meilleur ; aussi/moins/plus
+9+2 w S/supériorité ; E/égalité ; E/égalité ; S/supériorité ; S/supériorité
+16 te comme#1 ; aussi#1 ; que#1 ; comme#2 ; plus ; que#2 ; comme#3 ; aussi#2 ; que#3 ; !bien
+23 ts comme_le_ciel ; comme_des_frères ; pareil_à_celui_des_statues
+29 w dictionnaire/un dictionnaire ; métropolitain/un métropolitain ; adolescent/un adolescent ; laboratoire/un laboratoire ; colonie/une colonie/colonie de vacances/une colonie de vacances ; météorologie/la météorologie
+32 w histoire/historique ; masculin ; verbe transitif ; pluriel
+35 w ONU/L’ONU ; ONCF/L’ONCF ; LMPE/La LMPE ; UE/L’UE
+40 w ~À la récré, nous présenterons avec notre instit une saynète… ; ~Pendant les prochains JO, nos athlètes participeront à… basket, hand, foot, gym, athlé.
+=74
+0+0 c"D’après les illustrations ci-dessous :" Q Explique à tes camarades les gestes et les actes citoyens. | Invite tes camarades à éviter les gestes et les actes non citoyens.
+=75
+0 ts profitions ; met ; donnions ; s’occupe ; passais ; s’installe ; commence ; lit # w complexe/phrase complexe/C ; simple/phrase simple/S ; simple/phrase simple/S ; complexe/phrase complexe/C/simple/phrase simple/S ; simple/phrase simple/S
+9 w aura terminé ; présentera ; aura inauguré ; donnera ; aura offert ; achètera ; blanchiront ; auront reçu ; travaillera/aura travaillé
+19 w se ; a ; Son ; son ; se ; sont ; ce ; a ; à ; Son ; son ; Ce ; se ; sont ; a ; son ; son ; ceux ; à
+33+0 c"Petite synthèse : lis, puis réponds aux questions." w _
+
+=76
+2 k? # w _
+8 w _
+=77
+0 w _
+5 w _
+=78
+1 w ~les vacances de celui qui part en voyage ; ~la personne qui voyage ; ~du moment des vacances ; ~dans les clubs de vacances ; ~de la possibilité de les pratiquer
+12+0 c"Lis chaque situation, puis réponds aux questions." w ~À la gare. ; ~Il va prendre le train. ; ~la réception, un bagagiste, sa chambre
+=79
+0 .
+2+2 ts organiser ; fait ; ses#2 ; pittoresque ; Vu ; magnifique ; éternels ; vallé ; accroché ; ses#6 ; crois # w ~Mathieu a organisé un voyage scolaire en montagne et a écrit à ses parents. Voici donc la description qu’il a faite de ces endroits pittoresques. Vus de l’auberge, ces paysages sont vraiment magnifiques : la prairie avec des fleurs multicolores, la montagne avec ses sommets pointus et ses neiges éternelles. La nuit, on peut aussi voir la vallée et ses petits villages illuminés, accrochés sur les versants. Toutes ces merveilles sont un régal pour Mathieu qui n’en croit pas ses yeux.
+=80
+0 w _
+=81
+0 w _
+=82
+1+0 c"Réponds aux questions sur les voyages de Sindibad." k 2 4 6 8 # w ~Elle ressemblait à une île verte. ; ~Le capitaine. ; ~Certains n’ont pas pu atteindre le navire. ; ~elle était belle ; ~elle était déserte ; ~Ils se promenèrent. ; ~Il s’endormit. ; ~Il eut très peur. ; ~Un gros œuf blanc. Il appartenait à l’oiseau rock. ; ~Il s’attacha à la patte de l’oiseau. ; ~elle est pleine de diamants ; ~elle est pleine de serpents ; ~Il se retira dans une grotte et en boucha l’entrée. ; ~Des marchands, pour ramasser les diamants. ; ~S’attacher à une pièce de viande pour qu’un aigle l’emporte. ; ~« décidai de me reposer un temps »
+=83
+0+2 w 8 ; 3 ; 6 ; 1 ; 4 ; 2 ; 5 ; 7
+22 .
+35+0 c"Réponds aux questions sur le dialogue." w ~Deux amis. ; ~La lecture. ; ~« entourée », « motivée » # k 0
+=84
+0 .
+2+2 w ~Respectez les directives de l’OMS. ; !! ; ~Consultez un médecin si vous êtes malade. ; !! ; ~Assurez-vous que votre santé est bonne. ; !! ; ~Limitez vos bagages. ; !! ; ~Arrivez 3 heures avant le vol. ; !! ; ~Portez bien votre masque. ; ~Gardez vos distances. ; !! ; ~Changez de masque. ; !! ; ~Lavez-vous souvent les mains. ; !! ; ~Toussez dans un mouchoir ou dans votre coude. ; !! ; ~Informez-vous sur les conditions des pays. ; !!
+=85
+0 .
+2+2 w collectionneur ; ! ; soigneusement ; étagère ; jette ; chaussures ; crayons ; accumuler ; horrifié ; encombrant ; horloges ; jours ; balade ; surlendemain ; musique ; occupent ; souvenirs
+=86
+1+2 c"Repère les COD et les COI, puis remplace-les par des pronoms compléments. Attention aux accords !" w Ma mère la lui a prêtée. ; Il le lui a présenté. ; Le voyageur l’a perdu. ; Il les a invités à y participer./Il les a invités à participer à ce voyage. ; Elle le lui a transmis. ; Nous leur en avons acheté. ; Je lui en ai offert. ; Vous allez le lui présenter. ; La maîtresse la leur a expliquée. ; Tu le leur as dit.
+23+2 w aux marins/les marins ; COI/complément d’objet indirect ; de sa découverte/sa découverte ; COI/complément d’objet indirect ; à nos projets/nos projets ; COI/complément d’objet indirect ; ses élèves/à ses élèves/les élèves ; COD/complément d’objet direct ; à nos voisines/nos voisines ; COI/complément d’objet indirect
+41 w Mon père leur en a proposé un et il l’a bien organisé. ; Sara leur en donne. ; Ma sœur lui en a donné une. ; Ils en ont proposé un et tout le monde y a participé./Ils l’ont proposé et tout le monde y a participé.
+=87
+1 w était devenu ; avait organisé ; avaient visité ; étaient tombés ; s’étaient promenés ; avaient admiré ; avaient pris
+9 te( s’étaient émerveillés ; avaient attiré ; avait beaucoup voyagé ; avaient découvert ; avaient reçu
+16 w avaient résidé/avait résidé ; avait permis ; avaient favorisé ; avait servi ; avait décidé ; avaient découvert/avait découvert ; ne s’étaient pas attendus/ne s’était pas attendue ; avait beaucoup voyagé/avait voyagé beaucoup ; avait visité
+27+2 w étions passés/étions passées ; étiez partis/étiez parties ; m’étais levé/m’étais levée ; avait retrouvé ; avaient regardé ; avait décoré ; avaient pris ; avions longé ; avions découvert ; avaient fait ; avait profité ; avais donné
+=88
+1 w Quel ; qu’elles ; qu’elle ; Quelles ; Quelle ; qu’elle ; qu’elle ; qu’elles ; qu’elle
+11 w Quels ; Quelles ; Quelle ; qu’elles ; quelle
+22+2 w Quelle belle peinture ! ; Dans quel wagon t’installes-tu ? ; Par quelle route passes-tu ? ; Dans quelle région veux-tu passer les vacances ? ; Quelle comédienne talentueuse ! ; Quelles sont vos recommandations ? ; Quelle jolie jument ! ; Quelle guenon intelligente ! ; J’ai jeté un coup d’œil discret à l’application qu’elle explore.
+33 w Qu’il est curieux ! ; Qu’elle est fructueuse ! ; ~Quel curieux est-il ? ; ~Quelle visite fructueuse est-ce ? ; Qu’elles sont splendides ! ; Qu’elles sont géantes ! ; ~Quelles splendides régions sont-elles ? ; ~Quelles géantes sont-elles ?
+=89
+1+2 w ~harmonieuse ; ~nasillarde, perçante ; ~musicale ; ~désastre, inacceptable, mal ; ~un régal, juste ; ~cacophonie, fausses notes
+13 s La gaité ; la satisfaction ; l’allégresse ; la jubilation ; le bonheur | la mélancolie ; le désespoir ; la détresse ; le malheur ; l’affliction
+20 w la joie/joie/le bonheur/bonheur ; le soulagement/soulagement ; la peur/peur/le dégoût/dégoût/l’horreur/horreur ; la panique/panique/la peur/peur/l’inquiétude/inquiétude
+25 w ~craindre : Je crains l’orage. ; ~espérer : J’espère gagner. ; ~décevoir : Ce film m’a déçu. ; ~haïr : Il hait le mensonge. ; ~satisfaire : Ce travail me satisfait.
+29+2 X 0 302 # c"Écris l’adjectif qualificatif correspondant au nom :" w effrayant/effrayé/effrayante ; terrifiant/terrifié/terrible ; satisfaisant/satisfait ; épouvantable/épouvanté ; amical/amicale ; colérique/coléreux ; passionné/passionnant
+29+2 X 302 600 # c"Ces actions te procureraient-elles une sensation agréable ou désagréable ?" w _
+42 w la peur/peur ; la joie/joie/la fierté/fierté ; ~l’affection, l’amitié ; la fierté/fierté/la joie/joie ; la surprise/surprise/l’étonnement/étonnement ; la tristesse/tristesse/le chagrin/chagrin
+=90
+1 k? # w _
+5 w _
+=91
+0 w _
+4 w _
+=92
+1 w ~Ibn Battouta est l’un des plus grands explorateurs de l’Histoire. ; ~En Chine, on se chauffe avec une terre qui brûle comme du charbon.
+=93
+0 c"Dictée négociée : j’écris le texte." w _
+=94
+1+0 c"Réponds aux questions sur « Les passionnés de la pêche »." k 2 5 8 11 # w ~C’est un passe-temps pour s’évader du stress. ; ~le brochet ; ~la daurade ; ~la carpe ; ~le sar ; ~la truite ; ~le loup ; ~Tenir sa canne perpendiculairement pour attirer le poisson. ; ! ; ! ; ~La canne à pêche, le moulinet et les leurres. ; ~La pelote. ; ~Un mélange de sardines écrasées, de sable et de semoule de blé. ; ~« Mais peu importe, à ses yeux, car c’est sa passion. »
+=95
+0+0 c"Lis, puis imagine la surprise qui attendait le narrateur et sa famille :" w _
+9+0 c"Lis, puis imagine ce qui s’est produit :" w _
+=96
+2 v
+37 .
+40+0 c"Réponds aux questions." w ~Au large du Chili, en septembre 1759. ; ~La Virginie. Il se dirige vers Valparaiso, au Chili. ; ~Il y a une tempête. Robinson craint du retard, le capitaine est calme et ironique.
+=97
+1+0 c"Lis le texte en silence, puis réécris-le en 12 vers répartis en 3 strophes. Aide-toi des rimes !" w ~En voyage, on s’arrête, on descend de voiture, / Puis entre deux maisons on passe à l’aventure, / Des chevaux, de la route et des fouets étourdi, / L’œil fatigué de voir et le corps engourdi. // Et voici tout à coup, silencieuse et verte, / Une vallée humide et de lilas couverte, / Un ruisseau qui murmure entre les peupliers, / Et la route et le bruit sont bien vite oubliés ! // On se couche dans l’herbe et l’on s’écoute vivre, / De l’odeur du foin vert à loisir on s’enivre, / Et sans penser à rien on regarde les cieux… / Hélas ! une voix crie : « En voiture, messieurs ! »
+14 x?
+=98
+1 w raisonnablement ; couramment ; proprement ; cruellement ; craintivement ; constamment ; strictement ; bruyamment ; naïvement ; ardemment ; fortement ; paisiblement
+8 ts Bientôt ; d’abord ; ensuite ; auparavant ; Enfin
+14 w obstinément ; lentement ; tendrement ; soigneusement ; violemment ; discrètement
+21 w ~immédiatement, plus tard, fréquemment, tout de suite, soudain, tôt ; ~ici, à proximité, ailleurs, loin ; ~assez, trop ; ~calmement, richement, mal, vite, impérativement ; ~sûrement, effectivement, assurément, bien sûr ; ~aucunement, nullement, jamais ; ~apparemment, probablement, sans doute
+34 w ~tranquillement ; ~clairement ; ~courageusement ; ~vite ; ~Demain ; ~vite ; ~poliment ; ~rapidement ; ~bien ; ~lentement ; ~beaucoup
+=99
+1 ts respecte ; assistes ; m’influencent ; parte ; dises ; bénéficie
+9 tb finissons ; vois ; iras ; éliminèrent ; secourt ; saviez ; vécus ; ais # w !! ; !! ; !! ; !! ; !! ; !! ; !! ; !!
+19 w ait ; viennent/soient venus ; demande ; voie ; soit ; choisisse
+26 w À cette heure, il faut que le stade soit ouvert. ; Il faudrait encore du temps avant que nous nous habituions à ce climat. ; Lisez les règles du jeu pour qu’il n’y ait pas de contestations. ; Elle est partie en retard, je doute qu’elle réussisse à trouver une place vacante. ; Auriez-vous imaginé que cette plage soit si agréable ? ; Qu’il réfléchisse un peu avant de trancher.
+=100
+1 teP Une coupe du monde ; Un sous-pull ; Un compte-gouttes ; Une porte cochère ; Un nouveau-né ; Un sous-sol ; Un porte-avions ; Une chauve-souris ; Un coupe-légumes
+6 l 2 3 4 5 6 1
+13 ts haut_parleur ; essuie_glace ; parebrises ; nouveau_né ; rond_point ; tête_à_tête ; coupe_légume # w Les haut-parleurs annoncent que la fête commence immédiatement. ; Quand les essuie-glaces ne sont pas de bonne qualité, ils éraillent les pare-brises./Quand les essuie-glaces ne sont pas de bonne qualité, ils éraillent les parebrises./Quand les essuie-glaces ne sont pas de bonne qualité, ils éraillent les pare-brise. ; Un service réservé aux pathologies des nouveau-nés est mis en place dans cet hôpital. ; Dans les ronds-points, les usagers hésitent parfois sur la question de la priorité. ; Les tête-à-tête sont strictement interdits. Le travail doit être réalisé en collectif. ; Les coupe-légumes sont efficaces et faciles à manipuler.
+26 c"Mets ces noms soudés au pluriel :" w Messieurs ; Extraterrestres/des extraterrestres ; Bonshommes/des bonshommes ; Mesdames ; Portemanteaux/des portemanteaux ; Entractes/des entractes ; Entretemps/des entretemps ; Millefeuilles/des millefeuilles
+31 w avant-bras/l’avant-bras/un avant-bras ; contre-attaque/une contre-attaque/contrattaque ; bien-être/le bien-être ; grand-mère/la grand-mère/une grand-mère ; pause-café/une pause-café/la pause-café ; coupe-gaz/un coupe-gaz ; chasse-neige/un chasse-neige
+=101
+1 w ~feuille, branche, tronc, racine, fruit ; ~maison, villa, immeuble, tente, igloo ; ~couscous, tajine, salade, soupe, pizza ; ~montagne, fleuve, mer, désert, plaine ; ~dé, pion, carte, joueur, règle ; ~film, acteur, écran, salle, caméra
+8 l 1 2 3 3 2 1
+15 w la chasse/chasse ; le jardinage/jardinage/l’agriculture/agriculture ; l’avion/avion/un avion ; le train/train/un train ; la conduite/conduite/la voiture/voiture ; la couture/couture
+23+2 w ~bureau, internat, cour, bibliothèque ; ~l’école ; ~public, comédien, souffleur, scène, rôle ; ~le théâtre ; ~feuillage, sapin, chasseur, boue, randonnée ; ~la forêt ; ~main, aquatique, sel, poisson ; ~la mer, la pêche
+32 w maladie ; ville ; matière/étoffe/laine ; oiseau/animal ; sport ; plat
+=102
+0 c"Je lis le texte : Le voyage de Bran à l’île des Bienheureux" v
+42 .
+=103
+0 .
+1+0 c"Réponds aux questions sur le voyage de Bran." k 2 4 # w ~Bran, le fils du roi d’Irlande. ; ~Devant sa forteresse. Une jeune femme lui apparaît. ; ~Une branche de pommier cueillie dans l’île des Bienheureux. ; ~Tout s’efface. ; ~Sur une île grise et déchirée. ; ~Ce sont des monstres : ils dévorent un matelot. ; ~Sur l’île des Bienheureux. Une belle femme et des gens paisibles les accueillent bien. ; ~Dans le bonheur, sans soucis. ; ~Rentrer en Irlande, car ils ont le mal du pays. ; ~Il tombe en cendres. ; ~C’est un voyage merveilleux et triste. ; _
+=104
+1+0 c"Repère les COD et les COI, puis remplace-les par un pronom complément :" w Ma mère la lui a prêtée. ; Il le lui a présenté. ; Le voyageur l’a perdu./Il l’a perdu. ; Il les a invités à y participer./Il les a invités à participer à ce voyage./Il les a invités. ; Elle le lui a transmis.
+7 w ~Le responsable le leur demande. ; Le médecin leur en prescrit. ; Ce bénévole le leur transmet rapidement./Ce bénévole leur en transmet un rapidement./Ce bénévole leur en transmet rapidement un. ; Les enfants y pensent régulièrement.
+16 w Mon père leur en a donné. ; Nous leur en distribuons. ; Nous nous les rappelons. ; Il leur en parle beaucoup. ; Elles leur en ont donné.
+22 w annuellement ; grossièrement ; calmement ; prudemment ; hâtivement ; gentiment ; brusquement ; fièrement
+27 w tout de suite ; assez ; assurément ; vite ; Bientôt
+33 w régulièrement/Il consulte régulièrement son agenda. ; rapidement/Je dois confirmer rapidement ma réservation. ; négligemment/Il a dispersé négligemment ses affaires. ; patiemment/Écoutez patiemment les recommandations du guide. ; fréquemment/Tu oublies fréquemment tes rendez-vous.
+=105
+1 w étaient partis ; avait atterri ; avions aperçu ; avaient préparé ; Étaient ; allées ; avaient ; profité ; aviez connu ; avait interdit
+10 ts vienne ; se_déroule ; s’aperçoive ; aient
+16 teP je voie ; vous connaissiez ; ils sachent ; ils veuillent ; tu te moques ; tu aies ; nous craignions ; il écrive
+21 w permette/ait permis ; puisse ; agisses ; vienne ; fasse
+28 w ~la situation ne soit grave. ; ~tu viennes. ; ~nous soyons en retard. ; ~l’épreuve soit difficile. ; ~il pleuve demain.
+34 w avaient renoncé ; avertissions ; avions participé ; visitions ; avait reporté ; assistions ; étais venu/étais venue ; éblouisse/m’éblouisse ; étions partis ; rations
+=106
+1 w Quelle ; qu’elle ; Quel ; qu’elle ; Quelle ; Quelle ; qu’elle ; Quelle ; quels ; Quel
+9 l 2 1 4 3 5 6
+16 w chefs-d’œuvre/chefs-d’oeuvre ; timbres-poste ; laissez-passer/laisser-passer ; cartes grises/cartes-grises
+22+2 w Quels après-midi/Quels après-midis/Quels/Quelles après-midi/Quelles après-midis ; Quels monte-charges/Quels monte-charge ; Quels courts-métrages ; ronds-points qu’elles/ronds-points qu’ils ; Quelles longues-vues ; Quels couvre-lits ; porte-clés qu’elle
+31 l 3 5 1 4 2 # w &arrière-pensées/arrières-pensées/casse-têtes/casse-tête/lave-linges/lave-linge/laisser-aller/laissez-aller/passe-partout ; &arrière-pensées/arrières-pensées/casse-têtes/casse-tête/lave-linges/lave-linge/laisser-aller/laissez-aller/passe-partout ; &arrière-pensées/arrières-pensées/casse-têtes/casse-tête/lave-linges/lave-linge/laisser-aller/laissez-aller/passe-partout ; &arrière-pensées/arrières-pensées/casse-têtes/casse-tête/lave-linges/lave-linge/laisser-aller/laissez-aller/passe-partout ; &arrière-pensées/arrières-pensées/casse-têtes/casse-tête/lave-linges/lave-linge/laisser-aller/laissez-aller/passe-partout
+37 w courts-circuits/des courts-circuits ; brosses à dents/des brosses à dents ; tables à repasser/des tables à repasser ; sages-femmes/des sages-femmes ; sourds-muets/des sourds-muets ; timbres-poste/des timbres-poste ; grands-mères/des grands-mères/grand-mères/des grand-mères ; portefeuilles/des portefeuilles
+=107
+1 w la peur/peur ; la joie/joie/la fierté/fierté ; l’étonnement/étonnement/la surprise/surprise/l’admiration/admiration ; la honte/honte/l’humiliation/humiliation ; la joie/joie ; la haine/haine
+8 w ~Rire jaune. ; ~Devenir blanc comme un linge. ; ~Lancer un regard noir, être vert de rage, se fâcher tout rouge, voir rouge.
+13 w ~maïs, avoine, blé, riz, orge ; ~bronze, fer, argent, plomb, cuivre, étain
+16 trP artisan ; légume ; meuble ; Couleur ; divertissement
+22 w ~la joie, la peur ; ~le dirham, l’euro ; ~le Maroc, le Sénégal ; ~la botte, la sandale ; ~la robe, le pull
+26 w grincement ; sombre ; lugubre ; glissement ; chair de poule ; hululement ; épouvantée
+35 k 0 6
+=108
+0+0 c"D’après les illustrations ci-dessous :" Q Situation 1 : pour quelles raisons pourrais-tu faire un voyage vers ces destinations ? | Situation 2 : quel intérêt ces loisirs présenteraient-ils pour leurs pratiquants ?
+=109
+0+0 c"Pourrait-on vivre sans voyager ? Convaincs tes amis des avantages du voyage :" w _
+=110
+0+0 c"Lis les charades et trouve la réponse. Ne triche pas : elle est écrite à l’envers !" Q Charade 1 = un prénom/prénom | Charade 2 = un bouchon/bouchon | Charade 3 = un marteau/marteau | Charade 4 = un enfant/enfant | Charade 5 = une poubelle/poubelle | Charade 6 = un garage/garage | Charade 7 = un sourire/sourire/sourire/un sourire | Charade 8 = Cléopâtre | Charade 9 = le visage/visage | Charade 10 = le crocodile/crocodile/un crocodile | Charade 11 = un kiwi/kiwi | Charade 12 = une moustache/moustache | Charade 13 = le serpent/serpent/un serpent | Charade 14 = le jardin/jardin/un jardin | Charade 15 = la balançoire/balançoire/une balançoire | Charade 16 = un château/château | Charade 17 = la devinette/devinette/une devinette | Charade 18 = le dessert/dessert/un dessert | Charade 19 = un bateau/bateau/le bateau | Charade 20 = un dauphin/dauphin/le dauphin | Charade 21 = la guirlande/guirlande/une guirlande | Charade 22 = nouveau | Charade 23 = le café au lait/café au lait/un café au lait
+=111
+0+0 c"Lis les charades et trouve la réponse. Ne triche pas : elle est écrite à l’envers !" Q Charade 24 = une fenêtre/fenêtre/la fenêtre | Charade 25 = descendre | Charade 26 = une personne/personne | Charade 27 = une horloge/horloge/l’horloge | Charade 28 = un toboggan/toboggan/le toboggan | Charade 29 = un chapeau/chapeau/le chapeau | Charade 30 = un pélican/pélican/le pélican | Charade 31 = le pissenlit/pissenlit/un pissenlit | Charade 32 = un dessin/dessin/le dessin | Charade 33 = un vampire/vampire/le vampire | Charade 34 = un mouton/mouton/le mouton | Charade 35 = Pokémon | Charade 36 = une sirène/sirène/la sirène | Charade 37 = une grenouille/grenouille/la grenouille | Charade 38 = la mozzarella/mozzarella/une mozzarella | Charade 39 = une ampoule/ampoule/l’ampoule | Charade 40 = les Pyrénées/Pyrénées | Charade 41 = le lapin/lapin/un lapin | Charade 42 = le nénuphar/nénuphar/un nénuphar/nénufar/le nénufar | Charade 43 = une recette/recette/la recette | Charade 44 = l’orange/orange/une orange | Charade 45 = une chaussette/chaussette/la chaussette

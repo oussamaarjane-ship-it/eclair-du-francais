@@ -471,7 +471,7 @@ class Ex:
                     walk(q)
         walk(B)
     def link(s, spec):
-        z = [60, s.top, 577, s.lim]; body = [t for r in s.body for t in r if t[0] == 'm']; D = [b for b in s.P.pts if s.top + 6 < mid(b) < s.lim + 4]; xs = []
+        z = [60, s.top, 577, s.lim]; body = [t for r in s.body for t in r if t[0] == 'm']; x0, x1 = map(float, s.ov['X'].split()) if 'X' in s.ov else (0, 999); D = [b for b in s.P.pts if s.top + 6 < mid(b) < s.lim + 4 and x0 < b[0] < x1]; xs = []
         for d in sorted(D, key=lambda d: d[0]):
             if xs and d[0] - xs[-1][-1][0] < 14: xs[-1].append(d)
             else: xs.append([d])
@@ -554,7 +554,7 @@ class Ex:
 def corrige(lv):
     h, P = {}, {}; cur = None
     for l in open(f'{R}/outils/cahier/{lv}.txt', encoding='utf8'):
-        l = l.rstrip('\n').replace('§d', 'déclarative/phrase déclarative/déclaratif').replace('§i', 'interrogative/phrase interrogative/interrogatif').replace('§e', 'exclamative/phrase exclamative/exclamatif').replace('§p', 'impérative/phrase impérative/injonctive/phrase injonctive/impératif/injonctif').replace('§1', '1er/1er groupe/1').replace('§2', '2e/2ème/2nd/2e groupe/2ème groupe/2').replace('§3', '3e/3ème/3e groupe/3ème groupe/3')
+        l = l.rstrip('\n').replace('§F', 'figuré/sens figuré/au sens figuré/SF').replace('§P', 'propre/sens propre/au sens propre/SP').replace('§T', 'CC de temps/temps/CCT').replace('§L', 'CC de lieu/lieu/CCL').replace('§M', 'CC de manière/manière/CCM').replace('§d', 'déclarative/phrase déclarative/déclaratif').replace('§i', 'interrogative/phrase interrogative/interrogatif').replace('§e', 'exclamative/phrase exclamative/exclamatif').replace('§p', 'impérative/phrase impérative/injonctive/phrase injonctive/impératif/injonctif').replace('§1', '1er/1er groupe/1').replace('§2', '2e/2ème/2nd/2e groupe/2ème groupe/2').replace('§3', '3e/3ème/3e groupe/3ème groupe/3')
         if not l.strip() or l.startswith('//'): continue
         if l[0] == '=': m = re.match(r'=(\d+)\s*(.*)', l); cur = P.setdefault(int(m[1]), dict(t=m[2], ex=[], fix=[])); continue
         if cur is None: k, v = l.split('=', 1); h[k.strip()] = v.strip(); continue
@@ -576,6 +576,10 @@ if __name__ == '__main__':
         t = titre(doc, n); t = re.sub(r'^Unité\s*\d\s*', '', t).strip(' :'); ti = C[n]['t'] or (t if 4 < len(t) < 40 and re.search('[a-z]{3}', t) else ti)
         if only and n not in only: continue
         P = Page(doc, n)
+        for r in P.rows:   # « maî tre » : mot coupé après î
+            for i in range(len(r) - 1, 0, -1):
+                a, b = r[i - 1], r[i]
+                if a[0] == b[0] == 'm' and re.search('[îï]$', a[1]) and re.match('[a-zà-ÿ]', b[1]) and b[2][0] - a[2][2] < 9: r[i - 1:i + 1] = [('m', a[1] + b[1], uni([a[2], b[2]]), *a[3:])]
         for r, a, b in C[n]['fix']:
             ok = 0
             if a == '*': q = [t for t in P.rows[r] if t[0] == 'm']; P.rows[r] = sorted(mots(b, uni([t[2] for t in q]), q[-1][3:]) + [t for t in P.rows[r] if t[0] != 'm'], key=lambda t: box(t)[0]); continue

@@ -11,7 +11,7 @@ unites=1 La rentrée scolaire 8-41 ; 2 La vie en société 42-75 ; 3 La ville et
 17 w _
 =11
 0 .
-1+4 ts ami#1 ; son ; respecte ; a ; content ; jetés ; élève ; est ; ami#2 ; elle # w ~Aicha, Fatima et Amine sont des amis très proches. Ils sont dans la même école. Les trois amis respectent bien leur maîtresse. Ils participent aussi à la décoration et la propreté de leur salle, mais aujourd’hui les trois amis ne sont pas contents. Ils trouvent beaucoup de saletés jetées par terre. Ils se demandent « Pourquoi les enfants ne mettent pas ces choses dans la poubelle ? ». Aicha et Fatima voudraient donc sensibiliser les élèves à ce mauvais comportement et leur expliquer comment faire pour garder la salle propre. Les deux amies prépareront pour ce faire un exposé et elles vont bientôt le présenter. Elles discuteront alors la question avec la maîtresse. Celle-ci sera toute satisfaite de leur initiative.
+2+3 ts ami#1 ; son ; respecte ; a ; content ; jetés ; élève ; est ; ami#2 ; elle # w ~Aicha, Fatima et Amine sont des amis très proches. Ils sont dans la même école. Les trois amis respectent bien leur maîtresse. Ils participent aussi à la décoration et la propreté de leur salle, mais aujourd’hui les trois amis ne sont pas contents. Ils trouvent beaucoup de saletés jetées par terre. Ils se demandent « Pourquoi les enfants ne mettent pas ces choses dans la poubelle ? ». Aicha et Fatima voudraient donc sensibiliser les élèves à ce mauvais comportement et leur expliquer comment faire pour garder la salle propre. Les deux amies prépareront pour ce faire un exposé et elles vont bientôt le présenter. Elles discuteront alors la question avec la maîtresse. Celle-ci sera toute satisfaite de leur initiative.
 =12
 0 w _
 =13
@@ -158,7 +158,7 @@ unites=1 La rentrée scolaire 8-41 ; 2 La vie en société 42-75 ; 3 La ville et
 ! 17 * => animal de cette race dans sa tanière. Brusquement, Faraj, excédé, prend son air méchant
 ! 18 * => et léve la patte pour écrazer l’intrus. Il s’apprêtent à le faire quand il entend le pousin pépier :
 0 .
-1+4 ts ÉHÉRITIER ; n’as ; animaus ; oreille ; redrese ; sont ; s’esouffle ; s’interroges ; léve ; écrazer ; s’apprêtent ; pousin # w ~Un héritier inattendu. Faraj le lion n’a pas d’héritier. Il devient de plus en plus hostile. L’ensemble des animaux de la savane tremble de peur. Quand tout à coup…
+2+3 ts ÉHÉRITIER ; n’as ; animaus ; oreille ; redrese ; sont ; s’esouffle ; s’interroges ; léve ; écrazer ; s’apprêtent ; pousin # w ~Un héritier inattendu. Faraj le lion n’a pas d’héritier. Il devient de plus en plus hostile. L’ensemble des animaux de la savane tremble de peur. Quand tout à coup…
 =46
 0 w _
 =47
@@ -294,7 +294,7 @@ unites=1 La rentrée scolaire 8-41 ; 2 La vie en société 42-75 ; 3 La ville et
 1 w _
 18 w _
 =79
-1+5 ts fais ; Cet ; a ; arbre#1 ; travaille ; est#1 ; sont ; Tout ; se#3 ; choisi ; il#2 # w ~Halima fait tout pour contenter son mari. Cette jeune femme se réveille tôt et prépare le petit déjeuner à son époux qui doit aller travailler au champ qui n’est pas éloigné. Lorsque l’homme disparaît derrière les arbres de la ferme du voisin, Halima reprend son travail. Comme d’habitude, elle s’occupe de sa maison et prépare le déjeuner. Quand le soleil marque midi, elle porte à manger à son époux. Sur son chemin, elle rencontre des bergers et des fermiers. Elle les salue. Tout le monde se connaît dans ce village. Dès que l’homme l’aperçoit s’approcher du champ, il choisit une place sous l’ombre d’un arbre là où ils vont déjeuner ensemble. Quel couple parfait !
+2+4 ts fais ; Cet ; a ; arbre#1 ; travaille ; est#1 ; sont ; Tout ; se#3 ; choisi ; il#2 # w ~Halima fait tout pour contenter son mari. Cette jeune femme se réveille tôt et prépare le petit déjeuner à son époux qui doit aller travailler au champ qui n’est pas éloigné. Lorsque l’homme disparaît derrière les arbres de la ferme du voisin, Halima reprend son travail. Comme d’habitude, elle s’occupe de sa maison et prépare le déjeuner. Quand le soleil marque midi, elle porte à manger à son époux. Sur son chemin, elle rencontre des bergers et des fermiers. Elle les salue. Tout le monde se connaît dans ce village. Dès que l’homme l’aperçoit s’approcher du champ, il choisit une place sous l’ombre d’un arbre là où ils vont déjeuner ensemble. Quel couple parfait !
 =80
 0 w _
 =81

@@ -11,7 +11,7 @@ unites=4 Droits et devoirs de l’enfant 8-41 ; 5 L’environnement 42-75 ; 6 Le
 18 w _
 =11
 0 .
-1+4 ts gran-mère ; toujour ; cet ; cher ; avans ; jour#1 ; a ; voi ; rêve ; viens ; beaus # w ~Ma grand-mère nous raconte toujours cette histoire. Il s’agit d’une fille qui travaillait chez une famille très connue… Elle se levait avant l’aube tous les jours de la semaine. Souvent, elle apportait de l’eau dont dépend la vie dans cette maison. Un jour, sur son chemin pour la fontaine, à l’orée du bois, la fillette entendit distinctement une voix la suppliant : - Eh ! Petite fille, s’il te plaît libère-moi, je réaliserai tous tes rêves. Toute étonnée, la fille s’arrête et voit une jarre. La voix vient de cette jarre. Sans la moindre hésitation, la fillette s’approche, prend une pierre, casse la jarre et prend la fuite. Maintenant, elle habite dans un château et possède de beaux chevaux.
+2+4 ts gran-mère ; toujour ; cet ; cher ; avans ; jour#1 ; a ; voi ; rêve ; viens ; beaus # w ~Ma grand-mère nous raconte toujours cette histoire. Il s’agit d’une fille qui travaillait chez une famille très connue… Elle se levait avant l’aube tous les jours de la semaine. Souvent, elle apportait de l’eau dont dépend la vie dans cette maison. Un jour, sur son chemin pour la fontaine, à l’orée du bois, la fillette entendit distinctement une voix la suppliant : - Eh ! Petite fille, s’il te plaît libère-moi, je réaliserai tous tes rêves. Toute étonnée, la fille s’arrête et voit une jarre. La voix vient de cette jarre. Sans la moindre hésitation, la fillette s’approche, prend une pierre, casse la jarre et prend la fuite. Maintenant, elle habite dans un château et possède de beaux chevaux.
 =12
 0 w _
 =13
@@ -156,7 +156,7 @@ unites=4 Droits et devoirs de l’enfant 8-41 ; 5 L’environnement 42-75 ; 6 Le
 15 w _
 =45
 0 .
-1+4 ts cher ; et#1 ; affecter ; contaminé ; deviendras ; rappelé ; sauvé ; petit ; pourrons ; a#2 # w ! ; ~Notre chère planète est en danger. La pollution a en effet affecté l’eau, l’air et le sol. C’est dommage alors de salir le milieu où l’on vit, de contaminer les sources d’eau ainsi que l’air, d’abattre les arbres… À vous d’imaginer comment deviendra notre planète Terre dans les quarante ans à venir. C’est pourquoi il faut se rappeler que chaque jour on peut agir pour sauver notre planète et que même les petits gestes comptent beaucoup pour notre entourage. Ainsi, prendre soin de l’environnement, respecter la nature, économiser les réserves de la Terre sont des actions fondamentales qui pourront contribuer à la protection de la Terre qui est l’affaire de tous sans exception. Serons-nous donc de bons citoyens conscients de nos responsabilités ?
+2+4 ts cher ; et#1 ; affecter ; contaminé ; deviendras ; rappelé ; sauvé ; petit ; pourrons ; a#2 # w ! ; ~Notre chère planète est en danger. La pollution a en effet affecté l’eau, l’air et le sol. C’est dommage alors de salir le milieu où l’on vit, de contaminer les sources d’eau ainsi que l’air, d’abattre les arbres… À vous d’imaginer comment deviendra notre planète Terre dans les quarante ans à venir. C’est pourquoi il faut se rappeler que chaque jour on peut agir pour sauver notre planète et que même les petits gestes comptent beaucoup pour notre entourage. Ainsi, prendre soin de l’environnement, respecter la nature, économiser les réserves de la Terre sont des actions fondamentales qui pourront contribuer à la protection de la Terre qui est l’affaire de tous sans exception. Serons-nous donc de bons citoyens conscients de nos responsabilités ?
 =46
 0 w _
 =47
@@ -299,7 +299,7 @@ unites=4 Droits et devoirs de l’enfant 8-41 ; 5 L’environnement 42-75 ; 6 Le
 15 w _
 =79
 0 .
-1+4 ts randonné ; pouvais ; objet ; doive ; a ; rempli ; fruit ; sec ; coup ; Bon # w ~Partir randonner en montagne ne s’improvise pas. Évitez de partir seul et, si vous ne pouvez pas faire autrement, prévenez quelqu’un du chemin que vous comptez suivre. Enfin, certains objets doivent impérativement se trouver dans votre sac à dos. Munissez-vous d’une gourde remplie d’eau. Emportez du sucre et des fruits secs. Ayez aussi une trousse de secours de premiers soins qui permet de faire face aux égratignures, aux ampoules, aux coups de soleil… Bonne marche !
+2+4 ts randonné ; pouvais ; objet ; doive ; a ; rempli ; fruit ; sec ; coup ; Bon # w ~Partir randonner en montagne ne s’improvise pas. Évitez de partir seul et, si vous ne pouvez pas faire autrement, prévenez quelqu’un du chemin que vous comptez suivre. Enfin, certains objets doivent impérativement se trouver dans votre sac à dos. Munissez-vous d’une gourde remplie d’eau. Emportez du sucre et des fruits secs. Ayez aussi une trousse de secours de premiers soins qui permet de faire face aux égratignures, aux ampoules, aux coups de soleil… Bonne marche !
 =80
 0 w _
 =81
