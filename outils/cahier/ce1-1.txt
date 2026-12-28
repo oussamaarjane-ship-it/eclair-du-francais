@@ -86,7 +86,7 @@ unites=1 Vive la rentrée ! 8-43 ; 2 Ma famille, mon soutien 44-75 ; 3 Nos amis,
 9 w ~Samira, vase, fragiles ; ~Jalal, mangé, gorge
 =28
 0 c"J’écris mon prénom, puis celui de mon camarade." w _ ; _
-7 c"Je dessine dans le cadre." d 172 262 400 505
+7+2 c"Je dessine dans le cadre." d 172 262 400 505
 =29
 0 w Préparez vos bagages, nous partons en voyage./Nous partons en voyage, préparez vos bagages. ; Elle attend avec impatience dans la station./Elle attend dans la station avec impatience. ; Le médecin fait le diagnostic, le patient n’a pas de risque.
 =30

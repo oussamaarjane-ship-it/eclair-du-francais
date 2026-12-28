@@ -126,7 +126,7 @@ class Ex:
             if s.im: o['pic'] = fr(uni(s.im))
             return
         if 'd' in ov:
-            s.map = {}; o['kind'] = 'draw'; s.im = []; s.blocks()
+            s.map = {}; o['kind'] = 'draw'; s.im = []; s.blocks(); s.colle()
             if ov['d']: o['zone'] = fr([float(x) for x in ov['d'].split()])
             return
         if 'b' in ov: s.body = [Row([('f', dict(k='v', l=[t[2]], i=600 + t[1])) if t[0] == 'c' else t for t in r], r.n) for r in s.body]; s.fields = [t[1] for r in s.body for t in r if t[0] == 'f']
@@ -370,6 +370,14 @@ class Ex:
             if out[-1] and box(t)[0] - max(box(q)[2] for q in out[-1]) > 26: out.append([])
             out[-1].append(t)
         return out
+    def colle(s):
+        """phrases coupées en fin de rangée"""
+        B = []
+        for b in s.o['B']:
+            t = b[1][0] if b[0] == 'p' and len(b[1]) == 1 and isinstance(b[1][0], str) else None
+            if t and B and B[-1][0] == 'p' and re.match(r'[a-zà-ÿ]', t): B[-1] = ['p', [B[-1][1][0].rstrip() + ' ' + t]]
+            else: B.append(b)
+        s.o['B'] = B
     def blocks(s):
         B = []; rows = s.nums(); s.o['B'] = B; im = list(s.im); ov = s.ov
         if 'o' in ov:
@@ -377,7 +385,7 @@ class Ex:
             r0 = ov['o'].split('-') if ov['o'] else None; inn = [(n, r) for n, r in rows if not r0 or int(r0[0]) <= n <= int(r0[1])]; fs = [t[1] for _, r in inn for t in r if t[0] == 'f']; tp = [t for _, r in inn for t in r if id(t) in s.map]
             ix = [s.field(f) for f in fs] + [s.map[id(t)] for t in tp if s.map[id(t)] >= 0]; nx = [r for n, r in rows if n > inn[-1][0]]
             y0 = min(stretch(r)[1] for _, r in inn) - 5; y1 = max([stretch(r)[3] for _, r in inn] + [i[3] for i in im if not nx or mid(i) < stretch(nx[0])[1]]) + 5; q = [i for i in im if y0 - 60 < mid(i) < y1]; y0 = min([y0] + [i[1] - 2 for i in q]); im = [i for i in im if i not in q]
-            xb = uni([stretch(r) for _, r in inn] + q); rows = [x for x in rows if x not in inn]; B0 = ['o', fr([max(60, xb[0] - 5), y0, min(577, xb[2] + 5), y1]), ix]; s.after = inn[-1][0]
+            xb = uni([stretch(r) for _, r in inn] + q); rows = [x for x in rows if x not in inn]; B0 = ['o', fr([max(60, xb[0] - 12), y0 - 6, min(577, xb[2] + 12), y1 + 4]), ix]; s.after = inn[-1][0]
         else: B0 = None; s.after = 0
         """rangées d'images avec leur réponse dessous"""
         tiles = {}
@@ -506,9 +514,9 @@ class Ex:
             for i, q in enumerate(A[:len(p)]):
                 b = q[0]; to = [n + int(x) - 1 for x in p[i].split(',') if x != '0']
                 if any(x >= n + len(Bb) for x in to): err.append(f'{s.tag} : réponse trop grande')
-                it.append(dict(k='A', h=fr(grow(b, 3, 2)), s=NUM.sub('', q[1]) or q[1] or 'dessin', d=U([b[2] + 6, mid(b)]) if len(xs) < 2 * k + 2 or len(xs[2 * k]) != len(A) else U([(sorted(xs[2 * k], key=mid)[i][0] + sorted(xs[2 * k], key=mid)[i][2]) / 2, mid(sorted(xs[2 * k], key=mid)[i])]), to=to, **({} if len(q) > 2 and q[2] else dict(tx=1))))
+                it.append(dict(k='A', h=fr(grow(b, 3, 2)), s=re.sub(r'^[.,;]\s+', '', NUM.sub('', q[1])) or q[1] or 'dessin', d=U([b[2] + 6, mid(b)]) if len(xs) < 2 * k + 2 or len(xs[2 * k]) != len(A) else U([(sorted(xs[2 * k], key=mid)[i][0] + sorted(xs[2 * k], key=mid)[i][2]) / 2, mid(sorted(xs[2 * k], key=mid)[i])]), to=to, **({} if len(q) > 2 and q[2] else dict(tx=1))))
             for i, q in enumerate(Bb):
-                b = q[0]; it.append(dict(k='B', h=fr(grow(b, 3, 2)), s=NUM.sub('', q[1]) or q[1] or 'dessin', d=U([b[0] - 6, mid(b)]) if len(xs) < 2 * k + 2 or len(xs[2 * k + 1]) != len(Bb) else U([(sorted(xs[2 * k + 1], key=mid)[i][0] + sorted(xs[2 * k + 1], key=mid)[i][2]) / 2, mid(sorted(xs[2 * k + 1], key=mid)[i])]), **({} if len(q) > 2 and q[2] or 'lc' in s.ov else dict(tx=1))))
+                b = q[0]; it.append(dict(k='B', h=fr(grow(b, 3, 2)), s=re.sub(r'^[.,;]\s+', '', NUM.sub('', q[1])) or q[1] or 'dessin', d=U([b[0] - 6, mid(b)]) if len(xs) < 2 * k + 2 or len(xs[2 * k + 1]) != len(Bb) else U([(sorted(xs[2 * k + 1], key=mid)[i][0] + sorted(xs[2 * k + 1], key=mid)[i][2]) / 2, mid(sorted(xs[2 * k + 1], key=mid)[i])]), **({} if len(q) > 2 and q[2] or 'lc' in s.ov else dict(tx=1))))
             al = [x for q in it for x in q.get('to', [])]; res.append(dict(c=s.c, kind='link', cols=1, zone=s.o['zone'], items=it, **({'multi': 1} if len(al) > len(set(al)) else {})))
         s.more = res
     def find(s, spec):
@@ -599,6 +607,14 @@ if __name__ == '__main__':
     us = [re.match(r'(\d) (.*?) (\d+)-(\d+)$', u.strip()) for u in h['unites'].split(' ; ')]; vx = f'{R}/media/ui/cahier-voix/liste.json'; vx = json.load(open(vx)) if os.path.exists(vx) else {}
     tx = {e['c'] for p in out for e in p['ex']} | {i['s'] for p in out for e in p['ex'] for i in e['items'] if i.get('s')} | set(vx.get('*', []))
     d = dict(nom=h['nom'], dv='ui/cahier-voix/', unites=[dict(n=int(u[1]), t=u[2], de=int(u[3]), a=int(u[4])) for u in us], autocollants=[], voix={t: v for t, v in vx.items() if t in tx}, pages=out)
+    for g in out:
+        for e in g['ex']:
+            for b in e.get('B') or []:
+                if b[0] == 'p' and len(b[1]) > 1 and isinstance(b[1][0], str) and b[1][0].strip() == 'Vrai Faux': b[1].pop(0)
+            for i, b in enumerate(e.get('B') or []):
+                im = []; c = b
+                while c[0] == 's': im.append(c[1]); c = c[2]
+                if len(im) > 1: e['B'][i:i + 1] = [['g', [[r, []] for r in sorted(im, key=lambda r: (round(r[1] / 60), r[0]))]], c]
     f = f'{R}/data/cahiers/{lv}.json' if not only else '/tmp/a/essai.json'; json.dump(d, open(f, 'w'), ensure_ascii=False, separators=(',', ':')); print(f, len(out), 'pages', sum(len(p['ex']) for p in out), 'exercices', os.path.getsize(f) // 1000, 'Ko')
     if '--pages' in sys.argv:
         from PIL import Image

@@ -271,7 +271,7 @@ unites=1 Le Maroc, pays de la pluralité 8-41 ; 2 L’art, la créativité 42-75
 0 w _
 =78
 1 w ~l’enfant qui lit le texte ; ~tes parents ; les jeux/des jeux ; ~les gens, tout le monde ; ~le contrôle parental ; les applications/applications ; ton accès à internet/l’accès à internet/accès à internet/ton accès/l’accès
-16+0 c"Lis chaque texte, souligne les indices, puis réponds." ts @17-24 arc ; lance ; courage ; tuer_un_aigle ; plume | clients ; visiter ; immobilier ; propriétaire # w ~Robertino est un jeune Indien : il doit montrer son courage, tuer un aigle et ramener une plume. ; ~Noureddine est agent immobilier.
+16+0 c"Lis chaque texte, souligne les indices, puis réponds." ts @17-24 arc ; lance ; courage ; tuer_un_aigle ; plume ; clients ; visiter ; immobilier ; propriétaire # w ~Robertino est un jeune Indien : il doit montrer son courage, tuer un aigle et ramener une plume. ; ~Noureddine est agent immobilier.
 =79
 0 .
 1 ts n’était ; j’ébauchai ; habitames ; différent ; J’avait ; la_rêve ; paraissais ; fabuleuse ; entretenait ; puissance ; participé # w ~Je n’étais ni heureux, ni malheureux. J’étais un enfant seul. Cela, je le savais. Point farouche de nature, j’ébauchai de timides amitiés avec les bambins de l’école coranique, mais leur durée fut brève. Nous habitions des univers différents. J’avais un penchant pour le rêve. Le monde me paraissait un domaine fabuleux, une féerie grandiose où les sorcières entretenaient un commerce familier avec des puissances invisibles. Je désirais que l’invisible m’admît à participer à ses mystères.
@@ -289,6 +289,7 @@ unites=1 Le Maroc, pays de la pluralité 8-41 ; 2 L’art, la créativité 42-75
 16+2 ts choisie ; présidente # w une savante
 =84
 3 l 2 4 7 6 9 8 5 3 10 1
+14 .
 15 w ~Remplace « L’avion » par un pronom personnel. ; ~Range les mots dans l’ordre alphabétique. ; ~Remets les mots dans l’ordre pour former une phrase. ; ~Classe les mots dans le tableau : masculin ou féminin. ; ~Recopie en ajoutant les accents.
 =85
 0+2 w d ; a ; n ; l ; n ; . ; è ; r ; g ; g ; . ; p ; r ; d ; p ; c ; n ; h ; r ; . ; v ; n ; è ; o ; r
@@ -313,6 +314,8 @@ unites=1 Le Maroc, pays de la pluralité 8-41 ; 2 L’art, la créativité 42-75
 23 w qu’elles ; quelle ; qu’elle ; Quel ; Qu’elle ; qu’elle
 30 w Quel ; Quelle ; qu’elle ; qu’elle ; Quel ; Quels ; Quelles ; qu’elle
 =89
+! 25 branche => branche particulière de la médecine.
+! 26 * => .
 1 te hospitalisé ; vacciné ; tétanos ; caries ; clinique ; patient ; malade ; diabète ; propreté ; sommeil ; infirmier
 5 w ~pharmacien ; ~pharmaceutique ; ~pharmacologie ; ~dentiste ; ~dentaire ; ~dentifrice ; ~hospitalier ; ~hospitaliser ; ~hospitalisation ; ~médecin ; ~médicament ; ~médecine
 10 w ~hôpital, clinique, CHU, centre de santé, dispensaire ; ~diarrhée, fièvre, maux de tête, vomissement, toux ; ~rougeole, grippe, diabète, cancer, SIDA ; ~cardiologue, anesthésiste, infirmier, radiologue, pédiatre

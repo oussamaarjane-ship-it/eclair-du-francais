@@ -381,7 +381,7 @@ unites=1 La rentrée scolaire 8-41 ; 2 La vie en société 42-75 ; 3 La ville et
 =101
 1 l 3 4 2 1
 6 w il ; dés ; ir ; im ; in ; mal
-9+2 o 11-16 # w M ; A ; G ; R ; I ; R ; A ; R ; I ; V ; E ; R ; I ; L ; E ; G ; A ; L ; S ; O ; M ; R ; E ; O ; U ; R ; I ; R ; N ; O ; U ; V ; E ; A ; maison
+9+2 w x # Q Grossir (7 lettres) = maigrir | Partir (7 lettres) = arriver | Légal (7 lettres) = illégal | Clair (6 lettres) = sombre | Fermer (6 lettres) = ouvrir | Ancien (7 lettres) = nouveau | Le mot mystère (une lettre dans chaque mot, de haut en bas) = maison
 18 X 309 577 c"Retrouve dans la grille le contraire de : augmentation, calme, jeune, absent, noir et empêcher." # f diminution ; agité ; agé ; présent ; blanc ; permettre
 18 X 60 309 c"Écris le contraire de chaque mot (aide-toi de la grille)." # w bas ; ~connu ; présent ; jour ; âgé/vieux ; ~ignorer ; muet ; permettre ; blanc ; agité/agitée/nerveux ; légère ; diminution
 33+2 w ~pollution
@@ -436,7 +436,7 @@ unites=1 La rentrée scolaire 8-41 ; 2 La vie en société 42-75 ; 3 La ville et
 5 .
 6 w maison ; robe
 9 .
-11+3 o 16-19 # w c ; a ; m ; p ; a ; g ; n ; e ; b ; a ; l ; a ; d ; e
+11+3 w x # Q 22 – 9 – 12 – 12 – 5 = ville | 3 – 1 – 13 – 16 – 1 – 7 – 14 – 5 = campagne | 2 – 1 – 12 – 1 – 4 – 5 = balade
 20 .
 21 E # w la clé est sous le pot
 23 .

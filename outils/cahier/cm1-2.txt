@@ -316,7 +316,7 @@ unites=4 Droits et devoirs de l’enfant 8-41 ; 5 L’environnement 42-75 ; 6 Le
 0 .
 3+2 tsS 5c 5d 5e 10
 11 .
-12+2 o 14-26 # w _
+12+2 w x # Q Consignes a, b, c, d et e : | Nombre de tâches de chaque consigne : | Ce que je dois faire (verbes) :
 27 k 1
 =85
 0 .
