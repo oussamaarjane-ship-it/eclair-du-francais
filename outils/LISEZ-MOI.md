@@ -38,6 +38,7 @@ node outils/tests/oral.js          # activité orale : chaque image et chaque qu
 node outils/tests/professeur.js
 node outils/tests/hors-ligne.js    # lance et coupe son propre serveur
 node outils/tests/chansons.js   # chansons de la maternelle
+node outils/tests/voyage.js     # voyage : une photo et son auteur pour chaque mot et chaque escale
 node outils/tests/parents.js
 node outils/tests/code-profs.js # code de l’Espace enseignants
 node outils/tests/guides.js     # guides pédagogiques : code, étagère, lecture, recherche, liens vers le manuel

@@ -18,6 +18,10 @@ def media(o):
     return {o} if isinstance(o, str) and re.match(r"(media|pages)/\S+\.\w+$", o) else set()
 
 levels = json.loads((ROOT / "data/levels.json").read_text())
+trip, photos = (json.loads((ROOT / f"data/{n}.json").read_text()) for n in ("voyage", "voyage-photos"))
+def voyage(i, k):   # photos du voyage : celles de l’unité, et les escales de la carte ; en maternelle, tout le niveau
+    if i in photos: return sorted(media({x: photos[i][x] for x in ("escales", "mots")}))
+    return sorted(media(trip[i][k]) | {u["photo"] for u in trip[i]}) if i in trip else []
 own = {f for lv in levels for f in glob(f"data/{lv['id']}-*.json")}
 app = [f for f in glob("index.html", "manifest.webmanifest", "favicon.*", "apple-touch-icon.png", "css/*.css", "js/*.js", "js/vendor/*.js", "fonts/*.woff*", "data/*.json", "media/ui/*.webp", "media/ui/*.svg", "media/ui/icone-*.png", "media/covers/*", "media/*/unites/*")
        if f not in own and f not in ("js/offline.js", "data/hors-ligne.json")]
@@ -29,6 +33,7 @@ for lv in levels:
         first = 1 if k == 0 else u["start"]; last = lv["pages"] if k == len(toc["units"]) - 1 else toc["units"][k + 1]["start"] - 1
         files = [f"pages/{i}/{q}/p{n:03d}.webp" for n in range(first, last + 1) for q in ("std", "thumb")]
         files += sorted(media([a for a in acts if a["unit"] == u["n"]]))
+        files += voyage(i, k)
         # leçons interactives (data/<niveau>-lecons.json) : toutes les images du dossier de la leçon
         lessons = ROOT / f"data/{i}-lecons.json"
         for key, l in (json.loads(lessons.read_text()) if lessons.is_file() else {}).items():
