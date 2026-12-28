@@ -138,7 +138,7 @@ async function renderDefis(h){
   document.title = "Les défis de l’éclair · L’Éclair du français";
   const el = $("defis");
   const lvs = window.eclair.allLevels.filter(l => !l.url);
-  el.innerHTML = `<div class="df-wrap">
+  el.innerHTML = `<div class="df-wrap df-iles">
     <div class="df-hero">
       <div>
         <p class="df-kicker">⚡ Les défis de l’éclair</p>
@@ -147,7 +147,7 @@ async function renderDefis(h){
         <div class="df-row" role="group" aria-label="Choisir le niveau">${lvs.map(l => `<a class="df-chip${l.id === DF.lv ? " on" : ""}" href="#defis/${l.id}/${DF.u}" ${l.id === DF.lv ? 'aria-current="true"' : ""}>${esc(l.name)}</a>`).join("")}</div>
         <div class="df-row df-units" role="group" aria-label="${small() ? "Choisir le projet" : "Choisir l’unité"}">${Array.from({ length: last() }, (_, i) => i + 1).map(n => {
           const s = games().reduce((t, g) => t + dfStarOf(g.id, DF.lv, n), 0);
-          return `<a class="df-unit${n === DF.u ? " on" : ""}" href="#defis/${DF.lv}/${n}" ${n === DF.u ? 'aria-current="true"' : ""}>${part()} ${n}${s ? `<small>★ ${s}</small>` : ""}</a>`;
+          return `<a class="df-unit${n === DF.u ? " on" : ""}" href="#defis/${DF.lv}/${n}" ${n === DF.u ? 'aria-current="true"' : ""}><span>${part()} ${n}${s ? `<small>★ ${s}</small>` : ""}</span></a>`;
         }).join("")}</div>
       </div>
       <div class="df-art"><img src="media/ui/cartable-aile-640.webp" alt="" width="640" height="454"><span class="df-total">⭐ ${dfTotal()} étoile${dfTotal() > 1 ? "s" : ""}</span></div>
