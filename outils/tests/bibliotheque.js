@@ -1,5 +1,6 @@
 // « Choisis ton manuel » : la bibliothèque de l’accueil, de 320 à 1440 px.
 const { chromium, BASE, open } = require("./commun.js");
+// La pile de livres (PS, un par projet) compte pour un seul livre.
 let bad = 0; const ok = (c, t, d) => { console.log(c ? "✓" : "✗", t, c ? "" : JSON.stringify(d ?? "")); if (!c) bad++; };
 const LV = ["ps", "ms", "gs", "cp", "ce1", "ce2", "cm1", "cm2", "ce6"];
 (async () => {
@@ -14,7 +15,7 @@ const LV = ["ps", "ms", "gs", "cp", "ce1", "ce2", "cm1", "cm2", "ce6"];
     ok(Math.abs(y) < h / 2, `${w} : « Choisir mon manuel » descend à la bibliothèque`, y);
     await p.waitForFunction(() => [...document.querySelectorAll(".lib-card img")].every(i => i.complete && i.naturalWidth)).catch(() => err.push("couvertures"));
     const r = await p.evaluate(() => {
-      const q = e => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom]; }, cards = [...document.querySelectorAll("#levelGrid > .lib-card")], all = cards.flatMap((c, k) => [...c.querySelectorAll("img, b")].concat(getComputedStyle(c.querySelector(".lib-txt > span")).position === "absolute" ? [] : c.querySelector(".lib-txt > span")).map(e => [k, e.tagName, q(e)]));
+      const q = e => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom]; }, cards = [...document.querySelectorAll("#levelGrid > .lib-card")], all = cards.flatMap((c, k) => [...c.querySelectorAll(".lib-pile, :not(.lib-pile) > img, b")].concat(getComputedStyle(c.querySelector(".lib-txt > span")).position === "absolute" ? [] : c.querySelector(".lib-txt > span")).map(e => [k, e.tagName, q(e)]));
       const hit = []; all.forEach((a, i) => all.slice(i + 1).forEach(c => { const [x, z] = [a[2], c[2]]; if (Math.min(x[2], z[2]) - Math.max(x[0], z[0]) > 1 && Math.min(x[3], z[3]) - Math.max(x[1], z[1]) > 1) hit.push([a[0], a[1], c[0], c[1]]); }));
       const s = q(document.getElementById("levels"));
       return { hit, out: all.filter(a => a[2][0] < s[0] || a[2][2] > s[2] || a[2][3] > s[3]).length, rangs: new Set(cards.map(c => Math.round(q(c)[3]))).size, large: document.documentElement.scrollWidth - innerWidth, petit: Math.min(...cards.map(c => Math.min(c.offsetWidth, c.offsetHeight))), noms: cards.map(c => c.textContent.trim().replace(/\s+/g, " ")), h: document.getElementById("levels").offsetHeight, fond: getComputedStyle(document.getElementById("levels")).backgroundImage };
