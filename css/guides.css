@@ -1,7 +1,7 @@
 /* Guides pédagogiques (js/guides.js) : étagère, lecteur de PDF, sommaire et recherche */
 .gp-shelf{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
 .gp-shelf li{display:flex;flex-direction:column;background:#fff;border:1px solid #d5e4f8;border-radius:18px;overflow:hidden}
-.gp-card{flex:1;display:flex;flex-direction:column}.gp-card img{display:block;width:100%;height:auto;aspect-ratio:.72;object-fit:cover;object-position:top;border-bottom:1px solid #e4edf8;background:#fff}
+.gp-card{flex:1;display:flex;flex-direction:column}.gp-card img{display:block;width:100%;height:auto;aspect-ratio:.708;object-fit:contain;object-position:bottom;border-bottom:1px solid #e4edf8;background:#fff}
 .gp-card span{display:grid;gap:3px;padding:14px 18px 10px}.gp-card b{font-size:27px;line-height:1.1;color:#031f5c}.gp-card small{font-size:16px;line-height:1.3;color:#48618f}.gp-card em{font-style:normal;font-weight:700;color:#0f5fd8;font-size:16px}
 .gp-card:hover b{color:#024fd9}.gp-dl{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-top:1px solid #e4edf8;font-weight:700;font-size:16px}.gp-dl:hover{background:#eef5fe}
 .gp-dl svg,.gp-get svg{width:20px;height:20px}.gp-more{margin-top:30px!important}

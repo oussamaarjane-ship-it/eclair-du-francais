@@ -1,4 +1,4 @@
-"""Guides pédagogiques : PDF des auteurs -> guides/<niveau>.pdf (repères de coupe cachés), couvertures et data/guides.json.
+"""Guides pédagogiques : PDF des auteurs -> guides/<niveau>.pdf (repères de coupe cachés), couvertures (gardées si elles existent : ce sont les vraies, envoyées par l’auteur) et data/guides.json.
 Usage : python3 outils/guides.py DOSSIER   (DOSSIER contient ps.pdf, ms.pdf, gs.pdf, cp.pdf, ce1.pdf, ce2.pdf, cm1.pdf, cm2.pdf, ce6.pdf ; un fichier absent est ignoré)
 Pour ajouter un niveau : relever la première page de chaque semaine dans SEMAINES. Le script vérifie que « Semaine n » est bien écrit sur la page."""
 import json, pathlib, re, sys
@@ -52,7 +52,7 @@ def main(src):
                    "trame": [n for n, t in enumerate(texts, 1) if re.search(r"(?i)trame méthodologique (unité|ud?)|UD3 Semaine 3|Durée Act", t)]}
         if lv in TEINTES: colorer(d, lv)
         px = d[0].get_pixmap(clip=d[0].trimbox, dpi=110); (ROOT / "media/ui/guides").mkdir(parents=True, exist_ok=True)
-        Image.frombytes("RGB", (px.width, px.height), px.samples).resize((420, round(420 / out[lv]["ratio"])), Image.LANCZOS).save(ROOT / f"media/ui/guides/{lv}.webp", quality=82, method=6)
+        if not (ROOT / f"media/ui/guides/{lv}.webp").is_file(): Image.frombytes("RGB", (px.width, px.height), px.samples).resize((420, round(420 / out[lv]["ratio"])), Image.LANCZOS).save(ROOT / f"media/ui/guides/{lv}.webp", quality=82, method=6)
         for p in d: p.set_cropbox(p.trimbox)
         d.set_metadata({"title": f"Guide pédagogique {lv.upper()} · L’Éclair du français"})
         o = ROOT / f"guides/{lv}.pdf"; o.parent.mkdir(exist_ok=True); d.save(o, garbage=4, deflate=True, use_objstms=1)
