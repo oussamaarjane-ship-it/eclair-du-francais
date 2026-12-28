@@ -1,0 +1,173 @@
+/* L'Éclair du français • La bibliothèque. Charger après les styles de l'accueil. */
+#levels.band {
+  --rayon: 54%;
+  --gauche: 28.2%;
+  --bois: clamp(9px, .83vw, 17px);
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+  padding: 5.6vw 0 10.4vw;
+  background: #efddc8 url("../media/ui/bibliotheque.webp") 57% 50% / cover no-repeat;
+}
+#levels .band-head, #levels #levelGrid.library {
+  width: var(--rayon);
+  max-width: none;
+  margin: 0 0 0 var(--gauche);
+  padding: 0;
+}
+#levels .band-head {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  gap: .3vw;
+  margin-bottom: 1.8vw;
+}
+#levels #levelsTitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.05vw;
+  margin: 0;
+  font: 900 max(27px,2.86vw)/1.12 var(--round);
+  letter-spacing: -.035em;
+  color: #142e58;
+  text-shadow: 0 1px 1px #fff7;
+}
+#levels #levelsTitle::before, #levels #levelsTitle::after {
+  content: "";
+  width: 4.3vw;
+  height: .77vw;
+  background: linear-gradient(90deg, #a56d3466, #955c26);
+  clip-path: polygon(0 45%, 80% 45%, 90% 0, 100% 50%, 90% 100%, 80% 55%, 0 55%);
+}
+#levels #levelsTitle::after { transform: rotate(180deg); }
+#levels .band-head::after {
+  content: "Touche ton niveau pour ouvrir le manuel.";
+  font: 700 max(14px,1.15vw)/1.38 var(--read);
+  color: #354660;
+}
+#levels #levelGrid.library {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 2.85vw 0;
+  isolation: isolate;
+}
+#levels #levelGrid > .lib-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-width: 0;
+  min-height: 44px;
+  gap: 1.03vw;
+  padding: 0;
+  border: 0;
+  border-radius: .45rem;
+  background: none;
+  box-shadow: none;
+  color: #142e58;
+  text-decoration: none;
+  transform: none;
+  overflow: visible;
+  -webkit-tap-highlight-color: #21487923;
+}
+/* Un seul support par ligne. Les trois liens restent indépendants. */
+#levels #levelGrid > .lib-card:nth-child(3n + 1)::after {
+  content: "";
+  position: absolute;
+  left: -2%;
+  bottom: calc(-1 * var(--bois) + 1px);
+  width: 304%;
+  height: var(--bois);
+  border-radius: 2px 2px 3px 3px;
+  background:
+    linear-gradient(180deg, #6b381c55, #ffdea462 22%, #ffeac898 26%, #56200430 37%, transparent 62%, #5d260873 94%, #552405aa),
+    repeating-linear-gradient(1deg,transparent 0 2px,#52180015 3px,transparent 4px),
+    linear-gradient(90deg,#bc7438,#d7995b 23%,#a9612d 44%,#be7739 66%,#ae652b 82%,#87451a);
+  box-shadow: 0 2px 2px #421b0640, .35vw .8vw .85vw -.3vw #54260763;
+  pointer-events: none;
+  z-index: -1;
+}
+#levels #levelGrid .lib-card img {
+  flex: none;
+  display: block;
+  align-self: flex-end;
+  width: 6.94vw;
+  height: auto;
+  border-radius: 1px 3px 3px 1px;
+  transform-origin: 50% 100%;
+  box-shadow: -.12vw 0 #ffffffaf, -.24vw 0 var(--c), -.3vw 0 1px #3d2f29,
+    0 2px 2px #29160363, .3vw .35vw .52vw -.14vw #37200e6b;
+}
+#levels #levelGrid .lib-txt { width: 8.45vw; gap: .4vw; }
+#levels #levelGrid .lib-txt b {
+  font: 900 max(23px,2.26vw)/1.1 var(--round);
+  color: #152e51;
+  letter-spacing: -.032em;
+  -webkit-text-stroke: .02em currentColor;
+}
+#levels #levelGrid .lib-txt > span {
+  font: 700 max(13px,.99vw)/1.28 var(--read);
+  color: #2f4057;
+  text-wrap: pretty;
+}
+#levels #levelGrid .lib-card:focus-visible {
+  outline: 3px solid #113967;
+  outline-offset: 3px;
+}
+#levels #levelGrid .lib-card:is(:focus-visible,:active) b { text-decoration: underline; }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  #levels #levelGrid .lib-card img { transition: transform 180ms ease-out; }
+  #levels #levelGrid .lib-card:hover img, #levels #levelGrid .lib-card:focus-visible img {
+    transform: translateY(-4px) scale(1.035);
+  }
+}
+/* La tablette conserve les trois rangées. Le texte long reste accessible. */
+@media (max-width: 1120px) {
+  #levels.band { --rayon: 62%; --gauche: 19%; background-position: 78% 50%; padding: 7.8vw 0 12vw; }
+  #levels #levelGrid.library { row-gap: 3.35vw; }
+  #levels #levelGrid .lib-card img { width: 8.1vw; }
+  #levels #levelGrid .lib-txt { width: 9.8vw; }
+}
+@media (max-width: 960px) {
+  #levels.band { --rayon: 71%; --gauche: 14.5%; background-position: 70% 50%; padding: 8.6vw 0 13vw; }
+  #levels #levelGrid .lib-txt { width: 11.4vw; }
+  #levels #levelGrid .lib-card img { width: 9.15vw; }
+  #levels .band-head { margin-bottom: 2.3vw; }
+}
+@media (max-width: 740px) {
+  #levels.band {
+    --rayon: 82%;
+    --gauche: 9%;
+    padding: 16vw 0 23.4vw;
+    background-image: url("../media/ui/bibliotheque-mobile.webp");
+    background-position: center;
+  }
+  #levels .band-head { gap: 1vw; margin-bottom: 5vw; }
+  #levels #levelsTitle { font-size: 6.9vw; }
+  #levels #levelsTitle::before, #levels #levelsTitle::after { width: 6vw; height: 1.1vw; }
+  #levels .band-head::after { font-size: max(13px,3.55vw); }
+  #levels #levelGrid.library { row-gap: 6.8vw; }
+  #levels #levelGrid > .lib-card { flex-direction: column-reverse; gap: 1.4vw; }
+  #levels #levelGrid .lib-card img {
+    width: 20.15vw;
+    align-self: center;
+    box-shadow: -1px 0 #fff8,-2px 0 var(--c),-3px 0 1px #523a2f,0 2px 2px #2815054d,3px 3px 6px #37200e57;
+  }
+  #levels #levelGrid .lib-txt { width: auto; text-align: center; }
+  #levels #levelGrid .lib-txt b { font-size: 5.35vw; }
+  #levels #levelGrid .lib-txt > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+    white-space: nowrap;
+  }
+}
+@media (forced-colors:active) {
+  #levels.band { background-image: none; }
+  #levels #levelGrid .lib-card:focus-visible { outline-color: Highlight; }
+}
