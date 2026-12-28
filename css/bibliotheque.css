@@ -171,3 +171,35 @@
   #levels.band { background-image: none; }
   #levels #levelGrid .lib-card:focus-visible { outline-color: Highlight; }
 }
+
+/* Le décor sans coupure : la bibliothèque touche le paysage, et son parquet (outils/parquet.py)
+   descend sous « Le voyage du cartable volant » jusqu’au bas de la page. */
+#home { overflow: clip; }
+#home .wave { display: none; }
+#levels.band { position: relative; }
+#levels.band::after {
+  content: "";
+  position: absolute;
+  top: calc(100% - 2.05vw);
+  left: 0;
+  right: 0;
+  height: 2400px;
+  background: url("../media/ui/bibliotheque-sol.webp") 57% 0 / 107.5vw auto no-repeat, linear-gradient(#0000 300px, #a57a57 300px);
+  pointer-events: none;
+}
+#home > .vy-band, #home > .foot { position: relative; z-index: 1; }
+#home .vy-promo {
+  background: #fff7e9a6;
+  border: 1px solid #fff9;
+  box-shadow: 0 14px 30px -14px #4a220a80;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+}
+#home .vy-promo-txt small { color: #7a3f00; }
+#home .vy-promo-txt span { color: #263a63; }
+body:not(.only-work) #home > .foot { margin-top: 0; border-top: 0; color: #2a1405; font-weight: 600; }
+body:not(.only-work) #home > .foot :is(a, button) { color: #0c1838; }
+@media (max-width: 740px) {
+  #levels.band::after { top: calc(100% - 4.6vw); background: url("../media/ui/bibliotheque-sol-mobile.webp") 50% 0 / 100.5vw auto no-repeat, linear-gradient(#0000 300px, #a57a57 300px); }
+}
+@media (forced-colors:active) { #levels.band::after { display: none; } }
