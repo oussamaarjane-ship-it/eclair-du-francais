@@ -84,9 +84,9 @@ body.only-work,.only-work #home{background:#123f43}
  .only-work .foot{padding-top:58px;background-size:240% 100%}
 }
 
-/* Cahiers d’activités (#cahiers) : les cahiers pendent à une corde, dans le paysage de l’accueil */
-.bb:has(.ca-livres){overflow-x:clip;background:linear-gradient(#0052d8,#0052d800 24%),url(../media/ui/atlas.webp) 50% 100%/auto calc(100% - 60px) no-repeat,#0a5be0}
-.bb:has(.ca-livres) .bb-head{text-align:center}.bb:has(.ca-livres) h1{color:#fff}.bb:has(.ca-livres) .ca-tete p{color:#fff}
+/* Cahiers d’activités (#cahiers) : les cahiers pendent à une corde, au-dessus de la mer (photo : crédit dans #voyage/photos) */
+.bb:has(.ca-livres){overflow-x:clip;background:#2f7fe0 url(../media/ui/cahiers-mer.webp) 50% 100%/cover no-repeat}
+.bb:has(.ca-livres) .bb-head{text-align:center;text-shadow:0 2px 10px #04206099}.bb:has(.ca-livres) h1{color:#fff}.bb:has(.ca-livres) .ca-tete p{color:#fff}
 .ca-livres{position:relative;align-content:start;padding-top:clamp(54px,8vh,84px)}
 .ca-livres::before{content:"";position:absolute;left:50%;top:calc(clamp(54px,8vh,84px) - 42px);width:100vw;height:80px;margin-left:-50vw;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 80' preserveAspectRatio='none'%3E%3Cpath d='M0 4Q500 72 1000 4' fill='none' stroke='%23f4e3c1' stroke-width='5' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 0/100% 100%}
 .ca-livres .bb-cell::before,.ca-livres .bb-cell::after{content:none}
@@ -95,7 +95,7 @@ body.only-work,.only-work #home{background:#123f43}
 .bb-book.ca-book:is(:hover,:focus-visible){transform:rotate(0) scale(1.03)}
 .bb-book.ca-book::after{content:"";position:absolute;z-index:5;inset:-32px 14% auto;height:58px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 58'%3E%3Crect x='3' y='2' width='9' height='54' rx='3' fill='%23e2a35c' stroke='%23a86a2b'/%3E%3Crect x='14' y='2' width='9' height='54' rx='3' fill='%23d2904a' stroke='%23a86a2b'/%3E%3Crect x='1' y='22' width='24' height='6' rx='2' fill='%238d98a8'/%3E%3C/svg%3E") 0 0/26px 58px no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 58'%3E%3Crect x='3' y='2' width='9' height='54' rx='3' fill='%23e2a35c' stroke='%23a86a2b'/%3E%3Crect x='14' y='2' width='9' height='54' rx='3' fill='%23d2904a' stroke='%23a86a2b'/%3E%3Crect x='1' y='22' width='24' height='6' rx='2' fill='%238d98a8'/%3E%3C/svg%3E") 100% 0/26px 58px no-repeat;pointer-events:none}
 .ca-nom{width:max-content;margin:auto;padding:8px 22px;border-radius:99px;background:#fff;font-size:clamp(19px,1.6vw,26px);box-shadow:0 4px 10px #04206044}
-@media(max-width:899px){.bb:has(.ca-livres){background:linear-gradient(#0146de,#0b63e6 60%,#1a7cee00 80%),url(../media/ui/atlas-mobile.webp) 50% 100%/max(100%,480px) auto no-repeat,#1a7cee}
+@media(max-width:899px){
  .ca-livres{gap:104px 0;padding-top:50px}.ca-livres::before{content:none}.ca-livres .bb-cell:nth-child(n){top:0}
  .ca-livres .bb-cell::before{content:"";inset:-22px -30px auto;height:5px;border-radius:0!important;background:#f4e3c1}.bb-book.ca-book{--h:min(48vw,340px)}.bb-book.ca-book::after{background-size:20px 45px;height:45px;inset:-34px 14% auto}}
 
