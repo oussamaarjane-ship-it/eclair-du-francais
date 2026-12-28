@@ -295,7 +295,7 @@ const libImg = src => `<img src="${esc(src)}" alt="" width="480" height="679" lo
 function renderLibrary(){
   $("levelGrid").innerHTML = LEVELS.map(l => `<a class="lib-card" href="${esc(levelHref(l))}" style="--c:${esc(l.color||"#2457f0")}">
       ${l.projets?`<span class="lib-pile">${[l.cover,...l.projets].map(libImg).join("")}</span>`:libImg(l.cover)}
-      <span class="lib-txt"><b>${esc(l.name)}</b><span>${esc(l.grade)}</span></span>
+      <span class="lib-txt"><b>${esc(l.name)}</b><span>${esc(l.grade.replace(" ·","\u00a0·"))}</span></span>
     </a>`).join("");
 }
 /* Un manuel : reprendre sa lecture ou choisir une unité. */
