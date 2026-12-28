@@ -1,0 +1,370 @@
+nom=CE1, cahier 2
+unites=4 Mon environnement, mon avenir 8-39 ; 5 Ma santé, mon trésor 40-71 ; 6 Les voyages 72-107
+=8
+1 F 3 # k?
+4 w _
+=9
+0 z # w ~Je suis passée entre les racines des jacinthes, des renoncules d’eau, des cressons bleus. J’ai vu danser les truites sauvages dans le courant, les libellules légères et aériennes, les grenouilles luisantes et vertes. J’ai même failli finir dans le ventre d’un chamois lorsqu’il est venu boire à mon passage.
+9 c"J’écris le texte dicté." w _
+=10
+1 F 2 3
+4 F 5 6
+=11
+0 w _
+9 w _
+=12
+0+2 c"J’écris mon premier jet." F 1
+=13
+0+2 c"J’écris mon deuxième jet." F 1
+=14
+1 F 3 # k?
+4 w _
+=15
+0 z # w ~Un beau jour, alors qu’une troisième rivière encore plus grosse nous eut rejointes, nous sommes, mes amies et moi, devenues « fleuve » profond et fort, sous les grands ponts, traversant des plaines infinies, arrêté parfois par un barrage et franchissant les écluses. Nous continuions inlassablement ce long voyage, en compagnie de gros poissons, des carpes, des brochets, des sandres…
+12 c"J’écris le texte dicté." w _
+=16
+1 w _
+7 w _
+=17
+0 w _
+13 w jardinier/le jardinier/il est jardinier ; coiffeur/le coiffeur/il est coiffeur ; vétérinaire/la vétérinaire/elle est vétérinaire ; policier/agent de la circulation/agent de police/gendarme/le policier ; mécanicien/le mécanicien/garagiste/il est mécanicien
+=18
+2 ts Le_chien_de_notre_voisin ; Le_bouquet_de_fleurs ; ma_vieille_amie ; Anouar ; Réda_et_Amine ; Nous
+9 w ~La goutte d’eau ; Nous ; ~Les élèves ; ~Les gouttes d’eau ; Tu
+16 l 2 5 6 3 4 1
+=19
+2 X 60 250 c"Barre l’intrus dans chaque liste :" # tb sous ; car ; Pour
+2 X 250 577 c"Remplace le groupe nominal sujet par un pronom." # w Nous apprenons à respecter la nature./Nous ; Vous choisissez de beaux livres./Vous ; Elles portent de belles robes./Elles ; Elle va à l’école./Elle ; Elle raconte son histoire./Elle
+15 ts Écoutent-ils ; il ; Vous ; je ; Tu ; Elles
+20 c"Trouve le sujet dans chaque phrase en posant la question : « Qui est-ce qui… ? » et en répondant par « C’est… qui »." w ! ; Amal ; Julien ; se couche à 20 heures ; le chat qui attrape la souris
+=20
+2 w et ; est ; est ; et ; est
+8 w et ; et ; est ; est ; et ; est
+14 w ~Aujourd’hui, le ciel est caché. Réda et ses frères jouent dans le jardin. Réda est tombé et il pleure. Il s’est blessé au genou. À la maison, sa maman le soigne et lui offre du chocolat et une histoire amusante.
+=21
+2 s erreur ; faute ; gaffe | malfaisant ; méchant ; mauvais | marcher ; se promener ; se balader
+8 w ~observer ; ~beau ; ~doucement ; ~écolier ; ~drôle
+15 X 60 330 # l 3 4 1 5 6 2
+15 X 330 577 # w ~goûter, savourer, déguster, avaler, s’alimenter ; _ ; ~dire, déclarer, annoncer, bavarder
+=22
+1 F 4 # k?
+5 w _
+=23
+0 z # w ~Lors de l’incinération, les sacs en plastique libèrent des produits hautement toxiques pour l’environnement et cancérigènes. Pourtant, près de la totalité de ces milliards de sacs ne seront utilisés qu’une seule et unique fois. Dans la plupart des cas, leur durée d’utilisation n’excède pas quelques heures.
+10 c"J’écris le texte dicté." w _
+=24
+1 w _
+8 w _
+=25
+0 w _
+11 w ~C’est le printemps. ; _
+=26
+1 w _
+8+2 teL 11 13
+14 w _
+=27
+0 te Trace ; Coche ; souligne ; Entoure ; Barre ; Encadre ; Colorie ; Surligne ; Relie ; Ecris
+11 w _
+=28
+2 ts aiment_beaucoup_leurs_enfants ; se_cache_derrière_l’arbre ; partagez_votre_exposé ; allons_organiser_une_fête ; a_quitté_la_salle
+8 w ~aiment, se cache, partagez, allons organiser, a quitté
+10 w _
+15 q # w ~Les animaux ne sont pas en danger. ; ~Elles ne participent pas au carnaval. ; ~Vous n’allez jamais au zoo. ; ~Le parcours de la goutte d’eau n’est pas facile. ; ~Certains animaux ne disparaissent pas de la faune terrestre.
+21 w _
+=29
+2 w Nous avons des motifs de protéger la nature. ; Ils ont une grande responsabilité. ; Tu as bien compris la leçon. ; Vous avez organisé une fête. ; J’ai un rendez-vous avec le dentiste.
+14 w ai ; ont ; a ; avons ; avez
+20 w _
+=30
+2 w Il a mal à la gorge. ; L’homme a une grande responsabilité envers la nature. ; Imane a de bonnes notes, son papa l’encourage à faire des lectures. ; Il est à l’aéroport, il a une jolie valise.
+12 c"Entoure chaque « a » qui doit prendre un accent :" te a#2 ; a#4 ; a#5 ; a#8
+20 w à ; a ; a ; a ; à ; À/A ; à
+=31
+2 w ~grand / petit - à gauche / à droite - en haut / en bas - près / loin - sur / sous
+5 w méchant/mauvais ; détester/haïr ; ennemi ; impoli/malpoli ; beau/joli
+12 w ~Tibili est un petit garçon, il rit du matin au soir. Il court et joue toute la journée. Il pleurerait même la nuit s’il ne tombait pas de sommeil. # F 14
+15 tbP partir ; gentil ; salir
+=32
+0 .
+1 c"Je lis le texte : Quelles matières peut-on recycler ?" v
+16 .
+18 v
+=33
+0 w _
+10 w _
+15 w ! ; ~les déchets ; ~les gaz à effet de serre ; ~des déchets (textiles, pneus, produits électroniques) ; ~les déchets
+=34
+1 trs On ; Les_déchets ; Le_recyclage ; Les_gaz_à_effet_de_serre | peut_recycler_les_déchets ; doivent_être_triés ; réduit_les_gaz_à_effet_de_serre ; causent_le_réchauffement_climatique
+6 w Certaines usines ; jettent leurs ordures dans la rivière ; Les déchets électroniques ; sont très dangereux ; Mes amis et moi ; apprenons à recycler les produits
+13 w ~Maman prépare le dîner. ; ~Elles s’occupent de leurs enfants. ; ~Tu manges une pomme.
+20 w _
+=35
+1 ts il ; Elle ; Ils ; nous ; Vous
+7 w ont ; a ; avez ; avons
+12 l 2 4 1 3
+17 w _
+24 w _
+=36
+1 w est ; et ; et ; est ; est ; et
+5 w a ; à ; À/A ; à ; à ; a ; à
+9 w ~Meriam et sa sœur participent à une compétition du meilleur recyclage. Elles vont à la plage pour chercher des déchets et des ordures. Elles les mettent dans un grand sac pour les laver à la maison. Meriam a beaucoup d’idées, elle demande l’aide de sa sœur.
+=37
+1 l 3 4 2 1
+6 w monter ; parler ; se réveiller ; reculer ; échouer/rater ; mourir ; entrer ; pleurer
+11 w ~immense ; ~méchant ; ~gentil ; ~se promener ; ~malin ; ~voir
+15 w laide/moche ; sales/polluées ; sort ; malheureux/triste ; blanches
+21 tbP gagner ; beau ; polluée
+=38
+0 q
+=39
+0 q
+=40
+1 F 3 # k?
+4 w _
+=41
+0 z # w ~Notre santé est importante car elle nous facilite la réalisation de nos buts dans la vie. Pour cette raison, nous devons savoir ce qu’il convient de faire pour rester en bonne santé. Notre santé peut ne pas toujours être parfaite.
+9 c"J’écris le texte dicté." w _
+=42
+1 F 2 3
+4 F 5 7
+=43
+0 w _
+12 w gâteau ; chapeau ; sport ; port ; natation ; station
+=44
+0+2 c"J’écris mon premier jet." F 1
+=45
+0+2 c"J’écris mon deuxième jet." F 1
+=46
+1 F 3 # k?
+4 w _
+=47
+0 z # w ~Des études ont montré que le manque de sommeil affaiblit la capacité des élèves à gérer leurs émotions. D’autres encore ont constaté que les jeunes qui ont des problèmes de sommeil sont plus enclins aux troubles de l’humeur et à la dépression.
+9 c"J’écris le texte dicté." w _
+=48
+1 w _
+9 w _
+=49
+0 w _ ; ! ; _ ; ! ; _ ; _
+9 w ~C’est le diabète. ; _
+=50
+2 te Leur ; Les ; Le ; la ; Sa ; mon ; Ces
+9 w Le/Sa ; Les ; La/Sa ; La/Sa ; les
+16 tes Cette ; La ; Les ; mes | année ; maîtresse ; classes ; cour ; groupe ; camarades
+21 w ~La ; ~ses ; ~Mon ; ~Ses
+=51
+2 te es ; êtes ; est ; suis ; sommes ; sont
+4 l 2 6 4 1 5 3
+12 te( est ; sont ; es ; sommes # w Il est beau. ; Elles sont gentilles. ; Tu es le premier. ; Nous sommes en classe.
+17 w a ; sont ; est ; ont
+=52
+2 w Ils ont des exercices à faire. ; Ont-ils des problèmes de santé ? ; On peut faire du sport trois fois par semaine. ; On doit se coucher tôt et se réveiller tôt. ; Elles ont préparé un plat équilibré.
+13 w on ; ont ; on ; on ; ont ; ont
+21 w ~Ces jeunes adolescents ont mis une musique très forte, cela a dérangé les voisins. Ils ont sonné à la porte. On leur a demandé de baisser le volume. Les jeunes ont refusé. Alors les voisins ont appelé la police.
+=53
+2 w le rayon/rayon/un rayon ; la glace/glace/une glace ; le grain/grain/un grain
+15 w la puce/puce/une puce ; le sol/sol/un sol ; le col/col/un col
+27 w Le joueur a reçu un coup./a reçu un coup/a reçu/reçu ; Son père a pêché un poisson./a pêché un poisson/a pêché/pêché ; J’ai utilisé mon stylo vert pour corriger./J’ai utilisé/utilisé ; Il a mangé son goûter à 10 heures./a mangé/mangé
+=54
+1 F 4 # k?
+5 w _
+=55
+0 z # w ~L’épanouissement d’un enfant passe en effet par son bien-être physique, mais aussi mental. Le sport a de nombreuses vertus, à vous de savoir adapter le sport que vous voulez en fonction de sa personnalité et de ses envies et besoins bien-sûr.
+8 c"J’écris le texte dicté." w _
+=56
+2 w _
+9 w _
+=57
+0 w _ ; _ ; _ ; ! ; _ ; _
+13 w ~Il s’agit des arts martiaux (judo, karaté, taekwondo…). ; _
+=58
+1 w _
+9+2 teL 13
+15 w _
+=59
+0 te Prends ; Donne ; Compte
+3 w 2 ; 3 ; 1
+7 w ~Recopier les mots. ; ~Les classer par ordre alphabétique. ; ~Prendre son équerre. ; ~Tracer deux droites perpendiculaires. ; ~Souligner les verbes. ; ~Trouver leurs infinitifs. ; ~Les classer selon leurs groupes.
+20 w _
+=60
+2 x 1 2 4 7 9 10
+10 w ~Nawal, Londres, Titrite, Afrique, Maroc
+13 tsP Imane ; Sirine ; Pénicilline ; Doliprane ; Fès ; Marrakech
+18 te boussetta ; réda ; ahmed ; l’irlande ; imane ; younès ; ilyas ; merzouga ; otmane
+=61
+2 s sembler ; décliner ; demeurer ; améliorer ; confier | investir ; établir ; s’enrichir ; guérir ; raccourcir | couvrir ; fuir ; aller ; faire ; appartenir
+8 ts sert ; réfléchis ; entendons ; offre ; jouaient ; découvrent # w §3 ; §2 ; §3 ; §3 ; §1 ; §3
+16 w toussez ; tousser ; §1 ; veulent ; vouloir ; §3 ; remplis ; remplir ; §2 ; réussissons ; réussir ; §2
+27 w _
+=62
+2 w Ils sont arrivés à l’heure, chacun d’eux porte son sac. ; Elle met en ordre son armoire, puis elle sort avec ses amies, elles sont très contentes. ; Le papa est triste car son fils est malade. Les médecins sont inquiets. ; Ils sont en retard. Il prend vite son déjeuner et va vite les rejoindre.
+13 w sont ; sont ; son ; sont ; sont ; son ; son ; son ; Son ; sont
+23 w _
+=63
+2 w tente ; tante ; tente ; goutte ; goutte ; goûte ; signe ; signe ; cygne
+16 w col ; colle ; colle ; col
+22 tbP singe ; cool ; pion
+=64
+0 .
+1 c"Je lis le texte : L’obésité de l’enfant" v
+22 .
+24 v
+=65
+0 w _
+13 w _
+16 w _
+=66
+1 tse retard ; coiffeur ; Papa ; gants ; capot ; voiture ; famille ; chorale | son ; ses ; le ; la ; Ma ; une
+5 w ~La, une, les ; ~varicelle, maladie, enfants ; _ ; ~Ma, des, notre ; ~mère, aliments, santé ; _ ; ~Le, la ; ~médecin, ville ; ~Tawfik, Marrakech, Agadir
+15 w une/sa/la ; sa/la ; Son/Un ; la/sa/une ; un ; une ; des ; le/un ; son
+18 w ~nom commun (NC). La santé est un trésor. ; ~nom commun (NC). L’obésité est dangereuse. ; ~nom propre (NP). Paris est une grande ville. ; ~nom commun (NC). La tulipe est une belle fleur. ; ~nom commun (NC). Le sommeil est important.
+=67
+1 w est ; sommes ; sont ; es
+6 w irez ; aller ; §3 ; faisons ; faire ; §3 ; ai rangé ; ranger ; §1 ; cours ; courir ; §3
+12 l 2 4 1 3
+17 s écouter ; regarder ; deviner | agir ; grossir ; réunir | voir ; prendre ; partir ; aller ; craindre
+22 w _
+=68
+1 te( sont#1 ; ont ; son#2 ; sont#3
+5 c"Ces phrases sont-elles bien orthographiées ? Écris oui ou non." Q Ils sont très forts pour jouer ce match. = oui | Je te dirai sont secret si tu me promets de le garder. = non | Camille et Imane son mes meilleures amies. = non | Ils son capables de courir une longue distance. = non
+15 w ~Je te dirai son secret si tu me promets de le garder. Camille et Imane sont mes meilleures amies. Ils sont capables de courir une longue distance.
+=69
+1 w ~frapper, taper ; ~gagner contre, vaincre ; ~taper pour enlever la poussière ; ~emporter ; ~manger ; ~écrire
+14 tsP mère ; mer ; champ ; chant ; pot ; peau
+17 w mettre ; mètre ; maître
+22 w reine ; faire ; peau ; fin ; coups ; met ; sûr
+=70
+0 q
+=71
+0 q
+=72
+1 F 3 # k?
+4 w _
+=73
+0 z # w ~… Léa ne peut pas non plus compter sur ses parents pour jouer avec elle. La maman de Léa passe sa journée étendue sur une chaise longue et son papa aussi. Ils ouvrent les yeux seulement quand ils ont besoin du flacon de crème à bronzer. Les parents de Léa ne veulent pas non plus se baigner.
+10 c"J’écris le texte dicté." w _
+=74
+1 F 2 3
+4 F 6 7
+=75
+0 w _ ; _ ; ~les parents de Léa ; _ ; ~Léa ; ~douves
+13 w cuisine/la cuisine ; lecture/la lecture ; voyages/les voyages ; shopping/le shopping ; musique/la musique ; photo/la photo ; cinéma/le cinéma ; peinture/la peinture
+=76
+0+2 c"J’écris mon premier jet." F 1
+=77
+0+2 c"J’écris mon deuxième jet." F 1
+=78
+1 F 3 # k?
+4 w _
+=79
+0 z # w ~On voulait rester longtemps à Fès où l’on voit de si belles choses et où l’on entend de si belles histoires. Mais le jour du départ est arrivé. Pourtant, avant de prendre la route d’Ouezzane, M. Perret va rendre visite au correspondant local d’un journal de Casablanca qui connait bien Fès et sa région. Ce journaliste est aussi complaisant qu’érudit, et il accueille M. Perret en souriant.
+14 c"J’écris le texte dicté." w _
+=80
+1 w _
+9 w _
+=81
+0 w _ ; ! ; _ ; ! ; _ ; _
+10 w ~Ce sont les loisirs. ; _
+=82
+3 w féminin/f ; masculin/m ; féminin/f ; masculin/m ; masculin/m ; féminin/f ; masculin/m ; féminin/f
+12 c"Entoure les noms féminins et souligne les noms masculins." tes !Masculin ; !Féminin ; boulangerie ; armoire ; plage ; danse | lycée ; musée ; loisir ; soleil ; parasol ; chalet
+18 w ~ami, mouton, cuisinier, paysan
+22 w Un ; une ; Un ; une ; Un ; une ; Un ; une
+=83
+3 l 4 3 1 2
+8 w Nous ; Tu ; Ils/Elles
+12 w donne ; oubliez ; dansent ; mangeons ; cherche
+19 w aime ; verses ; souffle ; éclatent ; cherchent ; jouons ; récitent ; changeons ; travaillons ; se lève
+=84
+2 w leurs ; leur ; leurs ; leur ; leur ; leurs ; leur ; leurs ; leur ; leurs ; leurs ; leur
+20 w leur ; Leur ; Leurs ; leur ; leur
+=85
+2 w plusieurs ; en ; bien, donc/bien - donc/bien et donc/donc, bien ; sur ; quarante ; car
+9 c"Entoure les mots invariables et souligne les mots variables." tes !variables ; !invariables ; magnifiquement ; comme ; bientôt ; mille ; et ; hier ; doucement | manger ; sûr ; vous ; la ; doux ; lui ; magnifique
+20 te vite ; Demain ; bientôt ; poliment ; fort ; Hier ; correctement
+=86
+1 F 3 # k?
+4 w _
+=87
+0 z # w ~C’est le meilleur moyen pour empêcher le dépeuplement des campagnes, et pour enrayer l’exode vers les villes, constate M. Perret. Le jour où les paysans marocains se sentiront heureux sur leurs terres, ils ne voudront plus les abandonner.
+8 c"J’écris le texte dicté." w _
+=88
+1 w _
+8 w _
+=89
+0 w _
+10 w ! ; Marrakech/C’est Marrakech/Il s’agit de Marrakech/De Marrakech/C’est la ville de Marrakech ; _
+=90
+1 w _
+11 teL 15 16
+17 w _
+=91
+0 w _
+12 w ~Relever les verbes du 2e groupe. ; ~Écrire leurs infinitifs. ; ~Entourer les noms communs. ; ~Compléter par le déterminant qui convient. ; ~Souligner les mots invariables. ; ~Compléter le tableau. ; ~Entourer les mots qui ont une lettre muette. ; ~Tracer un carré ABCD de 4 cm de côté. ; ~Tracer la perpendiculaire à (CD) passant par le milieu de [CD]. ; ~Tracer un cercle de centre A et de 3 cm de rayon. ; ~Classer les noms selon le genre et le nombre. ; ~Entourer la marque du pluriel. ; ~Souligner la marque du féminin.
+=92
+2 x 0 2 5 7 8 10
+10 w ~cartes, loisirs, voyages, habitants, marocains, amis, bâtiments
+14 tsP frais ; détails ; plusieurs
+19 w _
+=93
+! 33 * => • Chaque année, les feuilles jaunissent en automne.
+3 w Tu définis le mot difficile./définis ; Vous ne désobéissez jamais à vos parents./désobéissez ; Le ciment durcit très vite./durcit ; Il fournit toujours les mêmes clients./fournit ; Nous gravissons lentement la côte./gravissons ; Les coureurs franchissent la ligne d’arrivée./franchissent ; Ce microscope grossit mille fois les objets./grossit ; Marie et toi vous divertissez devant un bon film./vous divertissez ; L’eau de la fontaine nous rafraîchit./rafraîchit ; Les arbres fruitiers fleurissent au printemps./fleurissent ; Saisis-tu l’explication du professeur ?/Saisis
+16 X 60 332 c"Réécris chaque phrase en changeant le sujet." # w réunissez votre famille à l’Aïd/réunissez votre famille à l’Aid/réunissez notre famille à l’Aid ; adoucissent la peau ; envahit les arbres ; nourrit son bébé de fruits et de légumes frais/nourrit votre bébé de fruits et de légumes frais ; choisissons souvent une pomme comme dessert ; jaunit en automne
+16 X 332 577 c"Complète avec les terminaisons qui conviennent." # w is ; issons ; issez ; is ; it ; issent ; it ; issons ; is ; issez ; it ; it
+=94
+2 w accent ; bas ; froid ; plomb ; matelas ; tricot
+10 w d ; t ; t ; s ; d ; s ; t ; t ; g ; t ; t
+18 teP un os ; un vis ; un as ; un bus ; un gang
+=95
+2 f coquillage ; ballon ; phare ; sable ; glace ; pelle ; poisson ; boisson ; seau ; chocolat ; sandales ; noix ; bouée ; plage ; soleil
+22 w ~la musique ; ~la lecture ; ~la photographie ; ~la peinture ; ~la pêche ; ~le jardinage ; ~la cuisine ; ~le skateboard
+=96
+0 .
+1 c"Je lis le texte : Par quel moyen voyager ?" v
+18 .
+19 v
+=97
+0 w _
+12 w _
+15 w _
+18 w ~romantique ; ~indépendant ; ~le moins cher
+=98
+1 s arrosoir ; sac ; coussin ; livre ; train ; chat | table ; ville ; odeur ; fleur ; frite ; fourmi ; école ; princesse ; fille ; infirmière
+8 x 6 10 12 16 18 21 26 28 32 33
+20 s lune ; lapin ; livre | jouets ; trousses ; loisirs ; télévisions ; couvertures
+26 ts bonnets ; couleurs ; enfants ; cailloux ; cultures ; traditions ; nations
+=99
+1 l 5 4 3 1 2
+7+2 tb( manges ; mangent ; regardont ; regardon ; marches ; marche # w Mourad mange une pizza. ; Nous regardons le film. ; Les bébés marchent à quatre pattes.
+15 ts bâtit ; nourrit ; rétrécit ; épaissit
+20 w Je/Tu ; Ils/Elles ; Je/Tu ; Il/Elle/On ; Il/Elle
+24 w fleurissent ; guérissez/guérirez ; hennissent ; mûrissent
+=100
+1 w leur ; leur ; leur ; leur ; leurs ; Leurs ; leur ; leur ; Leurs ; leur
+8 x 10 13 15 16 19 21 22
+26 w t ; s ; t ; s ; s ; p ; s ; t ; d ; t ; t ; s
+=101
+1 tbP décor ; joli ; gros ; grain
+6 ts encore ; chez ; alors ; demain ; à ; car ; loin ; jamais ; aussi ; vraiment
+10 w Zaynab est arrivée trop tôt. ; Mes clefs sont sous le fauteuil. ; Parle plus fort ! ; Je me brosse les dents après le repas. ; Mourad a beaucoup de jouets dans sa chambre. ; Elle habite près de la gare.
+18 w _
+=102
+0 c"Tu as participé à un voyage organisé que tu as beaucoup aimé. Raconte à tes camarades comment s’est passé le voyage. Quels sites as-tu visités ? Qu’est-ce que tu as admiré le plus ?" Q Raconte ton voyage.
+=103
+0 w _
+=105
+0 .
+1 c"Je lis le texte :" v
+5 w ~Le vent l’a emporté pendant qu’il dormait. ; ~C’est le chien du berger.
+9 w ~Dans une salle de classe : craie, verbes, camarades. ; ~Dans une chambre : lumière, oreiller. ; ~Dans un restaurant : menu, serveur, commande.
+=106
+2 X 60 322 c"Je lis à haute voix :" # v
+2 X 322 577 c"Lis attentivement le texte suivant." # v
+18+0 c"Replace les événements dans l’ordre chronologique : écris leur rang, de 1 à 6." Q Thomas fait ses devoirs. = 1 | Visite de l’orphelinat. = 6 | Thomas prépare une fiche de lecture. = 5 | Thomas donne les devoirs au professeur. = 3 | Les amis de Thomas viennent voir le match. = 4 | Thomas demande à ses amis de venir chez lui. = 2
+24 .
+=107
+! 0 ..e => e
+! 1 ..n => un
+! 1 camar..e => camarade
+0 c"Relis le travail de Réda et retrouve les lettres qui manquent :" w e ; m ; j ; v
+2 w ! ; ! ; ! ; ! ; ! ; ! ; ~Chaque matin, son papa le réveille, une longue journée l’attend. Aller chercher de l’eau avant de s’occuper du troupeau. C’est là où il rencontre d’habitude son meilleur ami Miloud.
+8 v

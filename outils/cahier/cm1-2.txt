@@ -1,0 +1,449 @@
+nom=CM1, cahier 2
+unites=4 Droits et devoirs de l’enfant 8-41 ; 5 L’environnement 42-75 ; 6 Les voyages 76-111
+=8
+1 k? # w _
+5 w _
+=9
+0 w _
+4 w _
+=10
+0 w _
+18 w _
+=11
+0 .
+2+4 ts gran-mère ; toujour ; cet ; cher ; avans ; jour#1 ; a ; voi ; rêve ; viens ; beaus # w ~Ma grand-mère nous raconte toujours cette histoire. Il s’agit d’une fille qui travaillait chez une famille très connue… Elle se levait avant l’aube tous les jours de la semaine. Souvent, elle apportait de l’eau dont dépend la vie dans cette maison. Un jour, sur son chemin pour la fontaine, à l’orée du bois, la fillette entendit distinctement une voix la suppliant : - Eh ! Petite fille, s’il te plaît libère-moi, je réaliserai tous tes rêves. Toute étonnée, la fille s’arrête et voit une jarre. La voix vient de cette jarre. Sans la moindre hésitation, la fillette s’approche, prend une pierre, casse la jarre et prend la fuite. Maintenant, elle habite dans un château et possède de beaux chevaux.
+=12
+0 w _
+=13
+0 w _
+=14
+1 w _
+=15
+! 0 enAfrique? => en Afrique ?
+! 26 * => horribles et d’une violence terrible. Enlevé et vendu comme esclave dans une ferme, Amadou
+0 w D ; A ; B ; E ; C
+18 .
+19 te @20-21 seul ; grand ; fier # w garçon/un garçon
+24 te @25-28 Enlevé ; vendu ; Maltraité ; celui-ci # k 0
+=16
+0 .
+3+2 c"Écris le verbe qui manque. Regarde le travail fait par les élèves sur la page. Verbes : barre, colorie, encadre, numérote, souligne, trace, utilise" Q … les articles dans cette phrase. = Souligne | … le dernier mot de la phrase. = Souligne | … le premier mot de la phrase. = Encadre | … le carré. = Colorie | … les figures de la gauche vers la droite. = Numérote | … dans cette liste deux villes dont les noms commencent par M. = Encadre | … un triangle. = Trace | … un dictionnaire ou un livre de géographie. = Utilise | … uniquement les villes qui ne sont pas françaises. = Barre
+22 .
+23 w ~Range ces mots dans l’ordre alphabétique. ; ~Classe ces animaux dans le tableau.
+=17
+0 .
+1 w toilettes ; portefeuille ; eau ; besoin ; égalité ; combat ; usage
+14 w ~à côté ; ~l’école ; ~Les enfants ; ~absent ; ~expliqué ; ~hier ; ~camarade ; ~une voiture ; ~ballon ; ~rue ; ~route ; ~faire ; ~traverser ; ~dangereux ; ~conseil ; ~respecter ; ~la vitesse ; ~les enfants ; ~séance
+=18
+1 w La ; l’ ; L’ ; le ; l’ ; le ; la ; la ; la ; La
+7 teP vélo ; casque ; autocar ; train
+9 tesP voiture ; route ; règles ; trottinettes | trottoir ; piétons ; panneaux ; conducteurs ; bus ; espace ; feu ; scooter
+12 teP classe ; Turquie ; hésitation ; écolière ; brebis ; faim
+15+2 c"Indique si les noms soulignés sont masculins ou féminins." w masculin ; féminin ; féminin
+20 w féminin ; masculin ; masculin ; féminin ; féminin ; féminin
+23 w _
+=19
+3 ts ont_fini ; se_sont ; amusés ; a_dit ; sommes_montés ; a_laissé ; a_aimé ; a_ravi ; a_abandonné # E # w finir, s’amuser/finir, amuser/finir et s’amuser ; dire, monter/monter, dire/dire et monter ; laisser ; aimer ; ravir ; abandonner
+10 w &continué/travaillé/tracé ; &rempli/sali/réussi ; &continué/travaillé/tracé ; &rempli/sali/réussi ; &continué/travaillé/tracé ; &rempli/sali/réussi
+18 w as rempli le panier/Tu as rempli le panier ; a sali les mains/Elle a sali les mains ; ai obéi/J’ai obéi ; avez grandi si vite/Vous avez grandi si vite
+23 w Elles ont peiné deux ans dans cette maison. ; Vous vous êtes ennuyés à faire le ménage./Vous vous êtes ennuyées à faire le ménage. ; Ils ont rencontré d’autres esclaves. ; Nous avons beaucoup maigri. ; Vous avez aimé chaque moment passé ensemble.
+30 w La cuisinière a préparé un délicieux gâteau. ; Antoine et moi avons choisi de quitter ce pays./Nous avons choisi de quitter ce pays.
+33 w ~Le chat a sursauté. ; ~Elle a demandé un livre. ; ~Il a pâli de peur. ; ~J’ai choisi un cadeau.
+=20
+! 5 * => 2- Écris, entre parenthèses, le mot qui te permet de trouver la lettre muette que tu écriras :
+1 c"Entoure les noms et les adjectifs qui se terminent par une consonne muette." te grand ; jus ; accord ; L’enseignant ; compétent ; mieux
+5 w l ; t ; gentille ; droite ; t ; inquiète ; s ; t ; reposer/reposant/reposante ; alphabétique/alphabétiser ; t ; documentaire/documenter/documentation
+10 w acheter/acheteur/acheteuse ; partir/départir/partie/départager ; nette/nettement/nettoyer/netteté/nettoyage ; assise ; lente/lentement/lenteur ; jeter/jetable/jetée
+17 w Sourde ; d ; Courte ; t ; Lourde ; d ; Contente ; t ; Froide ; d
+23 w t ; correcte ; t ; d ; seconde ; d ; s ; anglaise ; s
+=21
+1 tbP bon ; déplacement ; vrai ; copain
+6 ts puis ; presque ; plus ; parfois ; paisiblement ; dangereusement ; calmement ; tellement ; aujourd’hui ; aussi ; après ; assez ; d’abord ; trop ; très ; tôt ; toujours ; tout_à_coup ; tard
+11 c"Souligne les adverbes quand il y en a (sans la négation « ne … pas »)." ts encore ; juste ; bien ; Avant-hier ; très ; vite ; déjà ; assez ; !ne ; !pas ; !quand
+18 w Les enfants du maître préfèrent la musique à la lecture des livres. ; ~Les cours commencent lorsque la famille fait la sieste. (Il n’y a pas d’adverbe.) ; ~Pour écrire, la petite devrait suivre les explications du professeur et s’entraîner. ; Elle était heureuse.
+28 w ! ; quand ; tout de suite/dehors ; Ne ; plus ; ici/dehors ; dehors/ici ; chaudement ; très ; mieux ; facilement ; parfaitement
+=22
+1 k? # w _
+5 w _
+=23
+0 w _
+4 w _
+=24
+1+2 w Droit à la protection de la dignité des migrants ; Devoir d’accepter l’autre/Devoir de tolérer ; Devoir de tolérer/Devoir d’accepter l’autre ; Droit à l’éducation ; Devoir d’être gentil avec autrui ; Droit à une égalité et aux activités récréatives ; Devoir de ne pas gaspiller la nourriture
+=25
+0 c"Dictée négociée : j’écris le texte." w _
+=26
+1 w _
+=27
+0+0 c"Lis chaque passage, puis réponds." w ! ; _ ; ! ; _ ; _ ; ! ; _ ; _ ; _
+=28
+3 v
+26 w _
+27 x 2 3 6 8 9? 10? 11 14
+=29
+2+2 v
+18 .
+=30
+1 ts parents ; filles ; doigts ; crevettes ; mois ; ouvrières ; yeux
+7 w note/une note ; mari/un mari ; dos/un dos ; bateau/un bateau ; mal/un mal ; région/une région ; cousine/une cousine ; rail/un rail
+12 w rêves ; choix ; milieux ; problèmes ; travaux ; maladies
+! 24 existent => existe
+19 w Il y a des enfants qui gardent des troupeaux. ; Ceux-ci ne jouent que rarement à des jeux très primitifs. ; Il existe également des garçons qui tannent des peaux./Il existent également des garçons qui tannent des peaux. ; Penses-tu que ces cas brossent leurs cheveux chaque matin ?
+=31
+2 w Tu as eu très envie de réussir./Tu as eu ; Ils ont été contre l’idée de leur ami./Elles ont été contre l’idée de leur ami./Ils ont été/Elles ont été ; J’ai eu une autre chance./J’ai eu ; Vous avez été si tristes./Vous avez été si triste./Vous avez été
+11 w Le petit garçon a toujours été souriant./Le petit garçon a été toujours souriant. ; Tu as eu de grands rêves. ; Vous avez été très intelligents. ; Elles ont eu de l’espoir.
+20 ts as_fait ; a_pris ; J’ai_mis
+25 w sortir ; aller ; voir ; partir
+30 w Maman a lu une lettre./a lu ; Elle est venue vers nous./est venue ; Qu’est-ce que vous avez dit ?/Qu’est ce que vous avez dit ?/avez dit/vous avez dit ; Je suis allé voir si papa est là./Je suis allée voir si papa est là./suis allé/suis allée/je suis allé/je suis allée
+35 w ~Personne n’a pu tenir longtemps dans cette usine. La jeune ouvrière est tombée malade. Elle a eu du mal à respirer. Elle est allée chez le médecin. Sa sœur aînée est venue à la maison pour lui rendre visite.
+=32
+1 l 4 1 3 2
+6 w et ; pour ; mieux ; de ; donc ; plus
+13 c"Réécris ces phrases au pluriel." w ~Des enfants sont des personnes de moins de 18 ans. ; ~Les enfants doivent être traités correctement. ; ~Parfois, les enfants ne sont pas scolarisés. ; ~Ces enfants sont absents aujourd’hui car ils sont malades. ; ~Quand des parents ne s’occupent pas de leurs enfants, ceux-ci deviennent incontrôlables.
+24 ts principalement ; pour ; Plus ; moins ; de#1 ; de#2 ; de#3 ; et ; très ; contre ; à ; !d’être
+31 w tard ; loin ; qui ; Hier ; pour ; chez
+=33
+2 l 3 4 2 1
+7 w réciter ; supprimer ; siffler ; présenter ; arbitrer ; gonfler ; protéger ; soulager ; entraîner/s’entraîner ; imaginer ; laver ; inverser ; empêcher ; augmenter
+15 w expression ; mariage ; installation ; comparaison ; repérage ; changement ; traitement ; ramassage ; rattrapage ; effacement ; dressage ; classement
+=34
+0 .
+1 c"Je lis le texte : Cosette chez madame Thénardier" v
+44 .
+=35
+0 .
+6 w _
+=36
+! 7 Lybie => Libye
+1 w un ; un ; un ; un ; un ; un ; une ; une ; une ; une ; un ; une
+5 w la ; la ; l’ ; l’ ; le ; la ; le ; l’ ; le ; le ; le ; l’
+9 teP collègue ; élève ; malade
+11 w Un ; une ; une ; Un ; une ; une
+15 w pluriel ; singulier ; pluriel ; singulier ; pluriel ; singulier ; singulier
+23+2 w Les châteaux et leurs tours sont immenses. ; Ces bateaux ainsi que des navires marchands font escale au port de Tanger./Ces bateaux ainsi que des navires marchands font escale aux ports de Tanger. ; Les pères et leurs fils sont arrivés. ; Mes amies et mes neveux viendront demain. ; Ai-je des clous ou des bijoux ?
+=37
+1 ts a_été ; est_allée ; a_rencontré ; est_venu ; a_eu ; a_remis ; sont_arrivés ; a_fini ; a_appelé # w être ; aller ; rencontrer, venir/rencontrer et venir/rencontrer/rencontrer - venir ; avoir ; être ; remettre ; arriver ; être ; finir ; appeler
+13 w ^a eu ; ^ont eu ; ^ont été ; ~Cosette a dit : « Quand j’ai fini l’ouvrage, je me suis amusée. J’ai voulu avoir une poupée. » ; ^a laissé ; ~La fille a été battue plusieurs fois. C’est pourquoi, ce soir elle a repris le seau près de l’auberge.
+26 w Ce soir, Cosette a été fatiguée. ; Elle a fait tout le travail que lui a demandé Madame Thénardier. ; Les enfants ont joué avec leurs poupées. ; ~« J’ai bien voulu de nouveaux habits. », a dit la fille. ; Tu as pris ton bol de soupe et tu t’es reposé./Tu as pris ton bol de soupe et tu t’es reposée.
+37 w ~J’ai été content. ; ~Vous avez eu une surprise. ; ~Tu as pris le bus. ; ~Nous sommes allés au parc.
+=38
+1 c"Entoure les noms et les adjectifs qui se terminent par une consonne muette." te bois ; nuit ; loup ; moment ; fort ; vent ; corps ; entier ; lourd ; bras ; droit ; interdit ; !tout
+6 w repas ; client ; poulet ; plat ; délicieux ; grand
+11 w t ; s ; t ; s
+15 tsP avant ; et ; quand
+19 te À ; très ; Avec ; sur ; que ; chez ; parfois ; sans ; !de
+25 w bois ; roi ; fille ; nez ; vieillard # k 1 2 4 7 8
+32 w ~La servante est maigre et pâle. Elle est encore jeune. (et, encore) ; ~On la punit souvent car on voit une tache bleue sur son corps. (souvent, car, sur) ; ~Son regard exprime vraiment la peur. (vraiment)
+=39
+! 19 Stok => Stock
+1 s devant ; à côté ; derrière ; loin | demain ; autrefois ; ensuite | silencieusement ; bien ; doucement ; brusquement ; vite | beaucoup ; moins ; assez ; tout
+10 ts assez ; vite ; très ; beaucoup ; bien ; aussi ; trop ; !Des ; !fois
+17+2 w tion ; age ; ssion ; age ; ement ; tion ; tion ; sion ; age
+22 w affichage ; remplacement ; fabrication ; transmission ; changement ; autorisation
+30 w compter ; exprimer ; collectionner/collecter ; remplir ; finir ; arroser ; découper ; enrichir
+=40
+0 q
+=41
+0 w Il est interdit de se bagarrer. ; Je ne me bagarre pas. ; Il est interdit de se moquer de quelqu’un. ; Je ne me moque pas de quelqu’un./Je ne me moque de personne. ; Il est interdit de marcher sur le gazon. ; Je ne marche pas sur le gazon.
+13 w tu peux ; doit ; Il est de notre devoir ; Il faut
+18 w ~Le propriétaire a trouvé que la jeune esclave a été trop forte. « En une heure, elle a pu faire ce qu’on lui a demandé. » a-t-il dit. De même, celle-ci a obéi à son maître, mais elle a eu l’air inquiète. Après une année de travail à plein temps et d’effort harassant, la femme est devenue très osseuse, comme un lévrier et est tombée malade. Malheureusement, personne n’a fait attention à son état de santé. Un jour, elle a pris la fuite.
+=42
+1 k? # w _
+5 w _
+=43
+0 w _
+5 w _
+=44
+0 w _
+15 w _
+=45
+0 .
+2+4 ts cher ; et#1 ; affecter ; contaminé ; deviendras ; rappelé ; sauvé ; petit ; pourrons ; a#2 # w ! ; ~Notre chère planète est en danger. La pollution a en effet affecté l’eau, l’air et le sol. C’est dommage alors de salir le milieu où l’on vit, de contaminer les sources d’eau ainsi que l’air, d’abattre les arbres… À vous d’imaginer comment deviendra notre planète Terre dans les quarante ans à venir. C’est pourquoi il faut se rappeler que chaque jour on peut agir pour sauver notre planète et que même les petits gestes comptent beaucoup pour notre entourage. Ainsi, prendre soin de l’environnement, respecter la nature, économiser les réserves de la Terre sont des actions fondamentales qui pourront contribuer à la protection de la Terre qui est l’affaire de tous sans exception. Serons-nous donc de bons citoyens conscients de nos responsabilités ?
+=46
+0 w _
+=47
+0 w _
+=48
+1 w _
+=49
+! 8 problèmessérieux. => problèmes sérieux.
+0+2 w b ; d ; a ; c
+18 .
+19 te @20-20 inquiète # w une dame/dame
+23 te @24-27 fier ; lui ; nouvel ; ami # w ~Mamaté et Eliot # k 0
+=50
+! 17 * => campagnar(d) - for(t) - gaz - cham(p) - avec - brui(t) - air - animal - boi(s)
+0 .
+3 tsL 4 6 8 9 11 12
+14 .
+15+2 k 1
+21 k 5
+=51
+0 .
+2 w indispensables ; une montagne ; grise ; disparaissent ; ombre ; air ; fondent ; planter
+15 w ~arbre ; ~la fraîcheur ; ~l’air ; ~oiseaux ; ~nécessaires ; ~rien ; ~nature ; ~chose ; ~Planter ; ~tout
+=52
+1 ts vaste ; grand ; magnifique ; petit ; dangereux ; splendide ; inquiétant ; bonne ; joli
+5 ts seul ; calme ; nombreuses ; préféré ; irrespectueux ; belle ; naturels ; d’importantes
+11 te super ; courte ; fragiles ; petits ; différents ; précieux ; d’énormes
+17+2 w ~Un délicieux repas. ; ~Un travail parfait. ; ~Une vie dure. ; ~Une petite fille. ; ~Un produit toxique. ; ~Une plante sèche. ; ~Un bel endroit. ; ~Un environnement pollué.
+27 l 3 6 1 2 5 4
+=53
+2+2 te emmènera ; réaliseront ; utilisera ; finira # w emmener ; réaliser ; ! ; ! ; utiliser ; ! ; finir
+11 w Elle/Il/On ; Nous ; Tu ; Ils/Elles ; Je
+17 w Nous choisirons un jeu moins brutal. ; Les jardiniers arroseront la pelouse./Ils arroseront la pelouse./Elles arroseront la pelouse. ; Vous vous réunirez pour discuter des problèmes de la propreté du jardin. ; Je passerai mes vacances à la campagne.
+23 w voyagerons ; essaierez/essayerez ; finiras ; garnirai
+26 w réfléchirons ; établirons ; triera ; se transformeront ; grandirez ; finiras ; t’amuseras
+=54
+1 w er ; er ; er ; er ; er ; vérifier ; préserver ; quitter ; ravager ; arriver
+8 te assurer ; protéger ; apprécié ; désolé ; nettoyé ; préserver ; augmenté ; garder
+15 w er ; er ; é ; er ; é ; er ; é ; é ; er ; é
+24 w &changé/endommagé ; &aller/marcher ; &changé/endommagé ; &aller/marcher
+=55
+1 w l’arbre ; le printemps ; la forêt ; les vacances
+7 w bruyant ; sonores ; le bruit
+12 w ~le nid ; ~les plumes ; ~le bec ; ~voler
+17 c"Dans chacune des listes, barre le mot intrus (deux dans la liste d)." tbP facile ; sommet ; fleur ; ville ; chant ; neige
+23 w ~L’école ; ~La nourriture ; ~élève ; ~délicieux ; ~leçon ; ~déjeuner ; ~apprendre ; ~préparer ; ~professeur ; ~pain
+=56
+1 k? # w _
+5 w _
+=57
+0 w _
+5 w _
+=58
+1+1 teP @2-2 L’eau est précieuse
+8+2 w La Terre est en danger
+17 w ~La pollution de l’air en ville est dangereuse : il faut changer nos énergies. ; !
+=59
+1 c"Dictée négociée : j’écris le texte." w _
+=60
+1 w _
+=61
+0 w _
+7 w _
+=62
+2 v
+24 w _
+25 x 1 4 5 8 9 12 13
+=63
+2+2 v
+19 .
+=64
+1 tsr parait ; semble ; est | très_heureuse ; s’assombrir ; agréable ; président
+6 w ~un artiste ; ~calme ; ~propres ; ~agréables
+11 trs seront ; semble ; est | plus_grandes ; très_alarmante ; une_conséquence_directe ; décliner
+17 ts recyclables ; une_denrée_rare ; l’événement_le_plus_important ; se_réduire ; ingénieur ; travailleur ; !aimer ; !cette ; !profession
+23 x 5 6 8 11
+=65
+3+2 c"Entoure les verbes conjugués au futur simple et écris leurs infinitifs :" te ferai ; viendront ; tiendras ; prendra ; J’irai ; mettras # w faire ; venir ; se tenir/tenir ; prendre ; aller ; mettre
+12 w mettrons notre cahier sur le bureau/mettrons mon cahier sur le bureau/mettrons nos cahiers sur le bureau/mettrons ; ira en vacances au bord de la mer/ira ; tiendrai mes promesses/tiendrai leurs promesses/tiendrai ; prendront plaisir à admirer les oiseaux migrateurs de toutes espèces/prendront ; verras, la forêt est magnifique en automne/verras
+23 te( diront ; voudrons ; ferez ; prendra ; sera ; deviendra ; disparaîtront
+31 l 3 2 5 1 4
+37 q # w ~Nous irons avec nos parents pique-niquer au long du fleuve qui traverse la forêt voisine. ; ~Nous mettrons l’emballage de nos biscuits dans la poubelle.
+=66
+2 w polluée ; possible ; belle ; ensoleillé ; grand ; gigantesque ; furieux
+10 w ~La planète ; ~La nature ; ~L’air ; ~Les forêts ; ~Le bruit
+16 w ^présentes ; ^belles ; ^simples ; ^jetés ; ^sales
+27 w ^intéressants ; ^avoisinante ; ~Pendant mon dernier voyage, j’ai vu différents paysages de montagne, de mer et de campagne. ; ^responsables ; ^fleurie ; ^violente
+=67
+1+2 w SF/sens figuré/figuré/au sens figuré ; SP/sens propre/propre/au sens propre ; SP/sens propre/propre/au sens propre ; SF/sens figuré/figuré/au sens figuré ; SP/sens propre/propre/au sens propre ; SF/sens figuré/figuré/au sens figuré ; SF/sens figuré/figuré/au sens figuré ; SP/sens propre/propre/au sens propre ; SF/sens figuré/figuré/au sens figuré ; SP/sens propre/propre/au sens propre
+13 w bleue/peur bleue ; bête/petite bête/la petite bête ; dansent ; lumière/la lumière ; pied ; balaie
+20 w SF/sens figuré/figuré/au sens figuré ; SP/sens propre/propre/au sens propre ; SF/sens figuré/figuré/au sens figuré ; SF/sens figuré/figuré/au sens figuré ; SP/sens propre/propre/au sens propre ; SF/sens figuré/figuré/au sens figuré
+27 l 2 3 1 8 6 7 4 5
+=68
+0 .
+1 c"Je lis le texte : Espèce menacée" v
+44 .
+=69
+0 .
+10 w _
+=70
+1 w ~Notre belle Terre est trop menacée. ; ~J’ai beaucoup aimé ce magnifique paysage. ; ~Les enfants arrosent les plantes du petit jardin. ; ~Ce livre intéressant parle des dangers de la pollution. ; ~Un bon citoyen doit protéger l’espace qui l’entoure.
+12 tse pluies ; plants ; jardin ; marais ; l’escale ; millions ; d’oiseaux ; l’eau ; fois ; voiture ; contribution ; but ; planète ; volontaires ; déchets ; rues | premières ; petits ; migrateurs ; potable ; importante ; précieuse
+19 w E/épithète ; E/épithète ; E/épithète ; A/attribut ; E/épithète
+24 ts calme ; bleu ; fort ; plus_élevé ; meilleure ; pleines
+31 tr une_gentille_petite_fille ; désertée ; menuisier ; très_actif ; recommandés
+=71
+1 ts restera-t-il ; touchera ; diminueront ; salirons ; agiras # w rester ; toucher ; diminuer ; salir ; agir
+7 w Les enfants ; Vous ; Notre association ; Je ; Nous ; Tu
+15 w être ; partir ; faire ; être ; avoir
+21 w ^ferez ; ^irons ; ^viendrai ; ^mettrez ; ^prendra ; ~Dans les années qui suivront, le bruit deviendra une vraie nuisance.
+30 w sortirons ; prendrons ; partiras ; fera ; sera ; deviendra ; mettrons ; reprendra
+=72
+! 4 * => c) Il est à protéger.
+! 5 * => d) Le nombre de certaines espèces a fortement baissé.
+1 w é ; é ; er ; é
+7 te( trouver ; traverser ; passer ; sauter ; doté ; exploité ; travailler ; causé ; chasser
+16 ts parfait ; jolies ; bleues ; poissonneuse ; silencieuse ; modéré ; très_fréquenté ; chauds ; bleus ; fabuleuse
+20 w Ces lieux sont pittoresques. ; Ces plages sont très propres parce qu’elles sont bien entretenues. ; Notre voisin s’occupe des beaux jardins./Notre voisin s’occupe de beaux jardins. ; Nous avons glissé sur de petites flaques d’eau./Nous avons glissé sur des petites flaques d’eau.
+=73
+1 w ~fleur, rivière, animal ; ~déchet, fumée, ordure ; ~arbre, chêne, mousse
+5 ts forêt ; souche ; chêne ; déraciné ; hérisson ; animaux ; herbes
+12 .
+13 te( chagrin#1 ; difficulté#2 ; chauffe#1 ; soulage#2 ; traversé ; dossier_cartonné
+20 l 2 1 4 3
+25 tsL 28 30 !26 !29
+=74
+0 q
+=75
+0 w ~espèces ; ~parcs naturels ; ~protègent ; ~animaux ; ~habitat
+9 w ~créera des réserves et des parcs naturels qui protégeront non seulement des animaux en voie de disparition, mais aussi des végétaux indispensables à leur habitat pour la reproduction et nécessaires à la vie du milieu naturel… » ; !!
+12 l 3 1 5 6 2 4
+=76
+1 k? # w _
+5 w _
+=77
+0 w _
+5 w _
+=78
+0 w _
+15 w _
+=79
+0 .
+2+4 ts randonné ; pouvais ; objet ; doive ; a ; rempli ; fruit ; sec ; coup ; Bon # w ~Partir randonner en montagne ne s’improvise pas. Évitez de partir seul et, si vous ne pouvez pas faire autrement, prévenez quelqu’un du chemin que vous comptez suivre. Enfin, certains objets doivent impérativement se trouver dans votre sac à dos. Munissez-vous d’une gourde remplie d’eau. Emportez du sucre et des fruits secs. Ayez aussi une trousse de secours de premiers soins qui permet de faire face aux égratignures, aux ampoules, aux coups de soleil… Bonne marche !
+=80
+0 w _
+=81
+0 w _
+=82
+1 w _
+=83
+0+2 w f ; c ; a ; g ; e ; b ; d
+12 w ~« je suis allée », « m’a conduite », « je suis partie » : il y a un « e » # k 0
+15 .
+16 te @17-18 rentrés # k 3
+21 te @22-24 d’un_nouvel_ami # w ! ; Joanie et Méli/Méli et Joanie/Joanie, Méli/Méli, Joanie # k 5
+=84
+0 .
+3+2 tsS 5c 5d 5e 10
+11 .
+12+2 w x # Q Consignes a, b, c, d et e : | Nombre de tâches de chaque consigne : | Ce que je dois faire (verbes) :
+27 k 1
+=85
+0 .
+1 w toujours ; l’Afrique ; Paris ; terre ; sable ; chaleur
+7 .
+8 w Portugal ; ruelles ; ville ; ! ; visiteurs ; se trouve ; 150 km/150km
+17 .
+18 w ~villes ; ~Afrique ; ~année ; ~touristes ; ~plages ; ~aiment ; ~habitants
+=86
+1 ts de_la_semaine ; de_la_ville ; de_touristes ; du_soleil ; de_la_médina ; des_habitants ; de_viande ; de_mer
+6 w ~d’été, d’Agadir, des lieux, de commerce, de nuit, de la nature, de cette ville, de la région
+11 w ~À la fois authentique et moderne, la ville est la destination la plus réputée. La vallée attire beaucoup de touristes. La première station, Toubkal, est plus fréquentée par les amateurs. Le vendredi, vous pouvez déguster le plat traditionnel.
+19 w des paysages/de la montagne/de la ville ; de la montagne ; de la ville ; au chocolat ; à la menthe ; de départ ; à la vanille/au chocolat ; de soupe
+=87
+1 w sois, soyons, soyez ; tiens, tenons, tenez ; monte, montons, montez ; voyage, voyageons, voyagez ; conduis, conduisons, conduisez ; applaudis, applaudissons, applaudissez ; aie, ayons, ayez ; attends, attendons, attendez
+10 w ~À l’aéroport, prends un taxi. Ensuite va à l’hôtel et fais une pause. Cherche une carte de la ville, choisis les différents sites. Enfin, fixe le parcours de la visite.
+14 w ~Donnez-moi vos bagages et suivez-moi. N’oubliez pas vos lunettes et votre téléphone portable. Allez à l’ascenseur et dites-moi si vous voulez du café. Appelez la réception si vous avez besoin de mes services.
+19 w ^Laissons ; ^Continuons ; N’hésitons pas à visiter la ville d’Ifrane./N’hésitons pas ; ^Faisons ; ^Cherchons ; ^Allons ; ^Prenons ; ^Soyons
+=88
+! 29 sousnostentes.«Demain,quandunrayondesoleil(arriver/futur) => sous nos tentes. « Demain, quand un rayon de soleil (arriver / futur)
+1 w Je ; Nous ; Vous ; Il/Elle/On ; tu ; Ils/Elles
+8 w t/plait/plaît ; iras/partiras ; ez/passez ; ons/arriverons ; ra/prendra ; e/impressionne
+18+2 w ~Pendant votre voyage au Maroc, vous serez accompagnés par un guide. Alors, vous découvrirez des endroits insolites en pleine nature et la cuisine marocaine. Vous visiterez le Haut Atlas ainsi que le domaine saharien et vous prendrez des repas variés. Vous serez aussi logés confortablement chaque soir. Vous pratiquerez également vos loisirs.
+25 w installons ; va ; est ; régalons/nous régalons ; nous couchons/couchons ; arrivera ; reprendrons ; rangerons ; longerons ; dit
+=89
+! 6 Lybie => Libye
+1 w Londonien/Anglais ; Brésilien ; Français ; Espagnole ; Libyen
+7 w Irak/L’Irak/Iraq/L’Iraq ; Irlande/L’Irlande ; Tiznit ; Rabat ; Meknès ; Chefchaouen/Chaouen ; Agadir ; Taroudant/Taroudannt
+16 ts Anglais ; Allemands ; Portugais ; Chinois ; Canadienne ; Belge # w Angleterre/l’Angleterre ; Allemagne/l’Allemagne ; Portugal/le Portugal ; Chine/la Chine ; Canada/le Canada ; Belgique/la Belgique
+24 w Française ; Chaounis ; Chinois
+29+2 w ~Les Marocains aiment le thé. ; ~Les Marrakchis sont accueillants. ; ~Un Italien visite Fès.
+=90
+1 k? # w _
+5 w _
+=91
+0 w _
+4 w _
+=92
+! 19 * => Certaines fermes d’agriculture biologique accueillent aussi les vacanciers. Une destination
+1+2 w Un voyage au Portugal
+12+2 w ~Le tourisme vert ; ~Passer un séjour agréable en respectant l’environnement. ; ~Découvrir la vie à la ferme.
+=93
+1 c"Dictée négociée : j’écris le texte." w _
+=94
+1 w _
+=95
+0 w _
+7+2 w _
+=96
+2 v
+17 .
+18 w _
+21 w ~Christophe Colomb. ; ~Sur une île. ; ~Non, il est avec ses capitaines et ses hommes. ; ~Très belle, verdoyante et fertile. ; ~Les arbres, l’herbe et les oiseaux. ; ~Des échantillons des arbres, des herbes et la peau d’un serpent. ; ~À Leurs Altesses.
+=97
+2+2 v
+17 .
+=98
+2 l 2 1 3 2 1 3
+9 w Lola voyait plein de petits singes qui couraient./Lola voyait plein de petits singes. ; Nous découvrons les paysages de savane. ; Les animaux sauvages viennent boire. ; De magnifiques Masaïs sautent. ; On passe quelques jours. ; La plupart des safaris au Kenya se terminent./La plupart des safaris se terminent.
+22+2 ts à_sept_heures ; à_Chefchaouen ; tranquillement ; comme_un_bébé ; en_fin_de_journée ; pendant_deux_semaines # w CC de temps/temps/CCT ; CC de lieu/lieu/CCL ; CC de manière/manière/CCM ; CC de manière/manière/CCM ; CC de temps/temps/CCT ; ~CC de temps et CC de lieu
+35 w ~en été. ; ~à l’hôtel. ; ~hier. ; ~à pied. ; ~avec plaisir.
+=99
+1 w J’ ; il ; je ; Ils/Elles ; nous
+7 w ^fatiguions ; ^rentrait ; Sortais-tu seule dans une ville étrangère ?/Sortais ; ^était ; ^fleurissaient
+18 w semblaient calmes/semblaient calme ; étions très satisfaits/étions très satisfaites/étions très satisfait ; partiez à l’aube ; faisait beau
+23 w prenaient ; devaient ; avait ; ralentissait ; s’arrêtait ; arrivait ; fournissait ; visitions ; décidais ; étiez
+32 w ~La jeune fille était contente de partir en voyage. Mais elle avait peur de l’avion et se sentait mal à l’aise. En apercevant sa tante qui l’attendait à l’aéroport, elle sautait de joie.
+=100
+1 w je ; Elles ; Il/Elle/On ; Ils ; Nous
+7 w ~Ma tante ; Nous ; ~Les touristes ; ~Mes sœurs ; Vous ; tu ; J’
+15 c"Souligne les participes passés du passé composé et entoure les sujets de « suis rendue », « a choisi » et « a montré »." tse acheté ; rendue ; choisi ; montré | Je#1 ; Elle ; La_vendeuse
+19 te( a ; avons ; ai ; sont ; es ; avez
+27 te( arrivé ; sortie ; devenus ; filmé ; admiré ; payé ; fini ; laissé ; venues
+=101
+1+2 c"Associe les mots de même sens mais de registres différents (familier, courant) :" l 2 1 5 4 3
+8 w ~Karim, dépêche-toi, on est en retard. ; ~As-tu mis tes vêtements dans le sac ? ; ~Le clown m’a vraiment fait rire. ; ~C’est agréable ici ! ; ~Je ne travaille pas ce matin. ; ~Il y a beaucoup de restaurants.
+15+2 c"Associe un mot du langage soutenu à un mot du langage courant qui lui correspond :" l 2 3 1 5 4
+22 l 3 1 2
+26+2 te travailler ; joli ; lire ; laid ; crier ; élégant
+=102
+0 .
+1 c"Je lis le texte : Souvenirs d’un merveilleux voyage au Maroc" v
+21 .
+=103
+0 .
+1 w _
+17 w ! ; ~l’hôtel
+=104
+1 w Londres ; autrefois ; photos ; valises ; l’hôtel ; plastique ; eau ; emporter
+11 ts du_Maroc ; de_voyages ; de_transport ; de_la_France ; de_poissons ; d’hiver ; de_voyage
+19+2 w CC de temps/temps/CCT ; CC de manière/manière/CCM ; CC de lieu/lieu/CCL ; CC de temps/temps/CCT ; CC de lieu/lieu/CCL
+27+2 w ~J’ai quitté le village à l’aube. ; ~Ils sont arrivés hier. ; ~Nous prenons la route avec prudence. ; ~Tu as passé de bonnes vacances à la mer. ; ~On a bien mangé au restaurant. ; ~Mes parents ont réservé un appartement à Tanger.
+=105
+1 w partir ; goûter ; aller ; prendre ; faire
+7+2 w ~Choisissons où partir en vacances, préparez vos valises et soyez sympas entre vous. ; ~Finis ton sac, règle le réveil pour 6 heures et dors bien. ; ~C’est midi, allons au restaurant. Commandons des pizzas et des boissons.
+18 w partions ; était ; comptait ; couraient/voyait, couraient/voyait et couraient
+23 w Je voulais refaire une excursion pour visiter les cascades d’Ouzoud au Maroc. ; La chambre donnait sur la mer. ; D’habitude, le matin, je faisais la grasse matinée. ; Ensuite, je prenais le petit déjeuner tranquillement à la piscine et j’allais à la plage. ; Nous nous couchions trop tard la nuit.
+=106
+1 w font ; profitons ; offrent ; part ; applaudissez ; voyage ; apprenons
+8 w ~les touristes ; Nous ; nous ; Il/Elle ; Il/Elle ; Tu ; tu ; ~Le car ; il ; ~Elle ; vous
+17 te( acheté ; marché ; visité ; allés ; pris ; fait ; arrivés
+25 w ^ont fait ; ^est parti ; J’ai savouré un thé à la menthe et des gâteaux traditionnels. ; ^sommes rentrés ; ^avez choisi
+=107
+1 w ordanie/Jordanie ; emagne/Allemagne ; abon/Gabon ; elgique/Belgique ; ruxelles/Bruxelles ; ador/Nador
+8 w ~Algérien ; ~Algérienne ; ~Français ; ~Française ; ~Marocain ; ~Marocaine ; ~Espagnol ; ~Espagnole
+13+2 w J’ai raté mon train. ; As-tu bien mangé ?/Tu as bien mangé ?/Est-ce que tu as bien mangé ? ; C’était très beau. ; Je n’aime pas ce garçon. ; C’est du bavardage. ; Ce n’est pas amusant.
+21+2 w familier/langage familier ; soutenu/langage soutenu ; courant/langage courant ; soutenu/langage soutenu ; courant/langage courant ; familier/langage familier ; soutenu/langage soutenu
+30 w se dépêcher ; raconter/dire ; une maison/maison ; cette personne/cet homme/cette personne-là ; souvent/plusieurs fois/beaucoup de fois ; très vite/vite/rapidement/à toute vitesse
+=108
+0 q
+=109
+0 w _
+=110
+1+0 c"Charade : lis, puis trouve la réponse." w olive/une olive/l’olive
+6 .
+7+0 c"Charade : lis, puis trouve la réponse." w figure/une figure
+12 .
+13+0 c"Charade : lis, puis trouve la réponse." w grand-père/grand père/le grand-père
+18 .
+19 w _
+23+2 w beaucoup ; dehors ; doucement ; demain ; maintenant
+30 .
+=111
+0 c"Les mots gigognes : écris des mots que l’on peut former avec les lettres d’un mot." Q Avec les lettres de « terrasse », j’écris le plus de mots possible (terre, tasse…) :
+4 c"Commutation : change une seule lettre pour obtenir un nouveau mot." Q balade → une plante potagère : = salade/une salade | fruit → un vacarme, le contraire du mot « silence » : = bruit/un bruit
+10 c"Décryptage : écris la lettre de l’alphabet qui correspond à chaque rang (1 = A, 2 = B, 3 = C…)." Q 22 - 15 - 25 - 1 - 7 - 5 - 18 : = voyager
+23 c"Chaque lettre a été remplacée par son rang dans l’alphabet. Écris le message qu’a reçu cet enfant." Q 6 1 9 19 : = Fais | 20 5 19 : = tes | 5 24 5 18 3 9 3 5 19 : = exercices | 1 : = à | 4 5 13 1 9 14 : = demain
+31 c"Mots fléchés : trouve les mots des images." Q 1. On la prend avec un appareil (5 lettres) : = photo/la photo | 2. On y joue dans le sable, au bord de la mer (5 lettres) : = plage/la plage | 3. Dessert froid, souvent dans un cornet (5 lettres) : = glace/la glace | 4. On y range ses affaires (3 lettres) : = sac/le sac | 5. Elle roule sur la mer (5 lettres) : = vague/la vague | 6. Il protège du soleil sur la plage (7 lettres) : = parasol/le parasol | 7. On le construit avec du sable (7 lettres) : = château/le château | 8. Il brille dans le ciel (6 lettres) : = soleil/le soleil

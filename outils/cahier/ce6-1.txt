@@ -1,0 +1,411 @@
+nom=CE6, cahier 1
+unites=1 Le Maroc, pays de la pluralité 8-41 ; 2 L’art, la créativité 42-75 ; 3 Notre santé, notre trésor 76-111
+=8
+1 k? # w _
+5 w _
+=9
+0 w _
+4 w _
+=10
+! 6 * => ● Que remplace « que » dans « échanges commerciaux que le pays a entretenus avec ses voisins » ?
+1 w !! ; ~les terres ; ~un être pluriel ; ~les échanges commerciaux ; ~l’ouverture du Maroc sur le monde
+10 w contrôleur/il est contrôleur/il contrôle/contrôler ; vétérinaire/elle est vétérinaire/elle soigne/soigner ; chauffeur de taxi/il est chauffeur de taxi/conduire/il conduit/chauffeur/taximan
+18 w ~Une fille : « réveillée », « levée ». ; ~« en tremblant », « le cœur qui battait très fort » ; ~La joie, puis la tristesse.
+=11
+0 .
+1 ts a#1 ; mere ; la#2 ; d’entree ; a#2 ; chuchotement ; fatma#1 ; entre#2 ; a#3 ; entete ; a#4 ; !Fatma#2 # w ~Quelqu’un gratta timidement à la porte. Ma mère se leva. - Qui est là ? dit-elle tout en se dirigeant vers le couloir d’entrée. Suite à un long conciliabule, tout en murmures et en chuchotements, j’entendis finalement ma mère dire d’une voix pressante : - Entre, Fatma ! Entre et donne-le-lui toi-même, à moi il refusera, il est si entêté donc ! Fatma Bziouya parut. Elle tenait à la main un bol.
+=12
+1 w _
+=13
+0 w _
+=14
+2 w ~Fès, Marrakech, Rabat. ; ~Meknès. ; ~La mosquée Al Qaraouiyine, la tour Hassan. ; ~Volubilis, le Chellah, la Koutoubia. ; ~Ses dunes, ses oasis et son silence. ; ~Les médinas, pour leurs ruelles et leurs bazars. ; ~Les Français.
+18+5 c"Quel rapport exprime chaque mot en gras ? Choisis : conclusion, transition, addition, restriction, illustration, cause, conséquence, explication, condition, énumération, temps." w cause/explication ; conséquence/conclusion ; énumération/addition ; restriction
+=15
+0+0 c"Suite du texte : quel rapport exprime chaque mot en gras ? (conclusion, transition, addition, restriction, illustration, cause, conséquence, explication, condition, énumération, temps)" w illustration ; conclusion/conséquence ; illustration/conséquence ; explication ; restriction ; condition ; conclusion/conséquence ; addition
+9 .
+16+0 c"Lis le texte, puis coche et justifie tes réponses." k 0 3 # w ~« adolescente », « seule » ; ~« assise »
+=16
+0 .
+2 w ~Mets ces noms au féminin, puis mets la phrase au pluriel.
+9 w ~D’abord entourer le sujet, ensuite souligner le verbe. ; ~D’abord écrire le mot étiquette, ensuite barrer l’intrus. ; ~D’abord lire les phrases, ensuite entourer les compléments. ; ~D’abord calculer, ensuite ranger les résultats. ; ~D’abord écouter la maîtresse, ensuite écrire.
+20 w ~Compte de 5 en 5, de 35 à 70. ; ~Range ces mots par ordre alphabétique. ; ~Conjugue ces verbes avec « nous » au présent.
+=17
+1 v
+9 w ~Le renseignement. - Pardon mon ami, combien faut-il de temps pour aller de Corbigny à Saint-Révérien ? Le casseur de pierres lève la tête et, pesant sur sa masse, m’observe à travers le grillage de ses lunettes, sans répondre. Je répète la question. Il ne répond pas. - C’est un sourd-muet, pensé-je, et je continue mon chemin. J’ai fait à peine une centaine de mètres, que j’entends la voix du casseur de pierres. Il me rappelle et agite sa masse. Je reviens et il me dit : - Il vous faudra deux heures. - Pourquoi ne me l’avez-vous pas dit tout de suite ?
+=18
+1 w ~une information ; §d ; ~une question ; §i ; ~une interdiction ; §p ; ~un ordre ; §p ; ~une émotion ; §e
+8 c"Lis ce texte à voix haute, puis dis quel signe de ponctuation va dans chaque parenthèse." v
+12 w ~Le Maroc est un beau pays. ; ~Aimes-tu le couscous ? ; ~Comme il fait chaud ! ; ~Range ta chambre.
+21 w ~Quel est ton nom ? ; ~Quel beau jardin !
+=19
+3 te( appelle ; appelons ; achetez ; jette ; m’épelles ; décongelez ; étiquettent
+11 w ~Nous projetons un voyage. ; ~Je te rappelle ce soir. ; ~Le chien halète après la course. ; ~La pluie ruisselle sur la vitre. ; ~Ma mère rachète du pain.
+17 w t ; l ; tt ; ll
+22 w décèle ; appelez ; renouvelle ; renouvelez ; étiquettent ; rejettent ; nous rappelons ; furète/furette ; gèle
+=20
+1 c"Réécris ces mots avec leurs accents :" E # w ~flèche, prêtre, pièce, frère, forêt, prêt, brûlure, poésie, crêpe, tête, île, flûte, hôpital ; ~écriture, fête, bête, vêtement, année, épine, fumée, mètre, maîtresse, idée, cinéma, lézard ; ~prière, règle, blé, chèvre, sirène, épée, éléphant
+5 c"Réécris chaque phrase avec ses accents :" E # w Sa maison est sur le chemin qui longe la petite rivière. ; Il choisit une pêche pour le dessert. ; Tu descends au prochain arrêt. ; Pourquoi tu te mets en colère ? ; Fais attention avant de détruire ce nid de guêpes. ; L’infirmière aide le médecin à opérer le malade.
+12 w Où ; Là ; a ; à ; Où ; ou ; A ; à ; à ; sur ; sur ; sur ; sûr
+20 w ~Je m’appelle Ahmed et je suis grand pour mon âge. Je suis en sixième année primaire. J’ai les yeux foncés et le teint clair qui rappellent les origines de mon père. Je suis tantôt discipliné, tantôt embêtant avec ma mère mais j’obéis toujours à mon père qui est sévère. J’ai deux frères et une sœur qui étudient la médecine et le journalisme.
+=21
+1 w ~bracelet - braconnier - brailler - branche - brancher - brandir - bras - brasero - brave - brigade - brique - broche - brouette - bruit - brume - brun
+5 w ~froid ; ~chimpanzé ; ~lait ; ~locomotive ; ~mécanique
+11+2 w _
+20+2 Q obtempérer - œuvre. Le mot « oculaire » est-il dans la bonne page ? = oui | aplatir - appréciation. Le mot « apprécier » est-il dans la bonne page ? = non | révérence - richard. Le mot « révision » est-il dans la bonne page ? = oui | truelle - type. Le mot « typique » est-il dans la bonne page ? = non
+=22
+1 k? # w _
+5 w _
+=23
+1 w _
+6 w _
+=24
+0 .
+10 k 3
+19 w ~« Je m’attendais à une punition de plus. » ; ~« avec mes pieds mouillés depuis le matin »
+24+2 k 4 5 7
+=25
+0 c"Dictée négociée : j’écris le texte." w _
+=26
+1 w ~Des cultures amazighe, arabe, andalouse et africaine. ; _ ; _ ; ~Taroudant. ; _
+12 w _
+=27
+0+0 c"Lis l’histoire de Julie. La maman ouvre la porte : que va-t-il se passer ?" w _
+9+0 c"Ce jour-là, Théo Lenoir a commencé à ronfler et les élèves n’ont pas pu se retenir. Que va faire le directeur ?" w _
+=28
+0 .
+2+2 ts conduire ; porter ; manger#2 ; !manger#1 ; !épousseter ; !couscous ; !voiture ; !costume
+9 l 4 5 2 1 3
+15 c"Un mot n’est pas à sa place dans l’ordre alphabétique : entoure-le dans les listes a et b." te @16-17 indélébile ; cave ; !inquiet ; !inoffensif ; !casier ; !caserne ; !case
+19 c"Complète avec le mot étiquette qui convient :" w se souleva ; dormaient ; semblait ; couchage ; la cuisine
+=29
+1+2 c"Lis seul(e) en respectant la ponctuation : / pause courte, // pause plus longue." v
+14 .
+15 c"Trouve où il manque des points et des virgules, puis lis le texte à voix haute." v
+20 .
+21+0 c"Relis les deux textes à haute voix. Ton voisin écrit vrai ou faux :" Q Je m’arrête et je baisse la voix aux points. =  | Je marque avec la voix les (?) et les (!). =  | Je fais les liaisons. =  | Je marque le ton. =  | J’articule pour être compris. =  | Je change ma voix en fonction des personnages. =  | Je change le ton en fonction de la situation. =  | Je parle assez fort pour être entendu. =  | Je lève les yeux régulièrement pour regarder le public. =  | Je garde l’attention du public. = 
+=30
+2 w Chante-t-il tout le temps ?/Est-ce qu’il chante tout le temps ?/Il chante tout le temps ? ; Font-elles le grand ménage ?/Est-ce qu’elles font le grand ménage ?/Elles font le grand ménage ? ; Ramassez-vous des coquillages ?/Est-ce que vous ramassez des coquillages ?/Vous ramassez des coquillages ? ; Vont-ils se balader ?/Est-ce qu’ils vont se balader ?/Ils vont se balader ? ; Explorons-nous le coin ?/Est-ce que nous explorons le coin ?/Nous explorons le coin ?
+13 w ! ; Est-ce que le cartable est lourd ? ; Est-ce qu’il vient lui rendre visite ? ; Est-ce que le chien est sur la terrasse ? ; Est-ce que les touristes comprennent l’arabe marocain ? ; Est-ce qu’elle achète un souvenir ?
+24+2 w Sommes-nous des amis ? ; Êtes-vous loin de la ville ? ; Est-il ton adversaire ? ; Aimez-vous le couscous ? ; Es-tu bien en maths ?
+=31
+2+2 w grandis ; obéis ; réfléchis ; grandis ; obéis ; réfléchis ; grandit ; obéit ; réfléchit ; grandissons ; obéissons ; réfléchissons ; grandissez ; obéissez ; réfléchissez ; grandissent ; obéissent ; réfléchissent
+10 w Nous ; Vous ; Il/Elle/On ; Je/Tu ; Il/Elle/On ; Vous ; Ils/Elles ; Nous
+19 w réussit ; franchissez ; ralentis ; nourrissons ; réjouissent
+25 w _
+=32
+1 w Ce ; se ; se ; ce ; ce ; ce ; ceux ; se ; Ce ; se ; Ceux ; Ceux
+10 w a ; à ; à ; à ; a ; à ; a ; à ; à ; a ; a ; à ; à ; à ; à ; à
+21 w et ; et ; et ; est ; est ; et ; et ; est ; et ; est ; Et ; est ; et ; est
+=33
+1+2 w _
+12 w adverbe ; nom masculin ; nom féminin ; verbe transitif ; contraire ; adjectif
+16 l 3 1 5 4 2
+22 teP monnaie russe ; oiseau ; placer des limites ; impôt ; répertoire de mots
+=34
+0 c"Je lis le texte : L’apport du Maroc à la civilisation musulmane" v
+=35
+0 .
+1+0 c"Réponds aux questions sur le texte." w _ ; L’islam/islam/C’est l’islam/la religion musulmane
+5+0 c"Vrai ou faux ?" x 5 7 8 11 # w !!
+14+0 c"Réponds aux questions." w ~depuis que, au début de, pendant ; ~l’islam ; ~la conscience collective ; ~la justice, l’équité et le respect des droits de chacun
+=36
+1+2 x 3 4 9 14 17 22 27
+12 w ~Est-ce qu’ils chantent l’hymne national ? Chantent-ils l’hymne national ? Ils chantent l’hymne national ? ; ~Est-ce que l’agneau craint le loup ? L’agneau craint-il le loup ? L’agneau craint le loup ? ; ~Est-ce que vous prenez votre petit déjeuner ? Prenez-vous votre petit déjeuner ? Vous prenez votre petit déjeuner ? ; ~Est-ce qu’elles aiment la richesse culturelle du Maroc ? Aiment-elles la richesse culturelle du Maroc ? Elles aiment la richesse culturelle du Maroc ?
+21+2 w ~Comment est le train ? ; ~Combien mesure-t-il ? ; ~Quel âge a-t-elle ? ; ~D’où viennent-ils ?
+=37
+1+3 ts rappelle ; cachète ; martèle ; renverse ; renouvelons ; époussetons # w rappelle ; rappeler ; §1 ; cachète ; cacheter ; §1 ; ~martèle, renverse ; ~marteler, renverser ; §1 ; ~renouvelons, époussetons ; ~renouveler, épousseter ; §1
+11 w brevette/brevète ; chancelle/chancèle ; briquettes/briquètes ; craquettes/craquètes ; cachetons ; débosselons ; crochètent ; épellent
+16 w finissons ; franchissent ; réfléchit ; jaunissent ; choisis ; obéis
+23 teP noircir ; grandir ; atterrir ; bondir ; rougir ; surgir ; agir ; blanchir
+=38
+1 c"Réécris ces mots avec leurs accents :" E # w ~ancêtre, règle, début, troisième, hôtel, écrire, guêpe, bêtise, tête ; ~élastique, bébé, fidèle, être, scène, bête, théâtre ; ~écriture, fête, forêt, règlement, pêche
+5 c"Réécris chaque phrase avec ses accents :" E # w Une chèvre noire. ; Prendre soin de son grand-père. ; Une meilleure idée. ; Préparer des crêpes. ; Descendre au deuxième arrêt. ; Une soirée agréable.
+12 c"Réécris chaque ligne avec les accents qui manquent :" E # w ~L’infirmière rentre dans la pièce, enlève ses vêtements et met sa blouse blanche et ses gants. ; ~Elle aime son métier. Mais aujourd’hui, elle a l’air fatiguée. Elle s’assoit près du malade et ; ~lui demande quel est son âge et s’il s’est fait opéré avant.
+16 w est ; et ; est ; et ; a ; à ; a ; à ; Ce ; se ; Ceux ; se
+=39
+1 w adjectif ; synonyme ; préposition ; adverbe ; nom masculin ; nom féminin ; verbe pronominal ; verbe transitif ; familier/langage familier ; locution adverbiale
+7+2 w _
+10 l 5 2 1 4 3
+16 w verbe/un verbe/c’est un verbe ; 3/trois/il y en a 3/il y a 3 définitions ; ~mêler, embrouiller ; séparer
+=40
+0+0 c"Lis la situation, puis raconte ce qui s’est passé en utilisant ce que tu as appris." w ! ; _
+=41
+0+0 c"Écris un petit texte pour expliquer à un ami étranger ce qu’il doit savoir sur la civilisation marocaine." w _
+=42
+1 k? # w _
+5 w _
+=43
+0 w _
+4 w _
+=44
+1 w ~Luther ; ~l’homme blond ; ~Perry ; ~le violon ; ~l’homme blond
+12 .
+14+0 c"Lis le passage, souligne les expressions qui marquent le temps qui passe, puis réponds aux questions." ts @14-17 qu’au_début ; Puis ; l’âge_venant ; lorsque ; Tant_de_fois # w ! ; ~grand, presque plus grand que moi, davantage ; ~la tendresse, le chagrin, l’amour de son violon
+=45
+0 .
+1 ts L’archais ; dégage ; libéré ; envoutante ; appuyer ; cygne ; suivi ; trouvés ; vus ; cents ; tout_à_l’air ; J’entend ; !connait ; représentations # w ~L’archet touche délicatement les cordes qui dégagent les premières notes. Premier instrument à libérer sa sonorité envoûtante, le violon est rapidement appuyé par la contrebasse. Puis, sur un signe de la main, le chef d’orchestre désigne les cuivres. Trompettes en premier suivies d’un trombone ténor et du cor, en un clin d’œil, la moitié des instruments de l’orchestre ont trouvé leurs musiciens. Les spectateurs n’ont pourtant pas tout vu. Saxophones, piccolos et flûtes, c’est à vous. Incroyable ! Il y a environ cent exécutants, mais tout a l’air harmonieux et gracieux. J’entends à peine la harpe malgré son importance. Chaque musicien connaît à la perfection ce qu’il doit jouer. Déjà vingt minutes de représentation. Comment ? C’est déjà fini ? Plus on aime et plus la musique est courte.
+=46
+1 w _
+=47
+0 w _
+=48
+1 w _
+15 te( ou#1 ; mais#1 ; car#2 ; D’abord ; vu que ; par conséquent ; en effet ; ou#2 ; mais#2 ; et#2 ; c’est pourquoi
+=49
+1+2 w ~Confortablement installé sur son sofa, le charmant voisin se reposait. Il fumait sa longue pipe, buvait une boisson aromatisée. On voyait qu’il se sentait parfaitement bien. Ses deux chiennes couchées à ses pieds montaient la garde. Ce cher voisin était ravi.
+7+2 ts saluée ; déclarée ; présidente # w savante/une savante
+12 w ~jardinier, car on dit « conscient » et « il »
+=50
+0 .
+2 teL 7 ; 9 ; 12 ; 13
+14 l 4 2 3 1 6 5
+=51
+0 .
+1+2 w Maître Corbeau, sur un arbre perché/Maitre Corbeau, sur un arbre perché ; Tenait en son bec un fromage ; Maître Renard, par l’odeur alléché/Maitre Renard, par l’odeur alléché ; Lui tint à peu près ce langage ; Hé ! Bonjour, Monsieur du Corbeau ; Que vous êtes joli ! Que vous me semblez beau ! ; Sans mentir, si votre ramage ; Se rapporte à votre plumage ; Vous êtes le phénix des hôtes de ces bois ; À ces mots, le corbeau ne se sent pas de joie ; Et, pour montrer sa belle voix ; Il ouvre un large bec, laisse tomber sa proie
+15 w ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ~Le lendemain matin, Philippe partait au lycée, toujours porteur de son étoile jaune et le cœur un peu gros. Pour la première fois depuis dix ans, il n’aurait pas son inséparable compagnon assis à côté de lui en classe, et sans doute ne l’aurait-il plus jamais. L’absence de Lucas allait créer un fameux vide.
+=52
+2 w ~l’ (un des) ; ~un ; _ ; ~ce ; ~l’ ; ~une ; ~sa, leur ; ~cette ; ~les ; ~des ; ~ses, leurs ; _
+12 w x # Q … Halka, = La | est … art populaire = un | très connu dans … ville de Marrakech. = la | Lmsiyeh raconte … histoires = des/ses/les | et … mythes. = des/ses/les | … halka = La/Cette | demeure … lieu de transmission = un/le | de … culture, = la/notre | … garant = le/un | de … mémoire artistique. = la/notre
+16 w ~sa (carrière) ; ~féminin ; ~la (musique) ; ~féminin ; ~un (moyen) ; ~masculin ; ~le (temps) ; ~masculin ; ~sa (majorité) ; ~féminin ; ~la (propriété) ; ~féminin ; ~une (rente) ; ~féminin
+=53
+3 w attend ; apprenons ; pouvez ; croit ; entend ; vas
+9 w ~Je veux un livre. ; ~Il construit une maison. ; ~Nous dormons tôt. ; ~Tu prends le bus. ; ~Vous voyez la mer.
+15 w x # Q Il pren… ses affaires = d | et (il) par… en voyage = t | Quand je veu… = x | je peu… = x | Tu dor… tôt cette nuit = s | J’appren… mes leçons = ds
+20 w aperçoit ; rejoignez ; prennent ; détruisent ; vend
+26 c"Corrige les verbes et réécris les phrases :" E # w Je parcours des kilomètres avant d’arriver à la source. ; Elle dort très tard. ; Nous voulons le mettre à l’aise. ; Tu mets toutes les chances de ton côté.
+=54
+1 w leur ; leur ; Leurs ; Leurs ; leur ; Leurs
+7 w ses/ces ; Ces/Ses ; s’est ; C’est ; ces/ses
+12 w ~C’est mon violon. ; ~Il s’est levé tôt. ; ~Elle range ses affaires. ; ~Ces fleurs sentent bon.
+17 w ~C’est Luther, il vient d’arriver à l’école de musique. Ses parents sont pauvres. Il a un vieux violon. Ses amis se moquent de lui. Il s’est fait humilier par un homme blond. C’est son ami Perry qui l’a encouragé.
+=55
+1 w ~Mon père travaille. ; ~J’ai une paire de chaussures. ; ~L’escargot est lent. ; ~Ce fleuve est long.
+6 w sang ; cent ; sans ; sent
+11 w vert ; ver ; verre ; vers ; vair
+17 Q cours = ~J’ai cours à huit heures. | court = ~Ce pantalon est court. | cour = ~Je joue dans la cour. | courre = ~Il aime la chasse à courre.
+23 w coup/coût/coups/un coup ; conte/comte/un conte/un comte ; champ/champs/un champ ; ère/aire/erre/une aire/hère
+=56
+1 k? # w _
+5 w _
+=57
+0 w _
+4 w _
+=58
+0 .
+8 k 3
+13 w 4/Ligne 4/quatre
+15 x 3 5 7 1? 2?
+21+2 w ~« Je suis disponible tous les jours à partir de dix-huit heures. »
+=59
+0 c"Dictée négociée : j’écris le texte." w _
+=60
+1 w _
+16 c"Connais-tu d’autres formes d’éloquence, autres que la Halka ?" w ! ; _
+=61
+0+0 c"Lis, puis imagine ce qui est arrivé ensuite :" w _
+7+0 c"Lis, puis imagine ce qui est arrivé ensuite à Béatrice :" w _
+=62
+2 c"Lis le plus rapidement possible. Mesure ton temps !" v
+16 .
+17+0 c"Réponds à la question." w ~Il a semé de la nourriture pour attirer l’alligator.
+19 c"Lis ce texte le plus rapidement possible. Mesure ton temps !" v
+30 .
+31+0 c"Réponds à la question." w ~Pour voir s’il avait fait des progrès.
+=63
+2+2 v
+9 v
+=64
+1+2 tes Le_bûcheron ; Mon_petit_frère ; La_Halka ; Lmsiyeh ; Les_amateurs_du_théâtre | est_seul_dans_la_forêt ; oublie_toujours_ses_affaires ; est_un_art_d’éloquence ; raconte_tous_genres_de_légendes ; admirent_cette_pièce
+8 w ~Le chat dort sur le lit. ; ~Le chat ; ~dort sur le lit ; ~Ma sœur lit un conte. ; ~Ma sœur ; ~lit un conte ; ~Les oiseaux chantent. ; ~Les oiseaux ; ~chantent
+13 w ! ; ! ; ! ; C’est l’alligator qui se cache sous mon lit. ; Ce sont mes parents qui viennent dans ma chambre. ; C’est le professeur qui doit résoudre ce problème. ; C’est le grand magasin qui affiche ses soldes. ; C’est mon frère qui est doué en mathématiques.
+24 w ~Les clients ; ~ma famille ; tu ; vous ; vous
+=65
+1+2 w me moque ; me saisis ; me tais ; te moques ; te saisis ; te tais ; se moque ; se saisit ; se tait ; nous moquons ; nous saisissons ; nous taisons ; vous moquez ; vous saisissez ; vous taisez ; se moquent ; se saisissent ; se taisent
+9 w me lève ; appelez-vous/vous appelez/appelez ; se couchent ; te plains ; nous croisons ; s’éloignent ; se réunit ; vous sentez
+18 w se ; nous ; me ; vous ; te
+24 w _
+=66
+2 w près ; près ; prêt ; prêt ; près
+8 w peu ; peux ; peu ; peu ; peux ; peut ; peu ; Peux ; peu
+14 w Cet article est peu intéressant, je ne peux pas perdre mon temps à le lire. ; Mets le gâteau au four près de 30 minutes et il sera prêt à déguster. ; Il ne peut pas se réveiller, il a peu dormi la nuit dernière. ; Il se peut que les choses s’arrangent un peu. ; Je ne suis pas prêt à être en retard. Vous me trouverez près de la pharmacie à 18 heures. ; Elle peut t’aider si tu le souhaites. ; L’avion est prêt à décoller. ; Il fait ce qu’il peut. Tu peux l’orienter. ; Ce n’est pas parce qu’il ne veut pas mais il ne peut pas.
+=67
+1 l 2 1 5 4 3 6
+8 w ~méchant ; ~agité ; ~chic ; ~aplati ; ~tranquille ; ~aimable
+13 w ~Elle adore les glaces au chocolat. ; ~Le bateau coule en quelques minutes. ; ~Vous glissez sur la route gelée. ; ~On lui a volé son sac. ; ~La perceuse troue les feuilles. ; ~Le joueur lance sa boule très loin.
+=68
+1 c"Je lis le texte : Oum Kalsoum" v
+21 .
+=69
+0 .
+1+0 c"Réponds à la question." w Oum Kalsoum/C’est Oum Kalsoum/Oum Kaltoum/C’est Oum Kaltoum
+3+0 c"Vrai ou faux ?" x 2 4 7 9
+11+0 c"Réponds aux questions." w ~« la pauvreté, l’infortune et le souci constant du quotidien » ; ~son terroir, dans le delta du Nil ; ~les artistes qui vivent dans l’équilibre et l’harmonie ; ! ; ~à Oum Kalsoum ; ~l’humilité, l’honorabilité, le scrupule, la responsabilité
+=70
+1 w La/Cette/Une ; un ; une ; le ; un ; Cette/La ; une
+5 tse Les_amis ; Votre_professeur ; Quatre_enfants ; Les_petits_poussins | aiment_se_rencontrer_de_temps_en_temps ; est_très_gentil ; sont_dans_la_rue ; cherchent_un_endroit_calme
+10 tse se_brosse_les_dents_chaque_jour ; sont_blanches_et_saines ; a_gagné_le_match ; achetons_des_romans_français ; raconte_des_contes | Lina ; Ces_dents ; L’équipe_de_football ; Ali_et_moi ; Amine # w Elle/Elle se brosse les dents chaque jour. ; Elles/Elles sont blanches et saines. ; Elle/Elle a gagné le match. ; Nous/Nous achetons des romans français. ; Il/Il raconte des contes.
+21 w ~visitent la médina. ; ~adoucit les cœurs. ; ~attire un grand public. ; ~est un groupe marocain célèbre.
+=71
+1 w prennent ; disons ; sortez ; tient ; crains
+7 w me lève ; me rase ; t’orientes ; vous aimez ; t’arrêtes ; nous mettons ; nous moquons ; se rendent
+12 w partent ; allez ; venons ; veux ; me promène ; se moquent ; vous occupez
+20 w se sauvent ; t’arrêtes ; peuvent ; doivent ; nous amusons
+=72
+1 w peu ; peux ; peux ; peu ; Peu ; peut ; peux ; peux
+6 w près ; Près ; prêt ; près
+11 w peu ; peut ; peux ; Peux ; peu ; peut ; peu ; Peu ; peu ; peux ; peux
+20 w prêt/prête ; près ; prêts/prêt/prêtes ; près ; près ; prêt ; près ; près ; prêts/prêt/prêtes ; près ; près ; prêt ; prêt/prête
+=73
+1+2 w ~gai, joyeux, satisfait, ravi, enchanté ; ~superbe, splendide, gracieux
+5 teP avide ; courageux ; neveu ; douleur ; offrir
+10+2 w chuchoter ; raconter/conter ; annoncer ; conter/raconter ; réciter/déclamer ; déclamer/réciter ; confier
+19+2 w bref ; vif ; expéditif/bref ; précipité/soudain ; soudain/précipité
+=74
+0+0 c"Tu as assisté à un spectacle de trapézistes que tu as beaucoup aimé. Raconte ce que tu as vu en exprimant tes émotions." w _
+=75
+0+3 w _
+=76
+1 k? # w _
+6 w _
+=77
+0 w _
+=78
+1 w ~l’enfant qui lit le texte ; ~tes parents ; les jeux/des jeux ; ~les gens, tout le monde ; ~le contrôle parental ; les applications/applications ; ton accès à internet/l’accès à internet/accès à internet/ton accès/l’accès
+16+0 c"Lis chaque texte, souligne les indices, puis réponds." ts @17-24 arc ; lance ; courage ; tuer_un_aigle ; plume ; clients ; visiter ; immobilier ; propriétaire # w ~Robertino est un jeune Indien : il doit montrer son courage, tuer un aigle et ramener une plume. ; ~Noureddine est agent immobilier.
+=79
+0 .
+1 ts n’était ; j’ébauchai ; habitames ; différent ; J’avait ; la_rêve ; paraissais ; fabuleuse ; entretenait ; puissance ; participé # w ~Je n’étais ni heureux, ni malheureux. J’étais un enfant seul. Cela, je le savais. Point farouche de nature, j’ébauchai de timides amitiés avec les bambins de l’école coranique, mais leur durée fut brève. Nous habitions des univers différents. J’avais un penchant pour le rêve. Le monde me paraissait un domaine fabuleux, une féerie grandiose où les sorcières entretenaient un commerce familier avec des puissances invisibles. Je désirais que l’invisible m’admît à participer à ses mystères.
+=80
+1 w _
+=81
+0 w _
+=82
+1 w ~un article de conseils (texte prescriptif) ; ~Il aide le corps à se remettre des entraînements et à développer le tissu musculaire. ; ~Pour rester hydraté, concentré et en bonne santé. ; ~Parce qu’ils font grossir et sont mauvais pour la santé. ; ~Il donne de l’énergie pour toute la matinée. ; ~Pour éviter des maladies et rester en bonne santé.
+16 w Cependant/Cependant, ; D’après ; en raison ; donc
+=83
+0 w D’abord/D’abord, ; comme ; Ensuite/Ensuite, ; aussi ; notamment
+8+2 ts condamnée ; Elle ; fusillée # w une espionne
+12+2 ts Chargé ; blessé # w un héros
+16+2 ts choisie ; présidente # w une savante
+=84
+3 l 2 4 7 6 9 8 5 3 10 1
+14 .
+15 w ~Remplace « L’avion » par un pronom personnel. ; ~Range les mots dans l’ordre alphabétique. ; ~Remets les mots dans l’ordre pour former une phrase. ; ~Classe les mots dans le tableau : masculin ou féminin. ; ~Recopie en ajoutant les accents.
+=85
+0+2 w d ; a ; n ; l ; n ; . ; è ; r ; g ; g ; . ; p ; r ; d ; p ; c ; n ; h ; r ; . ; v ; n ; è ; o ; r
+13 x 26 27 29 31
+19+3 w volant ; garage ; fabriqué ; route ; roule/conduit ; doucement ; attend ; attention ; mon ; bien ; virage ; freines ; conduit/roule ; ordinateur ; Comment ; ans ; conduis ; plus/nuit ; plus ; nuit/route
+=86
+1 ts du_vélo ; du_sport ; le_malade ; un_jus
+6 ts ce_chien ; à_son_ami ; au_médecin ; de_son_arrivée
+11 w ~les gâteaux ; ~son amie ; ~lui ; ~un verre de lait ; ~le tableau ; ~le bruit
+18 w Il l’oublie. ; Elle la lui explique./Elle l’explique à son amie./Elle lui explique la recette. ; Il le lui rend./Il le rend à son camarade./Il lui rend le livre. ; Nous les accueillons dans le salon./Nous les y accueillons. ; Ali les leur montre./Ali les montre à ses copains./Il leur montre ses photos./Ali leur montre ses photos. ; Jalila me la donne./Elle me la donne.
+25 w Tu le prépares. ; Elle leur écrit. ; Elle lui écrit. ; Il l’a demandé. ; Maria les rédige. ; Tu la leur donnes./Tu la donnes à tes amis./Tu leur donnes ta BD.
+=87
+0 .
+3 w Nous ; Ils/Elles ; Tu/Je ; elle ; elle ; nous ; nous ; il/elle/on
+10 w il/elle/on ; il/elle/on ; nous ; nous ; vous ; je ; je ; Je/Tu ; il ; Ils/Elles
+18 w parlaient ; commençait ; habitais ; mangions
+23 ts rentrais ; me_douchais ; j’appelais ; dînions ; racontait ; aimait ; écoutait ; avait ; restait ; se_couchait ; terminait # w ~rentrer, se doucher, appeler, dîner, raconter, aimer, écouter, avoir, rester, se coucher, terminer
+29 te( mangions ; commençaient ; proposait ; était ; cachait ; aviez ; racontiez
+=88
+1 x 1 2 5 7
+10 w Quel beau paysage ! ; Quel est votre plat préféré ? ; Qu’elle est délicieuse cette recette !/Qu’elle est délicieuse, cette recette ! ; Qu’elle est jolie cette voiture !/Qu’elle est jolie, cette voiture ! ; Elle prend le vélo qu’elle vient d’acheter. ; Je ne pense pas qu’elle soit de retour.
+23 w qu’elles ; quelle ; qu’elle ; Quel ; Qu’elle ; qu’elle
+30 w Quel ; Quelle ; qu’elle ; qu’elle ; Quel ; Quels ; Quelles ; qu’elle
+=89
+! 25 branche => branche particulière de la médecine.
+! 26 * => .
+1 te hospitalisé ; vacciné ; tétanos ; caries ; clinique ; patient ; malade ; diabète ; propreté ; sommeil ; infirmier
+5 w ~pharmacien ; ~pharmaceutique ; ~pharmacologie ; ~dentiste ; ~dentaire ; ~dentifrice ; ~hospitalier ; ~hospitaliser ; ~hospitalisation ; ~médecin ; ~médicament ; ~médecine
+10 c"Classe les mots : diarrhée, fièvre, hôpital, cardiologue, maux de tête, rougeole, grippe, vomissement, clinique, diabète, anesthésiste, infirmier, CHU, toux, centre de santé, radiologue, dispensaire, cancer, SIDA, pédiatre." Q Lieux et établissements = ~hôpital, clinique, CHU, centre de santé, dispensaire | Symptômes = ~diarrhée, fièvre, maux de tête, vomissement, toux | Maladies = ~rougeole, grippe, diabète, cancer, SIDA | Personnel soignant = ~cardiologue, anesthésiste, infirmier, radiologue, pédiatre
+22 l 9 3 8 1 2 7 4 5 6
+=90
+1 k? # w _
+6 w _
+=91
+0 w _
+4 w _
+=92
+0+0 c"Écris un titre dans le premier cadre, puis place un sous-titre avant chaque paragraphe : Temps de digestion des aliments, Des précautions à prendre avant l’effort, Un estomac surchargé, La digestion mobilise la fonction circulatoire, S’alimenter modérément après l’effort, Libérer l’estomac avant l’effort…" w ~Bien manger pour bien faire du sport ; Des précautions à prendre avant l’effort/La digestion mobilise la fonction circulatoire ; Libérer l’estomac avant l’effort ; Temps de digestion des aliments ; S’alimenter modérément après l’effort
+25 .
+=93
+0+0 c"Écris le résumé du texte." w _
+=94
+1 w _
+=95
+0+0 c"Lis chaque texte, puis imagine la réponse." w _
+=96
+0 c"Lis le texte. Mesure ton temps !" v
+34 .
+=97
+0 x 0? 1? 3 4 6? 7? 8 11 12
+9 .
+12+0 c"Lis silencieusement ce texte, puis relis-le à haute voix en respectant les pauses : / courte, // longue." v
+23 v
+=98
+1 ts celui#1 ; celles#1 ; celle#1 ; !C’est
+7+2 w x # Q J’hésite entre plusieurs choix, … (ces choix-ci) = ceux-ci | ou … (ces choix-là). = ceux-là | Il vient de donner à manger à un chien errant. … (ce chien) est très affamé. = Celui-ci/Celui-là | Cette robe est captivante, mais … (cette robe) est plus belle. = celle-ci/celle-là | Quelle réponse vas-tu cocher, … (cette réponse-ci) = celle-ci | ou … (cette réponse-là) ? = celle-là | Tu peux charger les cartons. Mais … (ces cartons-là), mets-les au fond. = ceux-là | La récolte de l’année dernière était abondante, mais … (la récolte-ci) est plus prometteuse. = celle-ci
+15 w Celui ; celui-ci/celui-là ; celui-là/celui-ci ; ce ; ceux-ci/ceux-là ; Ceux/Celles ; Cela/Ça/Ceci ; ceux-là/ceux-ci
+23 w celui-ci/celui-là ; celui-là/celui-ci ; Ceux/Celles ; celle-ci/celle-là ; celle-là/celle-ci ; ceux/celles ; Celle ; Celui ; Ceux/Celles ; Celui/Celle ; C’/Cela/Ça/Ceci ; Celui-ci/Celui-là/Lequel ; celle
+=99
+0 .
+2 w devançait ; partageaient ; balayais ; infligeait ; interrogions ; aboyait ; dérangeait ; finançait ; essuyais ; nageais
+12 te( conjuguaient ; réemployions ; ennuyait ; tracions ; essayions ; envoyaient ; payiez ; plaçait
+20 w Elle lançait le dé. ; Je fronçais les sourcils./Je fronçais mes sourcils. ; Nous commencions nos entrainements./Nous commencions ses entrainements./Nous commencions nos entraînements. ; Il enfonçait un clou. ; ~berçais mon enfant. Elle grinçait sous l’effet du vent. ; Ils traçaient un cercle. ; Vous vous déplaciez lentement.
+29 w tutoyions ; essuyaient ; financiez ; mangeait
+=100
+1 te dedans ; dont ; dans ; donc ; alors ; pourtant ; pour ; enfin ; beaucoup ; maintenant ; longtemps ; pendant ; contre ; comme ; chez ; autant ; entre ; tard ; très
+6 w ~même si ; ~conjonction ; ~dans ; ~préposition ; ~énormément ; ~adverbe ; ~aussi ; ~adverbe
+17 w De/Entre ; Pour ; chez ; ~près ; comme ; chez ; rien ; ~contre, chez, sur ; autant/plus/moins ; que
+23 w _
+=101
+1 l 4 1 3 2
+6 w il ; dés ; ir ; im ; in ; mal
+9 w x # Q maigrir = grossir | arriver = partir | légal = illégal | sombre = clair | ouvrir = fermer | nouveau = ancien
+17 w bas ; connu ; présent ; jour ; âgé ; ignorer ; muet ; permettre ; blanc ; agité ; légère ; diminution
+33+2 w pollution
+=102
+0+0 c"Lis le texte : Le malade imaginaire." v
+=103
+0+0 c"Lis la suite du texte." v
+22 .
+23 w Quatre-vingt-dix ans/90 ans/Il a quatre-vingt-dix ans ; ~Pour aviser et voir ce qu’il aurait fallu lui faire pour le guérir. ; ~des douleurs de tête, un voile devant les yeux, des maux de cœur, des lassitudes, des douleurs dans le ventre ; ~Parce que ce bras et cet œil prennent la nourriture de l’autre côté. ; ~Non, il refuse de devenir borgne et manchot. ; ~Il le trouve fort habile (il se moque).
+=104
+1 ts le_public ; le_bricolage ; un_jouet ; plusieurs_étages ; jouer
+7 ts à_ses_collègues ; à_la_police ; au_concierge ; à_ton_copain ; à_mes_amis
+13 tcc les_hirondelles ; le_plaisir_de_la_vie ; son_manteau | de_son_enfance ; à_ma_grand-mère # C bleu vert
+18 w Celles ; ceux ; ceux-ci/ceux-là ; celles-ci/celles-là ; ce ; ceux
+25 w ~son ami à ses parents ; ~le ballon à son joueur ; ~une carte à nos amis ; ~de l’aide à ton père ; ~une lettre à votre maîtresse
+=105
+1 w Nous essayions de le convaincre. ; Elles balayaient le plancher. ; Tu commençais tes cours à 20h. ; Je rangeais ma chambre. ; Leur chien aboyait tout le temps.
+7 ts trouvait ; mangeait ; diminuait ; n’avait ; était
+12 w ! ; rangeait ; employiez ; prononçait ; s’ennuyaient ; payions
+18+3 w ~La fête commençait à dix heures. Nous rangions les chaises et le directeur prononçait un discours. À la fin, nous mangions des gâteaux.
+=106
+1 w Quelle ; Quelle ; qu’elle ; Quelles ; Quels ; qu’elles
+8 w qu’elles ; quelle ; qu’elle/qu’elles ; qu’elle ; Quelle ; quelle
+15 w quel ; Quelle ; Qu’elle ; qu’elle ; quelles ; quelles
+22 w Quelle ; Quelle ; qu’elles ; qu’elle ; Quel ; qu’elle ; quelle ; Quels ; quelle
+=107
+1 l 6 3 1 4 2 5
+8 w Nous savons comment il s’appelle./Nous connaissons comment il s’appelle. ; Quelques personnes sont absentes aujourd’hui. ; Le guide nous permet de parler à voix haute. ; On s’attend à une forte baisse des prix./On s’attend à une forte diminution des prix.
+13+2 w désobéissant ; intarissable ; intolérable ; injuste
+19 w ~Le médecin guérit les malades. ; ~Les enfants sont vaccinés contre ces maladies. ; ~Tu guériras grâce à ce traitement. ; ~C’est une maladie contagieuse.
+=108
+4 w _
+=109
+0 .
+2 w _
+=110
+0 w x # Q 1. Un insecte qui vole = mouche | 2. On l’utilise pour servir la soupe = louche | 3. Partie du visage = bouche | 4. On la met aux bébés = couche | 5. Ce qui reste d’un arbre coupé = souche | 6. Un coup de pinceau = touche
+9+2 w salive ; retard ; magie ; génie
+15 w découpage ; histoire
+25+2 w strophe ; syllabe ; rime ; vers ; poète/poete ; titre
+31 w chercher ; manger ; épeler ; vouloir
+=111
+0+0 c"Remets les lettres dans l’ordre pour écrire des verbes à l’infinitif." w voyager ; réussir ; sourire ; pleurer
+2 w bouge ; roule ; ronge ; route
+8+4 w ~escale, lire, scie, sel, lac, cale ; ~forme, bois, bras, frais, rose, foire
+14 te Un_vaisseau

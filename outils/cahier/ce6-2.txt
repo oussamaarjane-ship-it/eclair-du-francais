@@ -1,0 +1,385 @@
+nom=CE6, cahier 2
+unites=4 À la sueur de mon front 8-41 ; 5 Santé génésique 42-75 ; 6 Vacances et voyages 76-111
+=8
+1 k? # w _
+5 w _
+=9
+0 w _
+4 w _
+=10
+1 w ~les bidons d’huile ; les bouteilles/des bouteilles ; ~une partie des enfants de la bande ; ! ; Moustique ; Katia ; Katia ; ~les enfants de la bande ; ~les enfants, toute la bande
+18 .
+19+0 c"Lis le texte, puis réponds aux questions." w ~Des pompiers ou des secouristes : ils portent secours, relogent et évacuent des familles. ; ~Un tremblement de terre ou une inondation : il y a des dégâts et des décombres.
+=11
+0 .
+1 ts travail#1 ; fabriquent ; choisis ; adaptée ; travaille ; nécessaire ; revêtement ; diver ; Principal ; aggloméré # w ! ; ~Le menuisier travaille le bois. Il fabrique, répare, installe placards, escaliers, parquets, volets, meubles, boiseries... Il choisit tout d’abord le matériau adapté au travail à réaliser. Ensuite, il trace à l’aide du trusquin, du compas, de l’équerre et de la règle, les dimensions nécessaires à la confection des pièces. Il les façonne à l’aide de machines à commande numérique et les assemble à partir d’un plan de montage et de pose. Dernière étape : assurer la finition des travaux par des revêtements divers (laques, teintures, vernis…). Principale préoccupation du menuisier : respecter les problèmes de structure et d’étanchéité. Si le bois reste son matériau de prédilection, le menuisier utilise de plus en plus l’aluminium, le PVC, les panneaux agglomérés ou stratifiés.
+=12
+1 w _
+=13
+0 w _
+=14
+1 w ~Trouver un exemple pour illustrer le proverbe « Rien ne sert de courir, il faut partir à point ». ; ~L’idée que son prestige de père était en jeu. ; ~Il leur a dit d’éviter de résumer Le Lièvre et la Tortue. ; ~Parce qu’il était gêné et cherchait en vain un exemple. ; ~Parce qu’il ne trouvait pas d’idée, lui non plus. ; ~Il faut s’y prendre à temps et ne pas trop compter sur sa facilité.
+16 te tout_d’abord ; Ensuite ; Si ; Également ; donc ; Bien_que ; De_nos_jours ; !et ; !ou ; !mais ; !Selon ; !Dernière_étape # w ! ; !
+=15
+0 .
+1+0 c"Lis le texte et coche la bonne réponse. Puis colorie en gris l’indice pour Malou, en vert pour Lovi et en bleu pour Liouri." k 1 2 4 # tccc @2-3 surprise | jaloux | copain # C gris vert bleu
+10+0 c"Lis le texte et coche la bonne réponse. Puis colorie en gris l’indice pour Kotiat, en vert pour Rossi et en bleu pour Filou." k 6 8 11 # tccc @11-15 Blessé | inquiet | épouse # C gris vert bleu
+=16
+2+2 c"Écris le verbe qui manque. Regarde le travail fait par les élèves sur la page. Verbes : barre, colorie, encadre, numérote, souligne, trace, utilise" Q … les déterminants dans cette phrase. = Souligne | … le dernier mot de la phrase. = Souligne | … le premier mot de la phrase. = Encadre | … le carré. = Colorie | … les figures de la gauche vers la droite. = Numérote | … dans la liste deux villes dont les noms commencent par I. = Encadre | … un triangle. = Trace | … un dictionnaire ou un livre de géographie. = Utilise | … uniquement les villes qui ne sont pas marocaines. = Barre
+19 w ~Souligne l’intrus. ; ~Classe les mots dans le tableau : adjectifs ou verbes.
+=17
+1 w appelle ; étais ; avais ; voulais ; devenir/être ; médecins/docteurs ; être/devenir ; aimait ; préparer/cuisiner/faire ; ~des tartes ; découvert/vu ; pourquoi ; celles ; défendre/protéger/aider ; devenir/être ; pompier ; étais ; fois ; sauver ; passion ; peintre/artiste ; devenu ; petits/enfants/jeunes
+18 w vente ; ~démarcher, rencontrer ; commercial ; commence ; intéressés ; besoins ; convaincre ; durer/prendre ; occupe/charge ; commerciaux/lui ; service
+=18
+1 c"Trouve le complément circonstanciel de chaque phrase et dis si c’est un CCT ou un CCL." Q Ma tante est arrivée hier soir. = ~hier soir : CCT | Au printemps, les fleurs apparaissent dans le jardin. = ~au printemps : CCT, dans le jardin : CCL | Pendant les vacances, je vais beaucoup me reposer. = ~pendant les vacances : CCT | Nous irons à la piscine dans trois jours. = ~à la piscine : CCL, dans trois jours : CCT | Tous les matins, le chat saute par-dessus le toit et sort. = ~tous les matins : CCT, par-dessus le toit : CCL | Les joueurs entrent sur le terrain et se dirigent vers le capitaine. = ~sur le terrain : CCL, vers le capitaine : CCL
+11+2 ts demain ; Dans_la_salle_d’attente ; sur_la_table_du_salon ; Au-dessus_de_la_Normandie ; facilement # w temps ; lieu ; lieu ; lieu ; manière
+18 w ~À trois heures ; ~au cinéma ; ~avec sa petite lampe ; ~Au bout de quelques instants ; ~Dans la salle ; ~très studieusement ; _ ; _ ; _
+28 w ~dans son lit. ; ~avec joie. ; ~avant de répondre. ; ~pendant la fête.
+=19
+0 .
+3 w servait ; pleuvait ; venaient ; faisais ; grandissait ; entendais ; comprenais ; voulaient ; remplissais ; mettais ; promettais ; lisais ; dormais ; finissaient ; allaient ; prenais ; allais
+17 w x # Q 1. prendre, nous = prenions | 2. faire, tu = faisais | 3. partir, vous = partiez | 4. voir, elle = voyait | 5. salir, je = salissais | 6. gagner, nous = gagnions | 7. imaginer, il = imaginait | 8. plonger, tu = plongeais | 9. être, vous = étiez | 10. avoir, nous = avions | 11. porter, elle = portait | 12. avoir, on = avait | 13. trôner, il = trônait
+=20
+1 X 40 290 # c"Écris ces mots au singulier." w x # Q des végétaux = un végétal/végétal | des bocaux = un bocal/bocal | des métaux = un métal/métal | des canaux = un canal/canal | des chevaux = un cheval/cheval | des signaux = un signal/signal | des animaux = un animal/animal | des fous = un fou/fou | des hiboux = un hibou/hibou | des bisous = un bisou/bisou | des sous = un sou/sou | des joujoux = un joujou/joujou | des choux = un chou/chou | des trous = un trou/trou
+1 X 290 600 # c"Trouve les erreurs et corrige-les." w x # Q Des éventaux = éventails/des éventails | Des vitraux = vitraux/des vitraux | Des émaux = émaux/des émaux | Des corails = coraux/des coraux | Des gouvernails = gouvernails/des gouvernails | Des travails = travaux/des travaux | Des bocals = bocaux/des bocaux | Des portaux = portails/des portails | Des poitrails = poitrails/des poitrails | Des attiraux = attirails/des attirails
+22 w des fous/fous ; des pneus/pneus ; les feux/feux/des feux ; des genoux/genoux ; des trous/trous ; des bijoux/bijoux
+30 w Si tu pars, ferme tous les verrous ! ; La marmotte a fait quelques trous dans le jardin. ; Ils collectionnent de vieux joujoux en bois. ; Les kangourous se déplacent par bonds. ; Mathis et Clémentine ont plein de poux.
+36 ts bijou ; genou
+=21
+1+1 w ~irrationnel, introuvable, anormal, anticonformiste
+4+1 w annuel
+7+2 w ~parachute, parapluie, paratonnerre (contre, qui protège) ; ~périmètre, périphérique, périscope (autour)
+11+1 w intelligence
+14+1 te disquette
+16+2 w disqualifié ; mécontent ; désordonné ; antidémocratique
+22+2 w x # Q voir / venir / lever = pré/pré- | fermer / tasser / rager = en/en- | former / porter / percer = trans/trans- | faire / semer / courir = par/par-
+28 w ~refaire : faire, re – déranger : ranger, dé – impossible : possible, im – prévoir : voir, pré
+=22
+1 k? # w _
+6 w _
+=23
+0 w _
+4 w _
+=24
+1+0 c"Écris l’idée principale de chaque paragraphe." w ~Les qualités d’un bon commercial : convaincre, négocier, écouter. ; ~Le commercial doit bien se présenter, être disponible et savoir conduire. ; ~Le soigneur s’occupe des animaux du zoo et de leurs lieux d’habitation. ; ~Il aide le vétérinaire et surveille les stocks.
+=25
+0 c"Dictée négociée : j’écris le texte." w _
+=26
+1 w ~Il avait huit ans. ; ~Il se fait tout petit dans un coin du garage et il observe. ; ~Il le regarde travailler : Aziz est habile. ; ~Parce que ses mains sont sales, pleines de graisse. ; ~Pour acheter des pièces. ; _
+=27
+0+0 c"Lis chaque texte, puis imagine la suite." w _
+=28
+3 c"Lis le texte. Mesure ton temps !" v
+19 .
+20 x 2 3 6 8 9 11 13
+=29
+0 .
+2+2 v
+11 v
+23 .
+=30
+1 ts soulevée ; forte ; blanche ; puissant ; annoncé ; effrayé ; inquiet # w attribut ; épithète ; épithète ; attribut ; épithète ; attribut ; attribut
+9 w illuminé ; attribut ; ~preste, agile ; ~épithètes détachés ; ~petits, grand, heureux ; ~petits et grand : épithètes, heureux : attribut ; ~jaune, enivrant ; ~épithètes
+16 w Les moineaux frileux cachent leurs têtes rondes sous leurs plumes ébouriffées. ; Une bise glacée souffle. ; Un passant pressé protège ses mains gelées dans ses poches profondes. ; La rue glissante brille comme un miroir.
+25+2 te fier ; splendide ; aigus ; orgueilleux ; beaux ; attiré ; vives ; élégante ; jeune ; paysanne ; riche # w attribut ; attribut ; ~épithète, placé après le nom ; attribut ; ~beaux et vives : épithètes, attiré : attribut ; attribut ; ~jeune : épithète avant le nom, paysanne et riche : épithètes après le nom
+=31
+1 w fera ; joueront ; applaudirons ; essaieras/essayeras ; irez ; aura ; entrera ; salueront ; salirons
+11 w Elles attendront la nuit. ; Nous plierons les draps. ; Vous direz la vérité.
+15 w Je saurai cuisiner. ; Tu essaieras de réagir./Tu essayeras de réagir. ; Elle continuera son chemin. ; Je choisirai la date. ; Il fournira un effort.
+21+2 w x # Q 1. avoir (2e personne du pluriel) = aurez | 2. aller (2e personne du singulier) = iras | 3. être (3e personne du pluriel) = seront | 4. avoir (2e personne du singulier) = auras | 5. avoir (3e personne du singulier) = aura | 6. aller (1re personne du pluriel) = irons | 7. avoir (3e personne du pluriel) = auront | 8. être (3e personne du singulier) = sera
+=32
+1+2 w géante ; géant ; profonde ; profond ; sournoise ; sournois ; candidate ; candidat ; experte ; expert
+9 w l/persil ; s/abus ; p/champ ; t/plant ; d/accord ; t/pot ; d/froid ; t/chahut
+18+2 w d/bord ; t/climat ; s/polonais ; t/désert ; g/rang ; s/amas ; t/pont ; t/profit ; s/refus ; s/permis ; t/abricot ; t/souhait
+23 w le goût/goût/le gout/gout ; le tronc/tronc ; le candidat/candidat/un candidat ; le combat/combat/un combat ; le camp/camp/un camp
+=33
+1+2 w ~tremble + ment ; ~bloc + age ; ~rouge + âtre ; ~violon + iste ; ~beau + té ; ~affiche + age ; ~range + ment ; ~cré + ation
+7 w répartition/la répartition ; repérage/le repérage ; transmission/la transmission ; aménagement/l’aménagement
+12 w absence/l’absence ; frustration/la frustration ; éventualité/l’éventualité ; motivation/la motivation
+17 w longueur ; égalité ; pauvreté ; lenteur ; rapidité ; rareté ; grandeur ; continuité ; ancienneté ; douceur ; réalité ; bonté ; hauteur ; curiosité ; méchanceté ; largeur ; activité ; naïveté ; gentillesse ; blancheur ; gourmandise
+25 w ~fabrication, résultat, gestionnaire, arrivage ; ~nationaliser, rougir, fleurir, noircir, privatiser, fabriquer, donner, restreindre ; ~particulier, économique, admirable, national, familial
+=34
+0 c"Je lis le texte : Rencontre avec un apiculteur." v
+38 .
+=35
+0 .
+4 w apiculteur/le métier d’apiculteur/l’apiculteur/d’apiculteur/du métier d’apiculteur ; ~Non, il aimait seulement le miel sur des tartines. ; ~Il a fait des études agricoles, puis il a travaillé dans l’industrie et l’informatique. ; ~C’était difficile, car ses parents n’étaient pas agriculteurs. ; ~cinq années ; ~avec sa femme ; ~« Produire un essaim d’abeilles, c’est donner la vie à la nature. » ; ~un ami venu lui montrer comment capturer un essaim
+=36
+1 tse lentement ; en_petits_cubes ; prudemment ; avec_douceur | beaux ; frais ; grosse ; averti ; vieille ; inquiet ; petit # w épithète/épithètes ; épithète/épithètes ; épithète/épithètes ; ~inquiet : attribut, petit : épithète
+6 w ! ; belles ; anciennes ; précieuse ; belles ; neuves ; contente ; vieilles ; satisfaits ; réalisés ; âgées ; petits
+13 ts dès_que_son_amie_la_rejoindra ; dans_la_bibliothèque ; Dans_la_grange ; dans_le_parc ; avec_des_amis ; A_21h ; avec_des_copains ; Aujourd’hui ; avec_des_baguettes ; à_la_gare_du_Nord ; A_midi ; à_la_cantine_de_l’école ; avec_douceur # w temps/CCT ; lieu/CCL ; lieu/CCL ; ~lieu, accompagnement ; ~temps, accompagnement ; ~temps, manière ; lieu/CCL ; ~temps, lieu ; manière/CCM
+23+2 w brave ; _ ; _ ; âgées ; grand ; _ ; petit ; _ ; _ ; intéressant ; _ ; aromatiques ; petite ; blanche ; grand ; _ ; hautes ; _ ; grande ; _
+32 w Lisez attentivement./attentivement ; Parlez poliment./poliment
+=37
+1 w allais ; pouviez ; allaient ; voyais ; partions ; aviez ; obéissions ; prenaient
+6 w choisissais ; traduisions ; se tordait/tordait ; teniez ; suspendais ; souffraient ; résolvions ; grandissait ; plaigniez ; éteignait
+12 w voyais ; faisait ; réalisait ; racontait ; passions ; apprenait ; aimait ; était
+20 w aimeras ; choisirons ; finirez ; rejoindrez ; changerai ; obéira ; contemplera ; réussiront ; brandiras
+25 w colorieras ; s’occupera ; repeindra ; échouerez ; partiras ; irai ; reviendras ; verrez ; prendront ; dirai ; devras
+=38
+1 c"Entoure les noms et les adjectifs qui ont une lettre finale muette." te vent ; bois ; nuit ; danger ; corps ; entier ; lourd ; bras ; droit ; petits ; enfants ; !fort,le ; !fort ; !tout ; !tous ; !petite ; !fille
+7 w un accent/accent/l’accent ; bas/un rabais/rabais ; froid/le froid ; plomb/le plomb/un plomb ; matelas/un matelas/le matelas ; tricot/un tricot/le tricot
+11 w t ; s ; t ; t ; s ; d ; t ; t
+16 w Des travaux matinaux. ; Des combats navals. ; Des cheveux roux. ; Des bambous creux. ; Des jeux brutaux. ; Des journaux sérieux.
+20 Q un bercail : des … = bercails/des bercails | un chandail : des … = chandails/des chandails | un éventail : des … = éventails/des éventails | un attirail : des … = attirails/des attirails | un bail : des … = baux/des baux | un poitrail : des … = poitrails/des poitrails | un corail : des … = coraux/des coraux | un soupirail : des … = soupiraux/des soupiraux | un travail : des … = travaux/des travaux
+26 w travaux/ses travaux/Il a terminé tous ses travaux. ; vitraux/des vitraux/L’artisan fabrique des vitraux très demandés. ; détails/les petits détails/Elle m’a raconté même les petits détails. ; coraux/les coraux/Les coraux brillent au fond de la mer. ; portails/les portails/Les portails n’ont pas résisté au vent fort. ; vantaux/les vantaux/Les vantaux de la porte grincent. ; autorails/des autorails/Cette usine fabrique des autorails. ; émaux/ces émaux/Ces émaux sont très anciens.
+=39
+1 tb réduire ; malade ; présent ; adulte ; soulier ; illustre
+8 c"Écris le préfixe de chaque mot." w x # Q transformer = trans/trans- | redire = re/re- | inégal = in/in- | illisible = il/il- | kilomètre = kilo/kilo- | inconnu = in/in- | dépasser = dé/dé- | trimestriel = tri/tri- | mésentente = més/més- | multicolore = multi/multi- | imparfait = im/im- | malheureux = mal/mal- | préhistoire = pré/pré- | déshabiller = dés/dés-
+12 c"Écris le suffixe de chaque mot. Pour l’intrus, écris : intrus." w x # Q superette = ette/-ette | jardinage = age/-age | élevage = age/-age | peureux = eux/-eux | coffret = et/-et | penseur = eur/-eur | fleuriste = iste/-iste | lionceau = ceau/-ceau/eau/-eau | restauration = ation/-ation/tion/-tion | parisien = ien/-ien | prévisible = ible/-ible | roman = intrus | propreté = té/-té | précisément = ment/-ment/ément/-ément | discutable = able/-able | voisinage = age/-age
+15 w irréel ; imprévu ; illogique ; décongeler ; inoccupé ; illégal ; mécontent ; inattentif ; désaccord ; mésentente ; incorrect ; déscolariser
+20 w lavage/laveur/laveuse/laverie/lavable/lavoir ; solidité/solidement/solidifier ; gentillesse/gentiment ; énormité/énormément ; légèreté/légèrement ; classement/classeur/classification ; méchanceté/méchamment ; dressage/dresseur/dresseuse
+23 te décider ; venir
+26 w une maisonnette/maisonnette ; un ourson/ourson ; une fillette/fillette ; un lionceau/lionceau ; une tartelette/tartelette
+=40
+0+2 w _
+=41
+! 5 * => Ses tâches sont variées : consultation médicale, prescription de médicaments ou de traitements,
+0 c"Lis les deux textes." v
+15+0 c"Choisis un métier (médecin ou journaliste), puis écris un texte qui résume ses activités." w _
+=42
+1 k? # w _
+5 w _
+=43
+0 w _
+5 w _
+=44
+1 w ~l’enfant qui lit le texte ; ~ta vie ; ! ; ~les enfants ; ~de ce qui t’arrive, du problème
+10 .
+11+0 c"Lis chaque texte, puis réponds." w ~un microscope ; ~des cigarettes
+=45
+0 .
+1+2 ts harcélement ; L’aparence ; l’idantité ; hondicap ; L’appartenence ; particulié ; d’intérèts ; aspets ; diférents # w ~Le harcèlement se fonde sur le rejet de la différence et sur la stigmatisation de certaines caractéristiques, telles que : l’apparence physique, l’identité, un handicap, un trouble de la communication, l’appartenance à un groupe social ou culturel particulier, des centres d’intérêts différents. Le harcèlement revêt des aspects différents en fonction de l’âge et du sexe.
+=46
+1 w _
+=47
+0 w _
+=48
+1 w _
+=49
+0+2 w ! ; Elle ne peut pas aller se promener car son vélo est cassé. ; Nous irons à Paris et nous visiterons le Louvre./Nous irons à Paris et visiterons le Louvre. ; J’ai beaucoup d’amis donc je suis content./J’ai beaucoup d’amis et je suis content. ; Je n’aime ni la boxe ni le judo.
+10 .
+11+2 w ~La puberté est une étape du développement qui est atteinte lorsque les organes de la reproduction sont fonctionnels. Elle désigne la transition de l’enfance à l’adulte. Elle se signale notamment par une croissance rapide due aux hormones de croissance et le développement des caractères sexuels primaires et secondaires dû aux hormones sexuelles, avec de notables changements comportementaux notamment un besoin accru de sommeil lié à un décalage de libération de la mélatonine.
+20 w ~La Reine Claudia a eu un malaise.
+=50
+0 .
+2+0 c"Avant de répondre, lis toutes les consignes, de 1 à 11 !" te @21-21 triste # w _ ; ~ton nom et ton prénom ; 39/27+12=39/27 + 12 = 39 ; _ ; ~c’est ma vie, c’est ma vie ; _ ; ateur/Ordinateur ; ~9 - 11 - 13 - ; ~ta date de naissance
+=51
+0 .
+2+1 w _
+=52
+1 w sont ramassés ; a été lancé ; sera décroché ; avait été mangée ; est donnée
+12 w La police surveille le convoi. ; L’eau des rivières inonde la vallée. ; Les élèves font les exercices. ; Le moniteur surveille les baigneurs. ; Le vent a déraciné l’arbre.
+23 w ~passé composé, voix active ; ~présent, voix passive ; ~futur antérieur, voix passive ; ~imparfait, voix passive ; ~plus-que-parfait, voix active
+=53
+1 k 0 1 3 4
+5 tsL 6 8 9
+11 w parlez ; viens ; Rentre ; Relisons ; Obéissez
+17 ts( Arrête ; Réponds ; finis
+21+2 w Marche ; Dors ; Couche-toi ; Lève-toi ; mange ; bois
+=54
+1 w ~nom + préposition + nom ; ~verbe + nom ; ~nom + nom ; ~préposition + nom ; ~adjectif + nom ; ~verbe + nom ; ~verbe + nom ; ~verbe + nom ; ~nom + nom ; ~nom propre + nom propre ; ~verbe + article + nom
+13 w abat-jour/abat-jours ; avant-midi/avant-midis ; casse-têtes/casse-tête ; compte-gouttes ; coupe-vents/coupe-vent ; grille-pains/grille-pain ; lance-flammes ; porte-avions ; porte-documents ; ramasse-poussières/ramasse-poussière ; sans-cœurs/sans-cœur
+25 w ~verbe + nom ; appuie-mains/appuie-main/des appuie-mains/des appuie-main ; ~nom (gardien) + nom ; gardes-pêche/garde-pêche/des gardes-pêche/des garde-pêche/gardes-pêches ; ~verbe + nom ; pare-brises/pare-brise/des pare-brises/des pare-brise ; ~verbe + nom ; cache-pots/cache-pot/des cache-pots/des cache-pot ; ~verbe + nom ; garde-robes/des garde-robes ; ~verbe + nom ; passe-droits/des passe-droits ; ~verbe + nom ; cure-dents/des cure-dents
+=55
+1 l 7 5 8 4 2 6 3 1
+10 w ~On lui tire notre chapeau. ; ~Elle retourne sa veste. ; ~Elle taille un costard à ses amis. ; ~Elle a le moral dans les chaussettes. ; ~Elle se serre la ceinture.
+21 w ~être distrait, rêver ; ~avoir une très bonne vue ; ~dormir tranquille, sans souci ; ~être enroué ; ~se servir plus que ce que l’on peut manger
+=56
+1 k? # w _
+6 w _
+=57
+0 w _
+5 w _
+=58
+1 teL 2 4
+7+0 c"Écris un sous-titre pour chaque paragraphe." w x # Q Les cyclones provoquent des ravages considérables. Aussi, il est capital de prévenir leur formation et de surveiller leur trajectoire. Ainsi, on pourrait mieux protéger la population. | Heureusement, la prévision des cyclones a progressé grâce aux informations transmises par les satellites météorologiques. Avec l’expérience, on se rend compte que, parfois les prévisions ne sont pas complètement fiables. En effet, le trajet des cyclones est parfois capricieux. | Malheureusement, la prévision et la prévention des cyclones coûtent très cher. Certains pays plus pauvres situés dans la zone de formation des cyclones, n’ont pas les moyens suffisants pour se procurer ces informations. Ils ne peuvent pas toujours se préserver efficacement de ces terribles catastrophes. Cependant, la solidarité internationale peut jouer et permettre à des gouvernements de protéger leurs populations.
+=59
+0 c"Dictée négociée : j’écris le texte." w _
+=60
+1 w _
+=61
+0+0 c"Lis chaque texte, puis réponds." w _
+=62
+2 c"Lis le texte. Mesure ton temps !" v
+32 .
+=63
+0 x 0 3 4 6 9 10 12
+9 .
+11+2 c"Lis ce texte à haute voix en respectant les pauses : / courte, // plus longue." v
+21+2 v
+=64
+1 x 0 3 4 7
+8 w L’agent demanda à l’inconnu ce qu’il faisait là. ; Il avait dit que le lendemain, il aurait besoin d’un grand sac./Il avait dit qu’il aurait besoin d’un grand sac le lendemain. ; Elle me demanda si je partirais en voyage./Elle me demanda si nous partirions en voyage. ; La mère a crié qu’elle en avait assez. ; Nous lui avons demandé où il était la veille./Nous lui avons demandé où elle était la veille. ; J’ai dit que je connaissais l’agence où j’avais un compte.
+21 w ~Un monsieur demande s’il a vu ce qui s’est passé. L’autre répond qu’il a seulement entendu le choc et qu’il est sorti aussitôt. Le chef demande si l’ambulance n’est pas encore là. Il lui demande ce qui s’est passé.
+=65
+1 w as voulu ; es arrivé/es arrivée ; a pris ; est sorti ; sont allés ; a dû ; avez étudié ; avez réussi ; avons commencé ; sont venus ; avez fait ; as toussé ; a dû ; avons réfléchi ; avons choisi ; a plu ; ai attendu ; avons mangé ; ont appelé ; a conduit ; ont conduit ; ai ouvert ; a couru ; ont fini ; sont sortis ; a cru ; avons eu ; a plu ; a sonné ; a répondu
+22 w ~Le XIXème siècle a été un siècle inventif. Il a vu l’apparition de nouveaux moyens de production. James Watt a révélé l’importance de la vapeur. Il a chauffé de l’eau dans de grandes cuves et la vapeur d’eau a dégagé une énergie considérable. Des machines puissantes ont permis à l’homme de développer l’industrie textile et la métallurgie. Alors, les trains se sont développés. Dès 1808, les trains ont circulé en Angleterre. Ils ont tiré d’abord les wagonnets dans les mines de charbon, puis ils ont transporté des voyageurs. Une nouvelle époque a commencé.
+=66
+1 c"Souligne les mots où il manque un accent." ts a#1 ; tete ; m’embeter ; sorciere ; invitee ; Generalement ; repondre ; deteste ; flattee ; a#3
+7+2 w ~une chèvre - la crème - le chêne - un mètre - un rêve - un lièvre - une tempête - une espèce - une mèche - le père - la mère - même - le problème - le système
+11 w Ma nièce est sérieuse. ; J’ai coupé ma pêche dans une assiette. ; La laitière mange une délicieuse crème. ; Je suis prêt ! Allons pêcher à la rivière ! ; Ma couverture verte est tombée derrière le canapé.
+22 w la cheminée/cheminée ; le gruyère/gruyère ; une épaule/épaule ; décorer ; un vêtement/vêtement ; centimètre ; la fièvre/fièvre ; la tête/tête
+=67
+1 w ~Il faut tenir ses promesses. ; ~Il faut faire son devoir, quoi qu’il arrive. ; ~Il vaut mieux écrire ce qui est important. ; ~Il faut garder ses forces pour aller loin. ; ~Celui qui quitte sa place la perd.
+12+2 teL 16 19 24 ; !14 ; !18 ; !22
+=68
+0 c"Je lis le texte : Les enfants et les infections urinaires." v
+35 .
+=69
+0 .
+6 w _ ; ~l’infection urinaire
+11 x 2 4 7 8
+19 w ~Des bactéries remontent par l’urètre vers la vessie. ; ~les infections du tractus urinaire ; ~l’enfant ; ~l’enfant ; ~les reins ; ~un besoin d’uriner fréquent, une brûlure à la miction, la fièvre, la perte d’appétit, les nausées
+=70
+1 w Un joli but a été marqué par le joueur dans le camp adverse./Un joli but a été marqué dans le camp adverse par le joueur. ; La leçon est expliquée par les professeurs. ; Des gâteaux et des galettes seront préparés par la maman. ; La porte a été fermée. ; Leurs leçons ont été apprises par tous les élèves./Les leçons ont été apprises par tous les élèves. ; Une clôture est construite par le maçon.
+14 w Le responsable de classe efface le tableau. ; Le commandant de bord a piloté l’avion. ; Les passagers paieront les billets./Les passagers payeront les billets. ; On a brisé la vitre de la salle. ; Le dentiste arrachera la dent gâtée.
+25 w Ma maman me demande si je peux aider mon frère. ; Ma sœur affirma qu’elle pensait que je me trompais. ; Mes frères crient qu’ils doivent se dépêcher./Mes frères crient que nous devons nous dépêcher.
+32 w ~La radio annonce : « Il va pleuvoir. » ; ~Marie prétend : « Je n’ai jamais vu ce garçon. » ; ~Il dit : « Tu as raison. » ; ~Ton grand-père affirme : « Je vais bien. »
+=71
+1 w Tenez-moi au courant. ; Réfléchissons encore un peu. ; Va voir ce film. ; Prends ton écharpe. ; Arrose les plantes.
+12 w Joue au ballon. ; Ouvre la porte. ; Va à la gare. ; Ne prends pas le bus.
+17 w est descendu ; est partie ; ai apporté ; avez réfléchi ; ont terminé
+23 w aimait ; a eu ; ne savait pas ; est revenu/revenait ; travaillait ; a eu ; regardait ; a entendu ; avait ; est partie ; faisaient ; a heurtés
+=72
+1 ts porte-avion ; l’après-soleil ; sourd-muet ; longue-vue ; pied-de-biche # w ~verbe + nom ; ~préposition + nom ; ~adjectif + adjectif ; ~adjectif + nom ; ~nom + préposition + nom
+12 w des sous-titres/sous-titres ; des coffres-forts/coffres-forts ; les avant-bras/avant-bras/des avant-bras ; les hôtels de ville/hôtels de ville/des hôtels de ville ; des passe-temps/passe-temps ; les cerfs-volants/cerfs-volants/des cerfs-volants ; des grille-pains/des grille-pain/grille-pains/grille-pain ; ~des portes-fenêtres, des grands-mères
+22 c"Souligne les mots où il manque un accent." ts n’etait ; ordonne ; armees ; renverserent ; a ; pres ; cote ; ota
+=73
+1 l 3 4 2 1
+6+1 w guérir ; lapin ; vilains ; murs ; appétit ; autruche
+14 w ~Pour rester amis, il faut se rendre ce que l’on se doit. ; ~Avec de la patience, on obtient ce que l’on veut. ; ~renoncer à trouver la réponse ; ~Celui qui quitte sa place la perd.
+23 w chat ; coq ; âne ; bœuf/boeuf ; canard
+=74
+0+0 c"Raconte à tes camarades absents ce que tu as retenu." w _
+=75
+0 .
+4+0 c"Lis, puis réponds en quelques phrases." w _
+=76
+1 k? # w _
+5 w _
+=77
+0 w _
+4 w _
+=78
+1 w ~Robinson ; Robinson ; ~les marins ; ~sur le pont
+12 .
+13+0 c"Lis chaque texte, souligne les indices, puis réponds." ts @13-24 Grimpe ; varappe ; paroi ; murs_d’escalade ; grimpeur ; pizzas ; pâtes ; risotto ; raviolis ; d’huile_d’olive # w l’escalade/escalade/de l’escalade/Il s’agit de l’escalade ; l’Italie/Italie/de l’Italie/On parle de l’Italie
+=79
+! 3 * => L’archais touche délicatement les cordes qui dégage les premières notes. Premier instrument
+0 .
+1+2 ts L’archais ; dégage ; libéré ; appuyer ; cygne ; suivi ; trouvés ; vus ; cents ; représentations # w ~L’archet touche délicatement les cordes qui dégagent les premières notes. Premier instrument à libérer sa sonorité envoûtante, le violon est rapidement appuyé par la contrebasse. Puis, sur un signe de la main, le chef d’orchestre désigne les cuivres. Trompettes en premier suivies d’un trombone ténor et du cor, en un clin d’œil, la moitié des instruments de l’orchestre ont trouvé leurs musiciens. Les spectateurs n’ont pourtant pas tout vu. Saxophones, piccolos et flûtes, c’est à vous. Incroyable ! Il y a environ cent exécutants, mais tout a l’air si harmonieux et gracieux. J’entends à peine la harpe malgré son importance. Chaque musicien connait à la perfection ce qu’il doit jouer. Déjà vingt minutes de représentation. Comment ? C’est déjà fini ? Plus on aime et plus la musique est courte.
+=80
+1 w _
+=81
+0 w _
+=82
+1 w _
+=83
+! 3 conséquent) => conséquent
+0 te( Puisque ; Comme ; en_revanche ; depuis ; même_si ; par_conséquent#2 ; pourvu_qu’ ; malgré
+9 c"Complète avec le bon connecteur : car, mais, et, alors, lorsque, quand, dès que, pendant que, donc." w x # Q Aujourd’hui, je ne peux pas accompagner mes amis … il pleut. = car | J’aimerais profiter du smartphone de maman … je ne peux pas = mais | … il est déchargé = car | … je ne trouve pas le chargeur. = et | … je vais dans ma chambre = Alors | … je mets un disque. = et | Je suis en train de chanter avec la musique … ma sœur entre dans la chambre. = lorsque/quand | « J’étais à la terrasse … je t’ai entendu hurler. = quand/lorsque | Es-tu malade ? – Pas du tout ! Je chante … j’aime bien le melhoun. = car | Tout le monde a mal aux oreilles … tu commences à chanter. = dès que | Même les nuages se sauvent … tu chantes ! = quand/lorsque | … tu chantais, la pluie est partie tomber ailleurs. » = Pendant que | Je regarde par la fenêtre : il fait beau … je peux sortir ! = donc
+20 .
+21+0 c"Lis le dialogue. Le témoin est-il un garçon ou une fille ?" k 0 # te @22-26 certain
+28+0 c"Lis le texte, coche les bonnes réponses, puis entoure ce qui les justifie." k 2 4 7 # te @30-31 arrivée ; cousine ; frères
+=84
+2 te Range ; Barre ; Trouve ; complète ; écris ; Multiplie ; ajoute ; Pose ; compte ; entoure ; effectue ; Ouvre # w GHJ ; _ ; _ ; ~boule, coule, foule, poule, roule ; _ ; _ ; _ ; _ ; 32 ; _ ; 15177/15 177 ; ~l’automne ou l’hiver
+=85
+1+1 w ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! ; ! # x 88 91 93 95 96
+=86
+1 w moins ; autant ; ~meilleure, plus rapide ; plus ; la plus ; plus ; moins
+13 w pie ; plume ; plomb ; clou ; eau ; roche ; loir/bébé/marmotte
+20 w Droit ; Haut ; Riche ; Pauvre ; Rouge
+26+2 c"Colorie en jaune le comparé, en vert l’outil de comparaison et en bleu le comparant." tccc Je ; Un_chien_noir ; la_femme | comme ; ressemblait_à ; faisait_songer_à | un_bœuf_écorché ; une_tache_de_mazout ; une_poule_pondeuse # C jaune vert bleu
+=87
+1+2 w terminerais ; rentrerais ; me ferais ; prendrais ; demanderais ; irais ; achèterais ; téléphonerais ; inviterais ; fréquenterais ; goûterais/gouterais ; cesserais ; marcherais ; serait
+12+2 w faudrait ; pourrais/devrais ; Voudriez/Pourriez ; devrait ; devrais
+20 w pourrait ; boirait ; verrait ; aimerions ; Serait ; se lèverait ; se promènerait ; mourraient
+30 w Si j’avais le temps, je passerais te voir. ; Si le train avait de l’avance, nous le manquerions. ; Si tout allait bien, il serait là avant minuit. ; Si vous ne trouviez pas de travail, vous vous inscririez au chômage.
+=88
+1 w é ; ée ; ée ; é ; ée ; é ; ée ; é ; ée ; é
+4+2 w nervosité ; voracité ; clarté ; réalité ; méchanceté ; grossièreté ; surdité ; pureté ; rigidité ; agressivité
+11 w dictée ; vallée ; moitié ; amitié/complicité ; pitié ; société/communauté
+18 w x # Q 1. Contraire de richesse = pauvreté/la pauvreté | 2. Ce n’est pas un mensonge = vérité/la vérité | 3. Coupé en deux = moitié/la moitié | 4. Après la descente = montée/la montée | 5. Une ville = cité/une cité | 6. Pour pénétrer quelque part = entrée/l’entrée | 7. Contraire de gentillesse = méchanceté/la méchanceté | 8. Contenu d’une cuillère = cuillerée/une cuillerée | 9. Fin de journée = soirée/la soirée | 10. Pommes de terre écrasées = purée/la purée
+=89
+1 w X/aucun ; réserv ; ation ; X/aucun ; hôtel ; ier ; em ; barqu/barque ; ement/ment ; X/aucun ; billet ; terie/erie ; X/aucun ; auberg/auberge ; iste ; éco ; tour ; isme
+10+2 w cyclotourisme – tourisme – touriste – voyage – voyager – voyageur/cyclotourisme, tourisme, touriste, voyage, voyager, voyageur/cyclotourisme - tourisme - touriste - voyage - voyager - voyageur
+13 w verbe ; nom/nom commun ; adverbe ; adjectif/adjectif qualificatif ; nom/nom commun
+20 w ~un instrument qui indique le nord ; ~un plan des routes ; ~un voyage en mer sur un bateau ; ~un dessin d’un pays ou d’une région
+23+3 w ~un paquebot, une péniche, une barque ; ~un train, un métro ; ~un avion, un hélicoptère ; ~un ferry, un sous-marin ; ~un funiculaire, un tramway ; ~une montgolfière, un ballon dirigeable
+=90
+1 k? # w _
+5 w _
+=91
+0 w _
+5 w _
+=92
+1+2 w _
+9+2 w _
+=93
+0 c"Dictée négociée : j’écris le texte." w _
+=94
+1 w _
+=95
+0+0 c"Lis chaque texte, puis imagine la suite." w _
+=96
+1 c"Lis le texte le plus vite possible. Mesure ton temps !" v
+41 .
+=97
+0 x 1 2 4 6
+8 .
+10+2 c"Lis ce texte à haute voix en respectant les pauses : / courte, // plus longue." v
+=98
+1 w ~Pomme s’est approchée. Créature n’a pas reculé. Quand elle a été à sa hauteur, elle n’a pas cherché à le prendre. Il n’a pas cherché à s’enfuir. Elle est tombée assise sur le bord du trottoir. Il a baissé la tête et l’a regardée en-dessous. Plus rien ne s’est passé pendant quelques minutes. Le petit animal a été pris d’hésitation. Pomme l’a fixé sans bouger, puis a cligné des yeux... L’animal a disparu.
+7+2 w ~Un lundi pas banal. Ce matin, les élèves de la classe avaient tous quelque chose de spécial. Amine avait oublié son beau cartable rouge et son gros manteau bien chaud. Imane, d’habitude si coquette, avait déchiré sa grande robe et les élèves endormis ne voulaient pas travailler. Ce n’était pas un jour normal et la gentille maîtresse avait oublié les grands cahiers des élèves dans sa voiture grise. Décidément, tout allait de travers. Mais par chance, tout est rentré dans l’ordre au cours de l’après-midi.
+17 ts Mes_nouveaux_voisins ; les_arbres ; des_bons_gâteaux
+20 ts ma_vieille_tante ; une_chaise_bleue ; la_journée ; une_souris_blanche
+=99
+1+2 w ~Le capitaine donne un ordre. (commandement) ; ~Ma chambre est en ordre. (rangement) ; ~Range les mots dans l’ordre alphabétique. (classement)
+6 w _
+11 w ~l’organe de la bouche, le français est une langue ; ~une partie du corps, être à la tête du groupe ; ~le bureau de poste, un poste de travail ; ~un champ de blé, un champ de bataille
+20 w ~un tir, une détonation ; ~un choc donné avec la main ; ~les petites graines de la plante ; ~une petite tache sur la peau ; ~des os de la poitrine ; ~une route en pente
+=100
+1 w sept cent soixante-dix-sept/sept-cent-soixante-dix-sept ; trois cent soixante-quinze mille sept cents/trois-cent-soixante-quinze-mille-sept-cents ; un million huit cent quatre-vingt mille/un-million-huit-cent-quatre-vingt-mille ; vingt-deux millions/vingt-deux-millions ; trente-trois millions deux cent mille sept cent trente-six/trente-trois-millions-deux-cent-mille-sept-cent-trente-six
+7 w Vingt-deux mille cent vingt-quatre dirhams./Vingt-deux-mille-cent-vingt-quatre dirhams. ; Huit cent vingt et un mille neuf cent soixante-quinze habitants./Huit-cent-vingt-et-un-mille-neuf-cent-soixante-quinze habitants. ; Dix-neuf mille cent quatre-vingt-un participants./Dix-neuf-mille-cent-quatre-vingt-un participants. ; Quatre-vingt-onze opposants. ; Six cent trois ouvriers./Six-cent-trois ouvriers. ; Soixante-cinq mille trois cent neuf livres./Soixante-cinq-mille-trois-cent-neuf livres. ; Vingt et un mille cinquante et une bicyclettes./Vingt-et-un-mille-cinquante-et-une bicyclettes.
+22 w quatre-vingts employés/quatre-vingts ; deux cent vingt kilomètres/deux-cent-vingt kilomètres/deux cent vingt/deux-cent-vingt ; cinq cent quatre-vingt-dix-sept dirhams/cinq-cent-quatre-vingt-dix-sept dirhams/cinq cent quatre-vingt-dix-sept/cinq-cent-quatre-vingt-dix-sept ; trente-deux pages/trente-deux ; deux mille cinq cents mètres/deux-mille-cinq-cents mètres/deux mille cinq cents/deux-mille-cinq-cents ; mille deux cent dix élèves/mille-deux-cent-dix élèves/mille deux cent dix/mille-deux-cent-dix ; quatre-vingt-onze ouvriers/quatre-vingt-onze ; En mille neuf cent quatre/En mille-neuf-cent-quatre/mille neuf cent quatre/mille-neuf-cent-quatre/En mil neuf cent quatre/En mil-neuf-cent-quatre/mil neuf cent quatre/mil-neuf-cent-quatre
+=101
+1 w allions ; vienne ; voies ; soit ; fassiez
+7 w donnes ; réussissiez ; finisse ; arrêtent ; parlions ; aies ; deviez
+15 w x # Q Que nous … (jouer) = jouions | Qu’il … (aller) = aille | Que tu … (dire) = dises | Qu’elles … (être) = soient | Que je … (faire) = fasse | Qu’ils … (jouer) = jouent | Que vous … (avoir) = ayez | Qu’ils … (devoir) = doivent
+=102
+0 c"Je lis le texte : Les vacances du Petit Nicolas." v
+38 .
+=103
+0 .
+6 w _ ; ~Ils se disputent pour savoir où aller en vacances.
+10 x 3 5 7 8? 9?
+16+0 c"Réponds aux questions." w ~Il va lui apprendre à nager, il a été champion de nage libre. ; ~Nicolas et sa maman ; ~Mémé ; ~Nicolas ; ~papa
+=104
+1 w plus de ; plus ; autant ; plus ; aussi ; plus de ; meilleur ; autant
+13 w ~huit mille sept cent cinquante dirhams, trente-cinq heures ; ~six mille cent vingt-sept dirhams, quarante-quatre heures ; ~onze mille quatre-vingt-dix dirhams, trente-sept heures ; ~huit mille trois cents dirhams, trente-neuf heures ; ~Jihane gagne plus que Maria. C’est Jihane qui gagne le plus.
+=105
+1 w promettez ; promettiez ; faites ; fassiez ; préférez ; préfériez ; ratez ; rateriez ; ratiez ; vous entraînez/vous entrainez ; vous entraîniez/vous entrainiez ; vous entraîniez/vous entrainiez ; permet ; permette ; plaît/plait ; plaît/plait ; plaise
+18+3 w Oui, on m’a dit qu’il se souviendrait de nous. ; Oui, on m’a dit que nous recevrions le premier prix. ; Oui, on m’a dit qu’ils serviraient du poulet rôti. ; Oui, on m’a dit qu’elle courrait le marathon. ; Oui, on m’a dit qu’il lui offrirait un bijou.
+=106
+1+2 w saleté ; nouveauté ; honnêteté ; propreté ; bonté ; pauvreté ; limpidité ; égalité
+7 w é ; é ; é ; é ; ée ; ée ; ée ; ée ; é
+14 w s ; ent ; s ; s ; ons ; s ; s ; ent ; ent ; ent ; s ; ent ; e ; s ; ent ; s ; s ; ent ; s
+21 w ~nouveaux ; ~accordé avec élèves : masculin pluriel ; ~brune, petite ; ~accordés avec elle : féminin singulier ; ~courts, frisés ; ~accordés avec cheveux : masculin pluriel ; ~noirs, ronds ; ~accordés avec yeux : masculin pluriel
+=107
+1 tr le_sédentaire
+3+1 w ~flâner – marcher – se hâter – avancer à pas de géant – courir
+6+1 w ~partir ; ~parcourir ; ~atteindre ; ~s’en aller ; ~voyager ; ~faire halte ; _ ; ~visiter ; ~parvenir à destination ; _ ; ~aller par monts et par vaux ; ~arriver, stopper
+14+2 tb sympathique ; drôle#1 ; dévorer ; méchant
+20+2 w _
+=108
+0 .
+17+0 c"Raconte à tes camarades les arguments de chaque membre de ta famille." w ! ; _
+=109
+0 .
+18+0 c"Écris ton texte." w _
+=110
+0+1 c"Complète avec les mots proposés." w les cheveux ; les ongles ; cette porte ; cette fenêtre ; sifflet ; tonnerre ; le four ; de l’eau ; un demi-pamplemousse ; un demi-citron ; le fourgon ; la caisse à outils ; Les araignées ; Les poissons ; sel ; sucre
+25+1 teL 30 35 40 45 ; !26 ; !27 ; !28 ; !32 ; !33 ; !37 ; !38 ; !42 ; !43
+=111
+0+0 c"Entoure l’explication qui convient. Le premier texte commence ainsi : Dans la prairie de mon voisin, il y a Marguerite avec ses cornes pointues, Blanchette avec sa belle…" teL 4 9 13 16 21 28 32 37 40 ; !0 ; !1 ; !5 ; !6 ; !10 ; !14 ; !15 ; !19 ; !20 ; !24 ; !25 ; !29 ; !30 ; !34 ; !38 ; !39

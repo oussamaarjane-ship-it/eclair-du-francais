@@ -164,14 +164,18 @@ async function collection(){
 }
 
 /* ---------- Cahier d’activités : les cahiers interactifs, unité par unité ----------
-   levels.json, « cahier » : première page de chaque unité, puis la page qui suit la dernière. */
-async function cahiers(){
-  const themes = await getJSON("data/voyage.json").catch(() => ({})); if (!here("cahiers")) return;
+   levels.json, « cahiers » : un ou deux cahiers par niveau ; unites = [numéro, titre, première page] ; fin = dernière page. */
+async function cahiers(lv0){
   open("Cahier d’activités");
-  const ici = lv => { try { return +localStorage.getItem(`eclair.cahier.${lv.id}.ici`) || 0; } catch { return 0; } };
-  el.innerHTML = `<div class="es lv-ui">${barre}<main class="es-in"><header class="es-head"><h1>Cahier d’activités</h1><p>Choisis ton unité et fais les exercices directement sur la page.</p></header>
-    ${E.allLevels.filter(l => l.cahier).map(l => `<section class="ca-lv"><div class="ca-head"><h2 class="es-h">${esc(l.name)} <small>${esc(l.grade)}</small></h2><a class="es-go" href="cahier/?n=${l.id}">${ici(l) ? "Reprendre page " + ici(l) : "Commencer"}</a></div>
-      <ul class="ca-units">${l.cahier.slice(0, -1).map((p, i) => `<li><a href="cahier/?n=${l.id}#${p}"><span class="ca-page"><img src="media/${l.id}/cahier/p${pad3(p + 3)}.webp" alt="" loading="lazy"></span><span class="ca-t"><small>Unité ${i + 1}</small><b>${esc(unitTitle(themes, l.id, i + 1))}</b><em>Pages ${p} à ${l.cahier[i + 1] - 1}</em></span></a></li>`).join("")}</ul></section>`).join("")}</main></div>`;
+  const L = E.allLevels.filter(l => l.cahiers), ici = c => { try { return +localStorage.getItem(`eclair.cahier.${c.id}.ici`) || 0; } catch { return 0; } };
+  const tuiles = (l, c) => c.unites.map(([n, t, p], i) => `<li><a href="cahier/?n=${c.id}#${p}"><span class="ca-page"><img src="media/${l.id}/cahier${c.id.slice(l.id.length)}/p${pad3(p + 3)}.webp" alt="" loading="lazy"></span><span class="ca-t"><small>Unité ${n}</small><b>${esc(t)}</b><em>Pages ${p} à ${(c.unites[i + 1]?.[2] || c.fin + 1) - 1}</em></span></a></li>`).join("");
+  el.innerHTML = `<div class="es lv-ui">${barre}<main class="es-in"><header class="es-head"><h1>Cahier d’activités</h1><p>Choisis ton niveau et ton unité, puis fais les exercices directement sur la page.</p>
+      <nav class="ca-nav" aria-label="Niveaux">${L.map(l => `<a href="#cahiers-${l.id}" data-lv="${l.id}">${esc(l.name)}</a>`).join("")}</nav></header>
+    ${L.map(l => `<section class="ca-lv" id="ca-${l.id}"><h2 class="es-h">${esc(l.name)} <small>${esc(l.grade)}</small></h2>${l.cahiers.map((c, k) => `<div class="ca-head"><h3>${l.cahiers.length > 1 ? `Cahier ${k + 1} <small>Unités ${c.unites[0][0]} à ${c.unites.at(-1)[0]}</small>` : `<small>Unités ${c.unites[0][0]} à ${c.unites.at(-1)[0]}</small>`}</h3><a class="es-go" href="cahier/?n=${c.id}">${ici(c) ? "Reprendre page " + ici(c) : "Commencer"}</a></div>
+      <ul class="ca-units">${tuiles(l, c)}</ul>`).join("")}</section>`).join("")}</main></div>`;
+  const vers = (id, doux) => $("ca-" + id)?.scrollIntoView({ behavior: doux && !E.reduceMotion ? "smooth" : "instant" });
+  el.querySelector(".ca-nav").onclick = e => { const a = e.target.closest("a"); if (!a) return; e.preventDefault(); history.replaceState(history.state, "", a.getAttribute("href")); vers(a.dataset.lv, true); };
+  if (lv0) requestAnimationFrame(() => vers(lv0));
 }
 
 /* le code et l’habillage servent aussi à la rubrique des guides (js/guides.js) */
@@ -182,7 +186,7 @@ E.espaces = h => {
   let m;
   if (/^enseignants(\/|$)|-fiche-/.test(h) && !entree()) return verrou(() => E.espaces(h)), true;
   if (h === "collection") return collection();
-  if (h === "cahiers") return cahiers();
+  if ((m = h.match(/^cahiers(?:-(\w+))?$/))) return cahiers(m[1]);
   if ((m = h.match(/^enseignants(?:\/(\w+)\/([1-6]))?$/))) return profs(m[1], m[2]);
   if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)-bilan-([1-6])$/)) && level(m[1])) return bilan(level(m[1]), +m[2]);
   if ((m = h.match(/^(cp|ce1|ce2|cm1|cm2|ce6)-fiche-([1-6])-([1-3]|bilan)(-corrige)?$/)) && level(m[1])) return fiche(level(m[1]), +m[2], m[3], !!m[4]);
