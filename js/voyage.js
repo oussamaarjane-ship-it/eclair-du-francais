@@ -355,7 +355,7 @@ async function renderCredits(token){
   if (token !== VY.token) return;
   $("voyage").innerHTML = `<div class="vy-paper"><div class="vy-wrap">
     <div class="vy-bar light"><a class="vy-back" href="#voyage/${VY.lv}" aria-label="Revenir à la carte">←</a><div class="vy-ttl"><h1>Crédits des photos</h1><small>Le voyage du cartable volant</small></div></div>
-    <p class="vy-legend">Les photos liées à Flickr sont sous licence <a href="https://creativecommons.org/licenses/by/2.0/deed.fr" target="_blank" rel="noopener">Creative Commons Attribution 2.0</a> (collection Open Images). Elles ont été recadrées et réduites ; une flèche a été ajoutée sur deux d’entre elles et les couleurs de la mer, au fond de la page des cahiers, ont été renforcées. Les autres viennent des manuels de L’Éclair du français.</p>
+    <p class="vy-legend">Les photos liées à Flickr sont sous licence <a href="https://creativecommons.org/licenses/by/2.0/deed.fr" target="_blank" rel="noopener">Creative Commons Attribution 2.0</a> (collection Open Images). Elles ont été recadrées et réduites ; une flèche a été ajoutée sur deux d’entre elles, les couleurs de la mer (page des cahiers) et de la rue bleue (page des unités) ont été renforcées, et le mur de cette rue a été prolongé. Les autres viennent des manuels de L’Éclair du français.</p>
     <ul class="vy-credits">${Object.entries(all).map(([k, [who, url, title]]) => `<li><img src="media/voyage/${esc(k)}.webp" alt="" loading="lazy" width="56" height="56"><span>${title ? `<i>${esc(title)}</i><br>` : ""}${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(who)}</a>` : esc(who)}</span></li>`).join("")}</ul>
   </div></div>`;
 }
