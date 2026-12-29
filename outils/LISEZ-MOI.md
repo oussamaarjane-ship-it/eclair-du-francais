@@ -15,7 +15,7 @@ Rien ici n’est nécessaire pour faire marcher le site.
 | `chanson.py` | ajoute une chanson de maternelle (son, paroles, page) |
 | `professeur-dessin.py` | les trois images du Professeur Éclair |
 | `cahier/construire.py`, `cahier/cp.py` | cahier d’activités interactif (`cahier/?n=cp`) : `cp.py` = contenu et corrigé, `construire.py cp cahier.pdf --pages` = `data/cahiers/cp.json` et images ; les unités du cahier sont déclarées dans `"cahier"` de `data/levels.json` |
-| `cahier/texte.py`, `cahier/lire.py`, `cahier/<niveau>-<1 ou 2>.txt` | cahiers CE1, CM1, CM2, CE6 (un cahier par niveau, `cahier/?n=ce1`, fait de deux tomes réunis par `data/cahiers/ce1.json` ; 2e tome : `#2-8`) : le `.txt` = corrigé (syntaxe en tête de `texte.py`), `texte.py ce1-1 cahier.pdf --pages` = `data/cahiers/ce1-1.json` et images. Corriger une réponse = changer le `.txt`, relancer `texte.py`, publier |
+| `cahier/texte.py`, `cahier/lire.py`, `cahier/<niveau>-<1 ou 2>.txt` | cahiers CE1, CE2, CM1, CM2, CE6 (un cahier par niveau, `cahier/?n=ce1`, fait de deux tomes réunis par `data/cahiers/ce1.json` ; 2e tome : `#2-8`) : le `.txt` = corrigé (syntaxe en tête de `texte.py`), `texte.py ce1-1 cahier.pdf --pages` = `data/cahiers/ce1-1.json` et images. Corriger une réponse = changer le `.txt`, relancer `texte.py`, publier. Les PDF du CE2 n’ont pas de marge : leur ajouter 21 pt de chaque côté avant de lancer `lire.py` ou `texte.py` (page de 637,276 x 807,354) |
 | `cahier/voix.py` | voix de synthèse du cahier (`--liste` à la fin, puis relancer `construire.py`) ; `voix.py ce1-ce6` = consignes des 8 cahiers CE1 à CE6 et mots du CE1, dans `media/ui/cahier-voix` (puis relancer `texte.py`) |
 | `preparer-lancement.py`, `LANCEMENT.md` | changement d’adresse, sur une copie |
 
