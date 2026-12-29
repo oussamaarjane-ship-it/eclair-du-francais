@@ -102,7 +102,7 @@
 .es-lock output{display:block;min-height:24px;margin-top:16px;color:#ffb4a2;font-weight:700}.es-lock a{display:inline-block;padding:12px;color:#fff}
 /* Cahier d’activités */
 .ca-tete p{margin:2px 0 0;font-size:clamp(17px,1.5vw,22px);color:#31507f}.ca-tete{display:block}
-.ca-livres{grid-template-columns:repeat(5,minmax(0,1fr))}.ca-livres .bb-cell{padding-bottom:calc(var(--sh)*.6)}.ca-livres .bb-cell::before{border-radius:0!important}.ca-livres .bb-cell:first-child::before{border-radius:9px 0 0 9px!important}.ca-livres .bb-cell:last-child::before{border-radius:0 9px 9px 0!important}
+.ca-livres{grid-template-columns:repeat(6,minmax(0,1fr))}.ca-livres .bb-cell{padding-bottom:calc(var(--sh)*.6)}.ca-livres .bb-cell::before{border-radius:0!important}.ca-livres .bb-cell:first-child::before{border-radius:9px 0 0 9px!important}.ca-livres .bb-cell:last-child::before{border-radius:0 9px 9px 0!important}
 .bb-book.ca-book{--h:min(52vh,21.5vw,460px);width:calc(var(--h)*.82)}.ca-book .bb-art img{object-fit:fill}.ca-book .bb-art::after{background:none}
 .ca-nom{position:absolute;top:calc(100% + 14px);left:0;right:0;text-align:center;font-size:clamp(22px,2vw,32px);line-height:1;color:#031f5c}.ca-livres{padding-bottom:64px}
 .ca-unite .bb-art::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:38%;background:linear-gradient(#fffffff0,#ffffffc0 55%,#fff0)}

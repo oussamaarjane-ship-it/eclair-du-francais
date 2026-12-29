@@ -1,0 +1,579 @@
+nom=CE2, cahier 2
+unites=4 Hygiène et santé 8-41 ; 5 Attention danger ! 42-75 ; 6 À vos valises ! 76-111
+=8
+1 k? # w _
+5 w _
+=9
+0 w ~Parce que, depuis le matin, son petit garçon tombe sans arrêt. ; ~Il lui a demandé s’il avait mal quelque part, s’il avait bien dormi et s’il avait de l’appétit.
+4 w ~Ses joues ont les couleurs d’une bonne santé et il a de l’appétit. ; ~L’enfant tombe parce que sa mère lui a mis les deux jambes dans la même jambe du pantalon.
+=10 Lecture
+0 .
+1 w !! ; ~Toto, le petit garçon. ; ~Toto, le petit garçon. ; !! ; ~la mère. ; ~Toto. ; !! ; !! ; ~à Toto, le petit garçon.
+12 .
+13+2 ts @15-24 moniteur ; touches ; icônes… ; joueurs ; parquet ; L’arbitre ; carton ; légumes ; l’eau ; couteau ; tiroir # w ~Tu as utilisé un ordinateur. ; ~L’action se passe dans une salle de sport, pendant un match. ; ~Tu es dans la cuisine.
+=11 Lecture
+0 .
+2 c"Ce texte contient des fautes. Souligne-les, puis recopie le texte en les corrigeant :" ts malades ; Elles ; fromt ; luise # w ~Salima est malade. Elle souffre de la gorge. Elle ne peut rien avaler. Son front est chaud, ses yeux luisent. Sa maman téléphone au médecin pour lui prescrire les médicaments nécessaires.
+=12
+0 w _
+=13 Production écrite
+0 w _
+=14
+! 15 + =>
+! 17 + =>
+0 .
+1 w ~Des taches rouges sur le visage, le cou et les jambes. ; ~Oui, les oreillons sont contagieux. ; ~Ce sont les enfants. ; ~Parce qu’il donne trois maladies : le rhume, la bronchite et l’otite. ; ~Le nez, la gorge et les oreilles.
+12 k 1
+18+2 w raffole ; grogner ; contagieuse ; contents ; Lâchez-le/Lâchez
+=15 Lecture
+0 w Hier ; aujourd’hui ; puis/ensuite ; avant ; Ensuite/puis ; enfin
+6 w Généralement/Tous les matins ; avant ; ensuite ; et ; Quelques minutes ; tous les matins/généralement
+11 te c’est_pourquoi ; toutefois ; car ; puis
+16 .
+17+0 c"Lis le texte, puis réponds." k 0 2 # w ~« Claude était arrivée » : le participe est au féminin. ; ~« Sa cousine Fred » : une cousine est une fille.
+=16
+! 3 | => A - Cocher la bonne réponse. | 1 - Mettre une croix devant la bonne réponse.
+! 4 | => B - Justifier sa réponse. | 2 - Tracer un trait à la règle sous le mot.
+! 5 | => C - Suivre le trajet. | 3 - Écrire les nombres du plus petit au plus grand.
+! 6 | => D - Compléter : 100 < . . . | 4 - Écrire les mots qui manquent dans la phrase.
+! 7 | => E - Ranger les nombres en ordre croissant. | 5 - Trouver dans le texte ce qui a permis de répondre.
+! 8 | => F - Relever les mots qui permettent de répondre. | 6 - Tracer un trait tout autour de la bonne réponse.
+! 9 | => G - Compléter une phrase. | 7 - Dessiner un trait montrant le point de départ et le point d’arrivée.
+! 10 | => H - Entourer la bonne réponse. | 8 - Écrire les mots qui ont permis de trouver la bonne réponse.
+! 11 | => I - Souligner un mot. | 9 - Écrire un nombre supérieur à cent.
+! 12 * =>
+! 13 * =>
+! 14 * =>
+! 15 * =>
+! 16 * =>
+! 17 * =>
+! 18 * =>
+! 19 * =>
+! 20 * =>
+! 21 * =>
+! 22 * =>
+0 .
+1 .
+2 w 1 ; 5 ; 7 ; 9 ; 3 ; 8 ; 4 ; 6 ; 2
+25 .
+26 tsL 27 29 32 33 # w vrai
+=17 Ateliers de lecture
+! 8 * => La ▇▇ malade
+! 9 * => Je ▇▇ enfin pourquoi
+! 10 * => Ma ▇▇ est malade
+! 11 * => ▇▇ nuit en cachette
+! 12 * => Elle fait ▇▇
+! 13 * => Et court ▇▇ masqué
+! 14 * => Où les pierrots ▇▇
+! 15 * => Et les ▇▇
+! 16 * => Ne ▇▇ qu’avec elle
+0 .
+1+2 w Avant de coucher son bébé pour la sieste, la maman a fermé la fenêtre de la chambre à coucher. Puis elle a doucement déposé l’enfant dans son lit
+6 .
+7 w ~Je sais enfin pourquoi ; ~Ma poupée est malade ; ~Chaque nuit en cachette ; ~Elle fait sa toilette ; ~Et court au bal masqué ; ~Où les pierrots poudrés ; ~Et les polichinelles ; ~Ne dansent qu’avec elle
+=18
+! 8 1 => 1re
+! 8 ère =>
+1 w ~Les bouchers ; ~Le médecin ; ~Le pharmacien ; ~La maman
+6 l 5 4 1 2 3
+12 w La patineuse ; L’acteur principal et le metteur en scène ; Les dauphins ; Chevaux, fauves et éléphants ; La rivière
+20 w La fête de l’Achoura ; Jamal/l’enfant ; son grand frère ; l’enfant/Jamal ; sa mère
+25 w Il descendait la rue du village ; Ils avaient sept enfants ; Elle utilisa sa baguette pour réaliser un vœu ; Elles sont des chanteuses avec une belle voix
+=19
+0 .
+3 w étaient ; était ; étais ; étiez ; étais ; étions
+10 w Tu/J’/J ; Nous ; Ils/Elles ; Vous
+15 w dessinions sur les murs de notre jardin ; travailliez dur pour réussir le concours de médecine ; marchais vite comme un soldat
+22 w se dépêchait ; marchaient ; montrait ; présentaient ; écoutions ; parliez
+29 l 5 3 4 2 1
+35 w ~Le médecin examinait les malades. ; ~Nous visitions l’hôpital. ; ~L’infirmière vaccinait les enfants.
+=20
+1 s emmitoufler ; emmailloter ; emmener | compteur ; emporter ; lampe ; dompteur ; campagne | Décembre ; flambeau ; embrasser ; jambe ; tambour # g mm;mp;mb
+8 ts grimpent ; framboises ; décembre ; ampoule ; lampe
+13 w impossible ; impair ; imprudent ; immobile ; immortel ; impur
+17 c"Complète avec « n » ou « m » :" w m ; m ; n ; m ; m ; m ; n ; n ; n
+22 w ~Le petit garçon tombe dans la cour. ; ~L’ambulance transporte le blessé. ; ~Le plombier répare le lavabo. ; ~Cet enfant est impoli.
+=21
+1 l 3 4 1 2
+6 tb pain ; trousse ; poème # w Les vêtements/vêtements/vêtement/Le vêtement ; L’hiver/hiver ; La médecine/médecine/La santé/santé/L’hôpital/hôpital
+13 w ~pantalon, robe, chemise ; ~médecin, infirmière, ambulance ; ~manger, assiette, dessert
+17 w Les métiers/métiers/métier/Le métier ; Les animaux/animaux/Les animaux sauvages/animaux sauvages ; Les pays/pays ; Les fleurs/fleurs/fleur/La fleur
+22+2 c"Colorie en bleu les mots du champ lexical des vêtements et en noir les mots du champ lexical de l’hiver :" tcc chapeau ; gants ; écharpe | l’hiver ; neigé ; enneigées ; neige # C bleu noir
+=22
+1 k? # w _
+5 w _
+=23
+0 w ~Parce que chacune veut le rendre malade. ; ~De manière douce : elle est attendrie et elle veut le chatouiller.
+4 w ~Elle l’aime, elle le soigne et elle le fait vacciner. ; ~Parce qu’il court vite, que ses parents l’aiment et qu’il est vacciné.
+=24
+! 18 + =>
+! 20 + =>
+! 22 + =>
+0 .
+1+0 c"Lis le texte, puis coche les phrases qui pourraient lui appartenir." k 1 2
+23 teL 24
+=25 Lecture
+0 c"Dictée négociée : j’écris le texte." w _
+=26
+! 15 + =>
+0 .
+1 w ~Non, il est invisible à l’œil nu. ; ~La toux, la fatigue, la fièvre et les difficultés à respirer. ; ~Oui, tout le monde risque de l’attraper. ; ~Avec du savon, pendant trente secondes. ; ~Il faut se laver les mains, porter un masque et rester à la maison si on est malade.
+12 k 1 2 3 4
+17 w ~Lave-toi souvent les mains avec du savon. ; ~Tousse dans ton coude et porte un masque.
+=27 Lecture
+0 .
+1+0 c"Lis le texte. Devine ce qui va se passer." w _
+10+0 c"Lis le texte. Imagine la suite." w _
+=28
+0 .
+1+3 c"Activité 1 : lis le plus vite possible, puis note ton temps de lecture." w _
+13 c"Activité 2 : lis le plus vite possible, note ton temps de lecture, puis réponds." k 2 3 # w _ ; ~La rougeole : fièvre, écoulement nasal, diarrhée, conjonctivite et plaques sur le corps. ; ~La coqueluche : rhinite, toux persistante, fièvre et éternuements.
+=29 Ateliers de lecture
+0 .
+1+2 v
+11 v
+16 .
+17+2 v
+27 v
+=30
+1 ts( Les infirmières ; les masques ; Il ; tu ; des garçons ; Le pharmacien
+8 tr( chassent ; examine ; rêve ; voyez # w Les chasseurs chassent beaucoup de perdrix/chassent ; Le médecin généraliste examine tous les malades/examine ; Elle rêve de ce voyage depuis longtemps/rêve ; Fatima et toi voyez la mariée avant d’entrer à la salle de fêtes/voyez
+17 w Cette émission, mes frères ne la ratent jamais ; Les fils de ma cousine partent faire du vélo ; Les gros dauphins effectuent des acrobaties ; Des raies géantes nagent dans l’étang ; Dans le poulailler pénètrent les rusés renards ; Ces magnifiques voiliers quittent le port et foncent vers le large ; De beaux tapis sont étalés au salon/Des beaux tapis sont étalés au salon ; Des casseroles pleines d’haricots chauffent sur le gaz/Des casseroles pleines de haricots chauffent sur le gaz ; Les acrobates donnent des frissons aux spectateurs ; Les cirques s’installent sur la place de la résistance, au centre de la ville
+=31
+0 .
+2 w aboutissaient ; obscurcissait ; réfléchissait ; salissais
+7 w Vous ; Il/Elle/On ; Il/Elle/On ; Ils/Elles ; Nous ; Vous ; Ils/Elles
+15 w blanchir ; réussir, faire/réussir - faire/réussir et faire/réussir ; réfléchir ; passer, grandir/passer - grandir/passer et grandir/grandir ; avertir
+21 w bondissait ; finissions ; blanchissiez ; grandissiez
+26 w polissait ; se blottissaient ; assoupissions ; hennissaient ; raccourcissais ; unissais ; réussissiez
+=32
+1 w est rousse et frisée ; est souriante et gentille ; est bavarde et compétente ; est matinale et serviable ; est paresseuse et banale ; est petite et mignonne ; est sympathique, mais idiote
+10 w facile ; bleue ; fraîche ; blanche ; ancienne ; neuve ; intelligente
+19 w sont aussi très nerveuses/sont nerveuses/sont très nerveuses/sont aussi nerveuses ; sont aussi très sucrées/sont sucrées/sont très sucrées/sont aussi sucrées ; sont aussi très peureuses/sont peureuses/sont très peureuses/sont aussi peureuses ; sont aussi très vertes/sont vertes/sont très vertes/sont aussi vertes ; sont aussi très propres/sont propres/sont très propres/sont aussi propres
+=33
+1 w Ce terrain mesure 120 mètres de long ; Ma mère prépare un gâteau pour l’anniversaire de mon petit frère ; Mon grand frère poursuit des cours du soir ; Nadia fournit tous les efforts nécessaires pour réussir ; Cet entrepreneur a construit une maison en trois mois/Cet entrepreneur construit une maison en trois mois ; Alice parcourt ce chemin tous les jours
+15 w Mon père a mesuré les dimensions du canapé. Il ne passe pas par les escaliers/Mon père a mesuré les dimensions du canapé ; Les gendarmes ont fini par le capturer ; Mon cousin a été embauché à l’usine la semaine dernière ; Laila confond ses rêves avec la réalité/Laila confond ses rêves et la réalité/Laila confond ses rêves pour la réalité
+25 w ~L’alphabet a vingt-six lettres. ; ~J’ai trois pièces de dix dirhams. ; ~Le serveur apporte les additions aux clients. ; ~Ma sœur porte des lentilles de contact. ; ~Papa regarde les oiseaux avec des jumelles.
+=34
+0 .
+1 c"Je lis le texte : Les bienfaits du sport" v
+26 .
+27 v
+=35 Lecture
+0 .
+1+0 c"Réponds aux questions sur le texte." k 1 3 5 # w ~Il faut tenir compte de ses préférences, de son âge et de ses capacités physiques, pour ne pas se blesser. ; ~Il réduit les risques de chutes et de fractures. ; ~Elle améliore le moral, fortifie les os et renforce les muscles. ; ~Parce que les poumons absorbent plus d’oxygène et que le cœur pompe plus de sang. ; ~Le footing, la natation, la musculation, les sports collectifs et l’aérobic. ; ~Oui : la marche, la danse, le judo. ; ~Oui, je fais de la natation.
+=36
+! 2 * => Le coronavirus - est une maladie dangereuse.
+! 3 * => Je - sors en pique-nique avec ma famille.
+! 4 * => La rougeole - est une maladie contagieuse.
+! 5 * => La vaccination - peut sauver des vies humaines de la mort.
+! 7 * => Les gouttelettes de la toux - transmettent - la maladie du Covid-19.
+! 8 * => Le virus du Covid-19 - se propage - par la toux.
+! 9 * => Vous - lavez - vos mains - très régulièrement - avec de l’eau et du savon ?
+! 10 * => La petite fille et le petit garçon - jouent - ensemble - dans le jardin.
+0 .
+1 tsP est une maladie dangereuse ; sors en pique-nique avec ma famille ; est une maladie contagieuse ; peut sauver des vies humaines de la mort
+6 tsP Les gouttelettes de la toux ; Le virus du Covid-19 ; Vous ; La petite fille et le petit garçon
+11 w Ils essaient de faire démarrer le vieux tracteur ; Mohamed tombe souvent malade ; Ma voisine jouait avec sa poupée
+18 w Les oiseaux volent très haut dans le ciel ; Les lionnes se promènent dans la savane ; Les malades visitent l’hôpital
+=37
+0 .
+1 w Vous ; Il/Elle/On ; Je/Tu ; Ils/Elles
+6 w causaient la pénurie des eaux ; décoriez votre maison pour faire la fête ; encouragions très fort notre équipe/encouragions très fort son équipe
+13 l 5 2 3 1 4
+19 w Le poisson clown était un poisson rigolo ; Il était dans une anémone de mer ; Les anémones de mer étaient dangereuses car elles piquaient ; Tu étais surpris !/Tu étais surpris ; Les balles de tennis bondissaient ; Tom avait si chaud qu’il restait à l’ombre ; Ses cousins avaient un parasol pour se protéger ; Tu avais soif ; Moi, j’avais sommeil
+=38
+0 .
+1 s timbre ; symbole ; ensemble | flamme ; homme ; immeuble ; pomme | Champignon ; campagne ; championne ; camping ; empire ; lampe
+9 w n ; n ; n ; n ; n ; m ; n ; n ; n ; n ; m ; m ; m
+14 w sont énervées ; sont grandes et blondes ; sont belles et gentilles ; sont jalouses ; sont matinales ; sont agitées ; sont attentives ; sont patientes
+23 ts meilleure ; excellente ; verte ; charmants ; succulents
+=39
+0 .
+1 w ~la poste, le courrier ; ~les cinq sens ; ~les animaux
+5 w ~sapin, olivier, palmier ; ~football, natation, judo ; ~scène, acteur, rideau ; ~médecin, malade, piqûre ; ~assiette, plat, dessert
+11 tsL 14 17 20 23 !12 !15 !18 !21
+24 w Tu énumères les balles sur le terrain ; Nous vous faisons confiance/Nous faisons confiance à vous/Nous faisons confiance sur vous/Nous faisons confiance en vous ; L’étude a de l’importance pour moi/L’étude a beaucoup d’importance pour moi ; Amira fait partie des meilleurs élèves/Amira fait partie parmi les meilleurs élèves
+=40 Activité de synthèse - Oral
+0+0 c"Raconte ta visite chez le médecin : enregistre-toi ou écris." q
+=41 Activité de synthèse - Écrit
+0 w ~Jamal Dabouz était un comédien marocain. Il était grand, séduisant et très sportif. Il s’habillait toujours d’un tee-shirt, d’un pantalon en jeans et des baskets. On le qualifiait de dynamique, gentil et serviable.
+5+2 c"Colorie en noir les mots du champ lexical des meubles, en vert ceux des matières et en bleu ceux des couleurs :" tccc bureau ; chaise ; bibliothèque ; canapés ; desserte ; armoires | bois ; cuir ; tissu ; verre ; fer ; plastique ; porcelaine | noir ; rouge ; vert ; gris ; marron ; clair ; blanche # C noir vert bleu
+12 w Le garçon ; elles ; Les conducteurs ; La dépanneuse ; Les hommes
+19 w Mon frère regarde la télévision ; Les élèves écoutent la leçon ; Les cigognes volent dans le ciel
+=42
+1 k? # w _
+5 w _
+=43
+0 w ~Parce que le vélo est facile à garer, rapide, silencieux, économique et qu’il ne pollue pas. ; ~Il est dû à leur manque de visibilité.
+4 w ~Il permet d’éviter les embouteillages et il protège l’air de la ville. ; ~Portez un gilet fluorescent, allumez vos feux et faites attention aux voitures.
+=44
+! 6 Que => • Que
+0 .
+1 w ~le vélo. ; !! ; ~les cyclistes. ; !! ; ~la période du crépuscule. ; !! ; !! ; ~les cyclistes. ; ~les automobilistes. ; !! ; ~les automobilistes. ; !! ; ~les cyclistes.
+16 .
+17+0 c"Lis le texte, puis réponds à la question." w ~Parce qu’ils pensent d’abord à leur propre sécurité et qu’ils ne voient pas bien les cyclistes.
+=45 Lecture
+0 .
+2+4 c"Ce texte contient des fautes d’orthographe. Souligne-les, puis recopie le texte en les corrigeant :" ts terible ; pase ; presses ; motau ; Ils ; d’accéléré # w ~Un terrible accident. Lorsque le feu passe au vert, Kamal presse l’accélérateur de sa moto sans avoir vérifié que les voitures à l’opposé s’étaient bien arrêtées. Il démarre quand un bruit de moteur gronde. Il aperçoit une voiture, lancée à pleine vitesse, arriver sur lui. Il n’a pas eu le temps ni d’accélérer, ni de freiner. L’auto le percute violemment sur le flanc...
+=46
+0 w _
+=47 Production écrite
+0 w _
+=48
+0 .
+1 w ~Il est multiplié par quatre. ; ~Une circulation très dense ou un très mauvais temps. ; ~En respectant le code de la route et en ne téléphonant pas au volant. ; ~Une mauvaise nouvelle : un proche est malade. Une bonne nouvelle : un rendez-vous d’affaires réussi. ; ~Non, on peut s’arrêter pour téléphoner.
+=49 Lecture
+0 te Ce_soir-là ; Alors ; Soudain
+3 w A - D - C - B/A D C B/ADCB
+9 w ~Hier, ; ~Soudain ; ~Alors, ; ~Plus tard
+14 .
+15+0 c"Lis le texte. Surligne les mots qui montrent quel examen maman a passé, puis réponds." tc @15-19 «_207_» ; garage # F 20 # w ~Elle a passé le permis de conduire.
+22+0 c"Lis le texte. Qui, autrefois, était enfermé dans la Tour ? Coche, puis justifie ta réponse." k 1 # F 27 # w ~« Toutes les criminelles » et « les Captives » sont au féminin.
+=50
+0 .
+1 .
+2 tsL 3 4 7 8 10 12 13 16
+17 .
+18 w ~Mets les groupes nominaux au pluriel. ; ~Souligne les verbes conjugués.
+=51 Ateliers de lecture
+! 10 * => ▇▇ , ce sont près de 300 enfants qui ▇▇ par la fenêtre, dont 20 % décèdent et
+! 11 * => 45 % gardent des séquelles à vie. Avant 6 ans, ▇▇ n’a pas le vertige et pratiquement pas
+! 12 * => de sens de la hauteur, donc du ▇▇ de tomber d’une fenêtre ou d’un balcon.
+! 13 * => ▇▇ basses constituent un réel danger pour les enfants, qui n’ont pas conscience que
+! 14 * => ▇▇ dehors et se pencher un peu pour voir plus loin peut être dangereux.
+! 15 * => Les fenêtres hautes sont aussi ▇▇ puisqu’elles peuvent inciter les enfants à grimper
+! 16 * => sur une ▇▇ ou sur tout objet qu’il peut déplacer lui-même et donc risquer de basculer
+0 .
+1 w accidents ; sapeurs-pompiers ; leurs/ses ; accidents ; victimes
+9 c"Lis le texte en découvrant les mots effacés, puis écris ces mots dans l’ordre :" F 18 # w Chaque année - tombent - l’enfant - danger - Les fenêtres - regarder - dangereuses - chaise/Chaque année, tombent, l’enfant, danger, les fenêtres, regarder, dangereuses, chaise
+=52
+1 w ton ; nos ; les ; nos ; sa
+7 w ~Le ; les ; ~Notre ; ~le ; ~tes ; ~ma ; ~Ce ; ~la
+13 w la ; La ; des/les ; une ; des/les ; l’/l ; les/des
+17 w Un/Le ; une ; un ; Des/Les ; au ; Un/L’ ; les/des ; mon ; le/leur/un ; la
+22 c"Réécris ces phrases en mettant le mot souligné au pluriel :" Q a) Un oiseau s’envole très haut dans le ciel. (oiseau) = Des oiseaux s’envolent très haut dans le ciel/Les oiseaux s’envolent très haut dans le ciel | b) Ce paysage est splendide ! (paysage) = Ces paysages sont splendides !/Ces paysages sont splendides | c) Le caméléon attrape ses proies avec sa langue. (caméléon) = Les caméléons attrapent leurs proies avec leur langue/Les caméléons attrapent leurs proies avec leurs langues | d) La maîtresse a lu un conte aux enfants. (maîtresse, conte) = Les maîtresses ont lu des contes aux enfants | e) Le boa est un serpent extrêmement dangereux. (boa) = Les boas sont des serpents extrêmement dangereux
+28 w une ; une ; un ; au ; au ; au ; aux ; les ; sa ; Le
+=53
+0 .
+2 s ils auront ; elle aura ; nous aurons ; vous aurez | Je serai ; elles seront ; tu seras
+10 w Mes voisins seront contents d’acheter une nouvelle voiture/seront ; Tu ne seras pas à l’heure/ne seras pas/seras ; Vous serez à l’heure/serez ; Il aura un procès-verbal en roulant avec cette vitesse/aura ; Nous aurons une belle surprise à la fin du trimestre/aurons ; Les filles seront au rendez-vous/seront
+17 w seras ; serez ; aurons ; serez ; serai
+23 w auront ; aurez ; sera ; seras ; aurons
+29 w J’aurai, nous aurons/J’aurai - nous aurons/J’aurai et nous aurons ; Tu seras, vous serez/Tu seras - vous serez/Tu seras et vous serez
+=54
+1 w beaux ; verte ; frais ; fines
+6 w s ; x ; x ; s ; aux
+12 w Les chats gris traversent la rue déserte ; Les petits lapins mangent un chou vert ; Maman doit rentrer les chaises et les grandes tables car des orages violents se préparent ; De jeunes conducteurs percutent un cycliste avec des voitures vertes/Des jeunes conducteurs percutent un cycliste avec des voitures vertes ; Après ces longs matchs, les joueurs fatigués rentrent très vite dans les vestiaires/Après ces longs matches, les joueurs fatigués rentrent très vite dans les vestiaires
+23 w principales ; longs ; petite ; souterraines/sous-terraines ; importantes
+=55
+1 c"Encadre les mots qui ont un préfixe :" tr Imprévu ; Impatient ; Imprudent ; Déboucher ; Débattre ; Déboiser ; Incertitude ; Incompréhension ; Reproduire ; Revenir ; Reformer
+6 l 4 2 1 5 3
+12 w irréparable ; intolérant ; invalide ; irréprochable ; impair ; irrégulier
+19+2 c"Pour chaque mot en gras, écris son antonyme à l’aide du préfixe in, im, il ou ir :" w Ce document est illisible ; Cette offre est illimitée ; Cette fille est inattentive en classe ; Votre projet est irréalisable ; ~Le clown est imperturbable.
+=56
+1 k? # w _
+5 w _
+=57
+0 w ~On y prépare les repas, on y mange, on y joue, on y travaille, on y repasse. ; ~Parce qu’un quart des accidents domestiques se produisent dans la cuisine.
+5 w ~Il peut se brûler, se couper ou s’électrocuter. ; ~Les brûlures : on éloigne les plats chauds du bord de la table. Les intoxications : on range les produits toxiques.
+=58
+! 10 + =>
+! 12 + =>
+! 14 + =>
+! 16 + =>
+0 .
+1+0 c"Lis le texte. Trouve un titre à ce passage : coche la bonne case." k 0
+17 teL 19 21
+22 w ~Lignes 1 et 2 : « cherchent des trésors naturels ». ; ~Lignes 4 et 5 : « Puis ils crèvent la surface dans un râle de soulagement ».
+=59 Lecture
+0 c"Dictée négociée : j’écris le texte." w !! ; _
+=60
+0 .
+1 w ~29 personnes sont mortes noyées pendant l’été. ; ~Dans les canaux et les bassins de rétention des eaux pluviales. ; ~La densité de l’eau douce, la profondeur des lacs, la boue et l’absence d’aménagements. ; ~Avec des spots publicitaires, des caravanes, des panneaux, des affiches et des dépliants. ; ~Les lacs se trouvent dans des endroits reculés et des zones montagneuses.
+=61 Lecture
+0 .
+1+0 c"Lis le texte. Imagine ce que va faire monsieur Arabi." w _
+11+0 c"Lis le texte. De quoi s’agit-il ? Imagine ce qui va se passer." w ~Il s’agit d’un accident de la circulation. ; ~L’ambulance et les policiers vont arriver pour aider les blessés.
+=62
+! 21 * => La baignade dans les lacs et les barrages est plus facile que celle dans la mer.
+! 22 * =>
+! 24 * => L’hydrocution est due à la différence de température de l’eau et celle de la peau.
+! 25 * =>
+0 .
+1 w _
+17 c"As-tu compris ce que tu as lu ? Coche vrai ou faux :" x 1 3 6 8 9 11 13 15
+=63 Ateliers de lecture
+0 .
+1+2 v
+9 v
+=64
+1 c"Souligne le complément du nom et entoure le nom qu’il complète :" tse de_l’école ; en_or ; du_quartier ; à_repasser ; au_chocolat | directrice ; bijoux ; bijoutier ; fer ; gâteau
+6 w de mathématiques ; sans légumes ; à la crème ; en argent ; à laver
+13 w ~en carton. ; ~d’histoires. ; ~de glace. ; ~aux pommes.
+18 w ~de football ; ~aux fraises ; ~en pierre ; ~aux lettres ; ~de ma famille
+=65
+0 .
+2 l 4 6 7 2 3 5 1
+10 w Nous applaudirons le vainqueur ; Ce coureur cycliste franchira le col le premier ; Je choisirai ma tenue pour la fête ; Ils travailleront de bonne heure ; Tu obéiras à tes parents
+21+2 w entreront ; admirerez ; travaillerons ; coupera ; obéiras ; applaudiront ; jouera ; choisirai
+=66
+1 w galop ; saut ; chant ; retard ; repos ; combat ; refus ; rebond ; arrêt
+11 w t ; t ; d ; g ; t
+17 w écart ; sang ; accident ; fracas ; bord
+23 c"Trouve les noms qui correspondent aux verbes (attention aux lettres finales !) :" w abus/un abus/l’abus ; serpent/un serpent/le serpent ; tricot/un tricot/le tricot ; prêt/un prêt/le prêt ; accord/un accord/l’accord ; camp/un camp/le camp ; poignard/un poignard/le poignard ; transport/un transport/le transport
+=67
+1 c"Recopie chaque mot en séparant son radical et son suffixe par un tiret :" w ~fond-ation, cuisin-ière, affich-age, mang-eoire, faibl-esse, rapide-ment, pass-able, affect-ive
+4 w ~chargeur ; ~chargement ; ~dentiste ; ~dentaire ; ~tendresse ; ~tendrement ; ~sécheresse ; ~sèchement
+9 tr malade ; bateau ; saumon ; câble
+14 w boxer ; jongler ; vendre ; skier
+19 w ranger/rang ; bouche ; maison ; découper/couper ; rond/ronde
+=68
+0 .
+1 c"Je lis le texte : À la maison, méfie-toi !" v
+22 .
+23 v
+=69 Lecture
+0 .
+1+0 c"Réponds aux questions sur le texte." w ~On coupe le courant au disjoncteur et on ne jette jamais d’eau dessus. ; ~Pour étouffer le feu. ; ~Ils servent à réchauffer les aliments. Oui, le liquide peut être brûlant. ; ~Il faut ouvrir les fenêtres, fermer le gaz au compteur et prévenir les parents ou les voisins. ; ~Parce qu’une étincelle peut provoquer une explosion. ; ~Au Maroc, les pompiers : le 15. La police : le 19.
+=70
+0 .
+1 ts Les ; le ; Mon ; un ; Notre ; plusieurs ; Mes
+7 w mon ; mes ; mon ; mes ; Mes
+13 w ton ; Ta ; Le ; tes
+18 w ~de mon père ; ~de classe. ; ~de vélos ; ~de danger. ; ~de fleurs
+24 w ~de français. ; ~de la voiture. ; ~de course. ; ~de football. ; ~de musique ; ~de géographie.
+=71
+0 .
+1 c"Colorie en bleu le verbe « être » et en noir le verbe « avoir » au futur simple :" tcc serai ; serons ; sera ; seras ; seront ; serez | j’aurai ; aurons ; aura ; auras ; auront ; aurez # C bleu noir
+8 w achèverons ; aimerez ; seras ; assisteras ; seras ; inviteront ; prépareront ; finirons
+15 w Il/Elle/On ; Je ; Ils/Elles ; Vous ; Nous ; Ils/Elles ; Tu
+23 w Ces fleurs seront pour ma maman ; Mon chien aura du mal à sauter dessus ; Nous serons deux grands footballeurs ; À force de travailler, je serai fatigué/À force de travailler, je serai fatiguée ; J’aurai un petit bateau à moteur
+=72
+0 .
+1 w Dix merveilleuses créatures ; Une vieille dame très grincheuse ; Un promeneur distrait et silencieux ; Des dents blanches et propres ; Cette grosse bête velue
+12+2 ts meilleure ; verte ; charmants ; succulents
+17 w réconfort ; mieux ; sang
+23 w ~t : paqueter ; ~t : laitier ; ~t : chanter ; ~d : ronde ; ~t : débuter
+29 w grande ; forte ; courte ; grosse ; longue ; lente
+=73
+! 20 * =>
+0 .
+1 c"Associe chaque préfixe à un mot :" l 3 1 5 7 2 4 8 6
+13+2 w désobéissant ; parapluie ; irrespect/l’irrespect ; ensoleillé
+19 c"Complète le tableau avec les mots de la même famille (un verbe, puis un nom) :" w fusiller ; ~fusillade ; jardiner ; ~jardinier ; glacer ; ~glacier ; charger ; ~chargement ; sauter ; ~sauteur ; fleurir ; ~fleuriste ; décorer ; ~décorateur
+=74 Activité de synthèse - Oral
+0 .
+1+0 c"Observe les images, choisis une situation et parle des dangers : enregistre-toi ou écris." q
+=75 Activité de synthèse - Écrit
+0+2 w ~Outre l’ombre, le vêtement ample et clair constitue la meilleure protection contre le soleil. Il réfléchit les UV alors que le vêtement sombre absorbe l’énergie et accroît la température du corps. Vous pouvez également habiller votre enfant avec un vêtement anti-UV, qui filtre le rayon agressif, qui peut être mouillé comme des maillots de bain, et qui sèche vite. Il protège votre enfant aussi bien sur le sable que dans l’eau. Il est également recommandé pour le plus petit de le mettre à l’abri du soleil dans une tente de plage anti-UV.
+=76
+1 k? # w _
+5 w _
+=77
+0 w ~Elle va dans le Midi, à Plage-les-Pins. ; ~Ils vont faire de la pêche sous-marine.
+4 w ~Maman dit : « Il paraît qu’il n’y a plus beaucoup de poissons. Il y a trop de pêcheurs. » ; !! ; ~Au bord de la mer, parce que j’aime nager.
+=78
+0 .
+1 w ~la maman de Nicolas. ; ~mémé. ; !! ; !! ; ~papa. ; !! ; ~Nicolas. ; !! ; !! ; ~Nicolas et son papa.
+12 .
+13 k 0 5 10
+=79 Lecture
+0 .
+2+2 c"Ce texte contient des fautes. Souligne-les, puis recopie le texte en les corrigeant :" ts rentres ; poses ; poireau ; terres ; couteaux # w ~Je rentre du jardin et sur la table, je pose ma récolte de légumes : des poireaux, des carottes, des pommes de terre. Je me passe les mains sous l’eau avant de reprendre un couteau dans le tiroir.
+=80
+0 w _
+=81 Production écrite
+0 w _
+=82
+0 .
+1 w ~Il est guide touristique. ; ~À force de persévérance. ; ~Parce que de plus en plus de touristes, de plusieurs pays, venaient le voir. ; ~Il les conduisait chez lui, à Aguersioual.
+10 k 2 4 7
+15 w ~Des Brésiliens, des Chinois, des Australiens. ; ~L’ahouach dans le Haut Atlas, l’ahidous dans le Moyen Atlas, les gnaouas à Essaouira.
+=83 Lecture
+! 11 * =>
+! 14 * =>
+0 tr @1-1 après # w ~En règle générale, c’étaient de petits troupeaux d’une dizaine de personnes qu’Omar accueillait au village d’Imlil, ou à l’aéroport de Marrakech. Après, il les conduisait chez lui à Aguersioual.
+6 .
+7+0 c"Lis le texte, puis réponds. Entoure les mots qui justifient tes réponses." te @7-8 entrée ; Celui-ci ; Il # w Une fille/fille ; Un chat/chat
+=84
+! 16 * => Omar, Ezencades et Ahouach ont leur majuscule soulignée.
+0 .
+1 .
+2+3 c"Un élève a fini son travail. Réécris la consigne du maître :" w Mets les noms au pluriel/b) Mets les noms au pluriel/b/b) ; Mets « un » ou « une » devant les mots/c) Mets « un » ou « une » devant les mots/c/c) ; !! ; !! ; Souligne les majuscules/a) Souligne les majuscules/a/a)
+17 .
+18+2 c"Retrouve le verbe enlevé de chaque consigne : Encadre, Garde, Numérote, Souligne, Trace ou Utilise." Q 1) … la phrase. (Toute la phrase « Le guide leur faisait visiter un atelier à tissage. » est soulignée.) = Souligne | 2) … le dernier mot. (Dans « Le lendemain, Omar emmenait son troupeau pour une randonnée pédestre. », le mot « pédestre » est souligné.) = Souligne | … le premier mot de la phrase. (« Le lendemain » est encadré.) = Encadre | 3) … un cercle. (On voit un cercle.) = Trace
+=85 Ateliers de lecture
+! 11 * => Je voudrais faire des ▇▇
+! 13 * => Je voudrais voir tous ▇▇
+! 14 * => Des ▇▇ que je ne connais point.
+! 15 * => Mais je n’ai qu’une ▇▇
+! 16 * => Et un petit ▇▇ de bois !
+! 17 * => Le cheval à mauvaise ▇▇
+! 18 * => La ▇▇ fuit sous moi.
+! 19 * => Si j’avais une ▇▇
+! 20 * => ▇▇ dès le soleil levant,
+! 21 * => Par les ▇▇ blanches et nettes ;
+! 22 * => J’irais plus vite que le ▇▇
+0 .
+1+2 w *Loin des foules bruyantes et des pots d’échappement des villes occidentales vous pourrez lors de votre voyage aventurer au Maroc et au volant d’un 4x4 découvrir le Maroc à votre façon et en toute liberté
+8 .
+9 w ~Je voudrais faire des voyages, ; ~Aller très vite aller très loin... ; ~Je voudrais voir tous les rivages ; ~Des mers que je ne connais point. ; ~Mais je n’ai qu’une patinette ; ~Et un petit cheval de bois ! ; ~Le cheval a mauvaise tête, ; ~La patinette fuit sous moi. ; ~Si j’avais une bicyclette, ; ~J’irais dès le soleil levant, ; ~Par les routes blanches et nettes ; ~J’irais plus vite que le vent.
+=86
+! 13 * => J’ai lu - votre message.
+! 15 * => Nous - les - soutenons.
+! 17 * => Je - l’ - ai rencontré - à l’hôtel.
+! 19 * => Mylène - promène - son chien.
+! 21 * => Papa - loue - une villa.
+! 23 * => Les spectateurs - les - applaudissent.
+1 w ~la viande. ; ~le malade. ; ~les touristes. ; ~la médina.
+6 w la tente ; le camping ; des histoires ; son père
+12 c"Souligne le COD ou le pronom qui le remplace :" tsP votre message ; les ; l’ ; son chien ; une villa # w !! ; !! ; !! ; !! ; !! ; !!
+25+2 w Mon frère les fait ; Les pompiers l’ont sauvé ; Je l’ai lu deux fois ; Le fleuriste les met dans l’eau
+=87
+0 .
+3 c"Relève les verbes conjugués : entoure l’auxiliaire et souligne le participe passé." tes l’as ; sont ; J’ai ; a ; ont ; avons | aidé ; arrivés ; trouvé ; été ; nettoyé ; eu
+10 w Ils/Elles ; vous ; Ils ; Je
+15 w avons demandé à nos parents de nous attendre/avons demandé à mes parents de m’attendre ; avez été satisfaits de votre voyage en Chine/avez été satisfaite de votre voyage en Chine/avez été satisfait de votre voyage en Chine/avez été satisfaites de votre voyage en Chine ; as marché vite pendant la randonnée
+22 w est arrivé ; ont marché ; est tombé ; ont présenté ; avons eu ; avez été
+29 w ~La campagne a été silencieuse. Le chasseur a marché d’un pas calme, quand son chien s’est arrêté. L’homme, qui a eu confiance en son chien, a armé son fusil. Bientôt un faisan s’est envolé. Le chasseur a épaulé et a tiré.
+34 w ~J’ai enregistré une chanson. ; ~Nous avons visité Fès.
+=88
+1 w à ; à ; a ; a ; As ; à
+7 w est ; est ; et ; et ; es ; et ; est ; et
+13 w Pendant le Ramadan, on a faim à 16 heures ; Amira a une robe à dentelles ; Yakout a une petite voiture à pédales ; Dans son sac, Lola a plusieurs brosses à dents
+22+3 w _
+=89
+! 19 * =>
+1 l 4 2 1 3 5
+7 w SP/sens propre/propre ; SF/sens figuré/figuré ; SF/sens figuré/figuré/SP/sens propre/propre ; SF/sens figuré/figuré ; SP/sens propre/propre ; SP/sens propre/propre ; SP/sens propre/propre ; SF/sens figuré/figuré ; SF/sens figuré/figuré ; SP/sens propre/propre
+18 l 7 5 4 3 2 6 1
+27 w SF/sens figuré/figuré ; SF/sens figuré/figuré ; SP/sens propre/propre ; SP/sens propre/propre ; SP/sens propre/propre
+=90
+1 k? # w _
+5 w _
+=91
+0 w ~Il va d’île en île et il vend ses marchandises aux habitants des îles. ; ~Pour manger, boire et se reposer. Non, il était avec des marins et des marchands.
+4 w ~Parce que ce n’était pas une île : c’était le dos d’une baleine. ; ~Parce qu’il est resté dans l’eau tout le jour et toute la nuit.
+=92
+0 .
+1+0 c"Lis le texte. Coche le titre qui correspond le mieux." k 1
+10 k 3 4 5
+14 w ~Lignes 1 et 2 : « la déforestation nuit à l’habitat des pandas ». ; ~Lignes 4 et 5 : « les pandas sont encore tués pour leur fourrure ».
+=93 Lecture
+0 c"Dictée négociée : j’écris le texte." w _
+=94
+0 .
+1 w ~Elle est directrice d’une société de publicité. ; ~Ils ont choisi l’avion. ; ~Pour Dakhla, au Maroc. ; ~Ils sont partis de Paris. ; ~Elle se trouve dans le sud du Maroc.
+12 k 1
+16 w ~Des randonnées à dos de chameau et des safaris. ; ~La visite des fermes d’autruches et la plongée sous-marine.
+=95 Lecture
+0 .
+1+0 c"Lis le texte. Quel est le secret des chaussettes de Mme Michat ?" w _
+12 .
+13+0 c"Lis le texte. Imagine ce que décide le jeune Pascal." w _
+=96
+! 30 Des => • Des
+! 32 En => • En
+! 34 Deux => • Deux
+! 36 En => • En
+0 .
+1+3 c"Activité 1 : lis le plus vite possible, puis note ton temps de lecture." w _
+17 c"Activité 2 : lis le plus vite possible, note ton temps de lecture, puis réponds." k 2 4 # w _ ; ~Un chacal et un renard. ; ~Oui : le lion, la girafe, le singe. ; ~L’avion et le train. ; ~Oui : le bateau, la voiture, l’autocar.
+=97 Ateliers de lecture
+0 .
+1+2 v
+12 v
+21 .
+22+2 v
+=98
+! 2 * => Le guide - a expliqué - aux touristes - le parcours de la visite.
+! 3 * => Les habitants - participent - à la distraction des visiteurs.
+! 4 * => Ils - parlent - aux touristes - de leurs aventures.
+! 5 * => Les vieilles dames françaises - se souviendront toujours - de ce voyage.
+! 6 * => Elles - l’ont raconté - à leurs enfants.
+! 7 * => Les touristes - ont beaucoup parlé - de cette randonnée.
+! 15 * => Prenez - vos sacs - Le voyage sera long.
+! 16 * => Les touristes - parlent - de ce voyage - à leurs amis.
+! 17 * => Ils - ont - une bonne impression de cette visite.
+! 18 * => Jackie - a téléphoné - à ses camarades.
+! 19 * => Ils - ont participé - à une compétition de pêche.
+1 tsP aux touristes ; à la distraction des visiteurs ; de leurs aventures ; de ce voyage ; à leurs enfants ; de cette randonnée
+8 w ~son ami ; ~à un villageois ; ~de ses clients. ; ~aux visiteurs. ; ~aux touristes
+14 c"Colorie en bleu les COD et en jaune les COI :" tccP vos sacs ; une bonne impression de cette visite | de ce voyage ; à leurs amis ; à ses camarades ; à une compétition de pêche # C bleu jaune
+20 c"Complète par un COD ou un COI :" w ~à leurs amis ; ~français ; ~à ma grand-mère ; ~une lettre ; ~à mon père ; ~un cadeau
+=99
+0 .
+3 w croire ; arriver ; choisir ; apercevoir ; devenir ; finir
+10 w a rencontré ; a ramené ; a eu ; sont venus ; a accueilli ; ont blanchi ; a grandi ; ont applaudi
+18+2 w sont nés ; naître ; ont mûri ; mûrir ; a dit/n’a rien dit ; dire ; ont grandi ; grandir ; ai averti/j’ai averti ; avertir
+30 w ~En juin dernier, Amine a pris le train pour Marrakech. Le voyage a duré plus de trois heures. À l’hôtel, il a défait ses valises puis il est allé se baigner.
+=100
+1 w le ; la ; le ; le ; le ; le ; le ; la ; le ; le ; le ; la
+8 w ver ; verre ; vers
+10 w a ; a ; à ; à ; a ; a ; à ; à
+15 w a ; a ; est ; et ; sont ; ont ; à ; est ; et
+=101
+1 trP Faire attention ; tomber ; Observer
+5 c"Classe ces noms selon leur niveau de langage :" s Bagnole ; godasse ; trouille ; bouquin ; Boulot | voiture ; Chaussure ; peur ; Livre ; travail | véhicule ; soulier ; Appréhension ; ouvrage ; profession # g Familier;Courant;Soutenu
+15 w courant/langage courant ; familier/langage familier ; familier/langage familier ; courant/langage courant ; familier/langage familier
+21+2 c"Colorie en rouge les phrases en langage familier, en bleu celles en langage courant et en vert celles en langage soutenu :" tcccL 24 28 31 | 25 26 30 | 23 27 29 # C rouge bleu vert
+=102
+0 .
+1 c"Je lis le texte : À l’hôtel" n # v
+24 v
+=103 Lecture
+0 .
+1+0 c"Réponds aux questions sur le texte." k 1 # w ~Ils passent leurs vacances à l’hôtel. ; ~D’accueillir les clients. ; ~Pour avoir la chambre qu’il a réservée. ; ~Il doit remplir un formulaire de réservation. ; ~Parce que la femme de ménage est encore en train de la préparer. ; ~Oui, la réceptionniste répond : « Bien sûr ! » ; ~Dans un café près de l’hôtel, juste au coin.
+=104
+! 2 * => Il - a traversé - la rue.
+! 3 * => Ramassez - vos affaires !
+! 4 * => Cette galerie - expose - des peintres anglais.
+! 5 * => Où - as-tu rangé - les outils ?
+! 12 * => Grand-père - souffre - de ses rhumatismes.
+! 13 * => Il - leur - parle - en anglais.
+! 14 * => Nous - téléphonons - à nos amis.
+0 .
+1 tsrP la rue ; vos affaires ; des peintres anglais ; les outils | a traversé ; Ramassez ; expose ; as-tu rangé
+6 w ~la médina. ; ~plusieurs langues. ; ~le chocolat. ; ~un beau film.
+11 tsP de ses rhumatismes ; leur ; à nos amis
+15 w ~à son père. ; ~avec leur guide. ; ~de ses vacances.
+19 w Il lui a offert un vélo ; Nous leur avons apporté un bouquet ; Papa lui achète un ordinateur ; Il leur donne des gâteaux ; Nadia lui envoie un message
+=105
+0 .
+1 w Tu ; Il/Elle/On ; Nous ; J/J’
+6 w a eu de la fièvre ; as arrosé le jardin de cet immeuble ; avons visité le zoo de Témara
+13 l 5 3 2 1 4
+19 w ^ont pu ; ^ont voulu ; ^ont pris ; ^as vu ; ^ont bondi ; ^a compris ; ^avez voulu ; Elles ont obéi à leurs parents/Elles ont obéi à leur parents ; ^avons pu
+=106
+0 .
+1 w ~Yakout raconte : on a pris l’avion pour la première fois. On a enregistré les bagages puis on a attendu longtemps. Mes parents ont acheté de la nourriture et nous avons mangé à notre faim. L’avion a fait du retard et les voyageurs ont attendu presque une heure. Enfin, les passagers ont franchi la porte d’embarquement. Et toi, tu as pris l’avion ou le train ?
+7 c"Complète le texte par « à », « a » ou « as » :" w as ; à ; as ; a ; à ; a ; à ; a ; a ; a ; à ; As ; !!
+13 w et ; es ; et ; est ; et ; est ; et ; es ; es ; est ; est ; Et
+=107
+! 9 | => un livre | un mâle | un mec
+! 10 | => une maison | l’effroi | une bagnole
+! 11 | => un morceau | une automobile | une baraque
+! 12 | => fatigué | un fragment | un manuel
+! 13 | => la peur | un bouquin | un bout
+! 14 | => un homme | une demeure | crevé
+! 15 | => une voiture | las | la frousse
+0 .
+1 c"Écris le niveau de langue (familier, courant ou soutenu) :" Q Des godasses = familier | Des souliers = soutenu | Des chaussures = courant | Demeurer = soutenu | Habiter = courant | Crécher = familier | Un toubib = familier | Un médecin = courant | Un chirurgien = soutenu/courant | Louper = familier | Manquer = soutenu/courant | Rater = courant/familier | Un copain = courant/familier | Un ami = courant/soutenu | Un pote = familier | Casse-pieds = familier | Ennuyeux = courant | Fâcheux = soutenu
+8 c"Relie les mots et leurs synonymes : langage courant, langage soutenu, langage familier." l 5 6 4 7 2 1 3 | 1 7 2 5 4 3 6 # j
+16+2 w SF/sens figuré/figuré ; SP/sens propre/propre ; SF/sens figuré/figuré ; SP/sens propre/propre ; SF/sens figuré/figuré ; SP/sens propre/propre ; SP/sens propre/propre ; SF/sens figuré/figuré
+26 w SP/sens propre/propre ; SF/sens figuré/figuré ; SF/sens figuré/figuré ; SP/sens propre/propre ; SF/sens figuré/figuré ; SP/sens propre/propre
+=108 Activité de synthèse - Oral
+0 .
+2+0 c"Le désert ou la mer ? Présente ton choix : enregistre-toi ou écris." q
+=109 Activité de synthèse - Écrit
+0 w ~une belle journée ; ~à la campagne ; ~cache-cache ; ~nous ; ~à jouer ; ~une canne ; ~des poissons ; ~Nous passons une belle journée, avec nos cousins, à la campagne. Nous jouons à cache-cache. Les voisins nous autorisent à jouer dans les champs. Nous avons une canne à pêche. Nous pêchons des poissons dans la rivière. Ah ! Les beaux jours passent vite.
+6 w ~Samedi dernier, nous avons joué contre la meilleure équipe du championnat ! Nous avons dû être très en forme pour gagner. Le gardien a tenté d’arrêter toutes les balles et l’entraîneur nous a motivés. Tous nos amis sont venus regarder le match et ils nous ont applaudis.
+11+2 c"Le mot en gras est au sens figuré. Écris une nouvelle phrase où il sera au sens propre :" w ~Il y a un pépin dans la pomme. ; ~Papa a monté l’escalier. ; ~J’ai mal à la tête. ; ~Le chat veut attraper la souris. ; ~Les racines de cet arbre sont longues. ; ~Le chien a mordu le voleur.
+=110 Puzzles de lecture
+0 .
+1 c"Reconstitue le texte « Matinal ! » : numérote les phrases dans l’ordre." Q En rentrant de la course, je me suis mis sous la douche. = 4 | D’abord, je me suis levé à sept heures. = 1 | Et maintenant, je te téléphone. = 5 | Après, j’ai couru une heure dans les bois. = 3 | Puis, j’ai pris mon petit déjeuner. = 2
+8 c"Charades : devine les deux mots." Q a) Les canards se baignent dans mon premier. Mon deuxième est l’inverse de « tard ». Mon tout sert à enfoncer des clous. = un marteau/marteau/le marteau | b) Mon premier fait 365 jours. Mon deuxième est le petit d’une biche. Mon tout n’est pas encore un adulte. = un enfant/enfant/l’enfant
+=111 Le cerf-volant de Léo
+0 c"Complète le dessin en suivant les consignes." d 62 372 576 745
+9 .

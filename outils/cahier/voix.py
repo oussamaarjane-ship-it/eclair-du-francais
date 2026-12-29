@@ -2,7 +2,7 @@
 """Voix de synthèse du cahier (consignes, mots, phrases), vérifiées par reconnaissance vocale.
 Usage : VOIX=dossier/de/gen.py MODELES=dossier/des/modèles python3 outils/cahier/voix.py cp [--part i/n] [--refaire texte ...]
         python3 outils/cahier/voix.py cp --liste      (écrit liste.json ; relancer ensuite construire.py)
-        « ce1-ce6 » au lieu de cp : toutes les consignes des 8 cahiers CE1 à CE6, et les mots et phrases du CE1, dans media/ui/cahier-voix (relancer ensuite texte.py)
+        « ce1-ce6 » au lieu de cp : toutes les consignes des cahiers CE1 à CE6, et les mots et phrases du CE1, dans media/ui/cahier-voix (relancer ensuite texte.py)
 Un même texte garde le même fichier (empreinte du texte dit). Modèles : Supertonic 3 et Whisper small, par sherpa-onnx."""
 import difflib, hashlib, importlib, json, os, re, subprocess, sys, unicodedata
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, os.path.join(R, 'outils/cahier'))
@@ -20,7 +20,7 @@ def dit_gr(t):
     if re.match(r'[bcdfgptv][rl]$', t.lower()): return t.lower() + 'eu'
     if t.startswith('J’écris ce que j’entends :'): return 'J’écris ce que j’entends.'
     t = re.sub(r'\[ ?(\.\.\.|…) ?\]', ' ', t); t = re.sub(r'\[(\w+) ?\]', lambda m: {'s': 'seu', 'k': 'queue', 'z': 'zeu', 'g': 'gueu', 'e': 'é', 'te': 'té', 'tje': 'tié', 'j': 'yeu'}.get(m[1], m[1]), t)
-    t = re.sub(r'\b1er\b', 'premier', t); t = re.sub(r'\b1ère\b', 'première', t); t = re.sub(r'\b(\d)e\b', lambda m: {'2': 'deuxième', '3': 'troisième', '4': 'quatrième', '5': 'cinquième'}.get(m[1], m[1]), t)
+    t = re.sub(r'\bM\. (?=[A-Z])', 'Monsieur ', t); t = re.sub(r'\b1er\b', 'premier', t); t = re.sub(r'\b1ère\b', 'première', t); t = re.sub(r'\b(\d)e\b', lambda m: {'2': 'deuxième', '3': 'troisième', '4': 'quatrième', '5': 'cinquième'}.get(m[1], m[1]), t)
     t = re.sub(r'\b[A-Z]{2,4}\b', lambda m: LET.get(m[0], m[0]), t); t = re.sub(r'\b[A-ZÀ-Ý]{3,}\b', lambda m: m[0].lower(), t)
     t = re.sub(r'^\s*(\d+\s*[-/.)]+|[a-zA-Z]\s*[-.)]+(?=\s)|[•►:.-])\s*', '', t); t = re.sub(r'[«»“”"►•()‘]|’’', ' ', t); t = re.sub(r'\s+[-–/→]\s+|(?<=\w)[-–]\s+|\s+[-–](?=\w)|(?<=\w)/(?=\w)|\s*[→/]\s*', ', ', t)
     t = re.sub(r'\bCM(?=\d)', 'cé ème ', t); t = re.sub(r'\bCE(?=\d)', 'cé euh ', t); t = re.sub(r'([.!?])\s*,', r'\1', t)
@@ -43,7 +43,7 @@ def dit(t):
 def textes():
     T = {}
     if GR:
-        for x in ('ce1-1', 'ce1-2', 'cm1-1', 'cm1-2', 'cm2-1', 'cm2-2', 'ce6-1', 'ce6-2'):
+        for x in ('ce1-1', 'ce1-2', 'ce2-1', 'ce2-2', 'cm1-1', 'cm1-2', 'cm2-1', 'cm2-2', 'ce6-1', 'ce6-2'):
             for p in lit(x)['pages']:
                 for e in p['ex']:
                     for t in [e['c']] + [i['s'] for i in e['items'] if i.get('s') and x[:3] == 'ce1' and '…' not in i['s'] and '...' not in i['s']]:

@@ -1,0 +1,488 @@
+nom=CE2, cahier 1
+unites=1 Le monde de l’école 8-41 ; 2 La nature change de couleur 42-75 ; 3 Le monde des animaux 76-111
+=8
+1 k? # w _
+5 w _
+=9
+0 w ~Il prépare son cartable : il taille ses crayons, remplit son stylo d’encre violette et range ses cahiers neufs. Puis il remonte son réveil et se met au lit. ; ~Il a mis un avion en papier, un jeu électronique, un sac de billes et un gros paquet de bonbons.
+4 w ~C’est Julien, parce qu’il prépare bien ses affaires et qu’il est content de la rentrée. ; ~Il allait trouver les affaires de Thomas, par exemple un avion en papier ou un jeu électronique.
+=10 Lecture
+0 w ~Julien Forenmatte. ; ~Thomas Bondernier. ; !! ; ~Julien Forenmatte. ; !! ; ~Julien Forenmatte et Thomas Bondernier. ; ~chaque enfant : Julien et Thomas. ; ~Julien Forenmatte.
+13 w ~la veille de la rentrée. ; ~Il est triste parce que demain, c’est la rentrée. Cet enfant n’aime pas aller à l’école.
+=11 Lecture
+0 .
+2+4 ts couzin ; kabane ; parque ; choisisons ; cangourous # w ~Mon cousin et moi fabriquons une cabane presque tous les étés. Pour y aller, il nous faut l’accord de mon père car le parc se situe à environ un kilomètre de la maison. Nous choisissons des matériaux de qualité pour la construire. De là-haut, nous pouvons admirer quelques animaux comme des castors à queue plate, des coqs qui courent, et même des kangourous qui se querellent.
+=12
+! 4 * => Adresse :
+! 5 * => Ville :
+! 6 * => Classe :
+! 7 * => École :
+0 w _
+=13
+0 w _
+=14
+0 w ~Lire les trois fins de l’histoire et choisir celle qu’ils préfèrent. ; ~À la maîtresse, madame Demur. ; ~Non, elle ne sait pas tout de suite que c’est le tableau qui parle. ; ~Il lui propose un coup de main pour surveiller ses élèves. Oui, elle est d’accord.
+9 .
+10 w faux ; faux ; vrai
+14 w _
+=15 Lecture
+0 w 3 ; 4 ; 1 ; 2
+6 w !! ; un garçon # te @7-9 réveillé ; lavé ; habillé
+13+0 c"B) Lis les deux phrases. Qui fait la fête ?" w ~Amine, Amira et moi. ; ~Amira et moi. (On parle à Amine.)
+=16
+0 .
+2 tsL 3 5 6 9
+10 .
+11+2 ts @13-16 Complète ; après#1 ; souligné ; Relie ; puis ; entoure ; Barre ; après#2 ; lu ; Pose ; effectue # w ~souligner le nombre le plus grand ; ~compléter les opérations ; ~relier le verbe conjugué à son infinitif ; ~entourer le pronom sujet ; ~lire la liste ; ~barrer l’intrus ; ~poser les opérations ; ~effectuer les opérations
+=17 Ateliers de lecture
+! 17 cour => 
+! 18 * => 
+! 19 jeu => 
+! 20 * => 
+! 2 * => Qu’allait-il encore trouver dans ▇▇ cartable à la place ▇▇ crayons de couleur ? Il y plongea
+! 3 * => ▇▇ main en retenant son souffle. Il en sortit ▇▇ réveil qui se mit à sonner, à sonner sans arrêt…
+! 4 * => Toute ▇▇ classe le regardait. Madame Guillemette faisait ▇▇ gros yeux.
+! 5 * => Assis sur ▇▇ lit, Julien se frotta ▇▇ yeux et arrêta ▇▇ réveil. Au pied de ▇▇ lit, se trouvait
+! 6 * => ▇▇ cartable. Il l’ouvrit : ▇▇ crayons et ▇▇ cahiers étaient sagement rangés.
+0 .
+1 c"Quelques mots ont été cachés par des taches. Lis le texte en devinant les mots cachés, puis réécris-le en entier." w ~Qu’allait-il encore trouver dans son cartable à la place des crayons ; ~de couleur ? Il y plongea la main en retenant son souffle. Il en sortit un réveil ; ~qui se mit à sonner, à sonner sans arrêt… Toute la classe le regardait. ; ~Madame Guillemette faisait les gros yeux. Assis sur son lit, Julien se frotta ; ~les yeux et arrêta le réveil. Au pied de son lit, se trouvait le cartable. ; ~Il l’ouvrit : les crayons et les cahiers étaient sagement rangés.
+14 .
+15 c"Complète avec le mot qui convient : cour, jeu, classe, coin." w cour ; jeu ; coin
+=18
+1 tsL 3 5
+6 w Mon père raconte des contes extraordinaires ; L’élève est arrivé en retard à l’école ; Un ogre se cache au fond de cette grotte
+13 w ~vont au bord de la mer. ; ~un bon gâteau. ; ~les cahiers. ; ~en voyage.
+18 w ~Delphine et Marinette sont deux sœurs. Elles habitent dans une ferme. Les animaux de cette ferme sont extraordinaires car ils parlent. Le chat parle aux gens et le chien lit le journal. La vache parle plusieurs langues. ; 5/cinq
+=19
+! 15 + => 
+! 17 + => 
+! 19 + => 
+1 c"Colorie en bleu les verbes à l’infinitif et en jaune les verbes conjugués :" tcc acheter ; dessiner ; se_marier | veut ; regarde ; veux ; souhaitent # C bleu jaune
+6 l 3 1 4 2
+11 w Tu ; jou ; es ; nous ; parl ; ons ; vous ; mang ; ez
+21 w _
+=20
+1 w cc ; qu ; c ; k ; qu ; qu ; c ; qu
+6 ts directeur ; chorale ; l’arc ; judoka ; banque ; sac
+8 te cube ; chaine
+11 w coq ; corde/corde à sauter ; octobre ; camion
+16 w ~addition ; ~natation ; ~piscine ; ~science ; ~escargot ; ~autobus
+20 w ~une rose ; ~une chemise
+22 w ~examen, exercice
+=21
+1 w ~avant « h » sont : a, b, c, d, e, f, g. ; ~vient juste avant la lettre « t » est la lettre « s ».
+6 ts gilet ; carnet ; magma
+10 w ~lama, lapin, léopard, lion, loup
+12 c"Pour chaque série, écris le mot « dirham » avant ou après, à sa place dans l’ordre alphabétique :" w _ ; ~dirham ; ~dirham ; _ ; ~dirham ; _ ; ~dirham ; _ ; ~dirham ; _ ; ~dirham ; _
+=22
+1 k? # w _
+5 w _
+=23
+0 w ~Il ronronne pour rassurer Damien, comme s’il disait : « Tout ira bien, tu verras. » ; ~Un chien, un perroquet et un âne ont frappé à la porte.
+4 w ~Parce qu’elle porte de grosses lunettes et qu’elle prend un chien pour un élève. ; ~C’est la sonnerie du réveil : Damien se réveille, c’est le matin de la rentrée.
+=24
+0 w L’école des grands ; Des achats pour la rentrée ; Le jour de la rentrée
+=25 Lecture
+0 c"Dictée négociée : j’écris le texte." w _
+=26 Lecture
+0 w ~Parce qu’il aime Damien et qu’il veut aller à l’école avec lui. ; ~Non. Elle est grande et elle ne porte pas de lunettes. ; ~Parce que tout se passait exactement comme dans son rêve. ; ~C’est Julien, un nouvel élève qui est en retard. ; ~C’est un hamster. Il s’appelle Cricri.
+11 w faux ; faux ; faux
+15 w _
+=27
+0 .
+1+0 c"Lis le texte. Que va faire Mourad ?" w _
+6+0 c"Lis le texte. Que va faire Doha ?" w _
+=28
+0 .
+4 c"Activité 1 : lis le plus vite possible, note ton temps de lecture, puis réponds." w _ ; ~Elle la promène autour de la mare. # k 3
+14 c"Activité 2 : lis le plus vite possible, note ton temps de lecture, puis réponds." w _ ; ~Ils commencent à cinq heures du matin. # k 4
+=29
+! 15 * => poissonniers, / bouchers, / marchands de légumes et de fruits / et beaucoup d’autres métiers. //
+0 .
+2+2 v
+7+2 v
+12 .
+13 v
+16+2 v
+=30
+0 .
+2 w §i ; §d ; §e
+9 w . ; ? ; !/. ; . ; .
+15 w ~Comment t’appelles-tu ? ; ~Quel âge as-tu ? ; ~En quelle classe entres-tu ? ; ~Où habites-tu ? ; ~Quel est le métier de ton père ? ; !!
+=31
+1 ts jouer ; gagner ; remporter ; encourager ; applaudir
+5 s jouer ; parler ; tomber | franchir ; obéir ; finir | dire ; partir ; apprendre ; lire ; écrire
+11 w ~Je mange une pomme. ; ~Je finis mon travail. ; ~Je prends le bus.
+=32
+1 c"Coche les accents que tu vois dans chaque mot :" x 0 5 6 7 10 14 15 19
+10+2 c"Colorie en rouge les mots où tu entends le son [e] et en vert les mots où tu entends le son [ɛ] :" tcc mélanger ; départ ; agréable ; blé | Bête ; poète ; derrière ; rêver ; tempête ; problème ; siège ; après ; rivière # C rouge vert
+14 c"Ajoute les accents oubliés : réécris chaque phrase." E # w Demain, il y aura une fête à l’école ; Farid a eu de la fièvre toute la nuit ; Cet été au Maroc, le feu a ravagé une forêt près de Chefchaoune ; La leçon de poésie commence après la récréation
+19 F 21 # w À la fin de l’année, les élèves ont décoré les salles de classe. Ils ont accroché des dessins coloriés sur les murs. Ils ont découpé des guirlandes dans des feuilles dorées
+=33
+! 14 donner» => donner »
+! 14 avoirplusieurs => avoir plusieurs
+1 w ~imprimer ; ~jardin ; ~maison ; ~mardi ; ~sentir ; ~soleil
+5+2 w début/au début ; début/au début ; la fin/fin/à la fin ; début/au début ; milieu/au milieu ; la fin/fin/à la fin
+10 c"Pour chaque série, écris le mot « peso » avant ou après, à sa place dans l’ordre alphabétique :" w _ ; ~peso ; _ ; ~peso ; ~peso ; _ ; ~peso ; _ ; _ ; ~peso ; _ ; ~peso
+14 w Amira a donné un cadeau à son père ; Il donne des cours de mathématiques le soir ; Ce figuier donne beaucoup de figues ; La maîtresse donne son numéro de téléphone aux parents
+=34
+0 .
+1 c"Je lis le texte : La rentrée" v
+39 .
+40 v
+=35 Lecture
+0 .
+1 c"Réponds aux questions sur le texte." w ~Suzanne Lebeau. ; ~Il a six ans. ; ~Non, parce qu’il ne sait pas ce qu’est un tableau. ; ~Parce qu’il est très fort et très grand : il pourrait les blesser sans le vouloir.
+9 x 5 8 9 12 13 16 17
+18+2 w _
+=36
+0 .
+1 w Tu seras un bon élève
+4 w ? ; !/. ; . ; !/.
+9 l 3 1 2
+13 w ~Où vas-tu ? ; ~Je lis un livre. ; ~Comme il fait beau !
+=37
+0 .
+1+2 w ~porte ; ~porter ; ~fais ; ~faire ; ~réponds ; ~répondre
+6 s chanter ; dessiner ; parler | finir ; blanchir ; obéir | apprendre ; aller ; écrire
+12 w monte ; monter ; §1 ; jardinons ; jardiner ; §1 ; aimez ; aimer ; §1
+17 w ~J’écoute la maîtresse. ; ~Nous choisissons un livre. ; ~Il part à l’école.
+=38
+0 .
+1 w c ; c ; qu ; k ; c ; ch ; c ; k ; qu ; qu ; q/qu ; c
+6 w s ; s ; s ; s ; ss ; s ; ss ; z ; z
+11 s bête ; fête ; tête ; gâté | télévision ; rentrée ; gâté | zèbre ; sincère ; règle ; fièvre
+17 w s ; z ; s ; s ; s ; s ; s
+=39
+0 .
+1 w b, e, h, l, m, t, y/b - e - h - l - m - t - y ; a, b, g, l, o, u, v/a - b - g - l - o - u - v ; a, c, d, i, s, t, z/a - c - d - i - s - t - z
+5 w balai, chat, gardien, phare, sirène/balai - chat - gardien - phare - sirène
+8 w &gardien/femme/marche/eau ; &phare/poisson/rocher/sirène
+12 tr appliquer ; bateau ; étourdi
+=40 Activité de synthèse - Oral
+0+0 c"Parle à ton ami(e) : enregistre-toi ou écris." q
+=41 Activité de synthèse - Écrit
+0 w ~Notre école est à côté de la mosquée. Elle est vaste et grande. Tu sais quel est son nom ? C’est la grande école. Oh ! Elle est très belle !
+7 w _
+11 w lis, lisible, lisiblement, lisière, lisse, liste/lis - lisible - lisiblement - lisière - lisse - liste
+14 w ~Une partie d’une maison : un appartement de quatre pièces. ; ~De la monnaie en métal : une pièce de dix dirhams. ; ~Un spectacle au théâtre : une pièce de théâtre. ; ~Un morceau de tissu pour réparer un vêtement.
+=42
+1 k? # w _
+5 w _
+=43
+0 w ~La nature devient verte au printemps. ; ~ils se préparent pour l’hiver et ils s’enfuient, car c’est la saison de la chasse. ; ~ils se cachent sous les fourrés et cherchent leur nourriture sous la neige.
+5 w ~Parce qu’il fait très froid et qu’ils trouvent peu de nourriture. ; ~Je porte un manteau, un pull, des gants et un bonnet en laine, car la laine tient chaud.
+=44
+0 w ~la forêt. ; !! ; ~les résineux. ; !! ; ~les animaux. ; ~les vieux animaux.
+9 w ~C’est l’automne. ; ~C’est l’hiver.
+=45
+! 9 village.la => village. la
+0 .
+2+4 ts femme ; est#2 ; discrèt ; excellent ; petit ; grand # w ~Les femmes de ma famille. Ma grand-mère est une personne secrète et discrète. On raconte que pendant la dernière guerre, elle était une excellente guerrière. Ma mère était infirmière dans une petite école du village. La colonelle Duval est ma grande sœur. Elle travaille pour l’armée.
+=46
+0 w _
+=47
+0 w _
+=48
+0 .
+1 w ~Elle s’appelle Luce. ; ~Elle habite dans une région du sud. ; ~Il y a des tulipes et des jonquilles. ; ~On peut y trouver des poissons, des libellules et des plantes.
+10 w ~vrai ; faux ; faux ; faux ; vrai ; vrai
+14 w ~Au printemps, les fleurs poussent. ; ~En été, il fait chaud. ; ~En automne, les feuilles tombent. ; ~En hiver, il fait froid.
+=49 Lecture
+0 w D’abord ; puis ; mais ; Finalement ; La semaine prochaine
+12 .
+13+0 c"A) Lis le texte. On parle de qui ? Coche, puis encadre dans le texte les deux mots qui justifient ta réponse." k 3 # tr @13-14 pressés ; Sylvie
+18 c"B) Lis les trois phrases. Qui présente ses vœux ?" w ~Les professeurs et les élèves. ; ~Le directeur, les professeurs et les élèves. ; ~Le directeur.
+=50
+0 .
+2 c"Un élève a fini son travail. Retrouve la consigne de la maîtresse : a) Souligne les majuscules. b) Mets les noms au pluriel. c) Mets « un » ou « une » devant les mots." Q 1 - Une table - une maison - un avion. Réponse de l’élève : Des tables - des maisons - des avions. = Mets les noms au pluriel/b) Mets les noms au pluriel/b/b) | 2 - …feuille - …crayon. Réponse de l’élève : Une feuille - Un crayon. = Mets « un » ou « une » devant les mots/c) Mets « un » ou « une » devant les mots/c/c) | 3 - Malika joue à cache-cache avec Sonia. Réponse de l’élève : le M de Malika et le S de Sonia sont soulignés. = Souligne les majuscules/a) Souligne les majuscules/a/a)
+15 .
+16 w Réponds ; Lisez ; Attrape ; Mets ; Chante
+22 .
+23+3 c"Entoure les énoncés qui sont des consignes :" teL 27 28 30 32 33 35
+23+3 c"Pour chaque consigne, écris le verbe de ce qu’il faut faire d’abord, puis de ce qu’il faut faire ensuite :" Q 3 - Avance lentement et ferme les yeux. D’abord : = avance/avancer | Ensuite : = ferme/fermer | 5 - Mets cette phrase à la forme négative et souligne les mots de la négation. D’abord : = mets/mettre | Ensuite : = souligne/souligner | 7 - Classer les bandelettes en deux familles et dire pourquoi elles sont mises ensemble. D’abord : = classer/classe | Ensuite : = dire/dis | 8 - Prends ton cahier et trace la marge. D’abord : = prends/prendre | Ensuite : = trace/tracer | 10 - Observe la photo puis, réponds aux questions. D’abord : = observe/observer | Ensuite : = réponds/répondre
+=51 Ateliers de lecture
+0 .
+1+2 w 2 ; 3 ; 4 ; 1
+10 .
+11+1 te( on ; place ; chose ; crayons ; les ; même ; yeux ; moulin
+19 .
+20 w par ; elles ; l’animal ; humeur ; attentif ; oreilles
+=52
+1 w ~À quelle heure commencent les cours ? ; ~Aimes-tu les tulipes ? ; ~Comment t’appelles-tu ? ; ~Où êtes-vous allés hier ?
+10 w ~La mosquée Hassan II se trouve à Casablanca. ; ~Ma maîtresse s’appelle Mme Alaoui. ; ~J’aime camper à la montagne. ; ~Demain, il fera beau. ; ~J’ai huit ans.
+21+2 w Est-ce que tu aimes l’hiver ?/Aimes-tu l’hiver ?/Tu aimes l’hiver ? ; Aimes-tu l’hiver ?/Est-ce que tu aimes l’hiver ?/Tu aimes l’hiver ? ; Est-ce qu’il fait beau ?/Fait-il beau ?/Il fait beau ? ; Fait-il beau ?/Est-ce qu’il fait beau ?/Il fait beau ? ; Est-ce qu’Aya se promène dans la forêt ?/Aya se promène-t-elle dans la forêt ?/Aya se promène dans la forêt ? ; Aya se promène-t-elle dans la forêt ?/Est-ce qu’Aya se promène dans la forêt ?/Aya se promène dans la forêt ? ; Est-ce que la chasse commence en automne ?/La chasse commence-t-elle en automne ?/La chasse commence en automne ? ; La chasse commence-t-elle en automne ?/Est-ce que la chasse commence en automne ?/La chasse commence en automne ?
+=53
+1 w Elle/Il/On ; Elle ; Je ; Nous
+6 w avons un joli jardin ; ont une magnifique voiture/ont de magnifiques voitures/ont des magnifiques voitures ; es le frère de Youssef ?/es le frère de Youssef
+13 w ai ; est ; es ; a ; a
+19 w Tu es une gentille fille ; Ils ont les cheveux blancs ; Êtes-vous sûrs de cette réponse ?/Êtes-vous sûrs de cette réponse ; Nous avons un chat courageux
+28 l 5 3 2 1 4
+34+2 w ~sont dans la cour. ; ~a un fusil. ; ~avons un chat. ; ~est dans son bureau.
+=54
+1 ts vendeuse ; fête ; l’école ; l’année ; fille
+3 c"Écris les noms au féminin. Attention aux terminaisons !" Q Un absent = une absente/absente | Un directeur = une directrice/directrice | Un fils = une fille/fille | Un habitant = une habitante/habitante | Un cuisinier = une cuisinière/cuisinière | Un camarade = une camarade/camarade
+14 ts Artiste ; Élève ; Camarade ; Acrobate ; Ministre ; Juge
+16 w ée ; ée ; ée ; é ; é ; ée ; ée ; ée ; é ; ée/é ; ée ; ée
+19 l 4 1 2 5 3
+25 w ~La journée est belle. ; ~Le sport est bon pour la santé. ; ~La saleté attire les mouches.
+=55
+! 20 * => D E N T I F R I C E E O
+1 c"Écris le radical commun des mots de chaque liste :" E # w glac/glaç ; dent ; jardin
+5 l 2 1 4 3 | 3 4 1 2 | 4 1 2 3
+10 tb Jeu ; Effleurer ; Langue
+14 w ~terrasse ; ~terrestre ; ~souterrain ; ~neiger ; ~enneigé ; ~neigeux ; ~amitié ; ~amical ; ~amicalement
+18 c"Trouve six mots de la famille de « dent » (de gauche à droite) :" f dentaire ; dentifrice ; dentine ; dentition ; dentier ; dentiste
+26+0 c"Écris les sept mots de la famille de « dent ». Le septième se lit de haut en bas !" w ~dentaire ; ~dentifrice ; ~dentine ; ~dentition ; ~dentier ; ~dentiste ; édenté
+=56
+1 k? # w _
+5 w _
+=57
+0 w ~Le foie gras, les fruits de mer, les volailles, les pâtisseries, les chocolats et les marrons glacés, parce que l’hiver est la saison des fêtes. ; ~le feu de cheminée. ; ~les retrouvailles en famille.
+5 w ~Parce que les journées sont courtes et que le soleil se fait rare. ; ~On peut faire du ski, de la luge ou du patinage.
+=58
+0 w Les quatre saisons de l’année ; À quoi sont dues les saisons de l’année ?/À quoi sont dues les saisons de l’année ; Les caractéristiques du printemps
+=59
+0 c"Dictée négociée : j’écris le texte." w _
+=60
+0 .
+1 w ~L’aîné a treize ans. ; ~Oui, tout le monde participe, sauf la petite sœur qui n’a que trois ans. ; ~Elle va manger un poulet, des sandwichs et des fruits. ; ~Pour faire une partie de foot avec les garçons. ; ~Non, c’est la petite sœur qui a montré les déchets.
+12 k 1 3 4
+16 w ~Dimanche, nous allons à la forêt. ; ~Maman prépare des sandwichs et des fruits. ; ~Nous jouons au ballon près de la rivière. ; ~Avant de partir, nous ramassons nos déchets.
+=61 Lecture
+0 .
+1+0 c"Lis le texte. Que vont faire les enfants ?" w _
+5+0 c"Lis le texte. Que vont faire Nidal et Anass ?" w _
+=62
+0 .
+1+2 w _
+17 k 2 3 7 10 13
+=63 Ateliers de lecture
+0+2 w _
+16 k 1 4
+21+2 v
+28 v
+=64
+1 w Ma sœur va à l’école ; Nous partons en vacances cet été ; Tu es déjà allé au cinéma ?/Tu es allé au cinéma ?/Tu es déjà allé au cinéma/Tu es allé au cinéma
+8 w !! ; !! ; !! ; !! ; Il ne fait pas très chaud cet été/Il ne fait plus très chaud cet été ; Nous ne gagnons jamais le tournoi de notre école ; Elle n’a rien à perdre ; Je n’ai plus de devoirs à faire
+18 w ~Non, mon frère n’aime pas les chats. ; ~Oui, je vais au stade avec mon père. ; ~Oui, les élèves comprennent les mathématiques. ; ~Non, les élèves ne sont pas vaccinés contre le COVID-19.
+27+2 w ~Ne cueillez pas les fleurs. ; ~N’allumez pas de feu dans la forêt. ; ~Il ne faut pas casser les branches. ; ~Ne pas déranger les animaux.
+=65
+0 .
+2 w ent ; ez ; es ; ons ; e ; e
+9 w Elle ; Ils/Elles ; Tu ; Vous ; Il/Elle/On ; Nous
+16 w lances ; campez ; corrige ; adorent ; Habitons
+22 w ~Je cherche mon stylo. ; ~Tu rêves toute la nuit. ; ~La maîtresse explique la leçon. ; ~Les voitures roulent vite.
+=66
+1 w clous ; bleus ; poux ; adieux ; verrous ; aveux ; genoux ; pneus
+6 w J’aime beaucoup tes bijoux ; Papa arrache les clous facilement ; Sara marche sur des cailloux ; Mes neveux habitent en France
+15 w chou/un chou ; trou/un trou ; hibou/un hibou ; émeu/un émeu ; pou/un pou ; genou/un genou ; feu/un feu ; joujou/un joujou ; jeu/un jeu ; pieu/un pieu
+21 w ~Le lapin mange des choux. ; ~Ma sœur a des yeux verts. ; ~Nous aimons les jeux de cartes. ; ~Il y a des trous dans la route.
+=67
+1 tb Rouler ; Livre ; Dormir
+5 l 2 3 1 6 5 4
+12 w Le moniteur va expliquer aux enfants ce qu’il faut faire ; Arrête de répéter la même chose !/Arrête de répéter la même chose ; Leur grand-mère aime leur raconter une histoire chaque soir ; Quand la maîtresse lui a demandé pourquoi il a déchiré son livre, il n’a pu rien répondre
+22 w grimpe ; s’élève ; assemble ; escalade
+28 f frisson ; angoisse ; panique ; effroi ; terreur ; crainte
+=68
+0 .
+1 c"Je lis le texte : Oh ! Les beaux jours" n # v
+24 .
+25 v
+=69 Lecture
+0 .
+1+0 c"Réponds aux questions sur le texte." k 2 4 # w ~Il parle de l’été. ; ~C’est une femme, parce qu’elle dit : « J’enfile un maillot sous ma robe. » ; ~La lumière du soleil, parce qu’elle ne ferme plus les persiennes. ; ~Il sert à noter ses petits et ses grands projets. ; ~Elle a noté « Aux beaux jours ». ; ~En Espagne, au bord de la mer. ; ~« Plume précédé de Lointain intérieur », de H. Michaux. ; ~« Je lis pour la millième fois » ou « Je me surprends à connaître la plupart de ses poèmes par cœur ». ; ~Elle a envie de lacs, de montagnes, de mer, de sable et de baignades. ; ~Elle voyage en voiture. ; ~Les vacances d’été.
+=70
+0 .
+1 E # w !/. ; . ; ? ; !/.
+6 w Est-ce qu’Amine adore les zèbres ?/Amine adore-t-il les zèbres ?/Amine adore les zèbres ? ; Est-ce qu’il fait très chaud à Fès ?/Fait-il très chaud à Fès ?/Il fait très chaud à Fès ? ; Est-ce que vous avez une sœur formidable ?/Avez-vous une sœur formidable ?/Vous avez une sœur formidable ?
+13 w La rentrée n’est pas reportée jusqu’au mois d’octobre ; La vaccination des élèves contre le COVID-19 n’est pas obligatoire ; Ghita n’aime jamais voyager par avion/Ghita n’aime pas toujours voyager par avion ; Souad ne travaille plus dans la même école ; Aya n’appelle personne
+24 w ~Non, les enfants ne sont pas tous attentifs. ; ~Oui, nous avons déjà voyagé par avion.
+=71
+0 .
+1+2 w ai ; est ; Avez ; sommes ; sont
+8 w as une voiture et un vélo ; sont à Ifrane pour faire du ski ; ai une trottinette toute neuve
+15 l 5 3 2 1 4
+21 w roulent ; appelle ; jouent ; tombe ; dévorons
+27 w dessine ; aime ; regarde ; pense
+=72
+0 .
+1 s tigresse ; moto ; sœur ; maison ; tarte ; trousse ; poésie ; voiture ; maîtresse | chat ; pantalon ; lion ; stylo ; lapin ; canapé ; directeur ; livre
+7 w une chanteuse/chanteuse ; une absente/absente ; une fille/fille ; une fleuriste/fleuriste ; une pilote/pilote ; une chienne/chienne ; une boulangère/boulangère ; une maîtresse/maîtresse
+12 w La nuit, les hiboux hululent ; Cette route jonche de clous ; Les lapins aiment les choux ; Les pneus de ce car sont neufs ; J’aime les cheveux bouclés ; Souad part en voyage, elle fait des adieux
+=73
+0 .
+1 w &droite/droitier/adroitement ; &jardinage/jardinier/jardiner ; &savonner/savonnette/savonnage
+7 w ~chanter, chanteur ; ~sauter, sauteur ; ~baigner, baignoire ; ~rêver, rêveur ; ~longueur, allonger
+13 l 5 6 1 3 2 4
+20 w ~Youssef regarde un beau petit chat, qui joue sur l’herbe. Il s’approche de l’oranger et s’arrête. À ce moment, une orange tombe près de lui. Le petit chat sursaute puis s’enfuit, apeuré.
+=74 Activité de synthèse - Oral
+0+0 c"Raconte ton séjour à la neige : enregistre-toi ou écris." q # w 0=!!
+=75 Activité de synthèse - Écrit
+0 w ~rejetons beaucoup trop de gaz « à effet de serre », comme le dioxyde de carbone. Résultat : la température augmente, les sécheresses et les inondations se multiplient et le niveau des océans monte. Dans quelques années, des régions entières disparaitront sous les eaux.
+6 w Je ne veux pas y aller !/Je ne veux pas y aller ; Je ne sais pas ; Il n’y a personne ici !/Il n’y a personne ici ; Je n’entends rien ; Nous n’avons pas peur du noir
+12 w ~un pays si minuscule que, sur la carte, il apparaissait aussi grand qu’une mouche. Il y avait une unique route, qui était aussi la rue centrale de l’unique village. Elle allait du poste frontière Nord au poste frontière Sud. La distance était si courte entre les deux frontières qu’un seul garde les surveillait. Il s’occupait aussi d’organiser la circulation, depuis sa guérite placée en plein centre de la place.
+=76
+1 k? # w _
+5 w _
+=77
+0 w ~Un beau matin, elles cassaient leur corde, s’en allaient dans la montagne et le loup les mangeait. ; ~Non, ce n’est pas vrai : il a acheté une septième chèvre.
+5 w ~Elles s’enfuient parce qu’elles veulent le grand air et la liberté. ; ~Non, parce qu’ils ont besoin d’espace et de liberté.
+=78
+0 w ~les chèvres de M. Seguin. ; !! ; ~les chèvres de M. Seguin. ; !! ; ~M. Seguin. ; ~sa nouvelle chèvre. ; ~une chèvre, la septième.
+11 .
+12+2 ts @14-24 un_couteau_spécial ; a_déshabillé ; gros_ouvrage ; le_sens_d’un_mot ; orthographe ; déplacer_le_curseur ; sans_fil # w ~Elle a épluché la pomme. ; ~Il s’agit du dictionnaire. ; ~Il s’agit de la souris de l’ordinateur.
+=79 Lecture
+0 .
+2+2 ts a ; foret ; toit ; pijeons # w ~Le loup qui voulait faire le tour du monde. À Paris, le loup admire la ville à bord d’un bateau-mouche et découvre la tour Eiffel. « Qu’elle est grande et belle ! » s’exclame-t-il, émerveillé. - « Si on monte tout en haut, on peut voir le monde entier », lui assure un pigeon. Vite, Loup grimpe au sommet pour voir sa forêt. Mais là-haut, il n’y avait que des toits à regarder et des pigeons qui rigolaient !
+=80
+0 w _
+=81
+0 w _
+=82
+0 .
+1 w ~Elle s’appelle Blanquette. ; ~Elle risque de rencontrer le loup et d’être mangée. ; ~Il lui dit qu’il y a un loup dans la montagne et qu’il a mangé la vieille Renaude. ; ~Elle s’en va dans la montagne.
+10 k 2
+15+2 w pieu ; gambader ; brouter ; l’herbe/herbe ; plantes
+=83 Lecture
+0 w quelques années ; D’abord ; Puis/ensuite ; ensuite/Puis ; Enfin ; car
+8 tr( d’abord#1 ; ensuite#2 ; puis#3 ; enfin#4 # w ~Hier, j’ai mangé dans un restaurant. D’abord, j’ai pris une salade. Ensuite, j’ai pris du poulet. Puis, j’ai pris du poisson. Enfin, j’ai pris un dessert.
+14 .
+15 c"Lis le texte et indique si le client est une femme ou un homme. Entoure les deux mots qui justifient ta réponse." te @16-17 une ; habituée # w une femme/femme
+=84
+! 8 * => 
+! 10 * => 
+! 9 | => Consigne | Nombre de choses à faire | Ce que je dois faire | Matériel dont j’ai besoin
+0 .
+2 w a/a) ; 1/une ; ~tracer le chemin ; ~un crayon rouge ; b/b) ; 2/deux ; ~corriger, puis recopier le texte ; ~une carte postale et un stylo ; c/c) ; 2/deux ; ~mesurer les segments, compléter le tableau ; ~une règle ; d/d) ; 2/deux ; ~calculer, écrire les résultats ; ~un cahier et un stylo ; e/e) ; 1/une ; ~construire un triangle rectangle ; ~une équerre
+16 .
+17 w _
+=85 Ateliers de lecture
+! 21 pourchacune => pour chacune
+0 .
+1+1 te( nourriture ; nid ; il ; hérisson
+11 .
+12 w Rouge ; mère-grand ; forêt ; Loup ; bûcherons ; elle ; mère
+20 .
+21+2 w 2 ; 3 ; 4 ; 1 ; 5
+=86
+1 w Aidez la maîtresse !/Aidez la maîtresse ; Avancez en silence/Avancez en silence ! ; Achetons les fournitures scolaires !/Achetons les fournitures scolaires ; Mange cinq fruits et légumes par jour/Mange cinq fruits et légumes par jour !
+10 w ~Comme ces paysages sont splendides ! ; ~Quel énorme éléphant ! ; ~Que la forêt est immense ! ; ~Comme ce lion est féroce ! ; ~Quel beau temps !
+21 c"Colorie en bleu les phrases impératives et en jaune les phrases exclamatives :" tccL 22 25 26 27 30 | 24 29 32 # C bleu jaune
+=87
+0 .
+2 te finir ; bondir ; choisir ; réussir ; fleurir ; réfléchir ; vomir ; grandir ; rougir
+6 w Nous ; Il/Elle/On ; Ils/Elles ; Vous
+11 w blanchissons les murs du jardin ; vieillissez avec le temps ; rougis comme une tomate
+18 w ^choisis ; ^enrichissent ; ^réfléchit ; ^réussissons
+27 l 5 3 4 1 2
+33 w ~Je choisis un livre. ; ~Nous réussissons nos exercices. ; ~Le chat grossit vite.
+=88
+1 w g ; gu ; g ; g ; gu ; gu ; g ; g
+4 s grand ; une glace ; un tigre | une anguille ; une seringue ; les muguets | Rougir ; un général ; le juge | un agneau ; un signal ; la cigogne
+11 ts angine ; gibier ; juge ; magique
+14 w gu ; g ; gu ; g ; g ; gu
+19+2 w ~Le garçon plonge dans la piscine. ; ~C’est un bon plongeur. ; _ ; _
+=89
+1 l 4 3 1 2
+6+2 w triste - maussade - mécontent/triste, maussade, mécontent ; ~tendre - mou - souple - moelleux ; sale - tachée - malpropre/sale, tachée, malpropre
+14 w Cette chemise est bien blanche/blanche ; Le bus est vide/vide ; La solution de ce problème est impossible/impossible
+18 w Najat préfère porter une robe longue ; À quelle heure l’avion va atterrir ?/À quelle heure l’avion va atterrir ; Il faut gonfler ce ballon avant de partir ; Ce garçon est prudent, il traverse la rue lentement
+=90
+1 k? # w _
+5 w _
+=91
+0 w ~Elle rencontra une troupe de chamois. ; ~La petite chèvre, Blanquette, la petite coureuse en robe blanche, la chevrette. Elle a de petites cornes et une belle fourrure blanche.
+5 w ~Le loup est le plus fort. ; ~Elle veut tenir aussi longtemps que la vieille Renaude.
+=92
+0 w Les rongeurs ; Le meilleur ami de l’Homme ; Nos animaux de compagnie nous rendent heureux
+=93
+0 c"Dictée négociée : j’écris le texte." w _
+=94
+0 .
+1 w ~Parce qu’elle porte un petit chaperon rouge que sa mère-grand lui a fait faire. ; ~On tire la chevillette et la porte s’ouvre. ; ~« Ma mère-grand, que vous avez de grands bras ! » ; ~Les bras, les jambes, les oreilles, les yeux et les dents. ; ~Le loup se jette sur le Petit Chaperon Rouge et la mange.
+12 k 2
+16+2 w ~Ne parle pas aux inconnus. ; ~Ne t’arrête pas en chemin.
+=95 Lecture
+0 .
+1+0 c"Lis le texte. Imagine ce qui va se passer." w !! ; _
+7+0 c"Lis le texte. Imagine ce qui va se passer." w _
+=96
+0 .
+2+2 k 2 # w _ ; ~C’est le loup.
+15 .
+16 c"Lis le texte « Le lion des montagnes », note ton temps de lecture, puis réponds." k 5 # w _ ; ~Les lions, les ours, les hyènes, les léopards, les mouflons et les singes magots.
+=97 Ateliers de lecture
+0 v
+7+2 v
+19+2 v
+=98
+1 w ~Rabat, Sofia, Amine, Anas, Espagne, l’Amérique, la Méditerranée ; ~l’école, le dauphin, une voiture, un poisson, le train, avion, mon ami, une robe
+6 w ~Casablanca ; ~Amine ; ~le Maroc ; ~Sara ; ~Fès-Meknès ; ~la Méditerranée ; ~Rabat ; ~l’Atlantique
+11 c"Complète les phrases par des noms de ton choix. N’oublie pas la majuscule des noms propres :" w ~Fès ; ~Amina ; ~du pain ; ~du lait ; ~des œufs ; ~un vélo ; ~un ballon ; ~l’Algérie ; ~la Mauritanie
+16 w ~Ma montre est en panne. ; ~Mon lit est confortable. ; ~J’ai un peigne rouge. ; ~Notre équipe a gagné la coupe.
+=99
+0 .
+3 w fait ; pouvons ; vas ; faisons ; vois ; va
+10 w Ils/Elles ; Il/Elle/On ; Tu ; Nous ; Vous ; Ils/Elles
+17 w pouvoir ; vouloir ; voir ; venir ; passer ; faire ; prendre
+23 w ~Je dis la vérité. ; ~Mes cousins viennent demain. ; ~Nous voyons la mer. ; ~Vous faites un gâteau.
+=100
+1 w travaux ; épouvantails ; coraux ; baux ; vitraux ; chacals ; chevaux ; émaux
+6 w ^vitraux ; ^épouvantails ; ^carnavals ; ^animaux
+15 w détail/un détail ; journal/un journal ; canal/un canal ; ail/un ail ; carnaval/un carnaval ; général/un général ; bocal/un bocal ; total/un total ; rail/un rail ; émail/un émail
+21 w ~J’aime les animaux de la ferme. ; ~La caissière calcule un total. ; ~Papa achète des journaux. ; ~Il y a un carnaval à l’école.
+=101
+1 w ~Rabat, Paris, Madrid ; ~une poule, une dinde, un canard ; ~une robe, un pantalon, une chemise
+5 w oiseaux ; poissons ; fruits
+9 w vêtement ; oiseau ; animal ; fleurs
+15 w ~Le menuisier prépare son marteau et sa scie. ; ~À cause de l’orage, le jardinier range sa pelle et son râteau dans le garage. ; ~Le coiffeur nettoie ses ciseaux et son peigne après chaque client. ; ~Le musicien accorde sa guitare et son violon.
+=102
+0 .
+1 c"Je lis le texte : Le Petit Prince et le renard" n # v
+38 .
+39 v
+=103 Lecture
+0 .
+1+0 c"Réponds aux questions sur le texte." k 1 4 # w ~Le Petit Prince et le renard. ; ~Il rencontre un renard. Il lui demande de venir jouer avec lui. ; ~Il lui demande de l’apprivoiser. ; ~Parce qu’il chasse les poules. ; ~Parce que toutes les poules et tous les hommes se ressemblent. ; ~Parce qu’il n’a pas beaucoup de temps. ; ~Il faut les apprivoiser et être patient. ; ~Une belle amitié.
+=104
+0 .
+1 tsL 2 5
+6 w Calme-toi/Calme-toi ! ; Enlève tes chaussures/Enlève tes chaussures ! ; ~Parle moins fort !
+10 c"Écris un nom commun pour chaque nom propre. Exemple : Fès, une ville. (Aide-toi d’un dictionnaire)" w un fleuve/fleuve ; ~une montagne ; ~un roi ; un continent/continent ; une région/région
+17 w ~Dounia ; ~Danemark ; ~Dakhla ; ~dauphin ; ~dictionnaire
+=105
+0 .
+1 w Nous ; Tu ; Ils/Elles ; Vous
+6 w affaiblissent les animaux de la jungle ; démolissez votre ancienne maison et vous bâtissez un immeuble ; applaudissons très fort l’équipe de notre école
+13 l 5 2 1 4 3
+19 w peut ; faisons ; voient ; vont ; dites
+25 w revient de chez le coiffeur ; font un bon gâteau ; voyons la plage/voyons la plage du balcon
+=106
+0 .
+1 s le garage ; le garçon ; grande | une guêpe ; la langue ; guetter | la tigresse ; un magicien ; le garage ; une page | un cygne ; vigne | un étang ; le sang ; doigt # g g;gu;g = j;gn;g muet
+9 w ~La bague de maman est en or. ; ~Mamie prépare un gâteau. ; ~Mon frère joue de la guitare.
+13 w Les petits chevaux sont dans les prés/Les petits chevaux sont dans le pré ; Promenez-vous au bord des canaux ; Quels animaux nichent dans les greniers ?/Quels animaux nichent dans le grenier ? ; ~Les petits chacals se lèchent les babines en regardant les bocaux. ; ~Quels magnifiques festivals ! Nous avons même dansé aux bals.
+=107
+0 .
+1 c"Entoure l’antonyme du mot en gras :" te agité ; à_l’intérieur ; reculer
+5 w ~Il est trop tard pour dormir. ; ~Ce bus est très rapide. ; ~Il fait chaud aujourd’hui. ; ~Ce garçon est imprudent. ; ~La bonne met le linge propre dans un sac.
+16 c"Entoure le mot générique et souligne les mots spécifiques :" tes amphibiens | grenouilles ; crapauds ; tritons ; salamandres
+20 w ~carotte, navet, courgette ; ~pomme, orange, banane ; ~voiture, camion, vélo ; ~rose, tulipe, jasmin
+25 w artistes/des artistes/artiste ; médecins/des médecins/médecin
+30 w ~Je vois les roses pousser. ; ~J’aime les oranges. ; ~Il a peur des serpents.
+=108 Activité de synthèse - Oral
+0+0 c"Décris les animaux du zoo : enregistre-toi ou écris." q
+=109 Activité de synthèse - Écrit
+! 19 + => 
+0 w ~Chaque été, mes parents reviennent à la ferme de mon grand-père. Parfois, maman vient avec moi pendant les vacances puisqu’elle est enseignante. Nous faisons des balades dans les champs. Pour mon père, c’est différent. Il ne peut pas nous accompagner, car son travail lui prend tout son temps. Il doit se déplacer souvent dans le monde entier.
+6 w *Au mois d’août, Ayoub, Adam et Youssef vont en Espagne ; *Hassna et Bahija assistent au mariage de leur amie Nezha ; *La tour Hassan se trouve à Rabat qui est la capitale du Maroc
+13 w ~Âne ; ~Abricot ; ~Avocat ; ~Algérie ; ~Éléphant ; ~Épinard ; ~Électricien ; ~Espagne ; ~Girafe ; ~Grenade ; ~Garagiste ; ~Grèce
+20 w ~L’autruche est le plus grand des oiseaux coureurs. Elle est très rapide, mais ne sait pas voler. Elle a un long cou, de longues pattes puissantes et seulement 2 doigts à chaque patte. L’autruche pèse environ 100 kg. Le mâle peut mesurer 2,50 m et la femelle peut mesurer 2 m.
+=110 Puzzles de lecture
+0 .
+2+1 c"Reconstitue le texte « Elle est bonne ? » : numérote les phrases dans l’ordre." Q Quand il a eu de l’eau à la taille, il s’est arrêté. = 4 | D’abord, Gontran Dubrichou a mis un gros orteil dans l’eau. = 1 | Là, il a dit : « Elle est trop chaude ! » Et il est allé s’allonger sur le sable. = 5 | Il a avancé dans la mer jusqu’aux genoux. = 3 | Puis il est entré dans l’eau jusqu’à la cheville. = 2
+8 .
+=111 Au temps des dinosaures
+1 c"Complète le dessin en suivant les consignes." d 62 100 576 740
+9 .

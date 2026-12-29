@@ -15,7 +15,7 @@ Corrigé, page par page (les numéros sont ceux des rangées affichées par lire
   O : propositions a- b- c- (numéros dans l'ordre) ;  L et S : !12 rangée qu'on ne touche pas ;  x 3? : cellule au choix
   champs : !! enlevé sans trace ;  ^verbe : phrase du dessus, parenthèse remplacée ;  *Texte : majuscules exigées ;  §d §i §e §p types de phrases
   N : une case à écrire devant chaque rangée ;  E : un champ au bout de chaque rangée ;  X x0 x1 : une colonne de la page ;  §1 §2 §3 : 1er, 2e, 3e groupe ;  !mot : mot qu'on ne touche pas
-  @a-b                   rangées où l'on touche ;  n : sans images ;  ! 12 faux => juste : texte mal lu (faux = * : toute la rangée)"""
+  @a-b                   rangées où l'on touche ;  n : sans images ;  ! 12 faux => juste : texte mal lu (faux = * : toute la rangée ; + : rangée jointe à celle du dessus ; | : rangée refaite en colonnes égales)"""
 import io, json, os, re, subprocess, sys
 import pdfplumber
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -54,10 +54,10 @@ def stretch(r): bs = [box(t) for t in r]; return uni(bs)
 
 class Row(list):
     """rangée qui garde son numéro"""
-    def __init__(s, l, n): super().__init__(l); s.n = n
+    def __init__(s, l, n, puce=0): super().__init__(l); s.n = n; s.puce = puce
 class Ex:
     def __init__(s, P, a, z, c0, spec, tag):
-        s.P, s.tag, s.items, s.o = P, tag, [], {}; rows = [Row(r, a + i) for i, r in enumerate(P.rows[a:z])]; s.a = a; s.z = z
+        s.P, s.tag, s.items, s.o = P, tag, [], {}; rows = [Row(r, a + i) for i, r in enumerate(P.rows[a:z]) if r]; s.a = a; s.z = z
         ov = {}; m = re.search(r'c"([^"]*)"', spec); c = m and m[1]; spec = re.sub(r'c"[^"]*"', '', spec)
         for g in filter(None, (q.strip() for q in re.split(r'(?:^|\s)#(?:\s|$)', spec))):
             m = re.match(r'(w|k\?|k|x\?|x|t[esbrc]+[PLSBO(]?|lc|l|s|d|o|n|i|g|j|z|q|v|f|F|N|E|b|C|Q|X|\+|@)(?=\s|\d|$)\s*(.*)$', g)
@@ -68,7 +68,10 @@ class Ex:
         if n is None:
             n = 1
             while n < len(rows) and s.star(rows[n]) and not any(t[0] != 'm' for t in rows[n - 1] + rows[n]) and stretch(rows[n - 1])[2] > 455 and not re.match(r'^([•►]|\d+\s*[-.)]|[a-z]\s*[-.)]|-)', rows[n][0][1] + ' ') and rows[n][0][2][1] - rows[n - 1][0][2][1] < 30: n += 1
-        if 'l' not in ov and 'lc' not in ov: rows = [Row([t for t in r if t[0] in ('mf' if 'j' in ov or 'z' in ov else 'mfc')], r.n) for r in rows]
+        if 'l' not in ov and 'lc' not in ov: rows = [Row([t for t in r if t[0] in ('mf' if 'j' in ov or 'z' in ov else 'mfc')], r.n, r[0][0] == 'o') for r in rows]
+        else:
+            for r in rows[:n]:
+                if r[0][0] == 'o' and len(r) > 1 and r[1][0] == 'm' and r[0][1][0] < 72: r.pop(0)
         head = rows[:n]; s.body = rows[n:]; s.first = a + n
         if 'q' in ov and not s.body: s.body = head; s.first = a
         s.body = list(s.body)
@@ -207,7 +210,7 @@ class Ex:
                 p = q[0]; a = m[2]
             if p >= len(F): err.append(f'{s.tag} : trop de réponses ({len(A)} pour {len(F)} champs)'); break
             it = s.items[s.fi[F[p]['i']]]; p += 1
-            if a[0:1] == '!': it['k'] = 'no'; it.update({'q': 1} if a == '!!' else {}); continue
+            if a in ('!', '!!'): it['k'] = 'no'; it.update({'q': 1} if a == '!!' else {}); continue
             if a in ('_', ''): continue
             if a[0] == '~': it['e'] = a[1:].strip()
             elif a[0] == '^': it['ok'] = [s.phrase(F[p - 1], a[1:].strip()), a[1:].strip()]
@@ -338,8 +341,8 @@ class Ex:
         """rangées regroupées en phrases : (première rangée, éléments)"""
         out = []; px = None
         for n, r in rows:
-            b = stretch(r); w0 = r[0][1] if r[0][0] == 'm' else ''; new = True
-            if out and px and px[2] > 520 and r[0][0] in 'mf' and b[1] - px[1] < 27 and not re.match(r'^([•►☑■–-]$|[•►☑■]|\d+\s*[-.)°]|[a-zA-Z]\s*[-.)]|o$|-)', w0) and s.star(r) == s.star(out[-1][1]) and not s.wide(r) and not s.wide(out[-1][1]) and b[0] < 130: new = False
+            b = stretch(r); w0 = r[0][1] + (r[1][1] if len(r) > 1 and r[1][0] == 'm' and (len(r[1]) > 6 and r[1][6] or re.fullmatch(r'\d+|[a-zA-Z]', r[0][1]) and re.fullmatch(r'[-.)°]+', r[1][1])) else '') if r[0][0] == 'm' else ''; new = True
+            if out and px and px[2] > 520 and not getattr(r, 'puce', 0) and r[0][0] in 'mf' and b[1] - px[1] < 27 and not re.match(r'^([•►☑■–-]$|[•►☑■]|\d+\s*[-.)°]|[a-zA-Z]\s*[-.)]|o$|-)', w0) and s.star(r) == s.star(out[-1][1]) and not s.wide(r) and not s.wide(out[-1][1]) and b[0] < 130: new = False
             if new and out and w0[:1] == '-' and join([t for t in out[-1][1] if t[0] == 'm']).count('(') > join([t for t in out[-1][1] if t[0] == 'm']).count(')'): new = False
             if new: out.append([n, list(r)])
             else: out[-1][1] += r
@@ -460,6 +463,8 @@ class Ex:
             y = [stretch([t]) for t in l]; y = (min(b[1] for b in y), max(b[3] for b in y)); st = s.star(l)
             if s.wide(l) and len(l) < 60:
                 sg = [s.toks(q) for q in s.segs(l)]; sg = [q for q in sg if q]
+                for k in range(len(sg) - 1, 0, -1):   # « Ville      : ….. » : les deux points restent avec le mot
+                    if isinstance(sg[k][0], str) and sg[k][0].startswith(':') and isinstance(sg[k - 1][-1], str): sg[k - 1:k + 1] = [sg[k - 1][:-1] + [sg[k - 1][-1].rstrip() + ' ' + sg[k][0]] + sg[k][1:]]
                 if len(sg) > 1: B.append(['r', sg]); where.append(y); continue
             q = s.toks(l)
             if q: B.append(['h' if st else 'p', q]); where.append(y)
@@ -481,7 +486,7 @@ class Ex:
                     walk(q)
         walk(B)
     def link(s, spec):
-        z = [60, s.top, 577, s.lim]; body = [t for r in s.body for t in r if t[0] == 'm']; x0, x1 = map(float, s.ov['X'].split()) if 'X' in s.ov else (0, 999); D = [b for b in s.P.pts if s.top + 6 < mid(b) < s.lim + 4 and x0 < b[0] < x1]; xs = []
+        z = [60, s.top, 577, s.lim]; body = [t for r in s.body for t in r if t[0] == 'm']; x0, x1 = map(float, s.ov['X'].split()) if 'X' in s.ov else (0, 999); D = [b for b in s.P.pts if 'j' not in s.ov and s.top + 6 < mid(b) < s.lim + 4 and x0 < b[0] < x1]; xs = []
         for d in sorted(D, key=lambda d: d[0]):
             if xs and d[0] - xs[-1][-1][0] < 14: xs[-1].append(d)
             else: xs.append([d])
@@ -576,7 +581,7 @@ def corrige(lv):
 def mots(t, b, z):
     """texte corrigé remis dans la page, mot par mot"""
     o = []; k = 0
-    for w in t.split(' '): o.append(('m', w, [b[0] + (b[2] - b[0]) * k / len(t), b[1], b[0] + (b[2] - b[0]) * (k + len(w)) / len(t), b[3]], *z)); k += len(w) + 1
+    for w in t.split(' ') if t.strip() else []: o.append(('m', w, [b[0] + (b[2] - b[0]) * k / len(t), b[1], b[0] + (b[2] - b[0]) * (k + len(w)) / len(t), b[3]], *z)); k += len(w) + 1
     return o
 def titre(doc, n):
     c = [c for c in doc.pages[n - 1].chars if 44 < c['top'] < 80 and 150 < c['x0'] < 357]; c.sort(key=lambda c: c['x0']); return re.sub(r'\s+', ' ', ''.join(c['text'] for c in c)).strip()
@@ -592,6 +597,8 @@ if __name__ == '__main__':
                 if a[0] == b[0] == 'm' and re.search('[îï]$', a[1]) and re.match('[a-zà-ÿ]', b[1]) and b[2][0] - a[2][2] < 9: r[i - 1:i + 1] = [('m', a[1] + b[1], uni([a[2], b[2]]), *a[3:])]
         for r, a, b in C[n]['fix']:
             ok = 0
+            if a == '+': P.rows[r - 1] = sorted(P.rows[r - 1] + P.rows[r], key=lambda t: box(t)[0]); P.rows[r] = []; continue
+            if a == '|': q = [t for t in P.rows[r] if t[0] == 'm']; u = uni([t[2] for t in q]); c = b.split('|'); L = (577 - 60) / len(c); P.rows[r] = [m for i, x in enumerate(c) for m in mots(x.strip(), [64 + L * i, u[1], min(64 + L * i + 5 * len(x.strip()), 34 + L * (i + 1)), u[3]], q[-1][3:])]; continue
             if a == '*': q = [t for t in P.rows[r] if t[0] == 'm']; P.rows[r] = sorted(mots(b, uni([t[2] for t in q]), q[-1][3:]) + [t for t in P.rows[r] if t[0] != 'm'], key=lambda t: box(t)[0]); continue
             for i, x in enumerate(P.rows[r]):
                 if x[0] == 'm' and a in x[1]: P.rows[r][i:i + 1] = mots(x[1].replace(a, b), x[2], x[3:]); ok = 1; break
