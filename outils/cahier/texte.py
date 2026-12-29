@@ -463,6 +463,8 @@ class Ex:
             y = [stretch([t]) for t in l]; y = (min(b[1] for b in y), max(b[3] for b in y)); st = s.star(l)
             if s.wide(l) and len(l) < 60:
                 sg = [s.toks(q) for q in s.segs(l)]; sg = [q for q in sg if q]
+                for k in range(len(sg) - 1, 0, -1):   # « Ville      : ….. » : les deux points restent avec le mot
+                    if isinstance(sg[k][0], str) and sg[k][0].startswith(':') and isinstance(sg[k - 1][-1], str): sg[k - 1:k + 1] = [sg[k - 1][:-1] + [sg[k - 1][-1].rstrip() + ' ' + sg[k][0]] + sg[k][1:]]
                 if len(sg) > 1: B.append(['r', sg]); where.append(y); continue
             q = s.toks(l)
             if q: B.append(['h' if st else 'p', q]); where.append(y)

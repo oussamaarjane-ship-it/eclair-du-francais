@@ -13,6 +13,10 @@ unites=1 Le monde de l’école 8-41 ; 2 La nature change de couleur 42-75 ; 3 L
 0 .
 2+4 ts couzin ; kabane ; parque ; choisisons ; cangourous # w ~Mon cousin et moi fabriquons une cabane presque tous les étés. Pour y aller, il nous faut l’accord de mon père car le parc se situe à environ un kilomètre de la maison. Nous choisissons des matériaux de qualité pour la construire. De là-haut, nous pouvons admirer quelques animaux comme des castors à queue plate, des coqs qui courent, et même des kangourous qui se querellent.
 =12
+! 4 * => Adresse :
+! 5 * => Ville :
+! 6 * => Classe :
+! 7 * => École :
 0 w _
 =13
 0 w _
