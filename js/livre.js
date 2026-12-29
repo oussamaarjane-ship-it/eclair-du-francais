@@ -286,7 +286,7 @@ E.livre = {
     /* trois livres : une étagère d’imagiers, un par projet ; sinon l’imagier prend la place libre ou le bouton du haut */
     if (toc.books.length === 3) projects.forEach(([k, p]) => shelf.push(cell(`#${lv.id}-imagier-${k}`, "#f2a100", cover(p), svg("son"), "Imagier " + k, `Mon imagier ${k} : ${p.title}`, "bb-imagier")));
     else if (free) shelf.push(cell(`#${lv.id}-imagier`, "#f2a100", cover(projects[0][1]), svg("son"), "Mon imagier", "Mon imagier", "bb-imagier"));
-    $("book").innerHTML = `<div class="bb lv-ui">${topBar(lv)}<div class="bb-in">
+    $("book").innerHTML = `<div class="bb bb-chambre lv-ui">${topBar(lv)}<div class="bb-in">
       <div class="bb-head"><a class="bb-back" href="#niveaux">${svg("back")}Mes manuels</a><h1>Mes livres</h1>
         <div class="bb-acts">${free || toc.books.length === 3 ? "" : `<a class="bb-go bb-im" href="#${lv.id}-imagier">${svg("imagier")}Mon imagier</a>`}<a class="bb-go" href="#${lv.id}-p${pad3(at ? pos : 1)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>${at && pos > at.start ? "Reprendre p. " + (pos - at.start + 1) : "Commencer"}</a></div></div>
       <div class="bb-shelves">${shelf.join("")}</div></div></div>`;
